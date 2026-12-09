@@ -5,7 +5,8 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Build artifacts
+# Cloudflare / Wrangler & Build artifacts
+.wrangler/
 dist/
 build/
 out/

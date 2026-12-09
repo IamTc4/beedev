@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+  <!-- Guarded GA4 & GTM (Production Only) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (location.hostname.endsWith('developerbee.online')) {
+      var gs = document.createElement('script');
+      gs.async = true;
+      gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987';
+      document.head.appendChild(gs);
+      gtag('js', new Date());
+      gtag('config', 'G-9V3RD6G987');
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-NP7G2WF2');
+    }
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=5.0" />
+  <title>Autonomous AI Agents &amp; MCP Integration | DeveloperBee</title>
+  <meta name="description"
+    content="Pillar 01: Multi-Agent Business Ops wired into CRMs/ERPs, Custom MCP Servers &amp; RAG with human-in-the-loop guardrails, and Cost-Optimized Small/Open-Weight Models for US, UK, SG &amp; India." />
+  <meta name="keywords"
+    content="agentic AI India, AI automation agency Mumbai, LangChain agents India, RAG AI system business, AI workflow automation, GPT-4 custom agent development India" />
+  <link rel="canonical" href="https://developerbee.online/services/agentic-ai-automation.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://developerbee.online/services/agentic-ai-automation.html" />
+  <meta property="og:title" content="Agentic AI & Automation | DeveloperBee India" />
+  <meta property="og:description"
+    content="AI agents that think, decide, and act. Built with LangChain, RAG, and GPT-4 for Indian businesses." />
+  <meta property="og:image" content="https://developerbee.online/static/Design.jpeg" />
+  <meta name="geo.region" content="IN-MH" />
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://developerbee.online/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://developerbee.online/services/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Autonomous AI Agents & MCP Integration",
+        "item": "https://developerbee.online/services/agentic-ai-automation.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Autonomous AI Agents & MCP Integration",
+    "serviceType": "AI Agent and MCP Engineering",
+    "provider": {
+      "@type": "Organization",
+      "name": "DeveloperBee",
+      "url": "https://developerbee.online",
+      "email": "hello@developerbee.online"
+    },
+    "areaServed": [
+      "United States",
+      "United Kingdom",
+      "Singapore",
+      "India"
+    ],
+    "description": "Multi-agent business operations wired into CRMs and ERPs, custom MCP servers and RAG with human-in-the-loop guardrails, and cost-optimized small/open-weight models."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do custom MCP servers improve AI agent reliability?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Model Context Protocol (MCP) servers expose strictly typed, permission-scoped tools to LLMs so agents read and write CRM, ERP, or Tally records safely with full auditability."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can small or open-weight models replace expensive frontier APIs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Routing structured extraction, classification, and tool-selection steps to cost-optimized open-weight SLMs typically reduces inference bills by 50-80% while lowering latency."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who is Pillar 1 designed for and how is it billed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Built for US, UK, Singapore, and Indian SMBs and mid-market teams through a fixed-scope setup sprint plus an optional monthly AgentOps retainer."
+        }
+      }
+    ]
+  }
+]
+  </script>
+  <link href="../static/style.css" rel="stylesheet" />
+  <link href="../static/mobile-optimization.css" rel="stylesheet" />
+  <link href="../static/beebot.css" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <style>
+    :root {
+      --cyan: #5FF7FF;
+      --cyan-dim: rgba(95, 247, 255, 0.1);
+      --cyan-glow: rgba(95, 247, 255, 0.25);
+      --bg: #000000;
+      --bg2: #191e23;
+      --card-bg: rgba(25, 30, 35, 0.9);
+      --border: #1e2630;
+      --text: #eafffa;
+      --muted: #b2d8c8;
+      --font-d: 'Outfit', 'Montserrat', sans-serif;
+      --font-b: 'Inter', Arial, sans-serif;
+    }
+
+    /* Override global style.css section animation so service pages show correctly */
+    section {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-b);
+      overflow-x: hidden;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    @media(max-width:800px) {
+      .island-nav.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+    }
+
+    .svc-hero {
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 130px 24px 70px;
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(95, 247, 255, .12) 0%, transparent 70%), linear-gradient(180deg, #000000 0%, #191e23 100%);
+    }
+
+    .svc-hero-inner {
+      max-width: 820px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .breadcrumb-nav {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+
+    .breadcrumb-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .breadcrumb-nav a:hover {
+      color: var(--cyan);
+    }
+
+    .svc-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cyan-dim);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 7px 20px;
+      font-family: var(--font-d);
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--cyan);
+      letter-spacing: .5px;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+    }
+
+    .svc-hero h1 {
+      font-family: var(--font-d);
+      font-size: clamp(2rem, 4.5vw, 3.3rem);
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    .svc-hero .tagline {
+      font-size: 1.08rem;
+      color: #5FF7FF;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+    }
+
+    .svc-hero p.lead {
+      font-size: 1.05rem;
+      color: #b0bec5;
+      line-height: 1.75;
+      margin-bottom: 2rem;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-cta {
+      background: var(--cyan);
+      color: #05080a;
+      font-weight: 700;
+      padding: .8em 1.8em;
+      border-radius: 999px;
+      text-decoration: none;
+      font-family: var(--font-d);
+      font-size: .98rem;
+      transition: background-color .2s, transform .2s;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 40px var(--cyan-glow);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--cyan);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: .8em 2em;
+      border-radius: 50px;
+      text-decoration: none;
+      border: 1.5px solid var(--cyan);
+      transition: background .2s, color .2s;
+      font-family: var(--font-d);
+    }
+
+    .btn-ghost:hover {
+      background: var(--cyan-dim);
+      color: #fff;
+    }
+
+    .shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .content-section {
+      padding: 70px 24px;
+    }
+
+    .content-section.alt {
+      background: var(--bg2);
+    }
+
+    .section-label {
+      font-size: .78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--cyan);
+      font-weight: 600;
+      margin-bottom: .6rem;
+      font-family: var(--font-d);
+    }
+
+    .section-title {
+      font-family: var(--font-d);
+      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 1rem;
+      line-height: 1.25;
+    }
+
+    .section-title span {
+      color: var(--cyan);
+    }
+
+    .section-body {
+      color: #b0bec5;
+      font-size: 1rem;
+      line-height: 1.8;
+      max-width: 700px;
+    }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      margin-top: 1.5rem;
+    }
+
+    .tech-chip {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: .5em 1em;
+      font-size: .85rem;
+      color: #cdd6e0;
+      font-family: var(--font-d);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+    }
+
+    .tech-chip i {
+      color: var(--cyan);
+    }
+
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .outcome-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.8rem;
+      transition: transform .3s, border-color .3s;
+    }
+
+    .outcome-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(95, 247, 255, .4);
+    }
+
+    .outcome-card .oc-icon {
+      font-size: 1.8rem;
+      color: var(--cyan);
+      margin-bottom: 1rem;
+    }
+
+    .outcome-card h3 {
+      font-family: var(--font-d);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: .6rem;
+    }
+
+    .outcome-card p {
+      font-size: .9rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .usecases-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .usecase-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.2rem 1.5rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: border-color .2s;
+    }
+
+    .usecase-item:hover {
+      border-color: rgba(95, 247, 255, .35);
+    }
+
+    .usecase-item .ui-num {
+      font-family: var(--font-d);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--cyan);
+      min-width: 36px;
+      line-height: 1;
+    }
+
+    .usecase-item h4 {
+      font-family: var(--font-d);
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: .35rem;
+    }
+
+    .usecase-item p {
+      font-size: .9rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .who-row {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .who-chip {
+      background: var(--cyan-dim);
+      border: 1px solid rgba(95, 247, 255, .25);
+      color: var(--cyan);
+      padding: .5em 1.1em;
+      border-radius: 50px;
+      font-size: .9rem;
+      font-weight: 600;
+      font-family: var(--font-d);
+    }
+
+    .cta-block {
+      margin: 4rem 0 0;
+      background: linear-gradient(135deg, rgba(95, 247, 255, .08), rgba(0, 0, 0, 0));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-block::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+    }
+
+    .cta-block h2 {
+      font-family: var(--font-d);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: .8rem;
+    }
+
+    .cta-block p {
+      color: var(--muted);
+      margin-bottom: 1.8rem;
+      font-size: 1rem;
+    }
+
+
+
+    @media(max-width:768px) {}
+
+    @media(max-width:480px) {}
+
+
+
+
+
+
+    .footer-links a:hover,
+    .footer-contact a:hover {
+      color: var(--cyan);
+    }
+
+    .footer-contact p {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-bottom: .4rem;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .footer-social a:hover {
+      color: var(--cyan);
+    }
+
+    .footer-copyright {
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 9999;
+      border-radius: 50%;
+      width: 56px;
+      height: 56px;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, .4);
+      transition: transform .2s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    [data-aos] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+
+    [data-aos].aos-animate {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* mobile-cro-fold */
+    @media(max-width:768px) {
+
+      .svc-hero,
+      .services-hero {
+        padding: 76px 14px 28px !important;
+        min-height: auto !important;
+      }
+
+      .breadcrumb-nav {
+        margin-bottom: 0.65rem !important;
+      }
+
+      .svc-eyebrow,
+      .hero-eyebrow {
+        margin-bottom: 0.75rem !important;
+        padding: 5px 14px !important;
+      }
+
+      .svc-hero h1 {
+        font-size: 1.75rem !important;
+        margin-bottom: 0.6rem !important;
+      }
+
+      .svc-hero .tagline {
+        font-size: 0.95rem !important;
+        margin-bottom: 0.5rem !important;
+      }
+
+      .svc-hero p.lead {
+        font-size: 0.92rem !important;
+        line-height: 1.55 !important;
+        margin-bottom: 1.1rem !important;
+      }
+    }
+  </style>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Autonomous AI Agents &amp; MCP Integration | DeveloperBee" />
+  <meta name="twitter:description"
+    content="Pillar 01: Multi-Agent Business Ops wired into CRMs/ERPs, Custom MCP Servers &amp; RAG with human-in-the-loop guardrails, and Cost-Optimized Small/Open-Weight Models for US, UK, SG &amp; India." />
+  <meta name="twitter:image" content="https://developerbee.online/static/Design.jpeg" />
+  <meta content="strict-origin-when-cross-origin" name="referrer" />
+    <link href="../static/polish.css" rel="stylesheet" />
+    <link href="../static/services-astryx.css" rel="stylesheet" />
+</head>
+
+<body>
+  <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-NP7G2WF2"
+      style="display:none;visibility:hidden" width="0"></iframe></noscript>
+
+  <header class="island-header" id="mainHeader">
+    <div class="island-logo">
+      <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" loading="lazy"
+        src="../static/Design.jpeg" width="1024" height="1024" />
+    </div>
+    <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
+    <ul class="island-nav" id="headerNav">
+      <li>
+        <a href="../index.html">
+          Home
+        </a>
+      </li>
+      <li tabindex="0">
+        <a href="../services/index.html">
+          Services
+        </a>
+        <div class="services-dropdown">
+          <a href="../services/ai-operating-systems.html">AI Operating Systems</a>
+          <a href="../services/agentic-ai-automation.html">Agentic AI &amp; MCP</a>
+          <a href="../services/data-analytics-bi.html">Data Analytics &amp; BI</a>
+          <a href="../services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a>
+          <a href="../services/iot-edge-ai.html">Edge AI + IoT Systems</a>
+          <a href="../services/blockchain-solutions.html">Blockchain Provenance</a>
+          <a href="../services/web-apps-geo.html">Web, Apps &amp; GEO</a>
+        </div>
+      </li>
+      <li>
+        <a href="../portfolio.html">
+          Portfolio
+        </a>
+      </li>
+      <li>
+        <a href="../about.html">
+          About Us
+        </a>
+      </li>
+      <li>
+        <a href="../contact.html">
+          Contact
+        </a>
+      </li>
+      <li>
+        <a href="../pricing.html">
+          Pricing
+        </a>
+      </li>
+      <li>
+
+        <a class="nav-link" href="../blog.html">
+          Blog
+        </a>
+
+      </li>
+    </ul>
+    <div class="island-action">
+      <a class="nav-contact-btn" href="../contact.html">
+        Contact Us
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="svc-hero" aria-label="Agentic AI Hero">
+      <div class="svc-hero-inner">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span>/</span><a href="index.html">Services</a><span>/</span><span
+            style="color:#fff;">Agentic AI &amp; Automation</span>
+        </nav>
+        <div class="svc-eyebrow">Pillar 01 · Autonomous AI Agents &amp; MCP</div>
+        <h1>Autonomous AI Agents &amp;<br />MCP Integration</h1>
+        <p class="tagline">Guardrailed multi-agent ops, custom MCP servers, and cost-optimized SLMs.</p>
+        <p class="lead">We wire multi-agent sales, support, and finance workflows directly into your CRMs/ERPs using
+          custom Model Context Protocol (MCP) servers, RAG with human-in-the-loop guardrails, and cost-optimized
+          small/open-weight models — built for US, UK, SG &amp; Indian SMBs and mid-market teams.</p>
+        <div class="cta-group">
+          <a class="btn-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Free 30-Min AI
+            &amp; Security Audit →</a>
+          <a class="btn-ghost" href="https://cal.com/developerbee/secret" target="_blank" rel="noopener">Confidential
+            NDA Briefing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" aria-label="GEO Summary and Comparison">
+      <div class="shell">
+        <div
+          style="background:rgba(25,30,35,0.45);border-left:2px solid #5FF7FF;border-radius:0 12px 12px 0;padding:1.25rem 1.5rem;margin-bottom:2.25rem;text-align:left;">
+          <div
+            style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.55rem;">
+            <span
+              style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5FF7FF;">Executive
+              Summary</span>
+            <span style="font-size:0.8rem;color:#9bb0b8;font-weight:500;">Updated Dec 2026</span>
+          </div>
+          <p style="color:#eafffa;font-size:0.95rem;line-height:1.65;margin:0;">DeveloperBee engineers Pillar 1
+            Autonomous AI Agents wired into CRMs, ERPs, and internal databases via custom MCP servers and guardrailed
+            RAG. By routing routine steps to fine-tuned Small/Open-Weight Models (SLMs) instead of expensive frontier
+            APIs, teams cut inference bills 50–80% while retaining human-in-the-loop approval gates. Delivered by
+            Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science as a setup sprint +
+            monthly AgentOps retainer.</p>
+        </div>
+        <p class="section-label">Architecture Benchmark</p>
+        <h2 class="section-title">Frontier API Wrappers vs. <span>Guardrailed MCP + Open-Weight SLMs</span></h2>
+        <div style="overflow-x:auto;margin-top:1.25rem;border-radius:14px;border:1px solid #1e2630;">
+          <table style="width:100%;border-collapse:collapse;background:#000000;text-align:left;font-size:0.92rem;">
+            <thead>
+              <tr style="background:#191e23;color:#5FF7FF;">
+                <th style="padding:0.95rem 1.1rem;border-bottom:1px solid #1e2630;">Architecture Layer</th>
+                <th style="padding:0.95rem 1.1rem;border-bottom:1px solid #1e2630;">Generic Chatbot / API Wrapper</th>
+                <th style="padding:0.95rem 1.1rem;border-bottom:1px solid #1e2630;">DeveloperBee Pillar 1 (MCP + SLM
+                  Ops)</th>
+              </tr>
+            </thead>
+            <tbody style="color:#eafffa;">
+              <tr>
+                <td>Tool &amp; DB Connectivity</td>
+                <td>Brittle custom glue scripts, leaked API tokens</td>
+                <td>Scoped Custom MCP Servers with RBAC &amp; audit logs</td>
+              </tr>
+              <tr>
+                <td>Model Economics</td>
+                <td>100% frontier LLM tokens — high latency &amp; cost</td>
+                <td>Hybrid routing to quantized open-weight SLMs (50–80% lower cost)</td>
+              </tr>
+              <tr>
+                <td>Safety &amp; Control</td>
+                <td>Unbounded autonomous writes, hallucination risk</td>
+                <td>Human-in-the-loop approval gates &amp; deterministic fallback</td>
+              </tr>
+              <tr>
+                <td>Engagement Model</td>
+                <td>Hourly agency billing</td>
+                <td>Setup sprint + monthly AgentOps retainer</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <style>
+          .content-section table td {
+            padding: 0.95rem 1.1rem;
+            border-bottom: 1px solid #1e2630;
+          }
+        </style>
+      </div>
+    </section>
+    <section class="content-section alt" aria-label="What Agentic AI Does">
+      <div class="shell">
+        <p class="section-label">The Technology Stack</p>
+        <h2 class="section-title">Built on the world's <span>most powerful AI frameworks</span></h2>
+        <p class="section-body">We use enterprise-grade AI infrastructure — the same technology powering Fortune 500 AI
+          deployments — tailored for Indian business requirements, data sovereignty, and cost efficiency.</p>
+        <div class="tech-stack">
+          <span class="tech-chip"><i class="fa-solid fa-link"></i> LangChain Agents</span>
+          <span class="tech-chip"><i class="fa-solid fa-database"></i> RAG Pipelines</span>
+          <span class="tech-chip"><i class="fa-brands fa-python"></i> GPT-4 &amp; Claude</span>
+          <span class="tech-chip"><i class="fa-solid fa-network-wired"></i> Multi-Agent Orchestration</span>
+          <span class="tech-chip"><i class="fa-solid fa-list-check"></i> Tool-Use &amp; Function Calling</span>
+          <span class="tech-chip"><i class="fa-solid fa-server"></i> On-premise / Private Cloud</span>
+          <span class="tech-chip"><i class="fa-brands fa-whatsapp"></i> WhatsApp &amp; Email Integration</span>
+          <span class="tech-chip"><i class="fa-solid fa-rotate"></i> Vector Databases</span>
+        </div>
+
+        <div class="outcomes-grid" style="margin-top:3rem;">
+          <div class="outcome-card">
+            <div class="oc-icon"><i class="fa-solid fa-user-check"></i></div>
+            <h3>Lead Qualification &amp; Nurturing</h3>
+            <p>AI agent scores inbound leads, sends personalised follow-ups via WhatsApp/email, handles objections, and
+              books meetings for your sales team — 3× more conversions, zero manual effort.</p>
+          </div>
+          <div class="outcome-card">
+            <div class="oc-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+            <h3>Inventory Decision Making</h3>
+            <p>AI monitors stock levels, forecasts demand using historical data, raises purchase orders, gets WhatsApp
+              approvals, and updates your ERP — no stock-outs, no over-buying.</p>
+          </div>
+          <div class="outcome-card">
+            <div class="oc-icon"><i class="fa-solid fa-headset"></i></div>
+            <h3>Customer Escalation Handling</h3>
+            <p>AI handles Tier-1 and Tier-2 customer issues autonomously, escalates to humans only when truly needed,
+              and closes tickets 5× faster than traditional support teams.</p>
+          </div>
+          <div class="outcome-card">
+            <div class="oc-icon"><i class="fa-solid fa-chart-column"></i></div>
+            <h3>Automated Reporting</h3>
+            <p>Daily, weekly, and monthly reports generated automatically — pulling data from multiple sources,
+              formatting intelligently, and delivering to inboxes before your team wakes up.</p>
+          </div>
+          <div class="outcome-card">
+            <div class="oc-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>Compliance &amp; Documentation</h3>
+            <p>AI verifies KYC documents, checks regulatory compliance, flags exceptions, and maintains audit-ready
+              records — critical for NBFCs, fintechs, and healthcare businesses.</p>
+          </div>
+          <div class="outcome-card">
+            <div class="oc-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>RAG Knowledge Systems</h3>
+            <p>Internal knowledge bases powered by RAG — your team asks questions in plain language and gets precise
+              answers from your SOPs, contracts, policies, and product data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" aria-label="Use Cases">
+      <div class="shell">
+        <p class="section-label">Real-World Deployments</p>
+        <h2 class="section-title">AI agents we've <span>already deployed</span></h2>
+        <div class="usecases-list">
+          <div class="usecase-item">
+            <span class="ui-num">01</span>
+            <div>
+              <h4>Sales Agency — AI SDR (Sales Development Rep)</h4>
+              <p>AI agent qualifies 200+ inbound leads per week via WhatsApp — asking the right questions, scoring
+                intent, and handing off hot leads to human closers. Client's sales team now handles 3× more closes with
+                same headcount.</p>
+            </div>
+          </div>
+          <div class="usecase-item">
+            <span class="ui-num">02</span>
+            <div>
+              <h4>NBFC — Document Verification Agent</h4>
+              <p>AI extracts data from uploaded documents (Aadhaar, PAN, bank statements), cross-checks with bureau
+                data, and flags discrepancies — processing 150 applications/day that previously required 5 staff
+                members.</p>
+            </div>
+          </div>
+          <div class="usecase-item">
+            <span class="ui-num">03</span>
+            <div>
+              <h4>E-commerce — Returns &amp; Refund Agent</h4>
+              <p>AI handles entire returns workflow — validates claim, checks policy, approves or escalates, initiates
+                refund, and updates customer via WhatsApp. Reduced customer complaints by 62%.</p>
+            </div>
+          </div>
+          <div class="usecase-item">
+            <span class="ui-num">04</span>
+            <div>
+              <h4>Retail Chain — Inventory Reorder Agent</h4>
+              <p>AI watches POS data across 12 stores, predicts stock depletion 4 days in advance, raises POs, and gets
+                approval via WhatsApp. Eliminated stock-outs responsible for ₹8L/month in lost sales.</p>
+            </div>
+          </div>
+        </div>
+        <div
+          style="margin-top:2.75rem;padding:1.75rem;background:#0c1014;border:1px solid #1e2630;border-radius:14px;text-align:left;">
+          <p
+            style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5FF7FF;margin:0 0 0.45rem;">
+            Token FinOps &amp; Production Safeguards</p>
+          <h3 style="color:#ffffff;font-size:1.3rem;margin:0 0 0.75rem;">Zero Surprise AI Bills — How We Engineer
+            Runtime Cost Control</h3>
+          <p style="color:#cfd9de;font-size:0.94rem;line-height:1.65;margin:0 0 1rem;">Many agent agencies hand you a
+            build wired exclusively to high-cost frontier APIs with hidden token markups. We ship transparent token
+            telemetry and hybrid routing from day one:</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;">
+            <div style="background:#05080a;border:1px solid #1e2630;border-radius:10px;padding:1rem;">
+              <strong style="color:#5FF7FF;display:block;margin-bottom:0.35rem;">1. Quantized SLM Triage</strong>
+              <span style="color:#b8c7cc;font-size:0.88rem;line-height:1.5;">Classification, PII redaction, and
+                structured extraction run on compact open-weight models before escalating only complex reasoning.</span>
+            </div>
+            <div style="background:#05080a;border:1px solid #1e2630;border-radius:10px;padding:1rem;">
+              <strong style="color:#5FF7FF;display:block;margin-bottom:0.35rem;">2. Scoped MCP &amp; Prefix
+                Caching</strong>
+              <span style="color:#b8c7cc;font-size:0.88rem;line-height:1.5;">Strict schema-bound MCP tool calls and
+                cached system prompts cut wasted retry loops and repetitive context tokens.</span>
+            </div>
+            <div style="background:#05080a;border:1px solid #1e2630;border-radius:10px;padding:1rem;">
+              <strong style="color:#5FF7FF;display:block;margin-bottom:0.35rem;">3. At-Cost API Ownership</strong>
+              <span style="color:#b8c7cc;font-size:0.88rem;line-height:1.5;">LLM, WhatsApp utility, and cloud inference
+                accounts stay under your direct billing keys with hard per-workflow spend caps.</span>
+            </div>
+          </div>
+        </div>
+        <div class="cta-block">
+          <h2>What's your most expensive manual process?</h2>
+          <p>Tell us and we'll show you exactly how an AI agent can handle it. Free audit, no commitment.</p>
+          <div class="cta-group">
+            <a class="btn-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Free 30-Min AI
+              &amp; Security Audit →</a>
+            <a class="btn-ghost" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-Min
+              Audit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-top">
+        <div class="footer-brand"><img alt="DeveloperBee Logo" class="footer-logo" loading="lazy"
+            src="../static/Design.jpeg" width="1024" height="1024" /><span class="footer-brand-name">DeveloperBee</span>
+                        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
+                        <span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../portfolio.html">Portfolio</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="../pricing.html">Pricing</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Systems</h4>
+          <ul>
+            <li><a href="ai-operating-systems.html">AI Operating Systems</a></li>
+            <li><a href="agentic-ai-automation.html">Agentic AI &amp; MCP</a></li>
+            <li><a href="cybersecurity-ai-audit.html">AI Cybersecurity</a></li>
+            <li><a href="iot-edge-ai.html">Edge AI + IoT</a></li>
+            <li><a href="blockchain-solutions.html">Blockchain Provenance</a></li>
+            <li><a href="data-analytics-bi.html">Data &amp; BI</a></li>
+            <li><a href="web-apps-geo.html">Web, Apps &amp; GEO</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <p>Email: <a href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
+          <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
+          <p>Andheri East, Mumbai · Global</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-social"><a href="https://www.linkedin.com/company/developerbee" target="_blank"
+            rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a><a href="https://github.com/developerbee"
+            target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a><a
+            href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener"><i
+              class="fab fa-instagram"></i> Instagram</a></div>
+        <p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a aria-label="Chat on WhatsApp" class="whatsapp-float"
+    href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7"
+    target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="#25D366"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"/></svg></a>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>window.__beebotBase = '../'; window.__beebotContactPath = '../contact.html';</script>
+  <script defer src="../static/beebot.js"></script>
+  <script defer src="../static/header.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      if (typeof AOS !== 'undefined') AOS.init({ once: true, duration: 700, offset: 60 });
+      setTimeout(() => { document.querySelectorAll('[data-aos]').forEach(el => el.classList.add('aos-animate')); }, 400);
+    });
+  </script>
+    <script defer src="../static/services-astryx.js"></script>
+</body>
+
+</html>

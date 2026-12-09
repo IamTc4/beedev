@@ -1,0 +1,556 @@
+/* Mobile Optimization & CWV Improvements */
+
+/* 1. Touch Targets: Ensure comfortable clickable area on primary controls & mobile links */
+button, input[type="submit"], input[type="button"], select, .btn, .btn-cta, .btn-enquire, .btn-primary-glow {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    touch-action: manipulation;
+}
+
+.island-action .nav-contact-btn {
+    min-height: 40px;
+    padding: 0.42rem 1.15rem;
+    line-height: 1.25;
+}
+
+/* Adjust links inside text to not break layout */
+p a, li a {
+    display: inline-block;
+}
+
+@media (max-width: 820px) {
+    .island-nav a {
+        padding: 0.55rem 0.9rem !important;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+}
+
+/* 2. Visual Stability (CLS): Aspect Ratio Placeholders */
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+    font-style: italic;
+    vertical-align: middle;
+}
+
+/* 3. Text Rendering */
+@font-face {
+  font-family: 'Montserrat';
+  font-display: swap;
+}
+
+/* 4. Fix "Left Oriented" & Grid Overflow Mobile Issues */
+
+@media (max-width: 820px) {
+    /* --- GLOBAL FIXES --- */
+    html, body {
+        overflow-x: hidden !important; /* Fix cut off issue */
+        width: 100% !important;
+        position: relative;
+    }
+
+    /* --- NAVIGATION LOGIC RESTORATION --- */
+    .hamburger {
+        display: flex !important;
+        z-index: 1402;
+    }
+
+    .island-nav {
+        position: fixed !important;
+        flex-direction: column !important;
+        gap: 0.3em !important;
+        align-items: flex-start !important;
+        background: rgba(10, 10, 10, 0.95) !important;
+        backdrop-filter: blur(12px) !important;
+        top: 80px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        border-radius: 1.3em !important;
+        width: 90vw !important;
+        max-width: 350px !important;
+        box-shadow: 0 8px 40px rgba(0,0,0,0.5) !important;
+        padding: 1.5rem !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        z-index: 1401 !important;
+        transition: opacity 0.23s ease !important;
+        border: 1px solid rgba(95, 247, 255, 0.2) !important;
+    }
+
+    .island-nav.open {
+        opacity: 1 !important;
+        pointer-events: auto !important;
+    }
+
+    .island-nav li {
+        width: 100% !important;
+    }
+
+    .island-action {
+        /* Hide CTA button in header on mobile if it crowds the logo/hamburger */
+        display: none !important;
+    }
+
+    /* SMART HEADER ANIMATION */
+    .island-header {
+        transition: transform 0.3s ease-in-out !important;
+    }
+    .island-header.header-hidden {
+        transform: translate(-50%, -200%) !important; /* Hide upwards */
+    }
+
+    /* --- LAYOUT FIXES --- */
+
+    /* Reset Container Constraints & Centering */
+    .container, .shell, .content-wrapper,
+    .contact-us-content, .about-us-content,
+    .page-section, .services-section, .pricing-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        /* Reduce padding to reduce wasted space */
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        box-sizing: border-box;
+    }
+
+    /* Force Flex Column & Clean Left Alignment (Stops Skinny Centered AI Towers) */
+    .contact-us-content,
+    .about-us-content,
+    .footer-top,
+    .footer-bottom,
+    .hero-inner,
+    .mission-vision-grid,
+    .hero-content {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 1.25rem !important;
+        align-items: flex-start !important;
+        text-align: left !important;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        align-items: stretch !important;
+    }
+
+    /* Ensure children fill width cleanly */
+    .about-us-content > *,
+    .mission-vision-grid > *,
+    .hero-content > * {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .hero-cta,
+    .cta-group,
+    .chip-cloud {
+        justify-content: flex-start !important;
+        gap: 0.55rem !important;
+    }
+
+    .hero-cta .btn,
+    .hero-cta a,
+    .cta-group a,
+    .about-top-cta .btn,
+    .portfolio-hero .btn,
+    .btn, .btn-cta {
+        max-width: 100% !important;
+        min-height: 44px !important;
+        padding: 0.65rem 1rem !important;
+        font-size: 0.86rem !important;
+        line-height: 1.25 !important;
+        white-space: normal !important;
+        text-align: center !important;
+        justify-content: center !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero-cta .btn,
+    .hero-cta a,
+    .cta-group a,
+    .about-top-cta .btn,
+    .portfolio-hero .btn {
+        width: 100% !important;
+    }
+
+    .hero-signal {
+        padding: 0.5rem 0.75rem !important;
+        font-size: 0.8rem !important;
+        line-height: 1.4 !important;
+        text-align: left !important;
+    }
+
+    .hero-trust-bar {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.65rem 1rem !important;
+        margin-top: 0.9rem !important;
+        padding: 0.75rem 0.9rem !important;
+        background: rgba(12, 16, 20, 0.75) !important;
+        border: 1px solid #1e2630 !important;
+        border-radius: 12px !important;
+    }
+
+    .trust-divider {
+        display: none !important;
+    }
+
+    .chip-cloud span {
+        padding: 0.32rem 0.72rem !important;
+        font-size: 0.78rem !important;
+    }
+
+    .hero-visual {
+        min-height: 0 !important;
+        width: 100% !important;
+    }
+
+    .hero-device {
+        padding: 0.5rem !important;
+        border-radius: 18px !important;
+    }
+
+    .hero-video {
+        max-height: 210px !important;
+        border-radius: 14px !important;
+    }
+
+    .hero-visual .floating-card {
+        position: static !important;
+        inset: auto !important;
+        width: 100% !important;
+        margin-top: 0.6rem !important;
+        padding: 0.65rem 0.9rem !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 0.5rem !important;
+    }
+
+    .hero-visual .card-pill {
+        margin-top: 0 !important;
+    }
+
+    /* Fix Grid Columns causing overflow on small screens */
+    .services-grid,
+    .services-cards,
+    .modern-svc-grid,
+    .pricing-cards-grid,
+    .portfolio-grid,
+    .category-grid,
+    .team-grid,
+    .testimonial-grid,
+    .client-logos-grid {
+        grid-template-columns: 1fr !important; /* Force single column */
+        width: 100% !important;
+        gap: 1.5rem !important;
+        padding: 0 !important;
+        display: grid !important;
+        justify-items: center !important; /* Center grid items */
+    }
+
+    /* Tools Grid Fix - Keep 3 clean cols without square-logo distortion */
+    .tool-logos-grid {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 0.9rem !important;
+        justify-items: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        margin-top: 1rem !important;
+    }
+
+    .tool-logos-grid img {
+        width: auto !important;
+        max-width: 100% !important;
+        height: auto !important;
+        max-height: 48px !important;
+        padding: 4px !important;
+        object-fit: contain !important;
+    }
+
+    /* Ensure cards take full width but respect padding */
+    .service-card,
+    .svc-card,
+    .modern-svc-card,
+    .project-card,
+    .category-card {
+        width: 100% !important;
+        min-width: 0 !important; /* Allow shrinking below min-content */
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+
+    /* --- PRICING PAGE SPECIFIC FIXES (Horizontal Snap Carousel, No 8000px Stack) --- */
+    .pricing-section {
+        padding-top: 78px !important;
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+    }
+
+    .pricing-hero {
+        text-align: left !important;
+    }
+
+    .currency-selector {
+        justify-content: flex-start !important;
+    }
+
+    .pricing-section h2.pillar-heading,
+    .pillar-sub {
+        text-align: left !important;
+    }
+
+    .table-responsive {
+        padding: 0 !important;
+        width: 100% !important;
+        overflow: visible !important;
+    }
+
+    .scroll-cards-container {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        justify-content: flex-start !important;
+        scroll-snap-type: x mandatory !important;
+        -webkit-overflow-scrolling: touch;
+        padding: 4px 2px 14px !important;
+        gap: 12px !important;
+    }
+
+    .pricing-card {
+        flex: 0 0 82vw !important;
+        min-width: 0 !important;
+        max-width: 310px !important;
+        width: 82vw !important;
+        margin: 0 !important;
+        padding: 1.15rem !important;
+        text-align: left !important;
+    }
+
+    /* Fix Contact Form Overflow */
+    .contact-form-container,
+    .contact-info-container {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .contact-form {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Compact mobile hero & service page tops so H1 starts right below Dynamic Island */
+    main > section:first-child,
+    .hero,
+    .svc-hero,
+    .services-hero,
+    .portfolio-hero,
+    .about-us-section:first-of-type,
+    .bottom-contact-form {
+        margin-top: 0 !important;
+        padding: 5.5rem 1rem 1.35rem 1rem !important;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    .portfolio-hero,
+    .portfolio-hero h1,
+    .portfolio-hero p,
+    .services-hero,
+    .services-hero h1,
+    .services-hero p {
+        text-align: left !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .filter-tabs,
+    .filter-pills {
+        justify-content: flex-start !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        gap: 0.5rem !important;
+        padding: 0.35rem 0 0.5rem !important;
+        max-width: 100% !important;
+    }
+
+    .filter-tabs button,
+    .filter-pills button,
+    .filter-btn {
+        flex: 0 0 auto !important;
+        white-space: nowrap !important;
+        min-height: 40px !important;
+        padding: 0.45rem 0.9rem !important;
+        font-size: 0.84rem !important;
+    }
+
+    .hero .eyebrow-pill,
+    .svc-hero .eyebrow-pill,
+    .services-hero .eyebrow-pill {
+        font-size: 0.7rem !important;
+        padding: 0.28rem 0.7rem !important;
+        line-height: 1.35 !important;
+        letter-spacing: 0.04em !important;
+        text-align: left !important;
+        justify-content: flex-start !important;
+    }
+
+    .services-section {
+        padding-top: 76px !important;
+    }
+
+    h1, .hero-title {
+        font-size: clamp(1.55rem, 6.2vw, 1.95rem) !important;
+        line-height: 1.16 !important;
+        text-align: left !important;
+        word-wrap: break-word;
+    }
+
+    .section-title {
+        font-size: clamp(1.45rem, 5.5vw, 1.85rem) !important;
+        text-align: left !important;
+        width: 100% !important;
+        margin-bottom: 1.2rem !important;
+    }
+
+    .section-title::after {
+        left: 0 !important;
+        transform: none !important;
+        width: 52px !important;
+        bottom: -8px !important;
+    }
+
+    .section-intro {
+        text-align: left !important;
+        padding: 0 !important;
+        margin-top: 0 !important;
+        margin-bottom: 1.25rem !important;
+        font-size: 0.96rem !important;
+        line-height: 1.6 !important;
+    }
+
+    /* Consistent left alignment in cards + 2-col compact badges */
+    .pricing-card, .service-card, .case-study-card, .testimonial-card, .modern-svc-card, .mission-vision-item, .key-section {
+        text-align: left !important;
+        padding: 1.15rem !important;
+    }
+    .pricing-card ul, .service-card ul {
+        text-align: left !important;
+        display: block !important;
+    }
+
+    .compliance-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.65rem !important;
+    }
+
+    /* Reduce inter-section vertical bloat on mobile */
+    .portfolio-grid-section,
+    .more-projects-section,
+    .mumbai-clients-section {
+        padding-top: 24px !important;
+        padding-bottom: 24px !important;
+    }
+
+    .service-hero {
+        padding-top: 76px !important;
+        padding-bottom: 24px !important;
+    }
+
+    .service-content {
+        padding-top: 24px !important;
+        padding-bottom: 24px !important;
+    }
+
+    .blog-grid section,
+    section.blog-grid {
+        padding: 16px !important;
+    }
+
+    section,
+    .category-overview-section,
+    .process-section,
+    .carousel-container,
+    .reviews-section,
+    .design-thinking-section,
+    .tools-section,
+    .faq-section,
+    .video-section,
+    .content-section {
+        padding-top: 1.65rem !important;
+        padding-bottom: 1.65rem !important;
+    }
+    .scroll-buffer {
+        height: 18vh !important;
+    }
+
+    body {
+        padding-bottom: 64px !important;
+    }
+
+    .modern-svc-grid {
+        grid-template-columns: 1fr !important;
+        gap: 0.95rem !important;
+    }
+    .modern-svc-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    .timeline-step {
+        margin-bottom: 1rem !important;
+    }
+    .step-content {
+        padding: 1rem !important;
+    }
+}
+
+/* 5. Very Small Screen Optimizations (iPhone SE / 320px-400px) */
+@media (max-width: 400px) {
+    .island-header {
+        padding: 0.5rem 0.8rem !important;
+        justify-content: space-between !important;
+        width: 95vw !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        min-width: 0 !important;
+    }
+
+    .island-logo {
+        font-size: 1.1rem !important;
+    }
+
+    .pricing-card {
+        padding: 1.1rem !important;
+        flex: 0 0 85vw !important;
+    }
+
+    .pricing-main .section-title {
+        font-size: 1.5rem !important;
+    }
+
+    .tool-logos-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* 6. Fix Form Visibility on Contact Page */
+.contact-form {
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden; /* Prevent spillover */
+}
+
+/* Optimize Interaction to Next Paint (INP) */
+* {
+    /* Avoid heavy layout trashing on scroll if possible */
+}

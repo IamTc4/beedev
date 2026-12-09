@@ -1,6 +1,57 @@
+# DeveloperBee — Robots & Agentic Access Policy
+# Updated: 2026-12-08 | Canonical: https://developerbee.online
+
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /private/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
-Sitemap: https://www.www.developerbee.digital/sitemap.xml
+# Primary Search Engine Crawler
+User-agent: Googlebot
+Allow: /
+Disallow: /private/
+
+# AI Search & Citation Crawlers (Answer Engines / Grounding)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Model Training & Multimodal AI Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: CoPilot
+Allow: /
+
+# XML Sitemaps
+Sitemap: https://developerbee.online/sitemap.xml
+Sitemap: https://developerbee.online/sitemap-main.xml
+Sitemap: https://developerbee.online/sitemap-services.xml
+Sitemap: https://developerbee.online/sitemap-projects.xml
+Sitemap: https://developerbee.online/sitemap-blogs.xml
+Sitemap: https://developerbee.online/sitemap-geo.xml
+Sitemap: https://developerbee.online/sitemap-video.xml

@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Guarded GA4 & GTM (Production Only) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      if (location.hostname.endsWith('developerbee.online')) {
+        var gs = document.createElement('script');
+        gs.async = true;
+        gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987';
+        document.head.appendChild(gs);
+        gtag('js', new Date());
+        gtag('config', 'G-9V3RD6G987');
+      }
+    </script>
+<meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>LexAI - AI Contract Intelligence OS Case Study | DeveloperBee</title>
+    <meta content="Case study on LexAI, an AI-powered contract analysis platform custom-built for Chartered Accountant (CA) firms and legal advisors in India." name="description"/>
+    <meta content="contract audit AI, Indian Contract Act, legal tech, CA services, LexAI case study, DeveloperBee portfolio" name="keywords"/>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+    <link href="../static/project-details-universal.css" rel="stylesheet"/>
+    <link href="../static/mobile-optimization.css" rel="stylesheet"/>
+    <link href="../static/beebot.css" rel="stylesheet"/>
+    <script defer src="../static/header.js"></script>
+    <style>
+        .tabs-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px auto;
+            max-width: 1000px;
+        }
+        .tab-button {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(95, 247, 255, 0.2);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .tab-button.active, .tab-button:hover {
+            background: rgba(95, 247, 255, 0.15);
+            border-color: var(--accent-cyan, #5FF7FF);
+            color: var(--accent-cyan, #5FF7FF);
+            box-shadow: 0 0 15px rgba(95, 247, 255, 0.25);
+        }
+        .tab-pane {
+            display: none;
+        }
+        .tab-pane.active {
+            display: block;
+        }
+        
+        /* Interactive Widget Styling */
+        .demo-window {
+            background: rgba(25, 30, 35, 0.7);
+            border: 1px solid rgba(95, 247, 255, 0.2);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 900px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 45px rgba(0,0,0,0.5);
+        }
+        .demo-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .demo-title-bar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .demo-status {
+            width: 8px;
+            height: 8px;
+            background: #34A853;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .scanner-controls {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .scanner-select {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(95, 247, 255,0.2);
+            border-radius: 8px;
+            color: #fff;
+            padding: 12px;
+            font-family: 'Montserrat', sans-serif;
+            flex: 1;
+            min-width: 200px;
+        }
+        .scan-btn {
+            background: var(--accent-cyan, #5FF7FF);
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 25px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .scan-btn:hover {
+            box-shadow: 0 0 15px rgba(95, 247, 255, 0.4);
+            transform: scale(1.02);
+        }
+        .progress-bar-container {
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            height: 8px;
+            width: 100%;
+            overflow: hidden;
+            margin-bottom: 20px;
+            display: none;
+        }
+        .progress-bar {
+            background: linear-gradient(90deg, #00b8c1, #5FF7FF);
+            height: 100%;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+        .scanner-output {
+            display: none;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .risk-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+        .score-box {
+            background: rgba(234, 67, 53, 0.1);
+            border: 1px solid rgba(234, 67, 53, 0.3);
+            color: #EA4335;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .score-val {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: block;
+        }
+        .score-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+        }
+        .findings-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .finding-card {
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 8px;
+            padding: 15px;
+            background: rgba(255,255,255,0.01);
+        }
+        .finding-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .severity-badge {
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+        .severity-badge.high {
+            background: rgba(234, 67, 53, 0.15);
+            border: 1px solid rgba(234, 67, 53, 0.3);
+            color: #EA4335;
+        }
+        .severity-badge.medium {
+            background: rgba(251, 188, 5, 0.15);
+            border: 1px solid rgba(251, 188, 5, 0.3);
+            color: #FBBC05;
+        }
+        .finding-title {
+            font-weight: 700;
+            color: #fff;
+        }
+        .finding-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        .finding-ref {
+            font-size: 0.8rem;
+            color: var(--accent-cyan, #5FF7FF);
+            font-family: monospace;
+        }
+        .memo-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: all 0.2s;
+            margin-top: 15px;
+            display: inline-block;
+        }
+        .memo-btn:hover {
+            background: #fff;
+            color: #000;
+        }
+        .memo-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 11000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .memo-content {
+            background: #fff;
+            color: #333;
+            max-width: 600px;
+            width: 100%;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            max-height: 80vh;
+            overflow-y: auto;
+            font-family: Arial, sans-serif;
+            position: relative;
+        }
+        .memo-close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #666;
+        }
+    </style>
+<link href="../static/style.css" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <link rel="canonical" href="https://developerbee.online/projects/lexai.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://developerbee.online/projects/lexai.html" />
+    <meta property="og:title" content="LexAI - AI Contract Intelligence OS Case Study | DeveloperBee" />
+    <meta property="og:description" content="Case study on LexAI, an AI-powered contract analysis platform custom-built for Chartered Accountant (CA) firms and legal advisors in India." />
+    <meta property="og:image" content="https://developerbee.online/static/Design.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LexAI - AI Contract Intelligence OS Case Study | DeveloperBee" />
+    <meta name="twitter:description" content="Case study on LexAI, an AI-powered contract analysis platform custom-built for Chartered Accountant (CA) firms and legal advisors in India." />
+    <meta name="twitter:image" content="https://developerbee.online/static/Design.jpeg" />
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "LexAI - AI Contract Intelligence OS Case Study",
+    "description": "Case study on LexAI, an AI-powered contract analysis platform custom-built for Chartered Accountant (CA) firms and legal advisors in India.",
+    "url": "https://developerbee.online/projects/lexai.html",
+    "creator": {
+      "@type": "Person",
+      "name": "Sharvil More",
+      "url": "https://developerbee.online/sharvil.html",
+      "jobTitle": "Founder & Lead Architect"
+    },
+    "publisher": {
+      "@id": "https://developerbee.online/#organization",
+      "@type": "Organization",
+      "name": "DeveloperBee",
+      "url": "https://developerbee.online"
+    },
+    "dateModified": "2026-12-08"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://developerbee.online/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Portfolio",
+        "item": "https://developerbee.online/portfolio.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "LexAI - AI Contract Intelligence OS Case Study",
+        "item": "https://developerbee.online/projects/lexai.html"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What engineering stack powered LexAI - AI Contract Intelligence OS Case Study?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Built with Scoped MCP Servers, Hybrid Open-Weight SLMs, Guardrailed RAG, Eval Telemetry, aligned with DeveloperBee's Autonomous AI Agents & MCP Integration practice for production reliability and security."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does DeveloperBee hand over full source code and deployment access?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Clients retain 100% ownership of repositories, cloud configurations, model weights, and infrastructure documentation."
+        }
+      }
+    ]
+  }
+]
+    </script>
+    <meta content="strict-origin-when-cross-origin" name="referrer" />
+    <link href="../static/polish.css" rel="stylesheet" />
+</head>
+<body>
+        <header class="island-header" id="mainHeader">
+        <div class="island-logo">
+            <a href="../index.html" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
+                <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" loading="lazy" src="../static/Design.jpeg" width="1024" height="1024" />
+            </a>
+        </div>
+        <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="island-nav" id="headerNav">
+            <li><a href="../index.html">Home</a></li>
+            <li tabindex="0">
+                <a href="../services/index.html">Services</a>
+                <div class="services-dropdown">
+                    <a href="../services/ai-operating-systems.html">AI Operating Systems</a>
+                    <a href="../services/agentic-ai-automation.html">Agentic AI &amp; MCP</a>
+                    <a href="../services/data-analytics-bi.html">Data Analytics &amp; BI</a>
+                    <a href="../services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a>
+                    <a href="../services/iot-edge-ai.html">Edge AI + IoT Systems</a>
+                    <a href="../services/blockchain-solutions.html">Blockchain Provenance</a>
+                    <a href="../services/web-apps-geo.html">Web, Apps &amp; GEO</a>
+                </div>
+            </li>
+            <li><a href="../portfolio.html">Portfolio</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../pricing.html">Pricing</a></li>
+            <li><a class="nav-link" href="../blog.html">Blog</a></li>
+        </ul>
+        <div class="island-action">
+            <a class="nav-contact-btn" href="../contact.html">Contact Us</a>
+        </div>
+    </header>
+
+    <main>
+<div class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">LexAI Contract Intelligence</h1>
+            <div class="hero-meta">AI-Powered Risk Analysis • LegalTech SaaS</div>
+            <div style="margin-top:16px;"><a class="btn" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Free 30-Min AI &amp; Security Audit →</a></div>
+        </div>
+    </div>
+
+    <a class="back-link" href="../portfolio.html">← Back to Portfolio</a>
+
+    <div class="tabs-container">
+        <button class="tab-button active" onclick="switchTab('case-study', event)">Case Study</button>
+        <button class="tab-button" onclick="switchTab('demo-preview', event)">Interactive Demo Preview</button>
+    </div>
+
+    <div class="container">
+        <!-- TABS PANE 1: CASE STUDY -->
+        <div id="case-study-pane" class="tab-pane active">
+            <div class="section">
+                <h2>
+                    <svg fill="none" stroke="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" height="24">
+                        <circle cx="12" cy="12" r="10"></circle><path d="M8 12l2 2 4-4"></path>
+                    </svg>
+                    Project Overview
+                </h2>
+                <p>
+                    Indian Chartered Accountant (CA) firms review dozens of commercial agreements monthly for their SME and startup clients but struggle with manual bottleneck processes. Traditional Contract Lifecycle Management (CLM) systems are complex, enterprise-oriented, and lack regional regulatory contexts.
+                </p>
+                <p>
+                    DeveloperBee created **LexAI** — an intelligent, Indian law-focused contract scanner built specifically for professional services firms. In 45 seconds, the platform parses vendor, lease, or employment contracts, runs a scan across 22 risk categories, and drafts a branded executive risk memo for clients.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <svg fill="none" stroke="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" height="24">
+                        <rect height="18" rx="4" width="18" x="3" y="3"></rect><path d="M8 12l2 2 4-4"></path>
+                    </svg>
+                    The Operational Pain
+                </h2>
+                <ul class="challenges">
+                    <li><strong>Review Delays:</strong> Manual clause-by-clause reading of vendor deeds averaged 1.5–3 hours per contract.</li>
+                    <li><strong>Risk Inconsistency:</strong> Junior articled assistants missed crucial business risks, forcing partners to do repeat scans.</li>
+                    <li><strong>Missed Auto-renewals:</strong> Clients frequently got locked into long term vendor agreements due to missed clauses.</li>
+                    <li><strong>Missing Legal Moats:</strong> Non-disclosure agreements (NDAs) lacked enforceable dispute resolution clauses for Indian cities.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <svg fill="none" stroke="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" height="24">
+                        <rect height="16" rx="4" width="16" x="4" y="4"></rect><path d="M8 12h8"></path>
+                    </svg>
+                    LexAI Capabilities
+                </h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>22 Risk Checks</h3>
+                        <p>Reviews indemnity scopes, liability caps, non-compete clauses, and jurisdiction maps against the Indian Contract Act 1872.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Branded Client Memos</h3>
+                        <p>CAs can append their custom firm letterhead and download a clean, client-facing PDF outlining the top 3 contract risks.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Negotiation Playbook</h3>
+                        <p>Provides redline fallback clauses (Buyer vs Seller perspectives) to accelerate deal sign-offs for CA clients.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <svg fill="none" stroke="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M12 20V4M12 4l-4 4M12 4l4 4"></path>
+                    </svg>
+                    Business Impact
+                </h2>
+                <ul class="results-list">
+                    <li><strong>Review Speed:</strong> Time spent per contract dropped from 90 minutes to under 5 minutes.</li>
+                    <li><strong>Advisory Revenue:</strong> CAs launched 'Contract Risk Advisory' as a new billable service line, charging ₹3,000–₹5,000 per review.</li>
+                    <li><strong>Error Mitigation:</strong> Flagged uncapped indemnity traps in 18+ transactions, saving clients from severe future liability.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- TABS PANE 2: INTERACTIVE DEMO -->
+        <div id="demo-preview-pane" class="tab-pane">
+            <div class="demo-window">
+                <div class="demo-header">
+                    <div class="demo-title-bar">
+                        <span class="demo-status"></span>
+                        <strong style="color: #fff; font-family: 'Montserrat';">LexAI Risk Auditor Suite v1.0</strong>
+                    </div>
+                    <span style="font-size: 0.8rem; color: #a0a0a0;">Segment: Indian CA Firms</span>
+                </div>
+
+                <div class="scanner-controls">
+                    <span style="color: #fff; font-size: 0.9rem;">Select Sample Contract:</span>
+                    <select class="scanner-select" id="contractSelect">
+                        <option value="vendor">Vendor Logistics Agreement (42 Pages)</option>
+                        <option value="lease">Commercial Lease Deed (15 Pages)</option>
+                        <option value="employment">Employment & Non-Compete MoU (8 Pages)</option>
+                    </select>
+                    <button class="scan-btn" onclick="startScan()">Analyze Agreement</button>
+                </div>
+
+                <!-- Animated Progress Bar -->
+                <div class="progress-bar-container" id="progressBarContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <!-- Scanner Output Panel -->
+                <div class="scanner-output" id="scannerOutput">
+                    <div class="risk-summary">
+                        <div>
+                            <h3 style="color:#fff; margin:0 0 5px 0; font-size:1.2rem;">Analysis Complete</h3>
+                            <p style="color:#a0a0a0; margin:0; font-size:0.85rem;" id="fileNameText">Vendor Logistics Agreement.pdf</p>
+                        </div>
+                        <div class="score-box" id="scoreBox">
+                            <span class="score-val" id="scoreVal">7.8</span>
+                            <span class="score-label">Risk Level</span>
+                        </div>
+                    </div>
+
+                    <div class="findings-list" id="findingsList">
+                        <!-- Dynamic findings inserted here -->
+                    </div>
+
+                    <button class="memo-btn" onclick="openMemoModal()">View Client Risk Memo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Client Memo Modal -->
+    <div class="memo-modal" id="memoModal">
+        <div class="memo-content">
+            <span class="memo-close" onclick="closeMemoModal()">&times;</span>
+            <div style="border-bottom: 2px solid #333; padding-bottom: 15px; margin-bottom: 20px; text-align: center;">
+                <h2 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; color: #111;">METHA &amp; ASSOCIATES</h2>
+                <p style="margin: 5px 0 0 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: #666;">Chartered Accountants · Mumbai Branch</p>
+            </div>
+            <div style="font-size: 0.9rem; line-height: 1.6; color: #333;">
+                <p><strong>To:</strong> CEO, Prime Logistics India Pvt. Ltd.</p>
+                <p><strong>Date:</strong> June 3, 2026</p>
+                <p><strong>Subject:</strong> Risk Assessment Memo - Proposed Logistics Service Agreement</p>
+                <hr style="border-color: #eee; margin: 15px 0;">
+                
+                <h3 style="color:#e24335; margin: 15px 0 5px 0; font-size: 1rem;">1. Uncapped Indemnification Clause</h3>
+                <p style="margin-top:0;"><strong>Risk:</strong> Section 14 binds the buyer to unlimited liabilities for third-party claims. Under Section 124 of the Indian Contract Act 1872, this exposes the company to extreme financial damages.</p>
+                
+                <h3 style="color:#fbbc05; margin: 15px 0 5px 0; font-size: 1rem;">2. Out-of-Jurisdiction Dispute seat</h3>
+                <p style="margin-top:0;"><strong>Risk:</strong> Section 22 names New Delhi as the seat of arbitration, raising legal travel costs for a Mumbai-based entity.</p>
+
+                <h3 style="color:#666; margin: 20px 0 5px 0; font-size: 0.85rem;">Disclaimer</h3>
+                <p style="font-size:0.75rem; color:#888; margin-top:0;">This report is an AI-assisted compliance analysis and does not constitute formal legal certification.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Floating AI Bot Trigger -->
+    <a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="#25D366"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+    </a>
+
+    <!-- Footer -->
+</main>
+        <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" loading="lazy" src="../static/Design.jpeg" width="1024" height="1024" />
+                    <span class="footer-brand-name">DeveloperBee</span>
+                        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
+                        <span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../portfolio.html">Portfolio</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../pricing.html">Pricing</a></li>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../developerbee-profile.pdf" target="_blank" rel="noopener">Company Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Our Expertise</h4>
+                    <ul>
+                        <li><a href="../services/ai-operating-systems.html">AI Operating Systems</a></li>
+                        <li><a href="../services/agentic-ai-automation.html">Autonomous AI Agents &amp; MCP</a></li>
+                        <li><a href="../services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a></li>
+                        <li><a href="../services/iot-edge-ai.html">Edge AI + IoT Systems</a></li>
+                        <li><a href="../services/blockchain-solutions.html">Blockchain Provenance</a></li>
+                        <li><a href="../services/data-analytics-bi.html">Data Analytics &amp; BI</a></li>
+                        <li><a href="../services/web-apps-geo.html">Web, Apps &amp; GEO</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Locations</h4>
+                    <ul>
+                        <li><a href="../geo/mumbai.html">Mumbai (HQ)</a></li>
+                        <li><a href="../geo/andheri.html">Andheri East</a></li>
+                        <li><a href="../geo/bandra.html">Bandra West</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
+                    <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
+                    <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
+                    <p>US · UK · Singapore · India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-social social-links">
+                    <a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f"></span> Facebook</a>
+                    <a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter"></span> Twitter</a>
+                    <a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in"></span> LinkedIn</a>
+                    <a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github"></span> GitHub</a>
+                    <a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram"></span> Instagram</a>
+                </div>
+                <p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tab switcher JS -->
+    <script>
+        function switchTab(tabId, event) {
+            document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
+            document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+            
+            document.getElementById(tabId + '-pane').classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        const scanData = {
+            vendor: {
+                fileName: "Vendor Logistics Agreement.pdf",
+                score: "8.2",
+                scoreClass: "high",
+                findings: [
+                    {
+                        title: "Uncapped Indemnification Clause (High Risk)",
+                        desc: "Vendor requires full indemnity against third-party logistics failures with zero liability cap. Under Indian Contract Act s.124-125, this leaves the buyer vulnerable to uncapped damages.",
+                        ref: "ICA 1872 · Section 124 (Indemnity)",
+                        badge: "high"
+                    },
+                    {
+                        title: "Arbitration seat in New Delhi (Medium Risk)",
+                        desc: "Dispute resolution clause sets arbitration seat in New Delhi. Since the client's operations are Mumbai-based, this increases legal coordination expenses.",
+                        ref: "Arbitration & Conciliation Act 1996 · Section 20",
+                        badge: "medium"
+                    }
+                ]
+            },
+            lease: {
+                fileName: "Commercial Lease Deed - Andheri.pdf",
+                score: "5.4",
+                scoreClass: "medium",
+                findings: [
+                    {
+                        title: "Auto-Renewal Lock-in without notice (Medium Risk)",
+                        desc: "Clause 7 states the lease automatically renews for 3 years at a 15% rent escalation unless written termination is served 90 days in advance.",
+                        ref: "Property Lease Principles",
+                        badge: "medium"
+                    },
+                    {
+                        title: "Vague Stamp Duty Division (Medium Risk)",
+                        desc: "The contract fails to explicitly specify which party registers the lease. Under Maharashtra Stamp Act, missing registration can invalidate eviction notices.",
+                        ref: "Maharashtra Stamp Act 1958",
+                        badge: "medium"
+                    }
+                ]
+            },
+            employment: {
+                fileName: "Executive Employment MoU.pdf",
+                score: "7.5",
+                scoreClass: "high",
+                findings: [
+                    {
+                        title: "Non-Compete Commercial Restriction (High Risk)",
+                        desc: "Clause 14 restricts the employee from joining any competitor in India for 2 years post-exit. Under Indian Contract Act s.27, post-employment non-compete covenants are void, making this clause legally unenforceable.",
+                        ref: "Indian Contract Act 1872 · Section 27 (Restraint of Trade)",
+                        badge: "high"
+                    }
+                ]
+            }
+        };
+
+        function startScan() {
+            const selectVal = document.getElementById('contractSelect').value;
+            const container = document.getElementById('progressBarContainer');
+            const bar = document.getElementById('progressBar');
+            const output = document.getElementById('scannerOutput');
+
+            // Reset
+            output.style.display = 'none';
+            container.style.display = 'block';
+            bar.style.width = '0%';
+
+            // Animate
+            let width = 0;
+            const interval = setInterval(() => {
+                width += 5;
+                bar.style.width = width + '%';
+                if (width >= 100) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        container.style.display = 'none';
+                        showScanOutput(selectVal);
+                    }, 200);
+                }
+            }, 50);
+        }
+
+        function showScanOutput(type) {
+            const data = scanData[type];
+            document.getElementById('fileNameText').innerText = data.fileName;
+            document.getElementById('scoreVal').innerText = data.score;
+            
+            // Adjust score styling
+            const scoreBox = document.getElementById('scoreBox');
+            if (data.scoreClass === 'high') {
+                scoreBox.style.background = 'rgba(234, 67, 53, 0.15)';
+                scoreBox.style.borderColor = 'rgba(234, 67, 53, 0.3)';
+                scoreBox.style.color = '#EA4335';
+            } else {
+                scoreBox.style.background = 'rgba(251, 188, 5, 0.15)';
+                scoreBox.style.borderColor = 'rgba(251, 188, 5, 0.3)';
+                scoreBox.style.color = '#FBBC05';
+            }
+
+            const listEl = document.getElementById('findingsList');
+            listEl.innerHTML = '';
+
+            data.findings.forEach(f => {
+                const card = document.createElement('div');
+                card.className = 'finding-card';
+                card.innerHTML = `
+                    <div class="finding-header">
+                        <span class="finding-title">${f.title}</span>
+                        <span class="severity-badge ${f.badge}">${f.badge}</span>
+                    </div>
+                    <div class="finding-desc">${f.desc}</div>
+                    <div class="finding-ref">${f.ref}</div>
+                `;
+                listEl.appendChild(card);
+            });
+
+            document.getElementById('scannerOutput').style.display = 'block';
+        }
+
+        function openMemoModal() {
+            document.getElementById('memoModal').style.display = 'flex';
+        }
+
+        function closeMemoModal() {
+            document.getElementById('memoModal').style.display = 'none';
+        }
+    </script>
+    <script defer src="../static/beebot.js"></script>
+</body>
+</html>

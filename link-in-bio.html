@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link in Bio | Developer Bee</title>
+    <meta name="description" content="Official DeveloperBee links: Book a Free 30-Min AI & Security Audit, explore Pillars 1–4 services, view case studies, and connect with Sharvil More." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            accent: '#5FF7FF',
+                            accentDim: 'rgba(95, 247, 255, 0.15)',
+                            dark: '#191e23',
+                            bg: '#000000',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            background-image:
+                radial-gradient(at 0% 0%, hsla(180, 100%, 7%, 0.5) 0, transparent 50%),
+                radial-gradient(at 50% 0%, hsla(200, 100%, 10%, 0.5) 0, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(180, 100%, 7%, 0.5) 0, transparent 50%);
+            background-attachment: fixed;
+            color: #eafffa;
+        }
+
+        /* Custom scrollbar to match the dark theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #000000;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, rgba(95, 247, 255, 0.4), rgba(95, 247, 255, 0.2));
+            border-radius: 4px;
+            transition: background 0.3s ease;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, rgba(95, 247, 255, 0.6), rgba(95, 247, 255, 0.4));
+        }
+
+        .glass-panel {
+            background: rgba(10, 10, 12, 0.85);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(95, 247, 255, 0.2);
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(95, 247, 255, 0.05) inset,
+                0 0 40px rgba(95, 247, 255, 0.05);
+        }
+
+        /* Interactive glass panel for cards */
+        .glass-card {
+            background: rgba(10, 10, 12, 0.75);
+            backdrop-filter: blur(16px) saturate(150%);
+            -webkit-backdrop-filter: blur(16px) saturate(150%);
+            border: 1px solid rgba(95, 247, 255, 0.18);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(95, 247, 255, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .glass-card:hover::before {
+            left: 100%;
+        }
+
+        .glass-card:hover {
+            background: rgba(95, 247, 255, 0.1);
+            transform: translateY(-4px) scale(1.01);
+            border-color: rgba(95, 247, 255, 0.45);
+            box-shadow:
+                0 12px 40px rgba(0, 0, 0, 0.5),
+                0 0 20px rgba(95, 247, 255, 0.15),
+                0 0 0 1px rgba(95, 247, 255, 0.1) inset;
+        }
+
+        .glass-btn {
+            background: rgba(20, 25, 30, 0.85);
+            backdrop-filter: blur(12px) saturate(150%);
+            -webkit-backdrop-filter: blur(12px) saturate(150%);
+            border: 1px solid rgba(95, 247, 255, 0.25);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(95, 247, 255, 0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+        }
+
+        .glass-btn:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        .glass-btn:hover {
+            background: rgba(95, 247, 255, 0.12);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow:
+                0 8px 25px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(95, 247, 255, 0.2),
+                0 0 0 1px rgba(95, 247, 255, 0.15) inset;
+            border-color: rgba(95, 247, 255, 0.5);
+            color: #5FF7FF;
+        }
+
+        .glass-btn:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        /* Modern profile image glow */
+        .profile-glow {
+            box-shadow:
+                0 0 30px rgba(95, 247, 255, 0.3),
+                0 0 60px rgba(95, 247, 255, 0.15),
+                0 0 90px rgba(95, 247, 255, 0.05);
+            transition: all 0.4s ease;
+        }
+
+        .profile-glow:hover {
+            box-shadow:
+                0 0 40px rgba(95, 247, 255, 0.5),
+                0 0 80px rgba(95, 247, 255, 0.25),
+                0 0 120px rgba(95, 247, 255, 0.1);
+            transform: scale(1.05);
+        }
+
+        /* Enhanced video container */
+        .hero-video-container::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, transparent 50%, rgba(0, 0, 0, 0.3) 100%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-video-container:hover {
+            transform: scale(1.01);
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.7),
+                0 0 40px rgba(95, 247, 255, 0.2);
+        }
+
+        /* Service icon containers */
+        .service-icon {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover .service-icon {
+            transform: scale(1.15) rotate(5deg);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Smooth animations */
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Modern button styles */
+        .cta-button {
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: left 0.5s ease;
+            z-index: -1;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        /* Enhanced social grid */
+        .social-link {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .social-link:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        /* Content cards enhancement */
+        .content-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .content-card:hover {
+            transform: scale(1.02);
+            box-shadow:
+                0 15px 45px rgba(0, 0, 0, 0.6),
+                0 0 30px rgba(95, 247, 255, 0.15);
+        }
+    </style>
+  <link href="static/beebot.css" rel="stylesheet" />
+<link href="static/style.css" rel="stylesheet" />
+    <link rel="canonical" href="https://developerbee.online/link-in-bio.html" />
+    <meta name="robots" content="noindex, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://developerbee.online/link-in-bio.html" />
+    <meta property="og:title" content="Link in Bio | Developer Bee" />
+    <meta property="og:description" content="Official DeveloperBee links: Book a Free 30-Min AI & Security Audit, explore Pillars 1–4 services, view case studies, and connect with Sharvil More." />
+    <meta property="og:image" content="https://developerbee.online/static/Design.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Link in Bio | Developer Bee" />
+    <meta name="twitter:description" content="Official DeveloperBee links: Book a Free 30-Min AI & Security Audit, explore Pillars 1–4 services, view case studies, and connect with Sharvil More." />
+    <meta name="twitter:image" content="https://developerbee.online/static/Design.jpeg" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Link in Bio | Developer Bee",
+  "description": "Official DeveloperBee links: Book a Free 30-Min AI & Security Audit, explore Pillars 1–4 services, view case studies, and connect with Sharvil More.",
+  "url": "https://developerbee.online/link-in-bio.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "DeveloperBee",
+    "url": "https://developerbee.online/"
+  },
+  "about": {
+    "@id": "https://developerbee.online/#organization",
+    "@type": "Organization",
+    "name": "DeveloperBee",
+    "url": "https://developerbee.online"
+  }
+}
+    </script>
+    <meta content="strict-origin-when-cross-origin" name="referrer" />
+    <link href="static/services-astryx.css" rel="stylesheet" />
+</head>
+
+<body class="font-sans min-h-screen flex justify-center pb-10">
+
+    <!-- Main Container -->
+    <main class="w-full max-w-lg p-5 space-y-6 animate-fade-in">
+
+        <!-- Header Section -->
+        <header class="text-center space-y-5 pt-4">
+            <!-- Featured Video with Glass Border -->
+            <div
+                class="hero-video-container relative w-full aspect-video rounded-2xl overflow-hidden glass-panel group shadow-2xl shadow-brand-accent/10 border border-brand-accent/20 transition-all duration-500">
+                <video autoplay loop muted playsinline poster="static/Design.jpeg" class="w-full h-full object-cover">
+                    <source src="static/bs4.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <!-- Profile Info -->
+            <div class="flex flex-col items-center animate-slide-up" style="animation-delay: 0.1s;">
+                <div class="w-28 h-28 rounded-full p-1.5 glass-panel mb-4 profile-glow">
+                    <img src="static/Design.jpeg" alt="Developer Bee" class="w-full h-full rounded-full object-cover" width="1024" height="1024">
+                </div>
+                <h1 class="text-3xl font-bold tracking-wide text-brand-accent font-serif">Developer Bee</h1>
+                <p class="text-slate-300 text-sm mt-1 px-4 leading-relaxed">
+                    Software Development & Digital Growth Agency<br>
+                    <span class="text-brand-accent opacity-80">Build • Automate • Secure</span>
+                </p>
+
+                <!-- CTA Buttons Row -->
+                <div class="flex w-full gap-3 mt-6 px-1">
+                    <a href="tel:+917021975373"
+                        class="flex-1 glass-btn bg-brand-accent/10 hover:bg-brand-accent hover:text-black border-brand-accent/50 text-brand-accent font-bold py-3.5 rounded-xl flex items-center justify-center gap-2 group transition-all cta-button relative z-10">
+                        <i class="fa-solid fa-phone-volume animate-pulse relative z-10"></i>
+                        <span class="relative z-10">Call Now</span>
+                    </a>
+                    <a href="https://wa.me/917021975373"
+                        class="flex-1 glass-btn bg-[#25D366]/10 hover:bg-[#25D366] hover:text-white border-[#25D366]/40 text-[#25D366] font-bold py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all cta-button relative z-10">
+                        <i class="fa-brands fa-whatsapp text-xl relative z-10"></i>
+                        <span class="relative z-10">WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Social Links Grid -->
+        <section class="grid grid-cols-4 gap-3 animate-slide-up" style="animation-delay: 0.2s;">
+            <a href="https://www.instagram.com/developerbee/" target="_blank"
+                class="glass-btn social-link flex flex-col items-center justify-center p-4 rounded-xl gap-1.5 hover:border-pink-500 hover:text-pink-400" rel="noopener">
+                <i class="fab fa-instagram text-xl relative z-10"></i>
+                <span class="text-[10px] font-semibold relative z-10">Insta</span>
+            </a>
+            <a href="https://www.linkedin.com/company/developerbee" target="_blank"
+                class="glass-btn social-link flex flex-col items-center justify-center p-4 rounded-xl gap-1.5 hover:border-blue-700 hover:text-blue-600" rel="noopener">
+                <i class="fab fa-linkedin text-xl relative z-10"></i>
+                <span class="text-[10px] font-semibold relative z-10">LinkedIn</span>
+            </a>
+            <a href="index.html"
+                class="glass-btn social-link flex flex-col items-center justify-center p-4 rounded-xl gap-1.5 hover:border-cyan-400 hover:text-cyan-400">
+                <i class="fa-solid fa-globe text-xl relative z-10"></i>
+                <span class="text-[10px] font-semibold relative z-10">Website</span>
+            </a>
+            <a href="portfolio.html"
+                class="glass-btn social-link flex flex-col items-center justify-center p-4 rounded-xl gap-1.5 hover:border-purple-500 hover:text-purple-400">
+                <i class="fa-solid fa-briefcase text-xl relative z-10"></i>
+                <span class="text-[10px] font-semibold relative z-10">Work</span>
+            </a>
+        </section>
+
+        <!-- Services Cards Section -->
+        <section class="animate-slide-up" style="animation-delay: 0.3s;">
+            <div class="flex items-center justify-between mb-5 border-b border-brand-accent/20 pb-3 mx-1">
+                <h2 class="text-lg font-bold text-brand-accent flex items-center">
+                    <i class="fa-solid fa-layer-group mr-2.5"></i> Our Services
+                </h2>
+                <span class="text-xs text-slate-500 bg-white/5 px-3 py-1.5 rounded-lg border border-white/5">End-to-End
+                    Solutions</span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-blue-500/20 flex items-center justify-center text-blue-400 service-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Website Development</h3>
+                        <p class="text-xs text-slate-400 mt-1">Business websites, real estate websites, eCommerce,
+                            Landing Pages</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-orange-500/20 flex items-center justify-center text-orange-400 service-icon">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">CRM Solutions</h3>
+                        <p class="text-xs text-slate-400 mt-1">Lead management, sales pipelines, follow-ups, reports</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-green-500/20 flex items-center justify-center text-green-400 service-icon">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Business Automation</h3>
+                        <p class="text-xs text-slate-400 mt-1">Workflow automation, WhatsApp & email automation</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400 service-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">AI Solutions</h3>
+                        <p class="text-xs text-slate-400 mt-1">AI chatbots, smart tools, automation, AI integrations</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-yellow-500/20 flex items-center justify-center text-yellow-400 service-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Dashboards & Data Analytics</h3>
+                        <p class="text-xs text-slate-400 mt-1">Real-time dashboards, performance & ROI tracking</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-red-500/20 flex items-center justify-center text-red-500 service-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Cybersecurity Solutions</h3>
+                        <p class="text-xs text-slate-400 mt-1">Website security, data protection, audits & monitoring
+                        </p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-sky-500/20 flex items-center justify-center text-sky-400 service-icon">
+                        <i class="fa-brands fa-google"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Digital Marketing</h3>
+                        <p class="text-xs text-slate-400 mt-1">Google Ads, Meta Ads, performance marketing, lead
+                            generation</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-pink-500/20 flex items-center justify-center text-pink-400 service-icon">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Social Media Marketing</h3>
+                        <p class="text-xs text-slate-400 mt-1">Content, reels, ads, branding</p>
+                    </div>
+                </a>
+
+                <a href="portfolio.html"
+                    class="glass-card p-5 rounded-xl flex items-start space-x-4 hover:bg-white/5 transition-colors block">
+                    <div
+                        class="mt-1 min-w-[2.5rem] h-10 w-10 rounded-lg bg-fuchsia-500/20 flex items-center justify-center text-fuchsia-400 service-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm">Branding & Creative Design</h3>
+                        <p class="text-xs text-slate-400 mt-1">Logos, brochures, ad creatives, property creatives</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <div class="mt-6 pt-2 text-center">
+                <a href="contact.html"
+                    class="inline-block glass-btn bg-white/10 hover:bg-brand-accent hover:text-black text-brand-accent text-xs font-bold py-3.5 px-8 rounded-full transition-all border border-brand-accent/30 cta-button">
+                    View Detailed Catalogue
+                </a>
+            </div>
+        </section>
+
+        <!-- Social Media Reels (Bottom) -->
+        <section class="animate-slide-up" style="animation-delay: 0.4s;">
+            <h2 class="text-lg font-bold mb-5 flex items-center text-brand-accent border-b border-brand-accent/20 pb-3">
+                <i class="fa-solid fa-clapperboard mr-2"></i> Featured Content
+            </h2>
+            <div class="grid grid-cols-2 gap-3">
+                <!-- YouTube Short (Click to Watch) -->
+                <a href="https://youtube.com/shorts/VsU-HHZwWok" target="_blank"
+                    class="aspect-[9/16] glass-panel rounded-2xl overflow-hidden relative group border border-slate-800 shadow-lg block content-card" rel="noopener">
+                    <!-- Thumbnail -->
+                    <img src="https://img.youtube.com/vi/VsU-HHZwWok/maxresdefault.jpg" alt="YouTube Short"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition duration-300">
+
+                    <!-- Play Button Overlay -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition duration-300">
+                            <i class="fa-solid fa-play text-white text-lg ml-1"></i>
+                        </div>
+                    </div>
+
+                    <!-- Label -->
+                    <div
+                        class="absolute bottom-2 left-2 bg-black/70 px-2 py-1 rounded text-[10px] font-bold text-white flex items-center gap-1">
+                        <i class="fa-brands fa-youtube text-red-500"></i> Watch Short
+                    </div>
+                </a>
+
+                <!-- Instagram Reel 1 -->
+                <div
+                    class="aspect-[9/16] bg-black rounded-2xl overflow-hidden relative group border border-slate-800 shadow-lg content-card">
+                    <iframe src="https://www.instagram.com/reel/DSspoIajdyE/embed" class="w-full h-full object-cover"
+                        frameborder="0" scrolling="no" allowtransparency="true">
+                    </iframe>
+                </div>
+
+                <!-- Instagram Reel 2 -->
+                <div
+                    class="aspect-[9/16] bg-black rounded-2xl overflow-hidden relative group border border-slate-800 shadow-lg content-card">
+                    <iframe src="https://www.instagram.com/reel/DSzVNrDDTXp/embed" class="w-full h-full object-cover"
+                        frameborder="0" scrolling="no" allowtransparency="true">
+                    </iframe>
+                </div>
+
+                <!-- Placeholder for balance or another link -->
+                <a href="https://www.youtube.com/@DeveloperBee" target="_blank"
+                    class="aspect-[9/16] glass-panel rounded-2xl flex flex-col items-center justify-center group hover:bg-red-600/20 transition-all cursor-pointer border border-red-500/30 content-card" rel="noopener">
+                    <i class="fa-brands fa-youtube text-4xl text-red-500 mb-2 group-hover:scale-110 transition"></i>
+                    <span class="text-xs font-bold text-center px-2">Watch More on YouTube</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-xs text-slate-500 pt-6 pb-2">
+            <p>&copy; 2025 Developer Bee. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+  <script>window.__beebotBase='';window.__beebotContactPath='contact.html';</script>
+  <script defer src="static/beebot.js"></script>
+<script defer src="static/header.js"></script>
+    <script defer src="static/services-astryx.js"></script>
+</body>
+
+</html>
