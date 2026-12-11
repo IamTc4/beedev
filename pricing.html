@@ -28,21 +28,21 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>AI Agents, Cybersecurity, Edge IoT &amp; Web GEO Pricing | DeveloperBee</title>
   <meta content="Dual-currency INR and USD pricing for Autonomous AI Agents &amp; MCP, AI &amp; Agentic Cybersecurity, Edge AI + IoT, Blockchain Provenance, and the SME Web, App &amp; GEO Launchpad." name="description"/>
-  <meta content="AI agent pricing, MCP server development cost, AI red teaming audit cost, PQC readiness audit, Edge AI IoT POC pricing, Next.js GEO launchpad India" name="keywords"/>
-  <link href="https://developerbee.online/pricing.html" rel="canonical"/>
+  <meta content="AI agent pricing, MCP server development cost, AI red teaming audit cost, Edge AI IoT POC pricing, Next.js GEO launchpad India" name="keywords"/>
+  <link href="https://developerbee.online/pricing" rel="canonical"/>
   <link href="/pricing.md" rel="alternate" type="text/markdown"/>
   <!-- Open Graph / Facebook -->
   <meta content="website" property="og:type"/>
-  <meta content="https://developerbee.online/pricing.html" property="og:url"/>
+  <meta content="https://developerbee.online/pricing" property="og:url"/>
   <meta content="AI Agents, Cybersecurity, Edge IoT &amp; Launchpad Pricing | DeveloperBee" property="og:title"/>
   <meta content="Transparent dual-currency INR &amp; USD tiers for Autonomous AI Agents, Agentic Cybersecurity, Edge IoT, Blockchain Provenance, and SME Web &amp; GEO." property="og:description"/>
-  <meta content="https://developerbee.online/static/Design.jpeg" property="og:image"/>
+  <meta content="https://developerbee.online/static/photo/crm.png" property="og:image"/>
   <!-- Twitter -->
   <meta content="summary_large_image" property="twitter:card"/>
-  <meta content="https://developerbee.online/pricing.html" property="twitter:url"/>
+  <meta content="https://developerbee.online/pricing" property="twitter:url"/>
   <meta content="AI Agents, Cybersecurity, Edge IoT &amp; Launchpad Pricing | DeveloperBee" property="twitter:title"/>
   <meta content="Transparent dual-currency INR &amp; USD tiers across DeveloperBee Pillars 1-4 and the SME Web, App &amp; GEO Launchpad." property="twitter:description"/>
-  <meta content="https://developerbee.online/static/Design.jpeg" property="twitter:image"/>
+  <meta content="https://developerbee.online/static/photo/crm.png" property="twitter:image"/>
   <!-- JSON-LD Structured Data for Products/Offers -->
   <script type="application/ld+json">
     {
@@ -798,49 +798,6 @@
         </div>
       </div>
 
-      <!-- INTERACTIVE SPRINT & AUDIT SCOPE ESTIMATOR -->
-      <div class="scope-estimator-box" id="scope-estimator">
-        <span class="tier-tag">Interactive Estimator</span>
-        <h2 style="font-size: 1.45rem; color: #ffffff; margin: 4px 0 6px; font-weight: 700;">Estimate Your Sprint Scope &amp; Timeline</h2>
-        <p style="color: #9bb0b8; font-size: 0.92rem; margin: 0;">Select your target pillar, integration surface, and security posture for an instant INR / USD planning band — synced with direct Cal.com routing.</p>
-        <div class="scope-grid">
-          <div class="scope-field">
-            <label for="estPillar">1. Engineering Pillar</label>
-            <select id="estPillar">
-              <option value="agents">Autonomous AI Agents &amp; MCP</option>
-              <option value="security">AI / LLM Red Teaming &amp; Security Audit</option>
-              <option value="edge">Edge AI + IoT Smart Systems</option>
-              <option value="blockchain">Blockchain Provenance &amp; Audit Logs</option>
-              <option value="web">High-Speed Web, App &amp; GEO Launchpad</option>
-            </select>
-          </div>
-          <div class="scope-field">
-            <label for="estSurface">2. Integration / Audit Surface</label>
-            <select id="estSurface">
-              <option value="starter">Single Workflow / Baseline Scope</option>
-              <option value="multi">Multi-System (CRM, ERP, SQL / Multiple Tools)</option>
-              <option value="enterprise">Full Stack + Governance / Multi-Node</option>
-            </select>
-          </div>
-          <div class="scope-field">
-            <label for="estSecurity">3. Privacy &amp; Compliance Mode</label>
-            <select id="estSecurity">
-              <option value="standard">Standard Cloud + Client Ownership</option>
-              <option value="slm">Open-Weight SLM / Self-Hosted Inference</option>
-              <option value="nda">Strict NDA + DPDP / RBI / CERT-In Ready</option>
-            </select>
-          </div>
-        </div>
-        <div class="scope-result-bar" aria-live="polite">
-          <div>
-            <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: #9bb0b8; font-weight: 700;">Estimated Fixed Sprint Band</div>
-            <div id="estPriceOut" style="font-size: 1.35rem; font-weight: 700; color: #5FF7FF; margin: 4px 0; font-variant-numeric: tabular-nums;">₹65,000–₹1,45,000 ($790–$1,740)</div>
-            <div id="estMetaOut" style="font-size: 0.86rem; color: #c7d4d8;">Typical Delivery: 2–3 Weeks · 100% Source Code Ownership · Direct At-Cost Token Billing</div>
-          </div>
-          <a id="estCtaOut" class="btn-enquire" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="min-height: 44px; display: inline-flex; align-items: center; padding: 11px 22px;">Book 30-Min Scope Audit →</a>
-        </div>
-      </div>
-
       <!-- BUILD + HARDEN COMPARISON MATRIX -->
       <div class="market-compare-wrap" id="market-comparison">
         <h2 class="pillar-heading" style="text-align: left; margin-top: 0;">How DeveloperBee Compares</h2>
@@ -886,66 +843,6 @@
       </div>
     </section>
   </main>
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const pEl = document.getElementById('estPillar');
-      const sEl = document.getElementById('estSurface');
-      const secEl = document.getElementById('estSecurity');
-      const priceOut = document.getElementById('estPriceOut');
-      const metaOut = document.getElementById('estMetaOut');
-      const ctaOut = document.getElementById('estCtaOut');
-      const curSel = document.getElementById('currencySelect');
-      if (!pEl || !sEl || !secEl || !priceOut) return;
-
-      const baseRanges = {
-        agents: [65000, 145000, '2–4 Weeks'],
-        security: [55000, 150000, '1–3 Weeks'],
-        edge: [95000, 220000, '3–5 Weeks'],
-        blockchain: [110000, 260000, '3–5 Weeks'],
-        web: [15000, 28000, '1–2 Weeks']
-      };
-      const surfMult = { starter: 1, multi: 1.55, enterprise: 2.25 };
-      const secAdd = { standard: 0, slm: 25000, nda: 35000 };
-      const rates = { INR: [1, '₹'], USD: [0.012, '$'], EUR: [0.011, '€'], GBP: [0.0095, '£'] };
-
-      const updateEstimator = () => {
-        const p = pEl.value;
-        const s = sEl.value;
-        const sec = secEl.value;
-        const base = baseRanges[p];
-        const m = surfMult[s];
-        const add = sec === 'standard' ? 0 : (p === 'web' ? 12000 : secAdd[sec]);
-        const lowInr = Math.round((base[0] * m + add) / 1000) * 1000;
-        const highInr = Math.round((base[1] * m + add * 1.4) / 1000) * 1000;
-
-        const cur = curSel ? curSel.value : 'DUAL';
-        if (cur === 'DUAL') {
-          const lowUsd = Math.round((lowInr * 0.012) / 10) * 10;
-          const highUsd = Math.round((highInr * 0.012) / 10) * 10;
-          priceOut.textContent = '₹' + lowInr.toLocaleString('en-IN') + '–₹' + highInr.toLocaleString('en-IN') + ' ($' + lowUsd.toLocaleString('en-US') + '–$' + highUsd.toLocaleString('en-US') + ')';
-        } else {
-          const [r, sym] = rates[cur] || [1, '₹'];
-          const locale = cur === 'INR' ? 'en-IN' : 'en-US';
-          const l = cur === 'INR' ? lowInr : Math.round((lowInr * r) / 10) * 10;
-          const h = cur === 'INR' ? highInr : Math.round((highInr * r) / 10) * 10;
-          priceOut.textContent = sym + l.toLocaleString(locale) + '–' + sym + h.toLocaleString(locale);
-        }
-
-        const isNda = (p === 'security' || p === 'edge' || p === 'blockchain' || sec === 'nda');
-        const isWeb = (p === 'web' && sec === 'standard' && s === 'starter');
-        ctaOut.href = isNda ? 'https://cal.com/developerbee/secret' : (isWeb ? 'https://cal.com/developerbee/15min' : 'https://cal.com/developerbee/30min');
-        ctaOut.textContent = isNda ? 'Book Confidential NDA Briefing →' : (isWeb ? 'Book 15-Min Discovery →' : 'Book 30-Min Scope Audit →');
-        const modeNote = sec === 'slm' ? 'Includes SLM Triage & Hosting Setup' : (sec === 'nda' ? 'Includes Mutual NDA & Compliance Map' : '100% Source Ownership · At-Cost Token Billing');
-        metaOut.textContent = 'Typical Delivery: ' + base[2] + ' · ' + modeNote;
-      };
-
-      pEl.addEventListener('change', updateEstimator);
-      sEl.addEventListener('change', updateEstimator);
-      secEl.addEventListener('change', updateEstimator);
-      if (curSel) curSel.addEventListener('change', updateEstimator);
-      updateEstimator();
-    });
-  </script>
 
   <footer class="main-footer">
     <div class="footer-content">

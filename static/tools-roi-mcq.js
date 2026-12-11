@@ -534,4 +534,327 @@ document.addEventListener('DOMContentLoaded', () => {
 
   updateMcqOutput();
   renderMcq();
+
+  /* ========================================================================
+     4. Direct Contact Form Handler (Replaces Dead action="#" Reload)
+     ======================================================================== */
+  const directForm = document.getElementById('directContactForm');
+  const directStatus = document.getElementById('directFormStatus');
+  if (directForm && directStatus) {
+    directForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name')?.value.trim() || 'Client';
+      const email = document.getElementById('email')?.value.trim() || '';
+      const phone = document.getElementById('phone')?.value.trim() || 'Not provided';
+      const service = document.getElementById('service')?.value || 'General Architecture';
+      const budget = document.getElementById('budget')?.value || 'To be discussed';
+      const msg = document.getElementById('message')?.value.trim() || '';
+
+      const compiled = [
+        `New Project Brief from ${name}`,
+        `Email: ${email}`,
+        `Phone: ${phone}`,
+        `Service: ${service}`,
+        `Budget: ${budget}`,
+        `Details: ${msg}`
+      ].join('\n');
+
+      const waHref = `https://wa.me/917021975373?text=${encodeURIComponent(compiled)}`;
+      const mailHref = `mailto:hello@developerbee.online?subject=${encodeURIComponent(`Project Inquiry: ${service} — ${name}`)}&body=${encodeURIComponent(compiled)}`;
+
+      directStatus.innerHTML = `
+        <strong>Brief prepared for ${name}.</strong> Send directly to Sharvil More now so we can respond with architecture &amp; cost clarity today:
+        <div class="ax-form-status-actions">
+          <a class="btn btn-primary" href="${waHref}" target="_blank" rel="noopener" style="min-height:40px;padding:8px 14px;">Send Brief on WhatsApp →</a>
+          <a class="btn outline-btn" href="${mailHref}" style="min-height:40px;padding:8px 14px;">Open in Email App</a>
+          <a class="btn outline-btn" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="min-height:40px;padding:8px 14px;">Book 30-Min Slot</a>
+        </div>`;
+      directStatus.hidden = false;
+      if (typeof gtag === 'function') {
+        gtag('event', 'contact_brief_ready', { event_category: 'Conversion', event_label: service });
+      }
+    });
+  }
+
+  /* ========================================================================
+     5. Buyer Due-Diligence Hub & Interactive Week-1 Deliverable Inspector
+     ======================================================================== */
+  const ddButtons = Array.from(document.querySelectorAll('#buyerTrustHub [data-dd-q]'));
+  ddButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const wasOpen = btn.getAttribute('aria-expanded') === 'true';
+      ddButtons.forEach((b) => {
+        const isMe = b === btn && !wasOpen;
+        b.setAttribute('aria-expanded', isMe ? 'true' : 'false');
+        const ans = b.querySelector('.ax-dd-q-ans');
+        if (ans) ans.hidden = !isMe;
+      });
+    });
+  });
+
+  const ddTrackSel = document.getElementById('ddTrackSelect');
+  const ddGateRadios = document.querySelectorAll('input[name="ddGate"]');
+  const ddArtifactList = document.getElementById('ddArtifactList');
+  const ddVerifyWaBtn = document.getElementById('ddVerifyWaBtn');
+  const ddBookBtn = document.getElementById('ddBookBtn');
+
+  const ddSpecs = {
+    agents: {
+      title: 'Custom AI Agent & CRM MCP Build',
+      inr: 65000,
+      usd: 790,
+      docs: 'Mutual NDA + Written SOW',
+      week1: 'CRM MCP Schema + Live Sandbox',
+      ip: '100% Client Git Repo + API Keys',
+      exit: 'Approve Staging Before Gate 2',
+      cal: 'https://cal.com/developerbee/30min'
+    },
+    security: {
+      title: 'LLM Red-Team & Guardrail Audit',
+      inr: 55000,
+      usd: 650,
+      docs: 'Mutual NDA + RoE Authorization',
+      week1: 'Threat Matrix + First 20 Probe Logs',
+      ip: 'Full Vulnerability Report + Patch Diff',
+      exit: 'Re-Test Included After Fix',
+      cal: 'https://cal.com/developerbee/secret'
+    },
+    web: {
+      title: 'Next.js Website & GEO Launchpad',
+      inr: 28000,
+      usd: 340,
+      docs: 'Fixed-Scope SOW + Timeline',
+      week1: 'Figma Prototype + Live Staging URL',
+      ip: '100% Repo, Cloudflare & Schema',
+      exit: 'Pay Launch Gate After Core Vitals Check',
+      cal: 'https://cal.com/developerbee/15min'
+    },
+    edge: {
+      title: 'Edge AI + IoT Predictive Pilot',
+      inr: 95000,
+      usd: 1150,
+      docs: 'Mutual NDA + Hardware Spec Sheet',
+      week1: 'Sensor Ingestion + Gateway Baseline',
+      ip: 'Edge Model Weights + MQTT Broker',
+      exit: 'Benchmark Accuracy Sign-Off Gate',
+      cal: 'https://cal.com/developerbee/secret'
+    }
+  };
+
+  const updateDdInspector = () => {
+    if (!ddTrackSel || !ddArtifactList) return;
+    const spec = ddSpecs[ddTrackSel.value] || ddSpecs.agents;
+    const gate = document.querySelector('input[name="ddGate"]:checked')?.value || 'milestone';
+    const gateRow = gate === 'split'
+      ? ['Monthly Sprint 1 (1/3)', `${fmt(spec.inr / 3, 'INR')} (${fmt(spec.usd / 3, 'USD')})`]
+      : ['Gate 1 Payment (40%)', `${fmt(spec.inr * 0.4, 'INR')} (${fmt(spec.usd * 0.4, 'USD')})`];
+
+    ddArtifactList.innerHTML = [
+      ['Signed Docs', spec.docs],
+      ['Week-1 Output', spec.week1],
+      ['Ownership', spec.ip],
+      gateRow,
+      ['Exit Safety', spec.exit]
+    ].map(([k, v]) => `<li><span>${k}</span><strong>${v}</strong></li>`).join('');
+
+    if (ddBookBtn) ddBookBtn.href = spec.cal;
+    if (ddVerifyWaBtn) {
+      const msg = `Hi DeveloperBee, I checked the Week-1 Inspector for "${spec.title}" (${gate === 'split' ? '3-Month Split' : '40/30/30 Milestones'}). Can you share a sample SOW & redacted report?`;
+      ddVerifyWaBtn.href = `https://wa.me/917021975373?text=${encodeURIComponent(msg)}`;
+    }
+  };
+  if (ddTrackSel) ddTrackSel.addEventListener('change', updateDdInspector);
+  ddGateRadios.forEach((r) => r.addEventListener('change', updateDdInspector));
+  updateDdInspector();
+
+  /* ========================================================================
+     6. Homepage Buyer Guides Pulse Matcher
+     ======================================================================== */
+  const pulseData = {
+    cost: {
+      kicker: 'RECOMMENDED PLAYBOOK · COST & ROI',
+      summary: 'Read the transparent breakdown of ₹65,000 ($790) build vs. ~₹4,500/mo API cost, then test your team numbers on our Blog Hub calculator.',
+      href: 'blogs/how-much-does-ai-agent-cost-india.html',
+      btn: 'Read Cost Guide →'
+    },
+    week1: {
+      kicker: 'RECOMMENDED PLAYBOOK · WEEK 1 & IP',
+      summary: 'See the exact Day-1 to Day-7 deliverables, private repo handover, and how our 40/30/30 milestone protection works in practice.',
+      href: 'blogs/week-1-ai-sprint-deliverables-and-ip.html',
+      btn: 'Read Week-1 Guide →'
+    },
+    security: {
+      kicker: 'RECOMMENDED PLAYBOOK · SECURITY & DPDP',
+      summary: 'Inspect our 12-point LLM prompt-injection, MCP RBAC, and DPDP Act 2023 technical checklist before connecting company data.',
+      href: 'blogs/dpdp-act-llm-security-checklist.html',
+      btn: 'Read Security Checklist →'
+    }
+  };
+  const pulseBtns = Array.from(document.querySelectorAll('#homeBlogPulse [data-pulse]'));
+  pulseBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const d = pulseData[btn.dataset.pulse];
+      if (!d) return;
+      pulseBtns.forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      const kickerEl = document.getElementById('pulseKicker');
+      const sumEl = document.getElementById('pulseSummary');
+      const readBtn = document.getElementById('pulseReadBtn');
+      if (kickerEl) kickerEl.textContent = d.kicker;
+      if (sumEl) sumEl.textContent = d.summary;
+      if (readBtn) {
+        readBtn.href = d.href;
+        readBtn.textContent = d.btn;
+      }
+    });
+  });
+
+  /* ========================================================================
+     7. Blog Hub Category Filter, Search & Interactive 3-Step Guide Finder
+     ======================================================================== */
+  const blogCards = Array.from(document.querySelectorAll('.blog-grid .blog-card'));
+  const blogCatBtns = Array.from(document.querySelectorAll('[data-blog-cat]'));
+  const blogSearchInput = document.getElementById('blogSearchInput');
+  const blogCountLabel = document.getElementById('blogResultCount');
+
+  if (blogCards.length && (blogCatBtns.length || blogSearchInput)) {
+    let activeCat = 'all';
+    const filterBlogs = () => {
+      const q = (blogSearchInput?.value || '').trim().toLowerCase();
+      let visible = 0;
+      blogCards.forEach((card) => {
+        const cat = (card.dataset.cat || '').toLowerCase();
+        const txt = card.textContent.toLowerCase();
+        const matchCat = activeCat === 'all' || cat.includes(activeCat);
+        const matchQ = !q || txt.includes(q);
+        const show = matchCat && matchQ;
+        card.hidden = !show;
+        card.style.display = show ? '' : 'none';
+        if (show) visible += 1;
+      });
+      if (blogCountLabel) {
+        blogCountLabel.textContent = `Showing ${visible} of ${blogCards.length} engineering & buyer guides`;
+      }
+    };
+
+    blogCatBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.blogCat || 'all';
+        blogCatBtns.forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        filterBlogs();
+      });
+    });
+
+    if (blogSearchInput) {
+      blogSearchInput.addEventListener('input', filterBlogs);
+    }
+    filterBlogs();
+  }
+
+  // Interactive 3-Step Customer Guide & Sprint Finder on blog.html
+  const blogMcqQ = document.getElementById('blogMcqQ');
+  const blogMcqOpts = document.getElementById('blogMcqOpts');
+  if (blogMcqQ && blogMcqOpts) {
+    const bSteps = [
+      {
+        q: '1. What decision are you trying to make first?',
+        opts: [
+          { label: 'Budget & ROI ("Will an AI agent actually pay back?")', track: 'cost' },
+          { label: 'Trust & Delivery ("What happens in Week 1 & who owns code?")', track: 'week1' },
+          { label: 'Data Privacy ("How do we stop LLM leaks & satisfy DPDP?")', track: 'security' },
+          { label: 'Speed & Leads ("Modernize outdated website & rank on AI search")', track: 'web' }
+        ]
+      },
+      {
+        q: '2. Preferred payment comfort?',
+        opts: [
+          { label: '40 / 30 / 30 milestone billing tied to live staging sign-off', mode: '40/30/30 Milestones' },
+          { label: '3 equal monthly sprint payments (EMI-style cash flow)', mode: '3-Month Sprint Split' }
+        ]
+      }
+    ];
+    let bIdx = 0;
+    const bAns = {};
+    const bRecMap = {
+      cost: {
+        title: 'How Much Does an AI Agent Cost in India? Build vs. Tokens vs. Split',
+        href: 'blogs/how-much-does-ai-agent-cost-india.html',
+        band: '₹65,000 ($790) · ~5–8 wk payback',
+        cal: 'https://cal.com/developerbee/30min'
+      },
+      week1: {
+        title: 'What You Receive in Week 1, IP Ownership & 40/30/30 Protections',
+        href: 'blogs/week-1-ai-sprint-deliverables-and-ip.html',
+        band: 'Week-1 Sandbox + Repo Transfer',
+        cal: 'https://cal.com/developerbee/30min'
+      },
+      security: {
+        title: 'DPDP Act 2023 & LLM Security Checklist: What We Actually Audit',
+        href: 'blogs/dpdp-act-llm-security-checklist.html',
+        band: '₹55,000 ($650) Audit · NDA First',
+        cal: 'https://cal.com/developerbee/secret'
+      },
+      web: {
+        title: 'Best Website Designs for Small Businesses (Engineering & GEO Edition)',
+        href: 'blogs/best-website-designs-for-small-businesses.html',
+        band: '₹28,000 ($340) Launchpad · 1–2 wks',
+        cal: 'https://cal.com/developerbee/15min'
+      }
+    };
+
+    const renderBlogFinder = () => {
+      const step = bSteps[bIdx];
+      const lbl = document.getElementById('blogMcqStepLbl');
+      const back = document.getElementById('blogMcqBack');
+      if (lbl) lbl.textContent = `STEP ${bIdx + 1} OF ${bSteps.length}`;
+      if (back) back.hidden = bIdx === 0;
+      blogMcqQ.textContent = step.q;
+      blogMcqOpts.innerHTML = '';
+
+      step.opts.forEach((o) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'ax-tool-mcq-opt';
+        b.textContent = o.label;
+        b.addEventListener('click', () => {
+          if (o.track) bAns.track = o.track;
+          if (o.mode) bAns.mode = o.mode;
+          const rec = bRecMap[bAns.track || 'cost'];
+          const titleEl = document.getElementById('blogRecTitle');
+          const bandEl = document.getElementById('blogRecBand');
+          const readEl = document.getElementById('blogRecRead');
+          const calEl = document.getElementById('blogRecCal');
+          if (titleEl) titleEl.textContent = rec.title;
+          if (bandEl) bandEl.textContent = `${rec.band}${bAns.mode ? ' · ' + bAns.mode : ''}`;
+          if (readEl) readEl.href = rec.href;
+          if (calEl) calEl.href = rec.cal;
+          if (bIdx < bSteps.length - 1) {
+            bIdx += 1;
+            renderBlogFinder();
+          } else if (lbl) {
+            lbl.textContent = 'MATCH READY (2 / 2)';
+          }
+        });
+        blogMcqOpts.appendChild(b);
+      });
+    };
+
+    const back = document.getElementById('blogMcqBack');
+    if (back) {
+      back.addEventListener('click', () => {
+        if (bIdx > 0) {
+          bIdx -= 1;
+          renderBlogFinder();
+        }
+      });
+    }
+    renderBlogFinder();
+  }
 });

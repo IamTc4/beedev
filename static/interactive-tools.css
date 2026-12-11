@@ -586,3 +586,256 @@
     padding: 11px;
   }
 }
+
+/* ── Surgical Visual Fixes Preserving Existing Hand-Made Design ── */
+#directContactForm[hidden],
+.ax-tool-mcq-box[hidden],
+.ax-dd-panel[hidden],
+.ax-blog-card[hidden] {
+  display: none !important;
+}
+
+.ax-svc-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ax-tool-kpi-num {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.ax-tool-actions .btn,
+.ax-tool-actions .btn-enquire {
+  white-space: nowrap;
+  font-size: 0.88rem;
+}
+
+.carousel-item video {
+  object-fit: cover;
+  background: #070b10;
+}
+
+.ax-stack-tile img[src*="a7.png"],
+.ax-stack-tile img[src*="a4.png"] {
+  filter: brightness(1.45) contrast(1.1);
+}
+
+.ax-form-status {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(95, 247, 255, 0.08);
+  border: 1px solid rgba(95, 247, 255, 0.32);
+  color: #f1f6f9;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.ax-form-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* ── Buyer Due-Diligence & Week-1 Transparency Hub ── */
+.ax-dd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.ax-dd-q-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ax-dd-q-btn {
+  appearance: none;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 13px;
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  color: var(--ax-text-primary, #f1f6f9);
+  cursor: pointer;
+  transition: border-color 0.2s var(--ax-ease), background-color 0.2s var(--ax-ease);
+}
+
+.ax-dd-q-btn:hover {
+  border-color: var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  background: var(--ax-surface-raised, #0f151c);
+}
+
+.ax-dd-q-btn[aria-expanded="true"] {
+  border-color: var(--ax-accent, #5ff7ff);
+  background: rgba(95, 247, 255, 0.07);
+}
+
+.ax-dd-q-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ax-text-primary, #f1f6f9);
+}
+
+.ax-dd-q-tag {
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.72rem;
+  color: var(--ax-accent, #5ff7ff);
+  white-space: nowrap;
+}
+
+.ax-dd-q-ans {
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.78));
+}
+
+.ax-dd-q-ans[hidden] {
+  display: none !important;
+}
+
+.ax-dd-week1-box {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #06090d;
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  margin-bottom: 14px;
+}
+
+.ax-dd-week1-kicker {
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ax-accent, #5ff7ff);
+  margin-bottom: 6px;
+}
+
+/* ── Homepage Buyer Guides & Blog Interactive Hub ── */
+.ax-guides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.ax-guide-card {
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: border-color 0.2s var(--ax-ease), transform 0.2s var(--ax-ease);
+}
+
+.ax-guide-card:hover {
+  border-color: var(--ax-border-hover, rgba(95, 247, 255, 0.42));
+  transform: translateY(-2px);
+}
+
+.ax-guide-tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(95, 247, 255, 0.08);
+  border: 1px solid rgba(95, 247, 255, 0.24);
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.7rem;
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-guide-card h3 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ax-text-primary, #f1f6f9);
+  margin: 0;
+}
+
+.ax-guide-card p {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.78));
+  margin: 0;
+}
+
+.ax-guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ax-accent, #5ff7ff);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ax-guide-link:hover {
+  text-decoration: underline;
+}
+
+.ax-quick-pulse {
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-accent-border, rgba(95, 247, 255, 0.24));
+  border-radius: 16px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.ax-blog-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.ax-blog-search {
+  min-height: 40px;
+  min-width: 240px;
+  flex: 0 1 320px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  color: var(--ax-text-primary, #f1f6f9);
+  font-family: inherit;
+  font-size: 0.86rem;
+}
+
+.ax-blog-search:focus {
+  outline: none;
+  border-color: var(--ax-accent, #5ff7ff);
+}
+
+@media (max-width: 920px) {
+  .ax-dd-grid,
+  .ax-guides-grid,
+  .ax-quick-pulse {
+    grid-template-columns: 1fr;
+  }
+}

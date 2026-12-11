@@ -24,12 +24,12 @@ Phone / WhatsApp: +91 7021975373
 
 - [Homepage](https://developerbee.online/): Interactive workflow simulator, AI ROI & milestone calculator, 4 core pillars, 12 vertical deployments, and 5-click MCQ scope designer.
 - [Pricing & Sprint Packages](https://developerbee.online/pricing.html): Dual-currency INR / USD fixed-sprint tiers, interactive ROI calculator, and build-vs-audit comparison.
-- [Pricing & Service Policies](https://developerbee.online/pricing-policy.html): Milestone payment terms, revisions, refund rules, and 100% IP transfer policy.
+- [Pricing & Service Policies](https://developerbee.online/pricing-policy.html): 40/30/30 milestone terms, optional 3-month sprint split, refund rules, and 100% IP transfer policy.
 - [Privacy Policy](https://developerbee.online/privacy-policy.html): DPDP Act 2023 aligned data handling, analytics, NDA confidentiality, and deletion requests.
 - [Portfolio & Case Studies](https://developerbee.online/portfolio.html): 12 vertical operating systems, cybersecurity tools, and edge deployments.
 - [About DeveloperBee](https://developerbee.online/about.html): Studio background, engineering methodology, and leadership.
 - [Founder Profile — Sharvil More](https://developerbee.online/sharvil.html): Credentials, technical stack, and published engineering expertise.
-- [Engineering Blog](https://developerbee.online/blog.html): Practical guides on AI automation, cybersecurity, data systems, and growth infrastructure.
+- [Engineering Blog & Buyer Guides](https://developerbee.online/blog.html): Interactive cost calculator, guide finder MCQ, [AI Agent Cost Breakdown](https://developerbee.online/blogs/how-much-does-ai-agent-cost-india.html), [Week-1 Deliverables & IP](https://developerbee.online/blogs/week-1-ai-sprint-deliverables-and-ip.html), and [DPDP & LLM Security Checklist](https://developerbee.online/blogs/dpdp-act-llm-security-checklist.html).
 
 ## Flagship Systems
 
