@@ -1,5 +1,5 @@
 # DeveloperBee — Robots & Agentic Access Policy
-# Updated: 2026-12-08 | Canonical: https://developerbee.online
+# Updated: 2026-12-11 | Canonical: https://developerbee.online
 
 User-agent: *
 Allow: /
@@ -7,45 +7,65 @@ Disallow: /admin/
 Disallow: /private/
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
-# Primary Search Engine Crawler
+# Primary Search Engine Crawlers
 User-agent: Googlebot
 Allow: /
 Disallow: /private/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Applebot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 # AI Search & Citation Crawlers (Answer Engines / Grounding)
 User-agent: OAI-SearchBot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: Claude-SearchBot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Claude-User
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: PerplexityBot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Perplexity-User
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: ChatGPT-User
 Allow: /
-
-User-agent: Claude-Web
-Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 # Model Training & Multimodal AI Crawlers
 User-agent: GPTBot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: ClaudeBot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: Google-Extended
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: Applebot-Extended
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: CCBot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: CoPilot
 Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 # XML Sitemaps
 Sitemap: https://developerbee.online/sitemap.xml

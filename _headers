@@ -14,5 +14,12 @@
 /llms.txt
   Cache-Control: public, max-age=3600
 
+/llms-full.txt
+  Cache-Control: public, max-age=3600
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+
 /sitemap*.xml
   Cache-Control: public, max-age=3600

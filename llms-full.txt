@@ -1,0 +1,59 @@
+# DeveloperBee — Complete Studio & Service Reference
+
+> DeveloperBee is an AI systems, cybersecurity, Edge IoT, and web engineering studio led by founder Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT + Diploma in Data Science), headquartered at Dynasty Business Park, Andheri East, Mumbai 400059, India. Serving teams across India, the United States, the United Kingdom, and Singapore.
+
+- Canonical Website: https://developerbee.online/
+- Pricing & Calculators: https://developerbee.online/pricing.html
+- Pricing & Refund Policy: https://developerbee.online/pricing-policy.html
+- Privacy Policy: https://developerbee.online/privacy-policy.html
+- Direct Email: hello@developerbee.online
+- Direct Phone / WhatsApp: +91 7021975373
+- Booking Tracks:
+  - Free 30-Min AI & Security Audit: https://cal.com/developerbee/30min
+  - Confidential NDA Briefing: https://cal.com/developerbee/secret
+  - 15-Min Web & GEO Discovery: https://cal.com/developerbee/15min
+
+## Services & Published Dual-Currency Pricing (INR / USD)
+
+### 1. Autonomous AI Agents & MCP Integration
+- Custom MCP Server & Guardrailed RAG: INR 65,000–1,95,000 ($790–$2,400)
+- Multi-Agent Business Ops (CRM, ERP, Sales, Support): INR 1,50,000–4,00,000 ($1,800–$4,800)
+- Monthly AgentOps Retainer (evals, token FinOps, drift checks): INR 45,000–1,25,000/mo ($550–$1,500/mo)
+
+### 2. AI & Agentic Cybersecurity
+- AI / LLM & MCP Red-Team Audit (prompt injection, RBAC, DLP): INR 55,000–1,80,000 ($650–$2,200)
+- Zero-Trust DevSecOps & Post-Quantum Cryptography (PQC) Readiness Sprint: INR 1,25,000–3,75,000 ($1,500–$4,500)
+
+### 3. Edge AI + IoT Smart Systems
+- Predictive Maintenance & Edge ML Pilot POC (on-gateway ML + encrypted OT): INR 95,000–2,90,000 ($1,150–$3,500)
+
+### 4. Blockchain Provenance & Trust Layers
+- Immutable Audit Anchoring & Smart Contracts (pharma, ESG, warranties): INR 1,10,000–3,50,000 ($1,300–$4,200)
+
+### 5. High-Speed Web, Mobile Apps & GEO Launchpad
+- Next.js + GEO Starter Site (Google & AI answer engine schema): INR 15,000–28,000 ($180–$340)
+- Custom Web / Mobile App + GEO: INR 35,000–60,000 ($420–$720)
+
+## Commercial Terms & IP Ownership
+- Payment structure: Fixed milestone sprints (40/30/30 or 50/30/20 per agreement) or 3-month sprint splits.
+- Ownership: 100% source code, prompt templates, and deployment ownership transferred to the client upon final payment; zero vendor lock-in.
+- Confidentiality: Mutual NDA available prior to technical discovery via https://cal.com/developerbee/secret.
+- Post-launch support: 15–30 days complimentary maintenance window for scope bug fixes (details at https://developerbee.online/pricing-policy.html).
+
+## Flagship Vertical Systems (12 Published Case Studies)
+1. **IntelliOps (Real Estate OS)** — https://developerbee.online/projects/intelliops.html — Accounts ledger AI, RERA compliance, lead CRM, FinanceGPT & BoardGPT dashboards.
+2. **LexAI (CA & Legal Contract Intelligence)** — https://developerbee.online/projects/lexai.html — 45-second agreement scanning across 22 Indian Contract Act 1872 risk categories.
+3. **FraudShield (Automated VAPT & Compliance OS)** — https://developerbee.online/projects/fraudshield.html — OSINT recon, subdomain discovery, Nmap scanning mapped to DPDP Act, RBI, and CERT-In.
+4. **BizBot (Outbound Voice AI)** — https://developerbee.online/projects/bizbot.html — Hinglish outbound qualification dialer handling high-volume lead filtering.
+5. **HireIQ (TalentOS)** — https://developerbee.online/projects/hireiq.html — AI resume screening and structured candidate scoring.
+6. **HealthOps (DentaFlow)** — https://developerbee.online/projects/healthops.html — Clinic booking, waitlist fill-up, and AI receptionist workflows.
+7. **AgriOS** — https://developerbee.online/projects/agriculture-soil-monitoring.html — IoT soil sensor and crop metrics portal.
+8. **FactoryOS** — https://developerbee.online/projects/manufacturing-iot-dashboard.html — Industrial IoT telemetry and assembly analytics.
+9. **FintechOS** — https://developerbee.online/projects/fintech-dashboard-revamp.html — Portfolio and cash reconciliation analytics.
+10. **LogisticsOS** — https://developerbee.online/projects/logistics-tracking-platform.html — Fleet routing and wholesale supply-chain metrics.
+11. **EduOS** — https://developerbee.online/projects/edtech-learning-portal.html — Student portal and LMS automation.
+12. **MediaOS** — https://developerbee.online/projects/video-streaming-analytics.html — Video streaming and media publishing telemetry.
+
+## Verified Google Reviews Summary
+- Rating: 5.0 / 5 across 18 Google Reviews (Google Business Profile).
+- Highlights include Kiran Shah (custom AI agents & CRM integration saving 20+ hours/week), Ananya Joshi (secure portal & bot protection), Rohan Mehta (custom NFC platform, e-commerce & Mumbai SEO), BOMBAY SITES, and saikrupa interios.

@@ -2775,7 +2775,8 @@ label {
     /* Allows the content area to expand if needed */
 }
 
-.carousel-item-content h2 {
+.carousel-item-content h2,
+.carousel-item-content h3 {
     font-size: 1.4rem;
     /* Slightly reduced font size */
     margin: 0 0 0.4rem;

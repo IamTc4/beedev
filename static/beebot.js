@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 <!-- Input Area -->
                 <div class="beebot-input-bar">
-                    <input type="text" id="beebotInput" placeholder="Ask BeeBot anything..." autocomplete="off" />
+                    <input type="text" id="beebotInput" aria-label="Ask BeeBot a question" placeholder="Ask BeeBot anything..." autocomplete="off" />
                     <button class="beebot-send-btn" id="beebotSend" aria-label="Send Message">
                         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                             <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
