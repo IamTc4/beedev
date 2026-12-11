@@ -1,0 +1,588 @@
+/* ==========================================================================
+   Scoped Interactive Client Tools (Inherits --ax-* from services-astryx.css)
+   Zero global overrides — strictly scoped to .ax-tool-* containers
+   ========================================================================== */
+
+.ax-tool-section {
+  padding: 36px 0 44px;
+}
+
+.ax-tool-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.ax-tool-top h2 {
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
+  font-weight: 600;
+  color: var(--ax-text-primary, #f1f6f9);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+  text-align: left !important;
+}
+
+.ax-tool-top h2::after {
+  display: none !important;
+}
+
+.ax-tool-top h2 span {
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-sub {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+  max-width: 64ch;
+  margin: 0;
+}
+
+/* ── Live 3-Tab Interactive Workflow Simulator ── */
+.ax-tool-sim-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.ax-tool-sim-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ax-tool-sim-tab {
+  appearance: none;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  width: 100%;
+  text-align: left;
+  padding: 15px 18px;
+  border-radius: 14px !important;
+  background: var(--ax-surface, #0a0e13) !important;
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085)) !important;
+  color: var(--ax-text-primary, #f1f6f9) !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  transition: border-color 0.2s var(--ax-ease), background-color 0.2s var(--ax-ease), transform 0.16s var(--ax-ease);
+}
+
+.ax-tool-sim-tab:hover {
+  border-color: var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  background: var(--ax-surface-raised, #0f151c);
+}
+
+.ax-tool-sim-tab[aria-selected="true"] {
+  border-color: var(--ax-border-hover, rgba(95, 247, 255, 0.42));
+  background: linear-gradient(135deg, rgba(95, 247, 255, 0.09), rgba(15, 21, 28, 0.95));
+  box-shadow: 0 0 22px rgba(95, 247, 255, 0.08);
+}
+
+.ax-tool-sim-tab strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--ax-text-primary, #f1f6f9);
+  margin-bottom: 4px;
+}
+
+.ax-tool-sim-tab strong em {
+  font-style: normal;
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.72rem;
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-sim-tab span {
+  display: block;
+  font-size: 0.81rem;
+  line-height: 1.45;
+  color: var(--ax-text-muted, #8695a4);
+}
+
+.ax-tool-sim-console {
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ax-tool-sim-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #06090d;
+  border-bottom: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.75rem;
+  color: var(--ax-text-muted, #8695a4);
+}
+
+.ax-tool-sim-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ax-tool-sim-prompt {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #06090d;
+  border: 1px solid var(--ax-accent-border, rgba(95, 247, 255, 0.24));
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ax-text-primary, #f1f6f9);
+}
+
+.ax-tool-sim-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ax-tool-sim-steps li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  font-size: 0.84rem;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+  transition: opacity 0.25s var(--ax-ease), border-color 0.25s var(--ax-ease);
+}
+
+.ax-tool-sim-steps li.is-running {
+  border-color: rgba(95, 247, 255, 0.35);
+  color: var(--ax-text-primary, #f1f6f9);
+}
+
+.ax-tool-badge {
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  color: #5eead4;
+  white-space: nowrap;
+}
+
+.ax-tool-badge--alert {
+  background: rgba(248, 113, 113, 0.12);
+  border-color: rgba(248, 113, 113, 0.38);
+  color: #fca5a5;
+}
+
+.ax-tool-sim-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  background: rgba(6, 9, 13, 0.65);
+}
+
+.ax-tool-link {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ax-accent, #5ff7ff);
+  text-decoration: none;
+}
+
+.ax-tool-link:hover {
+  text-decoration: underline;
+}
+
+/* ── AI ROI, Payback & Milestone ("EMI-Style") Calculator ── */
+.ax-tool-presets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.ax-tool-presets-label {
+  font-size: 0.78rem;
+  color: var(--ax-text-muted, #8695a4);
+  margin-right: 4px;
+}
+
+.ax-tool-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.ax-tool-card {
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.ax-tool-card--highlight {
+  border-color: var(--ax-accent-border, rgba(95, 247, 255, 0.24));
+  background: linear-gradient(180deg, rgba(95, 247, 255, 0.045) 0%, var(--ax-surface, #0a0e13) 38%);
+}
+
+.ax-tool-seg-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.ax-tool-seg-row input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.ax-tool-seg-row label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 140px;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  background: #06090d;
+  border: 1px solid var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s var(--ax-ease), background-color 0.2s var(--ax-ease), color 0.2s var(--ax-ease);
+}
+
+.ax-tool-seg-row input:checked + label {
+  background: var(--ax-accent, #5ff7ff);
+  border-color: var(--ax-accent, #5ff7ff);
+  color: #04080c;
+}
+
+.ax-tool-seg-row input:focus-visible + label {
+  outline: 2px solid var(--ax-accent, #5ff7ff);
+  outline-offset: 2px;
+}
+
+.ax-tool-field {
+  margin-bottom: 16px;
+}
+
+.ax-tool-field label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+  margin-bottom: 7px;
+}
+
+.ax-tool-val {
+  font-family: var(--ax-mono, monospace);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #06090d;
+  border: 1px solid var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  color: var(--ax-text-primary, #f1f6f9);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.ax-tool-select:focus-visible {
+  outline: 2px solid var(--ax-accent, #5ff7ff);
+  border-color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-range {
+  width: 100%;
+  height: 6px;
+  accent-color: var(--ax-accent, #5ff7ff);
+  cursor: pointer;
+}
+
+.ax-tool-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ax-tool-kpi {
+  padding: 14px;
+  border-radius: 12px;
+  background: #06090d;
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+}
+
+.ax-tool-kpi--primary {
+  border-color: var(--ax-accent-border, rgba(95, 247, 255, 0.24));
+  background: rgba(95, 247, 255, 0.06);
+}
+
+.ax-tool-kpi-label {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--ax-text-muted, #8695a4);
+  margin-bottom: 4px;
+}
+
+.ax-tool-kpi-num {
+  display: block;
+  font-family: var(--ax-mono, monospace);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.2rem, 2.1vw, 1.55rem);
+  font-weight: 700;
+  color: var(--ax-text-primary, #f1f6f9);
+}
+
+.ax-tool-kpi--primary .ax-tool-kpi-num {
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-schedule {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  border-top: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+}
+
+.ax-tool-schedule li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  font-size: 0.84rem;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+}
+
+.ax-tool-schedule strong {
+  font-family: var(--ax-mono, monospace);
+  font-variant-numeric: tabular-nums;
+  color: var(--ax-text-primary, #f1f6f9);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ax-tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.ax-tool-actions .btn {
+  flex: 1 1 180px;
+  text-align: center;
+  justify-content: center;
+}
+
+/* ── 5-Click MCQ Scope & Risk Designer inside Conversion Console ── */
+.ax-tool-mode-bar {
+  display: flex;
+  gap: 8px;
+  padding: 5px;
+  border-radius: 12px;
+  background: #06090d;
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  margin-bottom: 16px;
+}
+
+.ax-tool-mode-btn {
+  flex: 1 1 0;
+  appearance: none;
+  min-height: 38px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ax-ease), color 0.2s var(--ax-ease), border-color 0.2s var(--ax-ease);
+}
+
+.ax-tool-mode-btn.is-active {
+  background: var(--ax-accent, #5ff7ff);
+  color: #04080c;
+}
+
+.ax-tool-mcq-box {
+  background: var(--ax-surface, #0a0e13);
+  border: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.ax-tool-mcq-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ax-tool-mcq-step {
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.76rem;
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-mcq-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.ax-tool-mini-btn {
+  appearance: none;
+  padding: 4px 10px;
+  min-height: 30px;
+  border-radius: 8px;
+  background: #06090d;
+  border: 1px solid var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+
+.ax-tool-mini-btn:hover {
+  border-color: var(--ax-accent, #5ff7ff);
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-mcq-q {
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--ax-text-primary, #f1f6f9);
+  line-height: 1.35;
+  margin: 0 0 14px;
+}
+
+.ax-tool-mcq-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+.ax-tool-mcq-opt {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  min-height: 46px;
+  border-radius: 11px;
+  background: #06090d;
+  border: 1px solid var(--ax-border-strong, rgba(255, 255, 255, 0.14));
+  color: var(--ax-text-primary, #f1f6f9);
+  font-family: inherit;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: border-color 0.18s var(--ax-ease), background-color 0.18s var(--ax-ease);
+}
+
+.ax-tool-mcq-opt:hover {
+  border-color: var(--ax-border-hover, rgba(95, 247, 255, 0.42));
+  background: var(--ax-surface-raised, #0f151c);
+}
+
+.ax-tool-mcq-opt[aria-pressed="true"] {
+  border-color: var(--ax-accent, #5ff7ff);
+  background: rgba(95, 247, 255, 0.1);
+}
+
+.ax-tool-mcq-result {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(95, 247, 255, 0.05);
+  border: 1px solid var(--ax-accent-border, rgba(95, 247, 255, 0.24));
+}
+
+.ax-tool-mcq-score-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--ax-border, rgba(255, 255, 255, 0.085));
+}
+
+.ax-tool-mcq-score {
+  font-family: var(--ax-mono, monospace);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ax-accent, #5ff7ff);
+}
+
+.ax-tool-mcq-band {
+  font-family: var(--ax-mono, monospace);
+  font-size: 0.8rem;
+  color: var(--ax-text-secondary, rgba(232, 242, 246, 0.75));
+}
+
+@media (max-width: 920px) {
+  .ax-tool-sim-grid,
+  .ax-tool-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .ax-tool-card,
+  .ax-tool-mcq-box {
+    padding: 16px;
+  }
+  .ax-tool-kpis {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ax-tool-kpi {
+    padding: 11px;
+  }
+}

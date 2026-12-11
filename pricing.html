@@ -452,6 +452,7 @@
     <meta content="strict-origin-when-cross-origin" name="referrer" />
     <link href="static/polish.css" rel="stylesheet" />
     <link href="static/services-astryx.css" rel="stylesheet" />
+    <link href="static/interactive-tools.css" rel="stylesheet" />
 </head>
 <body>
   <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-NP7G2WF2" style="display:none;visibility:hidden" width="0"></iframe></noscript>
@@ -711,6 +712,91 @@
         </div>
       </div>
 
+      <!-- INTERACTIVE AI ROI, PAYBACK & MILESTONE ("EMI-STYLE") CALCULATOR -->
+      <div class="scope-estimator-box" id="roi-calculator">
+        <span class="tier-tag">Interactive ROI &amp; Milestone Planner</span>
+        <h2 style="font-size: 1.45rem; color: #ffffff; margin: 4px 0 6px; font-weight: 700;">Calculate Your AI Payback &amp; Monthly Split</h2>
+        <p style="color: #9bb0b8; font-size: 0.92rem; margin: 0 0 16px;">Model net monthly savings after LLM run costs and compare 40 / 30 / 30 milestones vs. a 3-month sprint plan.</p>
+        <div class="ax-tool-presets" role="toolbar" aria-label="Quick industry presets">
+          <span class="ax-tool-presets-label">Quick Presets:</span>
+          <button type="button" class="ax-filter-btn" data-roi-preset="realestate" aria-pressed="false">Real Estate / Sales</button>
+          <button type="button" class="ax-filter-btn" data-roi-preset="cafirm" aria-pressed="false">CA / Legal Firm</button>
+          <button type="button" class="ax-filter-btn" data-roi-preset="saas" aria-pressed="false">SaaS Security Audit</button>
+          <button type="button" class="ax-filter-btn" data-roi-preset="factory" aria-pressed="false">Manufacturing Plant</button>
+          <button type="button" class="ax-filter-btn" data-roi-preset="launchpad" aria-pressed="false">SME Web + GEO</button>
+        </div>
+        <div class="ax-tool-grid">
+          <div class="ax-tool-card">
+            <fieldset class="ax-tool-seg-row" aria-label="Currency">
+              <input type="radio" name="roiCur" id="curInr" value="INR" checked />
+              <label for="curInr">India (INR ₹)</label>
+              <input type="radio" name="roiCur" id="curUsd" value="USD" />
+              <label for="curUsd">Global (USD $)</label>
+            </fieldset>
+            <div class="ax-tool-field">
+              <label for="roiPillar"><span>System Track</span></label>
+              <select id="roiPillar" class="ax-tool-select">
+                <option value="agents">Custom MCP &amp; CRM AI Agent (₹65,000 / $790)</option>
+                <option value="multi">Multi-Agent Business Ops (₹1,50,000 / $1,800)</option>
+                <option value="security">AI / LLM Red-Team &amp; Security Audit (₹55,000 / $650)</option>
+                <option value="edge">Edge AI + IoT Predictive Pilot (₹95,000 / $1,150)</option>
+                <option value="blockchain">Blockchain Provenance Build (₹1,10,000 / $1,300)</option>
+                <option value="web">Next.js + ChatGPT GEO Launchpad (₹28,000 / $340)</option>
+              </select>
+            </div>
+            <div class="ax-tool-field">
+              <label for="roiTeam"><span>Team members doing manual work</span><span class="ax-tool-val" id="roiTeamVal">4 people</span></label>
+              <input id="roiTeam" class="ax-tool-range" type="range" min="1" max="30" value="4" />
+            </div>
+            <div class="ax-tool-field">
+              <label for="roiHours"><span>Manual hours per person / week</span><span class="ax-tool-val" id="roiHoursVal">6 hrs/wk</span></label>
+              <input id="roiHours" class="ax-tool-range" type="range" min="2" max="25" value="6" />
+            </div>
+            <div class="ax-tool-field">
+              <label for="roiRate"><span>Average hourly staff cost</span><span class="ax-tool-val" id="roiRateVal">₹600/hr</span></label>
+              <input id="roiRate" class="ax-tool-range" type="range" min="200" max="3000" step="100" value="600" />
+            </div>
+            <fieldset class="ax-tool-seg-row" style="margin-bottom:0;" aria-label="Payment Plan">
+              <input type="radio" name="roiPlan" id="planMilestone" value="milestone" checked />
+              <label for="planMilestone">40 / 30 / 30 Milestones</label>
+              <input type="radio" name="roiPlan" id="planMonthly" value="monthly" />
+              <label for="planMonthly">3-Month Sprint Split</label>
+            </fieldset>
+          </div>
+          <div class="ax-tool-card ax-tool-card--highlight" aria-live="polite">
+            <div class="ax-tool-kpis">
+              <div class="ax-tool-kpi">
+                <span class="ax-tool-kpi-label">Current Monthly Manual Burn</span>
+                <span class="ax-tool-kpi-num" id="outBurnMonth">₹62,352</span>
+              </div>
+              <div class="ax-tool-kpi ax-tool-kpi--primary">
+                <span class="ax-tool-kpi-label">Net Monthly Savings (After LLM Ops)</span>
+                <span class="ax-tool-kpi-num" id="outNetMonth">₹42,264</span>
+              </div>
+              <div class="ax-tool-kpi">
+                <span class="ax-tool-kpi-label">Estimated Break-Even Payback</span>
+                <span class="ax-tool-kpi-num" id="outPayback">7 weeks</span>
+              </div>
+              <div class="ax-tool-kpi">
+                <span class="ax-tool-kpi-label">12-Month Net ROI Gain</span>
+                <span class="ax-tool-kpi-num" id="outYearNet">₹4,42,168</span>
+              </div>
+            </div>
+            <ul class="ax-tool-schedule" id="outSchedule">
+              <li><span>Milestone 1 — Kickoff &amp; Architecture (40%)</span><strong>₹26,000</strong></li>
+              <li><span>Milestone 2 — Staging Prototype Review (30%)</span><strong>₹19,500</strong></li>
+              <li><span>Milestone 3 — Launch &amp; 100% IP Handover (30%)</span><strong>₹19,500</strong></li>
+              <li><span>Est. Monthly LLM / Gateway Run Cost</span><strong>₹4,500/mo</strong></li>
+              <li><span>Team Hours Reclaimed Every Month</span><strong>78 hrs/mo</strong></li>
+            </ul>
+            <div class="ax-tool-actions">
+              <a id="roiBookBtn" class="btn-enquire" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Lock Scope on 30-Min Call →</a>
+              <a id="roiWaBtn" class="btn-enquire" style="background:transparent;border:1px solid rgba(95,247,255,0.45);color:#eafffa;" href="https://wa.me/917021975373" target="_blank" rel="noopener">Send Estimate to WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- INTERACTIVE SPRINT & AUDIT SCOPE ESTIMATOR -->
       <div class="scope-estimator-box" id="scope-estimator">
         <span class="tier-tag">Interactive Estimator</span>
@@ -917,7 +1003,7 @@
     <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="#25D366"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"/></svg>
   </a>
   <script>
-    AOS.init({ once: true, duration: 800 });
+    if (typeof AOS !== 'undefined') AOS.init({ once: true, duration: 800 });
     document.querySelectorAll('.scroll-cards-container').forEach(container => {
       let cards = container.querySelectorAll('.pricing-card');
       cards.forEach((card, i) => { card.style.setProperty('--i', i); });
@@ -926,5 +1012,6 @@
   <script>window.__beebotBase='';window.__beebotContactPath='contact.html';</script>
   <script defer src="static/beebot.js"></script>
     <script defer src="static/services-astryx.js"></script>
+    <script defer src="static/tools-roi-mcq.js"></script>
 </body>
 </html>

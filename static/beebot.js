@@ -420,6 +420,14 @@ Key Guidelines for Responses:
         if (!chip) return;
 
         const query = chip.dataset.query;
+        const roiSection = document.getElementById('roi-calculator');
+        if (query === 'Calculate project cost' && roiSection) {
+            toggleChat();
+            roiSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            const pillarSelect = document.getElementById('roiPillar');
+            if (pillarSelect) pillarSelect.focus({ preventScroll: true });
+            return;
+        }
         appendMessage(query, 'user');
         generateBotResponse(query);
     });
