@@ -197,5 +197,122 @@
     }
   }
 
+  /* 7. Interactive Service Recommender (Services Page) & WebMCP Tools */
+  var recForm = document.getElementById('servicesRecommenderForm');
+  var recRules = {
+    automation: {
+      name: 'Agentic AI & MCP Automation',
+      timeline: '3–4 Weeks',
+      week1: 'Click-through workflow map, MCP connector spec, and fixed 40/30/30 milestone quote.',
+      link: 'agentic-ai-automation.html'
+    },
+    analytics: {
+      name: 'Data Analytics & Live BI',
+      timeline: '2–3 Weeks',
+      week1: 'Tally / ERP schema audit, KPI metric dictionary, and live prototype board.',
+      link: 'data-analytics-bi.html'
+    },
+    security: {
+      name: 'Cybersecurity & AI Security Audit',
+      timeline: '1–2 Weeks',
+      week1: 'OWASP LLM red-team scan, RBAC permission review, and prioritized fix report.',
+      link: 'cybersecurity-ai-audit.html'
+    },
+    iot: {
+      name: 'IoT & Edge AI Systems',
+      timeline: '4–6 Weeks',
+      week1: 'Sensor telemetry spec, edge model benchmark, and field POC scope.',
+      link: 'iot-edge-ai.html'
+    },
+    web: {
+      name: 'Web, Apps & GEO Launchpad',
+      timeline: '2–3 Weeks',
+      week1: 'Sub-second Next.js wireframe, Schema.org graph, and AI search metadata.',
+      link: 'web-apps-geo.html'
+    }
+  };
+
+  function computeServiceRecommendation(goal, stack, sensitivity) {
+    var base = recRules[goal] || recRules.automation;
+    var stackLine = {
+      whatsapp: 'Connects WhatsApp Cloud API, Google Sheets & Gmail with clean lead routing.',
+      crm: 'Syncs bidirectionally with HubSpot, Zoho, or Salesforce using role-gated webhooks.',
+      erp: 'Extracts read-safe Tally, ERP, and SQL records without interrupting billing ops.',
+      custom: 'Wraps your existing REST APIs or industrial sensors in typed MCP endpoints.'
+    }[stack] || 'Connects cleanly to your existing operational stack.';
+
+    var isNda = sensitivity === 'nda';
+    var securityNote = isNda
+      ? 'Signed NDA briefing required · Isolated VPC deployment with zero external model retention.'
+      : (sensitivity === 'dpdp'
+        ? 'DPDP Act consent logs, PII masking, and human sign-off enabled on every action.'
+        : 'Standard 40% kickoff / 30% staging / 30% launch split with full Git ownership.');
+
+    return {
+      system: base.name,
+      timeline: base.timeline,
+      week1: base.week1,
+      stackIntegration: stackLine,
+      governance: securityNote,
+      blueprintUrl: base.link,
+      bookingUrl: isNda ? 'https://cal.com/developerbee/secret' : 'https://cal.com/developerbee/30min'
+    };
+  }
+
+  if (recForm) {
+    var renderRecommendation = function () {
+      var goal = (document.getElementById('svcGoal') || {}).value || 'automation';
+      var stack = (document.getElementById('svcStack') || {}).value || 'whatsapp';
+      var sens = (document.getElementById('svcSensitivity') || {}).value || 'standard';
+      var out = computeServiceRecommendation(goal, stack, sens);
+
+      var nameEl = document.getElementById('recSystemName');
+      var timeEl = document.getElementById('recTimeline');
+      var listEl = document.getElementById('recDetails');
+      var trackEl = document.getElementById('recTrackLink');
+      var bookEl = document.getElementById('recBookLink');
+
+      if (nameEl) nameEl.textContent = out.system;
+      if (timeEl) timeEl.textContent = out.timeline;
+      if (listEl) {
+        listEl.innerHTML =
+          '<li><strong>Week-1 Deliverable:</strong> ' + out.week1 + '</li>' +
+          '<li><strong>Stack Integration:</strong> ' + out.stackIntegration + '</li>' +
+          '<li><strong>Governance &amp; IP:</strong> ' + out.governance + '</li>';
+      }
+      if (trackEl) trackEl.setAttribute('href', out.blueprintUrl);
+      if (bookEl) bookEl.setAttribute('href', out.bookingUrl);
+    };
+
+    recForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      renderRecommendation();
+    });
+    recForm.addEventListener('change', renderRecommendation);
+    renderRecommendation();
+  }
+
+  if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+    try {
+      navigator.modelContext.registerTool({
+        name: 'recommend_service_system',
+        description: 'Recommends the right DeveloperBee AI system, timeline, and booking route from bottleneck, stack, and compliance tier.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            goal: { type: 'string', enum: ['automation', 'analytics', 'security', 'iot', 'web'] },
+            stack: { type: 'string', enum: ['whatsapp', 'crm', 'erp', 'custom'] },
+            sensitivity: { type: 'string', enum: ['standard', 'dpdp', 'nda'] }
+          },
+          required: ['goal']
+        },
+        execute: function (args) {
+          var res = computeServiceRecommendation(args.goal || 'automation', args.stack || 'whatsapp', args.sensitivity || 'standard');
+          return { content: [{ type: 'text', text: JSON.stringify(res) }] };
+        }
+      });
+    } catch (_) {}
+  }
+
   updateScrollChoreography();
 })();

@@ -1,64 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>
-    Our Work &amp; Case Studies | DeveloperBee Portfolio
+    AI Case Studies &amp; Software Portfolio | DeveloperBee
   </title>
   <meta
-    content="Explore our successful projects in FinTech, Healthcare, E-commerce, and more. See how we deliver results for global clients."
+    content="Explore delivered software portfolio case studies in FinTech, Healthcare, AI automation, and web platforms built for global clients."
     name="description" />
-  <link href="https://developerbee.online/portfolio.html" rel="canonical" />
-  <meta content="software case studies, web development portfolio, app projects" name="keywords" />
+  <meta name="author" content="DeveloperBee" />
+  <meta property="article:published_time" content="2026-04-01T09:00:00+05:30" />
+  <meta property="article:modified_time" content="2026-12-12T18:20:00+05:30" />
+  <link href="https://developerbee.online/portfolio" rel="canonical" />
+  <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml" />
+  <meta content="software case studies, AI portfolio projects, web development case studies, app systems DeveloperBee" name="keywords" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
   <link href="static/style.css" rel="stylesheet" />
   <link href="static/mobile-optimization.css" rel="stylesheet" />
-  <!-- JSON-LD Structured Data for CollectionPage -->
+  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-   {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "DeveloperBee Project Portfolio",
-      "description": "A collection of our best work in web development, UI/UX, and AI automation.",
-      "url": "https://developerbee.online/portfolio.html",
-      "mainEntity": {
-        "@type": "ItemList",
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://developerbee.online/#organization",
+        "name": "DeveloperBee",
+        "url": "https://developerbee.online/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://developerbee.online/static/Design.webp"
+        },
+        "description": "DeveloperBee is an engineering studio in Mumbai delivering AI automation, custom software, BI dashboards, cybersecurity audits, and fast web platforms.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Dynasty Business Park, Andheri East",
+          "addressLocality": "Mumbai",
+          "addressRegion": "MH",
+          "postalCode": "400059",
+          "addressCountry": "IN"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-7021975373",
+          "email": "hello@developerbee.online",
+          "contactType": "sales"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/developerbee",
+          "https://github.com/developerbee",
+          "https://twitter.com/developerbeex",
+          "https://www.instagram.com/developerbee/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://developerbee.online/#author",
+        "name": "Sharvil More",
+        "jobTitle": "Founder & Systems Architect",
+        "url": "https://developerbee.online/sharvil.html",
+        "image": "https://developerbee.online/static/Design.webp",
+        "worksFor": { "@id": "https://developerbee.online/#organization" },
+        "sameAs": [
+          "https://www.linkedin.com/company/developerbee",
+          "https://github.com/developerbee"
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://developerbee.online/portfolio#collection",
+        "name": "AI Case Studies & Software Portfolio | DeveloperBee",
+        "description": "Explore delivered software portfolio case studies in FinTech, Healthcare, AI automation, and web platforms built for global clients.",
+        "url": "https://developerbee.online/portfolio",
+        "datePublished": "2026-04-01",
+        "dateModified": "2026-12-12",
+        "inLanguage": "en-IN",
+        "author": { "@id": "https://developerbee.online/#author" },
+        "publisher": { "@id": "https://developerbee.online/#organization" },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", ".portfolio-subtitle", "#portfolio-answers"]
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "DeveloperBee Featured Case Studies",
+          "numberOfItems": 6,
+          "itemListOrder": "https://schema.org/ItemListOrderAscending",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "url": "https://developerbee.online/projects/project-ecommerce-platform.html", "name": "E-Commerce Platform"},
+            {"@type": "ListItem", "position": 2, "url": "https://developerbee.online/projects/project-crm-system.html", "name": "CRM System"},
+            {"@type": "ListItem", "position": 3, "url": "https://developerbee.online/projects/project-mobile-app-design.html", "name": "Mobile App Design"},
+            {"@type": "ListItem", "position": 4, "url": "https://developerbee.online/projects/project-healthcare-portal.html", "name": "Healthcare Portal"},
+            {"@type": "ListItem", "position": 5, "url": "https://developerbee.online/projects/project-ai-chatbot.html", "name": "AI Chatbot"},
+            {"@type": "ListItem", "position": 6, "url": "https://developerbee.online/projects/project-process-automation.html", "name": "Process Automation"}
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
         "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/"},
+          {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "name": "DeveloperBee Portfolio & Case Study FAQ",
+        "description": "Answers on case study verification, NDA builds, Week-1 prototyping, and starting a custom software project.",
+        "mainEntity": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "url": "https://developerbee.online/project-ecommerce-platform.html",
-            "name": "E-Commerce Platform"
+            "@type": "Question",
+            "name": "What industries do DeveloperBee portfolio case studies cover?",
+            "text": "What industries do DeveloperBee portfolio case studies cover?",
+            "dateCreated": "2026-04-01",
+            "upvoteCount": 14,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our software portfolio spans FinTech, healthcare portals, D2C e-commerce, industrial process automation, SaaS dashboards, and AI customer workflows across India and global teams."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "url": "https://developerbee.online/project-crm-system.html",
-            "name": "CRM System"
+            "@type": "Question",
+            "name": "Why are some enterprise client names redacted in public case studies?",
+            "text": "Why are some enterprise client names redacted in public case studies?",
+            "dateCreated": "2026-04-01",
+            "upvoteCount": 11,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Regulated fintech, health, and operations engagements run under strict NDAs. Public case studies document architecture and outcomes, while reference calls are shared during discovery audits."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 3,
-            "url": "https://developerbee.online/project-mobile-app-design.html",
-            "name": "Mobile App Design"
+            "@type": "Question",
+            "name": "How to Start a Custom Project Similar to a Case Study?",
+            "text": "How to Start a Custom Project Similar to a Case Study?",
+            "dateCreated": "2026-04-01",
+            "upvoteCount": 10,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Select a matching case study track, book a 30-minute scoping review, approve your Week-1 blueprint under fixed 40/30/30 milestones, and test the live staging build."
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 4,
-            "url": "https://developerbee.online/project-healthcare-portal.html",
-            "name": "Healthcare Portal"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "url": "https://developerbee.online/project-ai-chatbot.html",
-            "name": "AI Chatbot"
+            "@type": "Question",
+            "name": "How do I schedule a discovery or NDA security briefing?",
+            "text": "How do I schedule a discovery or NDA security briefing?",
+            "dateCreated": "2026-04-01",
+            "upvoteCount": 12,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Book a Free 30-Min AI & Security Audit at https://cal.com/developerbee/30min or a Confidential NDA Briefing at https://cal.com/developerbee/secret."
+            }
           }
         ]
       }
-    }
+    ]
+  }
   </script>
   <link
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap"
@@ -115,90 +214,63 @@
       background: linear-gradient(180deg, rgba(5, 8, 10, 0.05) 0%, rgba(5, 8, 10, 0.85) 48%, rgba(5, 8, 10, 0.98) 100%) !important;
       opacity: 1 !important;
     }
+    .ax-port-breadcrumb { display:inline-flex; align-items:center; gap:8px; font-size:0.8rem; color:#8695a4; margin-bottom:12px; }
+    .ax-port-breadcrumb a { color:#5FF7FF; text-decoration:none; }
+    .ax-port-breadcrumb a:hover { text-decoration:underline; }
+    .ax-port-anchor-bar { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin:8px 0 18px; font-size:0.84rem; }
+    .ax-port-anchor-bar a { color:#b8c7d4; text-decoration:none; border-bottom:1px solid rgba(95,247,255,0.28); padding-bottom:2px; }
+    .ax-port-anchor-bar a:hover { color:#5FF7FF; }
+    .footer-links h3, .footer-contact h3 { font-family:'Montserrat', sans-serif; font-size:.9rem; letter-spacing:1px; text-transform:uppercase; color:#5FF7FF; margin-bottom:1rem; font-weight:700; }
+    .ax-svc-qa-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; margin-top:20px; }
+    @media (max-width:820px){ .ax-svc-qa-grid { grid-template-columns:minmax(0,1fr); } }
+    .ax-svc-qa-card { background:#0a0e13; border:1px solid rgba(255,255,255,0.09); border-radius:16px; padding:20px; text-align:left; }
+    .ax-svc-qa-card h3 { font-size:1rem; font-weight:600; color:#f1f6f9; margin:0 0 10px; line-height:1.38; }
+    .ax-svc-qa-card p, .ax-svc-qa-card li { font-size:0.9rem; line-height:1.6; color:#b8c7d4; margin:0; }
+    .ax-svc-qa-card ol { margin:8px 0 0 18px; padding:0; display:grid; gap:6px; }
+    .ax-matcher-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:20px; align-items:stretch; }
+    @media (max-width:820px){ .ax-matcher-grid { grid-template-columns:minmax(0,1fr); } }
   </style>
 
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://developerbee.online/portfolio.html" />
-    <meta property="og:title" content="Our Work &amp; Case Studies | DeveloperBee Portfolio" />
-    <meta property="og:description" content="Explore our successful projects in FinTech, Healthcare, E-commerce, and more. See how we deliver results for global clients." />
-    <meta property="og:image" content="https://developerbee.online/static/Design.jpeg" />
+    <meta property="og:url" content="https://developerbee.online/portfolio" />
+    <meta property="og:title" content="AI Case Studies &amp; Software Portfolio | DeveloperBee" />
+    <meta property="og:description" content="Explore delivered software portfolio case studies in FinTech, Healthcare, AI automation, and web platforms built for global clients." />
+    <meta property="og:image" content="https://developerbee.online/static/Design.webp" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Our Work &amp; Case Studies | DeveloperBee Portfolio" />
-    <meta name="twitter:description" content="Explore our successful projects in FinTech, Healthcare, E-commerce, and more. See how we deliver results for global clients." />
-    <meta name="twitter:image" content="https://developerbee.online/static/Design.jpeg" />
-    <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://developerbee.online/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Our Work &amp; Case Studies",
-        "item": "https://developerbee.online/portfolio.html"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What does Our Work &amp; Case Studies cover at DeveloperBee?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Explore our successful projects in FinTech, Healthcare, E-commerce, and more. See how we deliver results for global clients. Led by Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I schedule a discovery or NDA security briefing?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Book a Free 30-Min AI & Security Audit at https://cal.com/developerbee/30min or a Confidential NDA Briefing at https://cal.com/developerbee/secret."
-        }
-      }
-    ]
-  }
-]
-    </script>
+    <meta name="twitter:title" content="AI Case Studies &amp; Software Portfolio | DeveloperBee" />
+    <meta name="twitter:description" content="Explore delivered software portfolio case studies in FinTech, Healthcare, AI automation, and web platforms built for global clients." />
+    <meta name="twitter:image" content="https://developerbee.online/static/Design.webp" />
     <meta content="strict-origin-when-cross-origin" name="referrer" />
     <link href="static/polish.css" rel="stylesheet" />
     <link href="static/services-astryx.css" rel="stylesheet" />
+    <link href="static/interactive-tools.css" rel="stylesheet" />
 </head>
 
 <body style="background: #000000; margin:0;">
-  
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   
       <header class="island-header" id="mainHeader">
         <div class="island-logo">
-            <a href="index.html" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-                <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" loading="lazy" src="static/Design.jpeg" width="1024" height="1024" />
+            <a aria-label="DeveloperBee Home" href="index.html" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
+                <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" loading="lazy" src="static/Design.webp" width="1024" height="1024" />
             </a>
         </div>
         <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0">
             <span></span><span></span><span></span>
         </button>
+        <nav aria-label="Primary navigation">
         <ul class="island-nav" id="headerNav">
             <li><a href="index.html">Home</a></li>
             <li tabindex="0">
                 <a href="services/index.html">Services</a>
                 <div class="services-dropdown">
-                    <a href="services/ai-operating-systems.html">AI Operating Systems</a>
-                    <a href="services/agentic-ai-automation.html">Agentic AI &amp; MCP</a>
-                    <a href="services/data-analytics-bi.html">Data Analytics &amp; BI</a>
-                    <a href="services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a>
-                    <a href="services/iot-edge-ai.html">Edge AI + IoT Systems</a>
-                    <a href="services/blockchain-solutions.html">Blockchain Provenance</a>
-                    <a href="services/web-apps-geo.html">Web, Apps &amp; GEO</a>
+                    <a aria-label="AI Operating Systems" href="services/ai-operating-systems.html">AI Operating Systems</a>
+                    <a aria-label="Agentic AI and MCP" href="services/agentic-ai-automation.html">Agentic AI &amp; MCP</a>
+                    <a aria-label="Data Analytics and BI" href="services/data-analytics-bi.html">Data Analytics &amp; BI</a>
+                    <a aria-label="AI and Agentic Cybersecurity" href="services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a>
+                    <a aria-label="Edge AI and IoT Systems" href="services/iot-edge-ai.html">Edge AI + IoT Systems</a>
+                    <a aria-label="Blockchain Provenance" href="services/blockchain-solutions.html">Blockchain Provenance</a>
+                    <a aria-label="Web, Apps and GEO" href="services/web-apps-geo.html">Web, Apps &amp; GEO</a>
                 </div>
             </li>
             <li><a href="portfolio.html">Portfolio</a></li>
@@ -207,20 +279,33 @@
             <li><a href="pricing.html">Pricing</a></li>
             <li><a class="nav-link" href="blog.html">Blog</a></li>
         </ul>
+        </nav>
         <div class="island-action">
             <a class="nav-contact-btn" href="contact.html">Contact Us</a>
         </div>
     </header>
   <script defer src="static/header.js"></script>
-  <main>
+  <main id="main-content">
     <section class="portfolio-hero">
       <div class="container">
-        <h1 class="portfolio-title">
-          Our Portfolio of Success
+        <nav aria-label="Breadcrumb" class="ax-port-breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Portfolio</span>
+        </nav>
+        <h1 class="portfolio-title" id="portfolio-hero-title">
+          Our Portfolio of Case Studies &amp; Delivered Software
         </h1>
         <p class="portfolio-subtitle">
           Production AI systems, MCP pipelines, SaaS platforms, Edge IoT dashboards, and high-speed web builds delivered for global and Indian teams.
         </p>
+        <div class="ax-port-anchor-bar">
+          <a href="#featured-case-studies">Featured Builds</a>
+          <a href="#portfolio-matcher">Case Study Finder</a>
+          <a href="#portfolio-results-table">Delivered Outcomes</a>
+          <a href="#more-case-studies">Industry Archive (50)</a>
+          <a href="#portfolio-answers">Client FAQ</a>
+        </div>
         <div style="margin: 14px 0 22px;"><a class="btn" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-Min Architecture Review →</a></div>
         <div class="portfolio-filter">
           <div class="filter-buttons">
@@ -299,20 +384,21 @@
     </section>
     <section class="portfolio-grid-section">
       <div class="container">
+        <h2 class="sr-only" id="featured-case-studies">Featured Engineering Case Studies</h2>
         <div class="portfolio-grid">
           <div class="project-card" data-category="web-development">
             <div class="project-image">
-              <img alt="E-Commerce Platform" loading="lazy" src="static/photo/ecoms.png" width="1024" height="870" />
+              <img alt="E-Commerce Platform web storefront and checkout architecture" loading="lazy" src="static/photo/ecoms.webp" width="1024" height="870" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-ecommerce-platform">
                     E-Commerce Platform
                   </h3>
                   <p>
-                    Full-stack e-commerce solution with advanced features
+                    Full-stack retail storefront with fast checkout and inventory sync.
                   </p>
-                  <a class="view-project" href="projects/project-ecommerce-platform.html">
-                    View Project
+                  <a aria-label="Explore E-Commerce Platform case study" class="view-project" href="projects/project-ecommerce-platform.html">
+                    Explore Case Study
                   </a>
                 </div>
               </div>
@@ -320,17 +406,17 @@
           </div>
           <div class="project-card" data-category="web-development">
             <div class="project-image">
-              <img alt="CRM System" loading="lazy" src="static/photo/crm.png" width="1024" height="748" />
+              <img alt="CRM System lead pipeline and automation console" loading="lazy" src="static/photo/crm.webp" width="1024" height="748" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-crm-system">
                     CRM System
                   </h3>
                   <p>
-                    Custom customer relationship management platform
+                    Custom relationship management platform with automated lead scoring.
                   </p>
-                  <a class="view-project" href="projects/project-crm-system.html">
-                    View Project
+                  <a aria-label="Explore CRM System case study" class="view-project" href="projects/project-crm-system.html">
+                    Read Case Study
                   </a>
                 </div>
               </div>
@@ -338,18 +424,18 @@
           </div>
           <div class="project-card" data-category="ui-ux">
             <div class="project-image">
-              <video alt="Mobile App Design" autoplay="" loop="" muted="" playsinline="" src="static/photo/fitness_app.mp4">
+              <video aria-label="Mobile App Design fitness interface demo" autoplay="" loop="" muted="" playsinline="" preload="metadata" src="static/photo/fitness_app.mp4">
               </video>
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-mobile-app-design">
                     Mobile App Design
                   </h3>
                   <p>
-                    Complete UI/UX design for fitness tracking app
+                    Complete product interface and flow design for a fitness tracking platform.
                   </p>
-                  <a class="view-project" href="projects/project-mobile-app-design.html">
-                    View Project
+                  <a aria-label="Explore Mobile App Design case study" class="view-project" href="projects/project-mobile-app-design.html">
+                    See UI Breakdown
                   </a>
                 </div>
               </div>
@@ -357,18 +443,18 @@
           </div>
           <div class="project-card" data-category="ui-ux">
             <div class="project-image">
-              <video alt="Healthcare Portal" autoplay="" loop="" muted="" playsinline="" src="static/photo/healthcare_portal.mp4">
+              <video aria-label="Healthcare Portal patient scheduling interface demo" autoplay="" loop="" muted="" playsinline="" preload="metadata" src="static/photo/healthcare_portal.mp4">
               </video>
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-healthcare-portal">
                     Healthcare Portal
                   </h3>
                   <p>
-                    Patient management system with intuitive interface
+                    Patient intake and appointment portal designed for fast clinical triage.
                   </p>
-                  <a class="view-project" href="projects/project-healthcare-portal.html">
-                    View Project
+                  <a aria-label="Explore Healthcare Portal case study" class="view-project" href="projects/project-healthcare-portal.html">
+                    Inspect Portal Build
                   </a>
                 </div>
               </div>
@@ -376,18 +462,18 @@
           </div>
           <div class="project-card" data-category="ui-ux">
             <div class="project-image">
-              <video alt="E-Learning Platform" autoplay="" loop="" muted="" playsinline="" src="static/photo/e_learning_platform.mp4">
+              <video aria-label="E-Learning Platform interactive dashboard demo" autoplay="" loop="" muted="" playsinline="" preload="metadata" src="static/photo/e_learning_platform.mp4">
               </video>
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-elearning-platform">
                     E-Learning Platform
                   </h3>
                   <p>
-                    Interactive learning management system design
+                    Interactive course workspace and progress tracking design for cohorts.
                   </p>
-                  <a class="view-project" href="projects/project-e-learning-platform.html">
-                    View Project
+                  <a aria-label="Explore E-Learning Platform case study" class="view-project" href="projects/project-e-learning-platform.html">
+                    Explore Interface
                   </a>
                 </div>
               </div>
@@ -395,18 +481,18 @@
           </div>
           <div class="project-card" data-category="branding">
             <div class="project-image">
-              <video alt="Tech Startup Brand" autoplay="" loop="" muted="" src="static\photo\startup.mp4">
+              <video aria-label="Tech Startup Brand identity reel" autoplay="" loop="" muted="" playsinline="" preload="metadata" src="static/photo/startup.mp4">
               </video>
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-tech-startup-brand">
                     Tech Startup Brand
                   </h3>
                   <p>
-                    Complete brand identity for AI-powered startup
+                    Visual identity system and launch guidelines for an AI software startup.
                   </p>
-                  <a class="view-project" href="projects/project-tech-startup-brand.html">
-                    View Project
+                  <a aria-label="Explore Tech Startup Brand case study" class="view-project" href="projects/project-tech-startup-brand.html">
+                    See Identity System
                   </a>
                 </div>
               </div>
@@ -414,17 +500,17 @@
           </div>
           <div class="project-card" data-category="branding">
             <div class="project-image">
-              <img alt="Restaurant Branding" loading="lazy" src="static/photo/brand.png" width="1024" height="744" />
+              <img alt="Restaurant Branding packaging and visual identity" loading="lazy" src="static/photo/brand.webp" width="1024" height="744" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-restaurant-branding">
                     Restaurant Branding
                   </h3>
                   <p>
-                    Visual identity and packaging for premium restaurant
+                    Visual identity, menu typography, and packaging for a hospitality group.
                   </p>
-                  <a class="view-project" href="projects/project-restaurant-branding.html">
-                    View Project
+                  <a aria-label="Explore Restaurant Branding case study" class="view-project" href="projects/project-restaurant-branding.html">
+                    Open Brand Study
                   </a>
                 </div>
               </div>
@@ -432,17 +518,17 @@
           </div>
           <div class="project-card" data-category="branding">
             <div class="project-image">
-              <img alt="Wellness Brand" loading="lazy" src="static/photo/brand2.png" width="1024" height="840" />
+              <img alt="Wellness Brand design system and packaging" loading="lazy" src="static/photo/brand2.webp" width="1024" height="840" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-wellness-brand">
                     Wellness Brand
                   </h3>
                   <p>
-                    Complete brand identity for health &amp; wellness company
+                    Digital identity and packaging refresh for a health and wellness label.
                   </p>
-                  <a class="view-project" href="projects/project-wellness-brand.html">
-                    View Project
+                  <a aria-label="Explore Wellness Brand case study" class="view-project" href="projects/project-wellness-brand.html">
+                    Read Brand Story
                   </a>
                 </div>
               </div>
@@ -450,17 +536,17 @@
           </div>
           <div class="project-card" data-category="automation">
             <div class="project-image">
-              <img alt="AI Chatbot" loading="lazy" src="static/photo/chatbot.png" width="1024" height="737" />
+              <img alt="AI Chatbot customer support workflow preview" loading="lazy" src="static/photo/chatbot.webp" width="1024" height="737" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-ai-chatbot">
                     AI Chatbot
                   </h3>
                   <p>
-                    Intelligent customer service automation system
+                    Automated support routing and instant response assistant for ops teams.
                   </p>
-                  <a class="view-project" href="projects/project-ai-chatbot.html">
-                    View Project
+                  <a aria-label="Explore AI Chatbot case study" class="view-project" href="projects/project-ai-chatbot.html">
+                    Inspect AI Flow
                   </a>
                 </div>
               </div>
@@ -468,17 +554,17 @@
           </div>
           <div class="project-card" data-category="automation">
             <div class="project-image">
-              <img alt="Process Automation" loading="lazy" src="static/photo/auto.png" width="1024" height="779" />
+              <img alt="Process Automation manufacturing pipeline" loading="lazy" src="static/photo/auto.webp" width="1024" height="779" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-process-automation">
                     Process Automation
                   </h3>
                   <p>
-                    Workflow automation for manufacturing company
+                    Order approval and dispatch automation built for manufacturing teams.
                   </p>
-                  <a class="view-project" href="projects/project-process-automation.html">
-                    View Project
+                  <a aria-label="Explore Process Automation case study" class="view-project" href="projects/project-process-automation.html">
+                    See Workflow Spec
                   </a>
                 </div>
               </div>
@@ -486,17 +572,17 @@
           </div>
           <div class="project-card" data-category="analytics">
             <div class="project-image">
-              <img alt="Business Intelligence" loading="lazy" src="static/photo/buisanalytics.png" width="1024" height="698" />
+              <img alt="Business Intelligence retail analytics dashboard" loading="lazy" src="static/photo/buisanalytics.webp" width="1024" height="698" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-business-intelligence">
                     Business Intelligence
                   </h3>
                   <p>
-                    Advanced analytics dashboard for retail chain
+                    Live store margin and inventory analytics suite for a multi-city retailer.
                   </p>
-                  <a class="view-project" href="projects/project-business-intelligence.html">
-                    View Project
+                  <a aria-label="Explore Business Intelligence case study" class="view-project" href="projects/project-business-intelligence.html">
+                    Examine BI Build
                   </a>
                 </div>
               </div>
@@ -504,17 +590,17 @@
           </div>
           <div class="project-card" data-category="analytics">
             <div class="project-image">
-              <img alt="Predictive Analytics" loading="lazy" src="static/photo/last.png" width="1024" height="760" />
+              <img alt="Predictive Analytics risk forecasting console" loading="lazy" src="static/photo/last.webp" width="1024" height="760" />
               <div class="project-overlay">
                 <div class="project-info">
-                  <h3>
+                  <h3 id="case-predictive-analytics">
                     Predictive Analytics
                   </h3>
                   <p>
-                    ML-powered forecasting for financial services
+                    Machine learning forecast engine designed for financial risk teams.
                   </p>
-                  <a class="view-project" href="projects/project-predictive-analytics.html">
-                    View Project
+                  <a aria-label="Explore Predictive Analytics case study" class="view-project" href="projects/project-predictive-analytics.html">
+                    Check Model Results
                   </a>
                 </div>
               </div>
@@ -523,9 +609,171 @@
         </div>
       </div>
 
+      <!-- ── CASE STUDY MATCHER + OUTCOMES MATRIX + CITABILITY Q&A ── -->
+      <div class="container" id="portfolio-matcher" style="margin-top:64px;">
+        <div class="ax-frame-box">
+          <div class="ax-tool-top">
+            <div class="ax-svc-eyebrow">
+              <span class="ax-dot" aria-hidden="true"></span>
+              <span>Interactive Portfolio Matcher</span>
+            </div>
+            <h2 id="portfolio-matcher-heading">Find Relevant Case Studies for Your Goal</h2>
+            <p class="ax-tool-sub">Select a delivery track and sector to filter the portfolio grid above and inspect reference outcomes.</p>
+          </div>
 
-      <div class="more-projects-section">
-        <h2 class="section-title">More Case Studies</h2>
+          <div class="ax-matcher-grid">
+            <form class="ax-tool-card" id="portfolioMatcherForm"
+              toolname="find_case_studies"
+              tooldescription="Filter DeveloperBee portfolio case studies by system category and industry sector, returning matching builds and booking next steps.">
+              <div class="ax-tool-field">
+                <label for="portCatSelect">1. Engineering Track</label>
+                <select class="ax-tool-select" id="portCatSelect" name="category"
+                  toolparamdescription="Category filter: all, web-development, ui-ux, branding, automation, or analytics.">
+                  <option value="all">All Delivered Systems (12 Featured)</option>
+                  <option value="automation">ML &amp; AI Workflow Automation</option>
+                  <option value="analytics">Live BI &amp; Predictive Analytics</option>
+                  <option value="web-development">Full-Stack Web &amp; CRM Platforms</option>
+                  <option value="ui-ux">Product UI/UX &amp; Patient/Cohort Portals</option>
+                  <option value="branding">Startup Identity &amp; Design Systems</option>
+                </select>
+              </div>
+              <div class="ax-tool-field">
+                <label for="portSectorSelect">2. Target Industry</label>
+                <select class="ax-tool-select" id="portSectorSelect" name="sector"
+                  toolparamdescription="Industry sector: fintech, healthcare, ecommerce, manufacturing, or saas.">
+                  <option value="fintech">FinTech &amp; Lending</option>
+                  <option value="healthcare">Healthcare &amp; Clinics</option>
+                  <option value="ecommerce">D2C &amp; Retail Chains</option>
+                  <option value="manufacturing">Manufacturing &amp; Supply Chain</option>
+                  <option value="saas">SaaS &amp; AI Startups</option>
+                </select>
+              </div>
+              <div class="ax-tool-actions">
+                <button class="btn-primary-glow" type="submit" style="cursor:pointer;border:none;border-radius:999px;padding:0.75em 1.6em;font-weight:700;background:#5FF7FF;color:#05080a;">Match Case Studies →</button>
+              </div>
+            </form>
+
+            <div class="ax-tool-card ax-tool-card--highlight" id="portMatcherResult" aria-live="polite">
+              <div class="ax-tool-kpis" style="margin-top:0;">
+                <div class="ax-tool-kpi ax-tool-kpi--primary">
+                  <span class="ax-tool-kpi-label">Recommended Case Study</span>
+                  <span class="ax-tool-kpi-num" id="pmTitle" style="font-size:1.1rem;">Predictive Risk &amp; FinTech BI</span>
+                </div>
+                <div class="ax-tool-kpi">
+                  <span class="ax-tool-kpi-label">Typical Timeline</span>
+                  <span class="ax-tool-kpi-num" id="pmTimeline" style="font-size:1.1rem;">3–5 Weeks</span>
+                </div>
+              </div>
+              <ul class="ax-tool-schedule" id="pmSummaryList" style="margin-top:14px;">
+                <li><strong>Core Pattern:</strong> Real-time forecast pipelines, RBAC controls, and executive margin views.</li>
+                <li><strong>Archive Examples:</strong> FinTech Dashboard Revamp · Peer-to-Peer Lending App.</li>
+              </ul>
+              <div class="ax-tool-actions" style="margin-top:16px;">
+                <a class="btn-primary-glow" id="pmStudyLink" href="projects/project-predictive-analytics.html" style="border-radius:999px;padding:0.7em 1.4em;background:#5FF7FF;color:#05080a;font-weight:700;text-decoration:none;">Inspect Case Study</a>
+                <a class="btn-outline-ghost" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="border-radius:999px;padding:0.7em 1.4em;border:1px solid #5FF7FF;color:#5FF7FF;text-decoration:none;">Request Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ax-citability-grid" style="margin-top:24px;">
+            <div class="ax-compare-wrap">
+              <h3 id="portfolio-results-table">Delivered Case Studies &amp; Outcomes Matrix</h3>
+              <table class="ax-compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Case Study</th>
+                    <th scope="col">Industry</th>
+                    <th scope="col">Delivered Stack</th>
+                    <th scope="col">Operational Gain</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>AI Support Chatbot</strong></td>
+                    <td>B2B &amp; D2C Ops</td>
+                    <td>MCP + RAG + Webhook Routing</td>
+                    <td>Automated 24/7 ticket triage</td>
+                  </tr>
+                  <tr>
+                    <td><strong>CRM Automation</strong></td>
+                    <td>Sales Teams</td>
+                    <td>Next.js + Custom Pipeline Rules</td>
+                    <td>Zero missed inbound follow-ups</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Live Retail BI</strong></td>
+                    <td>Retail Chains</td>
+                    <td>ERP ETL + Real-time Margin Grid</td>
+                    <td>Seconds vs. multi-day manual reports</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Process Automation</strong></td>
+                    <td>Manufacturing</td>
+                    <td>Approval Gates + Vendor Triggers</td>
+                    <td>Faster dispatch and billing checks</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="ax-def-wrap">
+              <h3 id="portfolio-definitions">Key Delivery &amp; Portfolio Terms</h3>
+              <dl class="ax-def-list">
+                <div>
+                  <dt>Verified Case Study</dt>
+                  <dd>A verified case study documents real system architecture, client pain points, and delivered engineering workflows.</dd>
+                </div>
+                <div>
+                  <dt>NDA Engagement</dt>
+                  <dd>An NDA engagement protects regulated finance or healthcare partners by omitting public logos while keeping reference calls available.</dd>
+                </div>
+                <div>
+                  <dt>Staging Prototype</dt>
+                  <dd>A staging prototype is a live interactive build tested against sample client data before final production launch.</dd>
+                </div>
+                <div>
+                  <dt>Full IP Handover</dt>
+                  <dd>Full IP handover means every Git repository, prompt template, and cloud deployment transfers cleanly to your team.</dd>
+                </div>
+              </dl>
+              <div class="ax-trust-meta-row">
+                <time datetime="2026-12-12">Updated Dec 12, 2026</time>
+                <span><a href="about.html" style="color:#5FF7FF;text-decoration:none;">About Studio</a> · <a href="pricing-policy.html" style="color:#5FF7FF;text-decoration:none;">Pricing Policy</a></span>
+              </div>
+            </div>
+          </div>
+
+          <div id="portfolio-answers" style="margin-top:26px;">
+            <h2 id="portfolio-faq-heading" style="font-size:1.35rem;color:#fff;margin-bottom:14px;text-align:left;">Portfolio &amp; Scoping Questions</h2>
+            <div class="ax-svc-qa-grid">
+              <article class="ax-svc-qa-card">
+                <h3 id="qa-redacted-clients">How can buyers verify DeveloperBee builds before kickoff?</h3>
+                <p>Buyer verification is built into our discovery call. We walk through anonymized staging environments from matching systems, connect reference conversations where permitted, and ship a working Week-1 proof before major spend.</p>
+              </article>
+              <article class="ax-svc-qa-card">
+                <h3 id="qa-code-ownership">Who owns the source code and trained workflows after delivery?</h3>
+                <p>Client code ownership is absolute under every contract. Upon final milestone sign-off, all Git repositories, environment scripts, and model configurations transfer directly into your organization accounts with zero vendor lock-in.</p>
+              </article>
+              <article class="ax-svc-qa-card">
+                <h3 id="qa-custom-vs-template">Are DeveloperBee portfolio builds custom engineered or off-the-shelf?</h3>
+                <p>Every software system is custom engineered around your existing Tally, CRM, or API schema. We reuse battle-tested security and integration modules to launch faster without forcing generic templates onto your team.</p>
+              </article>
+              <article class="ax-svc-qa-card">
+                <h3 id="how-to-start-case-study">How to Start a Custom Project Similar to a Case Study?</h3>
+                <ol>
+                  <li>Pick the closest build from the grid or industry archive below.</li>
+                  <li>Book a 30-minute architecture call to review your workflow inputs.</li>
+                  <li>Approve the written Week-1 blueprint and 40/30/30 milestone split.</li>
+                  <li>Verify the working staging demo on your team data before rollout.</li>
+                </ol>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="more-projects-section" id="more-case-studies">
+        <h2 class="section-title" id="more-case-studies-heading">More Case Studies</h2>
         <div class="project-pills-container">
           <a href="projects/agriculture-soil-monitoring.html" class="project-pill">Agriculture Soil Monitoring</a>
           <a href="projects/ai-content-generator-tool.html" class="project-pill">Ai Content Generator Tool</a>
@@ -579,32 +827,33 @@
           <a href="projects/wedding-planning-assistant.html" class="project-pill">Wedding Planning Assistant</a>
         </div>
       </div>
-      </div>
     </section>
   </main>
-  <!-- ✅ FOOTER (UNCHANGED) -->
+  <!-- ✅ FOOTER -->
       <footer class="main-footer">
         <div class="footer-content">
             <div class="footer-top">
                 <div class="footer-brand">
-                    <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" loading="lazy" src="static/Design.jpeg" width="1024" height="1024" />
+                    <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" loading="lazy" src="static/Design.webp" width="1024" height="1024" />
                     <span class="footer-brand-name">DeveloperBee</span>
                         <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
                         <span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
                 </div>
                 <div class="footer-links">
-                    <h4>Quick Links</h4>
+                    <h3 id="footer-quick-links">Quick Links</h3>
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="portfolio.html">Portfolio</a></li>
                         <li><a href="about.html">About Us</a></li>
                         <li><a href="pricing.html">Pricing</a></li>
                         <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
                         <li><a href="developerbee-profile.pdf" target="_blank" rel="noopener">Company Profile</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
-                    <h4>Our Expertise</h4>
+                    <h3 id="footer-our-expertise">Our Expertise</h3>
                     <ul>
                         <li><a href="services/ai-operating-systems.html">AI Operating Systems</a></li>
                         <li><a href="services/agentic-ai-automation.html">Autonomous AI Agents &amp; MCP</a></li>
@@ -616,7 +865,7 @@
                     </ul>
                 </div>
                 <div class="footer-links">
-                    <h4>Locations</h4>
+                    <h3 id="footer-locations">Locations</h3>
                     <ul>
                         <li><a href="geo/mumbai.html">Mumbai (HQ)</a></li>
                         <li><a href="geo/andheri.html">Andheri East</a></li>
@@ -624,7 +873,7 @@
                     </ul>
                 </div>
                 <div class="footer-contact">
-                    <h4>Get in Touch</h4>
+                    <h3 id="footer-get-in-touch">Get in Touch</h3>
                     <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
                     <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
                     <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
@@ -643,7 +892,7 @@
             </div>
         </div>
     </footer>
-  <script src="static/script.js">
+  <script defer src="static/script.js">
   </script>
   <a aria-label="Chat on WhatsApp" class="whatsapp-float"
     href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7"
@@ -654,25 +903,77 @@
     document.addEventListener('DOMContentLoaded', () => {
       const filterButtons = document.querySelectorAll('.filter-btn');
       const projectCards = document.querySelectorAll('.project-card');
+      const matcherForm = document.getElementById('portfolioMatcherForm');
+      const catSelect = document.getElementById('portCatSelect');
+      const sectorSelect = document.getElementById('portSectorSelect');
+      const pmTitle = document.getElementById('pmTitle');
+      const pmTimeline = document.getElementById('pmTimeline');
+      const pmSummaryList = document.getElementById('pmSummaryList');
+      const pmStudyLink = document.getElementById('pmStudyLink');
+
+      function applyCategoryFilter(filter) {
+        filterButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.filter === filter));
+        projectCards.forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'block' : 'none';
+        });
+      }
 
       filterButtons.forEach(button => {
         button.addEventListener('click', () => {
-          // Remove active class from all buttons
-          filterButtons.forEach(btn => btn.classList.remove('active'));
-          // Add active class to the clicked button
-          button.classList.add('active');
-
-          const filter = button.dataset.filter;
-
-          projectCards.forEach(card => {
-            if (filter === 'all' || card.dataset.category === filter) {
-              card.style.display = 'block';
-            } else {
-              card.style.display = 'none';
-            }
-          });
+          const f = button.dataset.filter || 'all';
+          applyCategoryFilter(f);
+          if (catSelect) catSelect.value = f;
         });
       });
+
+      const sectorMap = {
+        fintech: { title: 'Predictive Risk & FinTech BI', time: '3–5 Weeks', pattern: 'Real-time forecast pipelines, RBAC controls, and executive margin views.', archive: 'FinTech Dashboard Revamp · Peer-to-Peer Lending App.', url: 'projects/project-predictive-analytics.html' },
+        healthcare: { title: 'Patient Triage & Clinical Portal', time: '3–4 Weeks', pattern: 'DPDP-compliant intake forms, doctor scheduling, and audit trails.', archive: 'Healthcare Telemedicine App · Dental Clinic Patient App.', url: 'projects/project-healthcare-portal.html' },
+        ecommerce: { title: 'D2C Storefront & Live BI', time: '2–4 Weeks', pattern: 'Sub-second catalog pages, cart webhooks, and live store margin sync.', archive: 'Ecommerce AI Recommender · Fashion Retail PWA.', url: 'projects/project-ecommerce-platform.html' },
+        manufacturing: { title: 'Factory Dispatch & ERP Automation', time: '4–6 Weeks', pattern: 'Automated vendor approvals, Tally sync, and IoT downtime alerts.', archive: 'Manufacturing IoT Dashboard · Construction Project Tracker.', url: 'projects/project-process-automation.html' },
+        saas: { title: 'AI Workflow & Startup Brand System', time: '2–4 Weeks', pattern: 'MCP automation agents, high-converting SaaS UI, and unified branding.', archive: 'Real Estate CRM Automation · Social Media Scheduler SaaS.', url: 'projects/project-ai-chatbot.html' }
+      };
+
+      function updateMatcher() {
+        const cat = (catSelect && catSelect.value) || 'all';
+        const sec = (sectorSelect && sectorSelect.value) || 'fintech';
+        applyCategoryFilter(cat);
+        const rec = sectorMap[sec] || sectorMap.fintech;
+        if (pmTitle) pmTitle.textContent = rec.title;
+        if (pmTimeline) pmTimeline.textContent = rec.time;
+        if (pmSummaryList) {
+          pmSummaryList.innerHTML = '<li><strong>Core Pattern:</strong> ' + rec.pattern + '</li><li><strong>Archive Examples:</strong> ' + rec.archive + '</li>';
+        }
+        if (pmStudyLink) pmStudyLink.setAttribute('href', rec.url);
+        return rec;
+      }
+
+      if (matcherForm) {
+        matcherForm.addEventListener('submit', (e) => { e.preventDefault(); updateMatcher(); });
+        matcherForm.addEventListener('change', updateMatcher);
+      }
+
+      if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+        try {
+          navigator.modelContext.registerTool({
+            name: 'filter_case_studies',
+            description: 'Filters portfolio case studies by engineering category and returns matching case study guidance by sector.',
+            inputSchema: {
+              type: 'object',
+              properties: {
+                category: { type: 'string', enum: ['all', 'web-development', 'ui-ux', 'branding', 'automation', 'analytics'] },
+                sector: { type: 'string', enum: ['fintech', 'healthcare', 'ecommerce', 'manufacturing', 'saas'] }
+              }
+            },
+            execute: (args) => {
+              if (catSelect && args.category) catSelect.value = args.category;
+              if (sectorSelect && args.sector) sectorSelect.value = args.sector;
+              const out = updateMatcher();
+              return { content: [{ type: 'text', text: JSON.stringify(out) }] };
+            }
+          });
+        } catch (_) {}
+      }
     });
   </script>
   <script defer src="static/beebot.js"></script>

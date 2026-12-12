@@ -262,7 +262,7 @@ section,
 .project-hero {
     height: 60vh;
     min-height: 400px;
-    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), var(--bg-dark)), url('../static/Design.jpeg');
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), var(--bg-dark)), url('../static/Design.webp');
     background-size: cover;
     background-position: center;
     display: flex;

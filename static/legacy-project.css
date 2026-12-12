@@ -152,9 +152,9 @@ body {
 
 /* Content Container */
 .container {
-    max-width: 900px;
+    max-width: 960px;
     margin: 0 auto;
-    padding: 0 20px 80px;
+    padding: 112px 20px 80px;
 }
 
 /* Sections */
