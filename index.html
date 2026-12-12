@@ -51,7 +51,7 @@
     <meta content="https://developerbee.online/" property="og:url" />
     <meta content="AI Agents, Cybersecurity &amp; Web Studio | DeveloperBee" property="og:title" />
     <meta content="CRM AI agents, LLM security audits, Edge IoT ML, and high-converting web platforms built on fixed milestones with 100% code ownership." property="og:description" />
-    <meta content="https://developerbee.online/static/photo/crm.png" property="og:image" />
+    <meta content="https://developerbee.online/static/photo/crm.webp" property="og:image" />
     <meta content="DeveloperBee" property="og:site_name" />
     <meta content="en_IN" property="og:locale" />
     <!-- Twitter -->
@@ -59,7 +59,7 @@
     <meta content="https://developerbee.online/" property="twitter:url" />
     <meta content="AI Agents, Cybersecurity &amp; Web Studio | DeveloperBee" property="twitter:title" />
     <meta content="CRM AI agents, LLM security audits, Edge IoT ML, and fast web platforms on fixed milestones." property="twitter:description" />
-    <meta content="https://developerbee.online/static/photo/crm.png" property="twitter:image" />
+    <meta content="https://developerbee.online/static/photo/crm.webp" property="twitter:image" />
     <!-- Additional SEO Meta Tags -->
     <meta content="#5FF7FF" name="theme-color" />
     <meta content="#5FF7FF" name="msapplication-TileColor" />
@@ -70,10 +70,13 @@
     <!-- Canonical URL & Machine-Readable Markdown Alternate -->
     <link href="https://developerbee.online/" rel="canonical" />
     <link href="/index.md" rel="alternate" type="text/markdown" />
+    <link href="/sitemap.xml" rel="sitemap" title="Sitemap" type="application/xml" />
+    <meta content="2026-12-08" property="article:published_time" />
+    <meta content="2026-12-12" property="article:modified_time" />
     <!-- Favicon -->
-    <link href="static/Design.jpeg" rel="icon" type="image/x-icon" />
-    <link href="static/Design.jpeg" rel="apple-touch-icon" />
-    <link as="image" fetchpriority="high" href="static/Design.jpeg" rel="preload" />
+    <link href="static/Design.webp" rel="icon" type="image/webp" />
+    <link href="static/Design.webp" rel="apple-touch-icon" />
+    <link as="image" fetchpriority="high" href="static/Design.webp" rel="preload" />
     <!-- Preconnect -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
@@ -115,14 +118,14 @@
       "url": "https://developerbee.online",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://developerbee.online/static/Design.jpeg",
+        "url": "https://developerbee.online/static/Design.webp",
         "width": 500,
         "height": 500,
         "caption": "DeveloperBee Logo"
       },
       "image": {
         "@type": "ImageObject",
-        "url": "https://developerbee.online/static/Design.jpeg",
+        "url": "https://developerbee.online/static/Design.webp",
         "width": 500,
         "height": 500
       },
@@ -131,8 +134,13 @@
         "@id": "https://developerbee.online/sharvil.html#person",
         "name": "Sharvil More",
         "url": "https://developerbee.online/sharvil",
+        "image": "https://developerbee.online/static/Design.webp",
         "jobTitle": "Founder & Lead Architect",
-        "description": "B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science"
+        "description": "B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science",
+        "sameAs": [
+          "https://developerbee.online/sharvil",
+          "https://www.linkedin.com/company/developerbee"
+        ]
       },
       "description": "DeveloperBee is a secure AI systems, cybersecurity, Edge IoT, and blockchain engineering studio led by Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science.",
       "foundingDate": "2024",
@@ -184,14 +192,36 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "DeveloperBee",
-      "url": "https://developerbee.online"
+      "url": "https://developerbee.online",
+      "description": "Custom CRM AI agents, LLM security audits, Edge IoT ML, and high-converting web platforms built on fixed milestones.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://developerbee.online/blog?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://developerbee.online/#webpage",
+      "url": "https://developerbee.online/",
+      "name": "AI Agents, Cybersecurity & Web Studio | DeveloperBee",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@id": "https://developerbee.online/sharvil.html#person"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", ".hero-subtitle", ".ax-tool-sub", ".faq-answer"]
+      }
     },
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "@id": "https://developerbee.online/#localbusiness",
       "name": "DeveloperBee",
-      "image": "https://developerbee.online/static/Design.jpeg",
+      "image": "https://developerbee.online/static/Design.webp",
       "url": "https://developerbee.online",
       "telephone": "+917021975373",
       "email": "hello@developerbee.online",
@@ -208,6 +238,7 @@
         "latitude": 19.1136,
         "longitude": 72.8697
       },
+      "openingHours": "Mo-Fr 09:00-18:00",
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -232,10 +263,13 @@
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
+      "description": "Frequently asked questions about DeveloperBee AI agents, cybersecurity audits, 40/30/30 milestone pricing, and Week-1 delivery.",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What flagship engineering pillars does DeveloperBee deliver?",
+          "text": "What flagship engineering pillars does DeveloperBee deliver?",
+          "dateCreated": "2026-12-08",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "DeveloperBee delivers six integrated engineering capabilities: Autonomous AI Agents & MCP Integration, AI & Agentic Cybersecurity (LLM red teaming, MCP RBAC/DLP hardening, Zero-Trust DevSecOps, and PQC readiness), Edge AI + IoT Smart Systems, Blockchain Provenance & Trust Layers, AI Operating Systems, and Live BI."
@@ -244,6 +278,8 @@
         {
           "@type": "Question",
           "name": "What does the process look like while working with DeveloperBee?",
+          "text": "What does the process look like while working with DeveloperBee?",
+          "dateCreated": "2026-12-08",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Every engagement begins with a free 30-minute AI Agent & Security Readiness Audit (or a confidential NDA architecture briefing), followed by architecture design, 2-week agile delivery sprints, red-team/VAPT verification, and production deployment."
@@ -252,6 +288,8 @@
         {
           "@type": "Question",
           "name": "How are DeveloperBee engagements priced for global and Indian teams?",
+          "text": "How are DeveloperBee engagements priced for global and Indian teams?",
+          "dateCreated": "2026-12-08",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "We offer transparent dual-currency (INR & USD) 40/30/30 milestone sprints and optional 3-month splits across AI Agents & MCP, Agentic Cybersecurity audits, Edge IoT POCs, and Blockchain provenance builds, alongside a dedicated SME Web, App & GEO Launchpad on our pricing page."
@@ -260,6 +298,8 @@
         {
           "@type": "Question",
           "name": "What credentials back DeveloperBee's architecture and security work?",
+          "text": "What credentials back DeveloperBee's architecture and security work?",
+          "dateCreated": "2026-12-08",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "DeveloperBee is led by Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science, combining applied ML/agent engineering with offensive security, edge hardware, and verifiable ledger design."
@@ -332,14 +372,16 @@
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-NP7G2WF2"
             style="display:none;visibility:hidden" width="0"></iframe></noscript>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- End Google Tag Manager (noscript) -->
     <header class="island-header" id="mainHeader">
         <div class="island-logo">
             <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" loading="eager"
-                fetchpriority="high" src="static/Design.jpeg" width="1024" height="1024" />
+                fetchpriority="high" src="static/Design.webp" width="160" height="160" />
         </div>
         <button aria-label="Menu" class="hamburger" id="navToggle"
             tabindex="0"><span></span><span></span><span></span></button>
+        <nav aria-label="Primary navigation">
         <ul class="island-nav" id="headerNav">
             <li>
                 <a href="/">
@@ -381,6 +423,7 @@
             </li>
             <li><a class="nav-link" href="blog.html">Blog</a></li>
         </ul>
+        </nav>
         <div class="island-action">
             <a class="nav-contact-btn" href="contact.html">
                 Contact Us
@@ -391,14 +434,14 @@
     </canvas>
     <div class="content-wrapper">
         <!-- PAGE CONTENT BELOW -->
-        <main>
+        <main id="main-content">
             <section aria-label="Hero Section" class="hero">
                 <div class="hero-inner shell">
                     <div class="hero-content animate-on-scroll">
                         <p class="eyebrow-pill">
                             AI Agents That Win Leads · Cut Manual Work · Stay Secure
                         </p>
-                        <h1 class="hero-title">
+                        <h1 id="turn-manual-operations-into-secure-ai-systems-th" class="hero-title">
                             Turn Manual Operations Into Secure AI Systems That Win Customers
                         </h1>
                         <p class="hero-subtitle">
@@ -463,7 +506,7 @@
                     <div aria-hidden="true" class="hero-visual animate-on-scroll">
                         <div class="hero-device" data-parallax="0.08">
                             <video autoplay="" class="hero-video" loop="" muted="" playsinline=""
-                                poster="static/Design.jpeg" preload="none">
+                                poster="static/Design.webp" preload="none">
                                 <source src="static/ok.webm" type="video/webm" />
                                 Your browser does not support the video tag.
                             </video>
@@ -504,59 +547,59 @@
                 </p>
                 <div class="marquee-track" role="list">
                     <div class="marquee-item" role="listitem">
-                        <img alt="ClickUp workflow management" decoding="async" height="100" src="static/logo/1.png"
+                        <img alt="ClickUp workflow management" decoding="async" height="100" loading="lazy" src="static/logo/1.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Google Cloud Platform" height="100" loading="lazy" src="static/logo/2.png"
+                        <img alt="Google Cloud Platform" height="100" loading="lazy" src="static/logo/2.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Semrush SEO analytics" height="100" loading="lazy" src="static/logo/3.png"
+                        <img alt="Semrush SEO analytics" height="100" loading="lazy" src="static/logo/3.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Figma product design" height="100" loading="lazy" src="static/logo/4.png"
+                        <img alt="Figma product design" height="100" loading="lazy" src="static/logo/4.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Adobe Creative Cloud" height="100" loading="lazy" src="static/logo/5.png"
+                        <img alt="Adobe Creative Cloud" height="100" loading="lazy" src="static/logo/5.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Blender 3D modeling" height="100" loading="lazy" src="static/logo/6.png"
+                        <img alt="Blender 3D modeling" height="100" loading="lazy" src="static/logo/6.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="MongoDB database" height="100" loading="lazy" src="static/logo/a.png"
+                        <img alt="MongoDB database" height="100" loading="lazy" src="static/logo/a.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Microsoft Azure cloud" height="100" loading="lazy" src="static/logo/a6.png"
+                        <img alt="Microsoft Azure cloud" height="100" loading="lazy" src="static/logo/a6.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="TensorFlow machine learning" height="100" loading="lazy" src="static/logo/a3.png"
+                        <img alt="TensorFlow machine learning" height="100" loading="lazy" src="static/logo/a3.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Kali Linux security testing" height="100" loading="lazy" src="static/logo/a4.png"
+                        <img alt="Kali Linux security testing" height="100" loading="lazy" src="static/logo/a4.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Amazon Web Services AWS" height="100" loading="lazy" src="static/logo/a5.png"
+                        <img alt="Amazon Web Services AWS" height="100" loading="lazy" src="static/logo/a5.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Bitdefender endpoint security" height="100" loading="lazy" src="static/logo/a7.png"
+                        <img alt="Bitdefender endpoint security" height="100" loading="lazy" src="static/logo/a7.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Microsoft Power BI analytics" height="100" loading="lazy" src="static/logo/a8.png"
+                        <img alt="Microsoft Power BI analytics" height="100" loading="lazy" src="static/logo/a8.webp"
                             width="100" />
                     </div>
                     <div class="marquee-item" role="listitem">
-                        <img alt="Kubeflow MLOps orchestration" height="100" loading="lazy" src="static/logo/a9.png"
+                        <img alt="Kubeflow MLOps orchestration" height="100" loading="lazy" src="static/logo/a9.webp"
                             width="100" />
                     </div>
                 </div>
@@ -569,7 +612,7 @@
                         <span class="ax-chrome-status">MCP RBAC + Edge ML · Active</span>
                     </div>
                     <video autoplay="" class="centered-video" id="videoElement" loop="" muted="" playsinline=""
-                        poster="static/Design.jpeg" preload="none">
+                        poster="static/Design.webp" preload="none">
                         <source src="static/bs4.mp4" type="video/mp4" />
                         Your browser does not support the video tag.
                     </video>
@@ -599,13 +642,13 @@
                                     slots automatically.</span>
                             </button>
                             <button type="button" class="ax-tool-sim-tab" role="tab" aria-selected="false"
-                                data-sim="contract" tabindex="-1">
+                                data-sim="contract" tabindex="0">
                                 <strong>02 · LexAI 45-Sec Contract Scanner <em>22 Rules</em></strong>
                                 <span>Flags uncapped liability &amp; DPDP compliance gaps in 40+ page agreements for CA
                                     and legal teams.</span>
                             </button>
                             <button type="button" class="ax-tool-sim-tab" role="tab" aria-selected="false"
-                                data-sim="guardrail" tabindex="-1">
+                                data-sim="guardrail" tabindex="0">
                                 <strong>03 · MCP Prompt-Injection Shield <em>RBAC + DLP</em></strong>
                                 <span>Blocks adversarial prompts before an AI agent can leak or export customer PII
                                     tables.</span>
@@ -705,7 +748,7 @@
                                         </svg></div>
                                     <span class="ax-svc-tag">Pillar 01 · Core Hook</span>
                                 </div>
-                                <h3 class="ax-svc-title">Autonomous AI Agents &amp; MCP Integration</h3>
+                                <h3 id="autonomous-ai-agents-mcp-integration" class="ax-svc-title">Autonomous AI Agents &amp; MCP Integration</h3>
                                 <p class="ax-svc-desc">Multi-agent ops wired into CRMs/ERPs, custom MCP servers &amp;
                                     RAG with human-in-the-loop guardrails, plus cost-optimized small/open-weight models
                                     for US/UK/SG/India teams.</p>
@@ -739,7 +782,7 @@
                                         </svg></div>
                                     <span class="ax-svc-tag">Pillar 02 · Blue-Ocean</span>
                                 </div>
-                                <h3 class="ax-svc-title">AI &amp; Agentic Cybersecurity</h3>
+                                <h3 id="ai-agentic-cybersecurity" class="ax-svc-title">AI &amp; Agentic Cybersecurity</h3>
                                 <p class="ax-svc-desc">AI/LLM red teaming, prompt-injection audits, MCP credential &amp;
                                     RBAC hardening, DLP guardrails, SME Zero-Trust DevSecOps, and Post-Quantum
                                     Cryptography (PQC) readiness audits.</p>
@@ -773,7 +816,7 @@
                                         </svg></div>
                                     <span class="ax-svc-tag">Pillar 03 · Edge Hardware</span>
                                 </div>
-                                <h3 class="ax-svc-title">Edge AI + IoT Smart Systems</h3>
+                                <h3 id="edge-ai-iot-smart-systems" class="ax-svc-title">Edge AI + IoT Smart Systems</h3>
                                 <p class="ax-svc-desc">Predictive maintenance &amp; lightweight Edge ML on gateways
                                     (vibration, thermal, anomaly detection without heavy cloud bills) plus IoT device
                                     identity and encrypted OT telemetry.</p>
@@ -806,7 +849,7 @@
                                         </svg></div>
                                     <span class="ax-svc-tag">Pillar 04 · Enterprise Trust</span>
                                 </div>
-                                <h3 class="ax-svc-title">Blockchain Provenance &amp; Trust Layers</h3>
+                                <h3 id="blockchain-provenance-trust-layers" class="ax-svc-title">Blockchain Provenance &amp; Trust Layers</h3>
                                 <p class="ax-svc-desc">Tamper-proof audit &amp; supply chain logs anchoring IoT
                                     telemetry and AI decisions on-chain, plus digital provenance &amp; smart contracts
                                     for goods, warranties, ESG, and pharma.</p>
@@ -842,7 +885,7 @@
                                         </svg></div>
                                     <span class="ax-svc-tag">Sovereign Ops</span>
                                 </div>
-                                <h3 class="ax-svc-title">AI Operating Systems</h3>
+                                <h3 id="ai-operating-systems" class="ax-svc-title">AI Operating Systems</h3>
                                 <p class="ax-svc-desc">Private, DPDP-ready unified AI layer connecting ERP, Tally,
                                     compliance workflows, and autonomous execution with auditable human approval gates.
                                 </p>
@@ -875,7 +918,7 @@
                                         </svg></div>
                                     <span class="ax-svc-tag">Data Science &amp; ML</span>
                                 </div>
-                                <h3 class="ax-svc-title">Data Analytics &amp; Live BI</h3>
+                                <h3 id="data-analytics-live-bi" class="ax-svc-title">Data Analytics &amp; Live BI</h3>
                                 <p class="ax-svc-desc">Live executive dashboards, demand forecasting, and anomaly alerts
                                     unifying ERP, Tally, and operational APIs in real time.</p>
                                 <div class="ax-svc-chips">
@@ -1052,31 +1095,31 @@
                     <div class="ax-process-grid">
                         <article class="ax-process-card is-active">
                             <div class="ax-process-num"><span>Step 01</span><span class="ax-process-dot"></span></div>
-                            <h3>Discovery &amp; Strategy</h3>
+                            <h3 id="discovery-strategy">Discovery &amp; Strategy</h3>
                             <p>Deep dive into business goals and technical requirements.</p>
                             <span class="ax-process-out">Output: Detailed Roadmap</span>
                         </article>
                         <article class="ax-process-card">
                             <div class="ax-process-num"><span>Step 02</span><span class="ax-process-dot"></span></div>
-                            <h3>UI/UX Design</h3>
+                            <h3 id="ui-ux-design">UI/UX Design</h3>
                             <p>Wireframes and high-fidelity prototypes prioritizing conversion.</p>
                             <span class="ax-process-out">Output: Figma Design</span>
                         </article>
                         <article class="ax-process-card">
                             <div class="ax-process-num"><span>Step 03</span><span class="ax-process-dot"></span></div>
-                            <h3>Agile Development</h3>
+                            <h3 id="agile-development">Agile Development</h3>
                             <p>Development in 2-week sprints with regular updates.</p>
                             <span class="ax-process-out">Output: Staging Link</span>
                         </article>
                         <article class="ax-process-card">
                             <div class="ax-process-num"><span>Step 04</span><span class="ax-process-dot"></span></div>
-                            <h3>Testing &amp; QA</h3>
+                            <h3 id="testing-qa">Testing &amp; QA</h3>
                             <p>Rigorous VAPT and performance testing across devices.</p>
                             <span class="ax-process-out">Output: VAPT Sign-off</span>
                         </article>
                         <article class="ax-process-card">
                             <div class="ax-process-num"><span>Step 05</span><span class="ax-process-dot"></span></div>
-                            <h3>Launch &amp; Scale</h3>
+                            <h3 id="launch-scale">Launch &amp; Scale</h3>
                             <p>Deployment to production and ongoing support.</p>
                             <span class="ax-process-out">Output: Live Product</span>
                         </article>
@@ -1113,10 +1156,10 @@
                         <!-- 1. TalentOS (HireIQ) -->
                         <div class="carousel-item">
                             <video alt="TalentOS (HireIQ) Candidate Screener" autoplay="" loop="" muted=""
-                                playsinline="" poster="static/photo/ai1.png" preload="metadata" src="static/photo/fitness_app.mp4" width="500">
+                                playsinline="" poster="static/photo/ai1.webp" preload="metadata" src="static/photo/fitness_app.mp4" width="500">
                             </video>
                             <div class="carousel-item-content">
-                                <h3>TalentOS (HireIQ)</h3>
+                                <h3 id="talentos-hireiq">TalentOS (HireIQ)</h3>
                                 <p>AI Candidate Screener and resume parser for automated high-volume recruitment
                                     screening.
                                 </p>
@@ -1126,10 +1169,10 @@
                         <!-- 2. HealthOps (Dental Practice OS) -->
                         <div class="carousel-item">
                             <video alt="HealthOps Clinic Practice Management OS" autoplay="" loop="" muted=""
-                                playsinline="" poster="static/photo/ai2.png" preload="metadata" src="static/photo/healthcare_portal.mp4" width="500">
+                                playsinline="" poster="static/photo/ai2.webp" preload="metadata" src="static/photo/healthcare_portal.mp4" width="500">
                             </video>
                             <div class="carousel-item-content">
-                                <h3>HealthOps (DentaFlow)</h3>
+                                <h3 id="healthops-dentaflow">HealthOps (DentaFlow)</h3>
                                 <p>Smart practice management and appointment scheduling OS with automated waitlist
                                     fill-up.
                                 </p>
@@ -1139,10 +1182,10 @@
                         <!-- 3. EduOS (Learning OS) -->
                         <div class="carousel-item">
                             <video alt="EduOS EdTech & Learning Management Portal" autoplay="" loop="" muted=""
-                                playsinline="" poster="static/photo/an2.png" preload="metadata" src="static/photo/e_learning_platform.mp4" width="500">
+                                playsinline="" poster="static/photo/an2.webp" preload="metadata" src="static/photo/e_learning_platform.mp4" width="500">
                             </video>
                             <div class="carousel-item-content">
-                                <h3>EduOS (Learning OS)</h3>
+                                <h3 id="eduos-learning-os">EduOS (Learning OS)</h3>
                                 <p>Interactive student portal and learning management systems engineered for scaling
                                     education.</p>
                                 <a class="view-project" href="projects/edtech-learning-portal.html">View Project</a>
@@ -1151,10 +1194,10 @@
                         <!-- 4. MediaOS (Streaming & Media OS) -->
                         <div class="carousel-item">
                             <video alt="MediaOS Video & Content Management Hub" autoplay="" loop="" muted=""
-                                playsinline="" poster="static/photo/ai3.png" preload="metadata" src="static/photo/startup.mp4" width="500">
+                                playsinline="" poster="static/photo/ai3.webp" preload="metadata" src="static/photo/startup.mp4" width="500">
                             </video>
                             <div class="carousel-item-content">
-                                <h3>MediaOS (Content OS)</h3>
+                                <h3 id="mediaos-content-os">MediaOS (Content OS)</h3>
                                 <p>High-fidelity brand assets, video streaming workflows, and media publishing engines.
                                 </p>
                                 <a class="view-project" href="projects/video-streaming-analytics.html">View Project</a>
@@ -1162,10 +1205,10 @@
                         </div>
                         <!-- 5. IntelliOps (Real Estate OS) -->
                         <div class="carousel-item">
-                            <img alt="IntelliOps Real Estate Operations OS" loading="lazy" src="static/photo/crm.png"
+                            <img alt="IntelliOps Real Estate Operations OS" loading="lazy" src="static/photo/crm.webp"
                                 width="500" height="748" />
                             <div class="carousel-item-content">
-                                <h3>IntelliOps (Real Estate OS)</h3>
+                                <h3 id="intelliops-real-estate-os">IntelliOps (Real Estate OS)</h3>
                                 <p>Proprietary operations dashboard with FinanceGPT cash flow querying for builders.</p>
                                 <a class="view-project" href="projects/intelliops.html">View Project</a>
                             </div>
@@ -1173,19 +1216,19 @@
                         <!-- 6. RetailOS (BizBot Voice Agent) -->
                         <div class="carousel-item">
                             <img alt="RetailOS (BizBot) Outbound Call AI Agent" loading="lazy"
-                                src="static/photo/resto.png" width="1024" height="866" />
+                                src="static/photo/resto.webp" width="1024" height="866" />
                             <div class="carousel-item-content">
-                                <h3>RetailOS (BizBot)</h3>
+                                <h3 id="retailos-bizbot">RetailOS (BizBot)</h3>
                                 <p>AI outbound dialing agent qualifying coupon leads with Hinglish dialogue trees.</p>
                                 <a class="view-project" href="projects/bizbot.html">View Project</a>
                             </div>
                         </div>
                         <!-- 7. AgriOS (Smart Agriculture OS) -->
                         <div class="carousel-item">
-                            <img alt="AgriOS Smart Agriculture Soil Monitor" loading="lazy" src="static/photo/brand.png"
+                            <img alt="AgriOS Smart Agriculture Soil Monitor" loading="lazy" src="static/photo/brand.webp"
                                 width="1024" height="744" />
                             <div class="carousel-item-content">
-                                <h3>AgriOS (Smart Agriculture)</h3>
+                                <h3 id="agrios-smart-agriculture">AgriOS (Smart Agriculture)</h3>
                                 <p>IoT soil nutrient sensors, weather forecasting analytics, and crop metrics portal.
                                 </p>
                                 <a class="view-project" href="projects/agriculture-soil-monitoring.html">View
@@ -1195,9 +1238,9 @@
                         <!-- 8. LegalOS (LexAI Contract Intelligence) -->
                         <div class="carousel-item">
                             <img alt="LegalOS (LexAI) Contract Auditing Tool" loading="lazy"
-                                src="static/photo/chatbot.png" width="1024" height="737" />
+                                src="static/photo/chatbot.webp" width="1024" height="737" />
                             <div class="carousel-item-content">
-                                <h3>LegalOS (LexAI)</h3>
+                                <h3 id="legalos-lexai">LegalOS (LexAI)</h3>
                                 <p>AI contract scanning and risk assessment dashboard for Indian Chartered Accountant
                                     firms.
                                 </p>
@@ -1207,9 +1250,9 @@
                         <!-- 9. FactoryOS (Manufacturing IoT OS) -->
                         <div class="carousel-item">
                             <img alt="FactoryOS Manufacturing Workflow Automation" loading="lazy"
-                                src="static/photo/auto.png" width="1024" height="779" />
+                                src="static/photo/auto.webp" width="1024" height="779" />
                             <div class="carousel-item-content">
-                                <h3>FactoryOS (Industrial IoT)</h3>
+                                <h3 id="factoryos-industrial-iot">FactoryOS (Industrial IoT)</h3>
                                 <p>Workflow automations, inventory metrics, and assembly analytics for local
                                     manufacturers.
                                 </p>
@@ -1220,9 +1263,9 @@
                         <!-- 10. FintechOS (Financial Analytics OS) -->
                         <div class="carousel-item">
                             <img alt="FintechOS Real-Time Financial Dashboard" loading="lazy"
-                                src="static/photo/buisanalytics.png" width="1024" height="698" />
+                                src="static/photo/buisanalytics.webp" width="1024" height="698" />
                             <div class="carousel-item-content">
-                                <h3>FintechOS (Finance OS)</h3>
+                                <h3 id="fintechos-finance-os">FintechOS (Finance OS)</h3>
                                 <p>Interactive analytics dashboard with portfolio indicators and cash reconciliation
                                     metrics.</p>
                                 <a class="view-project" href="projects/fintech-dashboard-revamp.html">View Project</a>
@@ -1231,19 +1274,19 @@
                         <!-- 11. SecureOS (FraudShield Scanner OS) -->
                         <div class="carousel-item">
                             <img alt="SecureOS (FraudShield) Automated VAPT Auditor" loading="lazy"
-                                src="static/photo/last.png" width="1024" height="760" />
+                                src="static/photo/last.webp" width="1024" height="760" />
                             <div class="carousel-item-content">
-                                <h3>SecureOS (FraudShield)</h3>
+                                <h3 id="secureos-fraudshield">SecureOS (FraudShield)</h3>
                                 <p>Automated OSINT host scanners and compliance audits mapped to DPDP Act 2023.</p>
                                 <a class="view-project" href="projects/fraudshield.html">View Project</a>
                             </div>
                         </div>
                         <!-- 12. LogisticsOS (Fleet Tracking OS) -->
                         <div class="carousel-item">
-                            <img alt="LogisticsOS Fleet Tracking Platform" loading="lazy" src="static/photo/ecoms.png"
+                            <img alt="LogisticsOS Fleet Tracking Platform" loading="lazy" src="static/photo/ecoms.webp"
                                 width="1024" height="870" />
                             <div class="carousel-item-content">
-                                <h3>LogisticsOS (Logistics OS)</h3>
+                                <h3 id="logisticsos-logistics-os">LogisticsOS (Logistics OS)</h3>
                                 <p>Real-time delivery routing trackers and supply-chain metrics for wholesale logistics.
                                 </p>
                                 <a class="view-project" href="projects/logistics-tracking-platform.html">View
@@ -1307,7 +1350,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-k">K</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">Kiran Shah</h3>
+                                    <h3 id="kiran-shah" class="reviewer-name">Kiran Shah</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">4 reviews</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1329,7 +1372,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-a">A</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">Ananya Joshi</h3>
+                                    <h3 id="ananya-joshi" class="reviewer-name">Ananya Joshi</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">1 review</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1352,7 +1395,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-s">S</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">saikrupa interios</h3>
+                                    <h3 id="saikrupa-interios" class="reviewer-name">saikrupa interios</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">1 review · 3 photos</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1375,7 +1418,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-b">B</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">BOMBAY SITES</h3>
+                                    <h3 id="bombay-sites" class="reviewer-name">BOMBAY SITES</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">1 review</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1397,7 +1440,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-r">R</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">Rohan Mehta</h3>
+                                    <h3 id="rohan-mehta" class="reviewer-name">Rohan Mehta</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">2 reviews · 5 photos</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1420,7 +1463,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-k">K</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">Kiran Shah</h3>
+                                    <h3 id="kiran-shah-2" class="reviewer-name">Kiran Shah</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">4 reviews</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1441,7 +1484,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-a">A</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">Ananya Joshi</h3>
+                                    <h3 id="ananya-joshi-2" class="reviewer-name">Ananya Joshi</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">1 review</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1463,7 +1506,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-s">S</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">saikrupa interios</h3>
+                                    <h3 id="saikrupa-interios-2" class="reviewer-name">saikrupa interios</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">1 review · 3 photos</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1485,7 +1528,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-b">B</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">BOMBAY SITES</h3>
+                                    <h3 id="bombay-sites-2" class="reviewer-name">BOMBAY SITES</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">1 review</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1506,7 +1549,7 @@
                             <div class="card-header">
                                 <div class="reviewer-avatar color-r">R</div>
                                 <div class="reviewer-info">
-                                    <h3 class="reviewer-name">Rohan Mehta</h3>
+                                    <h3 id="rohan-mehta-2" class="reviewer-name">Rohan Mehta</h3>
                                     <div class="reviewer-meta">
                                         <span class="review-stats">2 reviews · 5 photos</span>
                                         <span class="review-date">Verified Google Review</span>
@@ -1560,25 +1603,25 @@
                         <div class="ax-bento-matrix">
                             <div class="ax-matrix-tile">
                                 <span class="ax-matrix-kicker">01 · AgentOps</span>
-                                <h3>Guardrailed Multi-Agent &amp; MCP</h3>
+                                <h3 id="guardrailed-multi-agent-mcp">Guardrailed Multi-Agent &amp; MCP</h3>
                                 <p>Production CRM/ERP agents with RBAC, DLP, and human approval gates instead of brittle
                                     prompt wrappers.</p>
                             </div>
                             <div class="ax-matrix-tile">
                                 <span class="ax-matrix-kicker">02 · Offensive Security</span>
-                                <h3>LLM Red Teaming &amp; PQC</h3>
+                                <h3 id="llm-red-teaming-pqc">LLM Red Teaming &amp; PQC</h3>
                                 <p>Prompt-injection audits, Zero-Trust DevSecOps, DPDP/ISO 27001 alignment, and
                                     post-quantum readiness.</p>
                             </div>
                             <div class="ax-matrix-tile">
                                 <span class="ax-matrix-kicker">03 · Edge Intelligence</span>
-                                <h3>Gateway Edge ML &amp; OT</h3>
+                                <h3 id="gateway-edge-ml-ot">Gateway Edge ML &amp; OT</h3>
                                 <p>Sub-10ms anomaly &amp; vibration models on industrial gateways without runaway cloud
                                     inference bills.</p>
                             </div>
                             <div class="ax-matrix-tile">
                                 <span class="ax-matrix-kicker">04 · Verifiable Trust</span>
-                                <h3>On-Chain Audit Provenance</h3>
+                                <h3 id="on-chain-audit-provenance">On-Chain Audit Provenance</h3>
                                 <p>Cryptographic supply-chain, warranty, and AI decision anchoring with automated smart
                                     contracts.</p>
                             </div>
@@ -1587,38 +1630,38 @@
 
                     <div class="ax-stack-dock" aria-label="Tools We Use">
                         <div class="ax-stack-head">
-                            <h3>Tools &amp; Platforms We Build With</h3>
+                            <h3 id="tools-platforms-we-build-with">Tools &amp; Platforms We Build With</h3>
                             <span>Production AI, cloud, security, and telemetry stack</span>
                         </div>
                         <div class="ax-stack-grid">
                             <div class="ax-stack-tile"><img alt="Blender 3D modeling" loading="lazy"
-                                    src="static/logo/6.png" width="3000" height="2402" /></div>
+                                    src="static/logo/6.webp" width="3000" height="2402" /></div>
                             <div class="ax-stack-tile"><img alt="Adobe Creative Cloud" loading="lazy"
-                                    src="static/logo/5.png" width="3000" height="2143" /></div>
+                                    src="static/logo/5.webp" width="3000" height="2143" /></div>
                             <div class="ax-stack-tile"><img alt="Figma product design" loading="lazy"
-                                    src="static/logo/4.png" width="232" height="232" /></div>
+                                    src="static/logo/4.webp" width="232" height="232" /></div>
                             <div class="ax-stack-tile"><img alt="Semrush SEO analytics" loading="lazy"
-                                    src="static/logo/3.png" width="458" height="359" /></div>
+                                    src="static/logo/3.webp" width="458" height="359" /></div>
                             <div class="ax-stack-tile"><img alt="Google Cloud Platform" loading="lazy"
-                                    src="static/logo/2.png" width="48" height="48" /></div>
+                                    src="static/logo/2.webp" width="48" height="48" /></div>
                             <div class="ax-stack-tile"><img alt="ClickUp workflow management" loading="lazy"
-                                    src="static/logo/1.png" width="960" height="960" /></div>
+                                    src="static/logo/1.webp" width="960" height="960" /></div>
                             <div class="ax-stack-tile"><img alt="Microsoft Azure cloud" loading="lazy"
-                                    src="static/logo/a6.png" width="512" height="512" /></div>
+                                    src="static/logo/a6.webp" width="512" height="512" /></div>
                             <div class="ax-stack-tile"><img alt="Amazon Web Services AWS" loading="lazy"
-                                    src="static/logo/a5.png" width="1024" height="1024" /></div>
+                                    src="static/logo/a5.webp" width="1024" height="1024" /></div>
                             <div class="ax-stack-tile"><img alt="Kali Linux security testing" loading="lazy"
-                                    src="static/logo/a4.png" width="100" height="100" /></div>
+                                    src="static/logo/a4.webp" width="100" height="100" /></div>
                             <div class="ax-stack-tile"><img alt="TensorFlow machine learning" loading="lazy"
-                                    src="static/logo/a3.png" width="48" height="48" /></div>
+                                    src="static/logo/a3.webp" width="48" height="48" /></div>
                             <div class="ax-stack-tile"><img alt="Bitdefender endpoint security" loading="lazy"
-                                    src="static/logo/a7.png" width="1999" height="1013" /></div>
+                                    src="static/logo/a7.webp" width="1999" height="1013" /></div>
                             <div class="ax-stack-tile"><img alt="MongoDB database" loading="lazy"
-                                    src="static/logo/a.png" width="3000" height="3000" /></div>
+                                    src="static/logo/a.webp" width="3000" height="3000" /></div>
                             <div class="ax-stack-tile"><img alt="Kubeflow MLOps orchestration" loading="lazy"
-                                    src="static/logo/a9.png" width="2000" height="1987" /></div>
+                                    src="static/logo/a9.webp" width="2000" height="1987" /></div>
                             <div class="ax-stack-tile"><img alt="Microsoft Power BI analytics" loading="lazy"
-                                    src="static/logo/a8.png" width="3840" height="2160" /></div>
+                                    src="static/logo/a8.webp" width="3840" height="2160" /></div>
                         </div>
                     </div>
                 </div>
@@ -1738,6 +1781,65 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Structured Governance Comparison & Architecture Definitions (Answer/Citability) -->
+                    <div class="ax-citability-grid">
+                        <div class="ax-compare-wrap">
+                            <h3 id="sprint-comparison-title">How DeveloperBee Engagement Models Compare</h3>
+                            <table class="ax-compare-table">
+                                <thead>
+                                    <tr>
+                                        <th>Payment Model</th>
+                                        <th>Split Structure</th>
+                                        <th>Best For</th>
+                                        <th>IP &amp; Exit Clause</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>40 / 30 / 30 Milestones</strong></td>
+                                        <td>40% Kickoff · 30% Staging · 30% Launch</td>
+                                        <td>CRM AI agents, audits &amp; fast web builds</td>
+                                        <td>Approve staging before Gate 2; 100% repo handover</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>3-Month Sprint Split</strong></td>
+                                        <td>3 equal monthly payments (₹65k+ builds)</td>
+                                        <td>Multi-agent ops &amp; Edge IoT pilots</td>
+                                        <td>Fixed sprint cap; API keys stay directly on client cloud</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>AgentOps / vCISO Retainer</strong></td>
+                                        <td>Monthly predictable ops support</td>
+                                        <td>Ongoing prompt-injection guardrails &amp; BI</td>
+                                        <td>Month-to-month cancel anytime; zero vendor lock-in</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="ax-trust-meta-row">
+                                <span>Studio Lead: Sharvil More · Mumbai HQ</span>
+                                <span>Policy verified: <time datetime="2026-12-12">December 12, 2026</time></span>
+                            </div>
+                        </div>
+
+                        <div class="ax-def-wrap">
+                            <h3 id="core-definitions-title">Key Engineering Definitions</h3>
+                            <dl class="ax-def-list">
+                                <div>
+                                    <dt>What is an MCP Server?</dt>
+                                    <dd>An MCP (Model Context Protocol) server is a scoped permission gateway linking AI models to your CRM, Tally, or SQL database without exposing raw credentials or bulk PII.</dd>
+                                </div>
+                                <div>
+                                    <dt>What is LLM Red Teaming?</dt>
+                                    <dd>LLM Red Teaming is structured adversarial testing against prompt injection, indirect data poisoning, and unauthorized tool execution prior to production launch.</dd>
+                                </div>
+                                <div>
+                                    <dt>What does 100% Client IP Mean?</dt>
+                                    <dd>100% Client IP ownership means every line of source code, prompt template, schema, and cloud configuration transfers exclusively to your organization upon final milestone settlement.</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -1760,7 +1862,7 @@
                         <article class="ax-guide-card">
                             <div>
                                 <span class="ax-guide-tag">Cost &amp; EMI Math</span>
-                                <h3 style="margin-top:10px;">How Much Does an AI Agent Cost in India? Build vs. Tokens vs. 3-Month Split</h3>
+                                <h3 id="how-much-does-an-ai-agent-cost-in-india-build-vs" style="margin-top:10px;">How Much Does an AI Agent Cost in India? Build vs. Tokens vs. 3-Month Split</h3>
                                 <p style="margin-top:8px;">Real breakdown of setup sprints (₹65k–₹1.5L), monthly LLM API token bills, and payback weeks compared to staff burn.</p>
                             </div>
                             <a class="ax-guide-link" href="blogs/how-much-does-ai-agent-cost-india.html">Read Cost Guide →</a>
@@ -1769,7 +1871,7 @@
                         <article class="ax-guide-card">
                             <div>
                                 <span class="ax-guide-tag">Week 1 &amp; IP</span>
-                                <h3 style="margin-top:10px;">What You Receive in Week 1, IP Ownership &amp; 40/30/30 Protections</h3>
+                                <h3 id="what-you-receive-in-week-1-ip-ownership-40-30-30" style="margin-top:10px;">What You Receive in Week 1, IP Ownership &amp; 40/30/30 Protections</h3>
                                 <p style="margin-top:8px;">Exactly how code ownership, Mutual NDAs, staging approvals, and cancellation refunds work when hiring DeveloperBee.</p>
                             </div>
                             <a class="ax-guide-link" href="blogs/week-1-ai-sprint-deliverables-and-ip.html">Read Sprint Guide →</a>
@@ -1778,7 +1880,7 @@
                         <article class="ax-guide-card">
                             <div>
                                 <span class="ax-guide-tag">Security &amp; DPDP</span>
-                                <h3 style="margin-top:10px;">DPDP Act 2023 &amp; LLM Security Checklist: What We Actually Audit</h3>
+                                <h3 id="dpdp-act-2023-llm-security-checklist-what-we-act" style="margin-top:10px;">DPDP Act 2023 &amp; LLM Security Checklist: What We Actually Audit</h3>
                                 <p style="margin-top:8px;">Practical breakdown of MCP RBAC scoping, prompt-injection red teaming, and PII redaction—without compliance hype.</p>
                             </div>
                             <a class="ax-guide-link" href="blogs/dpdp-act-llm-security-checklist.html">Read Security Checklist →</a>
@@ -1789,7 +1891,7 @@
                     <div class="ax-quick-pulse" id="homeBlogPulse">
                         <div>
                             <span class="tier-tag" style="margin-bottom:8px;display:inline-block;">10-Second Guide &amp; Sprint Matcher</span>
-                            <h3 style="font-size:1.12rem;color:#f1f6f9;margin:0 0 8px;">Not sure which guide or package fits your priority?</h3>
+                            <h3 id="not-sure-which-guide-or-package-fits-your-priori" style="font-size:1.12rem;color:#f1f6f9;margin:0 0 8px;">Not sure which guide or package fits your priority?</h3>
                             <p style="font-size:0.86rem;color:rgba(232,242,246,0.78);margin:0 0 12px;">Click your main priority to match the exact Customer Guide, EMI/Milestone band, and next action:</p>
                             <div class="ax-filter-bar" role="group" aria-label="Pick your priority">
                                 <button type="button" class="ax-filter-btn is-active" data-pulse="cost" aria-pressed="true">Compare Build Cost &amp; ROI</button>
@@ -1811,7 +1913,7 @@
 
             <section class="faq-section">
                 <div class="container">
-                    <h2 class="section-title">FAQs. Know The Process.</h2>
+                    <h2 id="faqs-know-the-process" class="section-title">FAQs. Know The Process.</h2>
                     <div class="faq-items">
                         <div class="faq-item">
                             <button class="faq-question">
@@ -1879,7 +1981,7 @@
             <section class="bottom-contact-form ax-contact-section" id="contact-form">
                 <div class="ax-contact-console ax-reveal">
                     <div class="ax-contact-brief">
-                        <h2>Get In Touch</h2>
+                        <h2 id="get-in-touch">Get In Touch</h2>
                         <p>Ready to start your next project? Scope an AI agent workflow, security audit, or edge pilot
                             directly with our lead architect.</p>
                         <ul class="assurance-list" aria-label="What to expect">
@@ -1950,24 +2052,29 @@
                             </div>
                         </div>
 
-                        <form action="#" class="contact-form" id="directContactForm" method="POST" hidden>
+                        <form action="#" class="contact-form" id="directContactForm" method="POST" hidden
+                            toolname="submit_project_inquiry"
+                            tooldescription="Submit an AI automation, cybersecurity audit, Edge IoT, or web launchpad scoping inquiry to DeveloperBee.">
                             <div class="ax-form-grid">
                                 <div class="form-group">
                                     <label for="name">Full Name *</label>
-                                    <input id="name" name="name" placeholder="Your name" required="" type="text" />
+                                    <input id="name" name="name" placeholder="Your name" required="" type="text"
+                                        toolparamdescription="Full name of the person requesting the project inquiry" />
                                 </div>
                                 <div class="form-group">
                                     <label for="email">Email Address *</label>
                                     <input id="email" name="email" placeholder="you@company.com" required=""
-                                        type="email" />
+                                        type="email" toolparamdescription="Work or business email address" />
                                 </div>
                                 <div class="form-group">
                                     <label for="phone">Phone Number</label>
-                                    <input id="phone" name="phone" placeholder="+91 / +1 ..." type="tel" />
+                                    <input id="phone" name="phone" placeholder="+91 / +1 ..." type="tel"
+                                        toolparamdescription="Optional phone or WhatsApp number with country code" />
                                 </div>
                                 <div class="form-group">
                                     <label for="service">Service Interest</label>
-                                    <select id="service" name="service">
+                                    <select id="service" name="service"
+                                        toolparamdescription="Primary DeveloperBee engineering pillar or service requested">
                                         <option value="">Select a pillar / service</option>
                                         <option value="Autonomous AI Agents & MCP Integration">Pillar 1 — Autonomous AI
                                             Agents &amp; MCP</option>
@@ -1983,7 +2090,8 @@
                                 </div>
                                 <div class="form-group form-group--full">
                                     <label for="budget">Budget Range</label>
-                                    <select id="budget" name="budget">
+                                    <select id="budget" name="budget"
+                                        toolparamdescription="Estimated project budget tier in INR or USD">
                                         <option value="">Select budget range (INR / USD)</option>
                                         <option value="₹25,000 - ₹65,000 ($300 - $800)">₹25,000 – ₹65,000 ($300 – $800)
                                         </option>
@@ -1999,7 +2107,7 @@
                                     <label for="message">Project Details *</label>
                                     <textarea id="message" name="message"
                                         placeholder="Tell us about your current stack, workflow bottleneck, or audit scope..."
-                                        required=""></textarea>
+                                        required="" toolparamdescription="Summary of workflow bottleneck, stack, or security audit scope"></textarea>
                                 </div>
                             </div>
                             <p class="form-assurance">We use your details only to reply to this enquiry, or email <a
@@ -2017,20 +2125,21 @@
                 <div class="footer-top">
                     <div class="footer-brand">
                         <img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo"
-                            loading="lazy" src="static/Design.jpeg" width="1024" height="1024" />
+                            loading="lazy" src="static/Design.webp" width="160" height="160" />
                         <span class="footer-brand-name">DeveloperBee</span>
                         <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp;
                             Blockchain Engineering Studio.</p>
                         <span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
                     </div>
                     <div class="footer-links">
-                        <h4>Quick Links</h4>
+                        <h4 id="quick-links">Quick Links</h4>
                         <ul>
                             <li><a href="/">Home</a></li>
                             <li><a href="portfolio.html">Portfolio</a></li>
                             <li><a href="about.html">About Us</a></li>
                             <li><a href="pricing.html">Pricing</a></li>
-                            <li><a href="pricing-policy.html">Terms &amp; Refund Policy</a></li>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                            <li><a href="pricing-policy.html">Milestone &amp; Refund Policy</a></li>
                             <li><a href="privacy-policy.html">Privacy Policy</a></li>
                             <li><a href="blog.html">Blog</a></li>
                             <li><a href="developerbee-profile.pdf" target="_blank" rel="noopener">Company Profile</a>
@@ -2038,7 +2147,7 @@
                         </ul>
                     </div>
                     <div class="footer-links">
-                        <h4>Our Expertise</h4>
+                        <h4 id="our-expertise">Our Expertise</h4>
                         <ul>
                             <li><a href="services/ai-operating-systems.html">AI Operating Systems</a></li>
                             <li><a href="services/agentic-ai-automation.html">Autonomous AI Agents &amp; MCP</a></li>
@@ -2050,7 +2159,7 @@
                         </ul>
                     </div>
                     <div class="footer-links">
-                        <h4>Locations</h4>
+                        <h4 id="locations">Locations</h4>
                         <ul>
                             <li><a href="geo/mumbai.html">Mumbai (HQ)</a></li>
                             <li><a href="geo/andheri.html">Andheri East</a></li>
@@ -2058,7 +2167,7 @@
                         </ul>
                     </div>
                     <div class="footer-contact">
-                        <h4>Get in Touch</h4>
+                        <h4 id="get-in-touch-2">Get in Touch</h4>
                         <p><a class="contact-email"
                                 href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
                         <p><a href="tel:+917021975373">+91 7021975373</a></p>
@@ -2142,6 +2251,7 @@
             href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20a%20free%20AI%20Automation%20Audit%20for%20my%20business"
             target="_blank" rel="noopener"
             onclick="gtag('event','whatsapp_click',{'event_category':'Contact','event_label':'float_button'});">
+            <span class="sr-only">Chat on WhatsApp</span>
             <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="#25D366">
                 <path
                     d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z" />

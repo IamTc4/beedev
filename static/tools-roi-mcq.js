@@ -59,7 +59,6 @@ document.addEventListener('DOMContentLoaded', () => {
     simTabs.forEach((t) => {
       const on = t.dataset.sim === key;
       t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.tabIndex = on ? 0 : -1;
     });
     if (simRuntime) simRuntime.textContent = d.runtime;
     simPrompt.textContent = d.prompt;
@@ -753,6 +752,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     if (blogSearchInput) {
+      const urlQ = new URLSearchParams(window.location.search).get('q');
+      if (urlQ) blogSearchInput.value = urlQ;
       blogSearchInput.addEventListener('input', filterBlogs);
     }
     filterBlogs();
@@ -856,5 +857,56 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
     renderBlogFinder();
+  }
+
+  /* ========================================================================
+     8. Imperative WebMCP Tool Registration (AI Agent Interactivity)
+     ======================================================================== */
+  if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+    try {
+      navigator.modelContext.registerTool({
+        name: 'calculate_ai_roi',
+        description: 'Estimate monthly net savings, payback weeks, and 40/30/30 milestone split for an AI agent, security audit, edge IoT, or web sprint.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            pillar: { type: 'string', enum: ['agents', 'multi', 'security', 'edge', 'blockchain', 'web'] },
+            teamSize: { type: 'number' },
+            hoursPerWeek: { type: 'number' },
+            currency: { type: 'string', enum: ['INR', 'USD'] }
+          }
+        },
+        execute: async ({ pillar = 'agents', teamSize = 4, hoursPerWeek = 6, currency = 'INR' }) => {
+          const t = tracks[pillar] || tracks.agents;
+          const rate = currency === 'USD' ? 35 : 600;
+          const projectCost = currency === 'USD' ? t.usd : t.inr;
+          const runCost = currency === 'USD' ? t.runUsd : t.runInr;
+          const netMonth = Math.max(0, Math.round(teamSize * hoursPerWeek * 4.33 * 0.75 * rate - runCost));
+          const paybackWeeks = netMonth > 0 ? Math.max(1, Math.round((projectCost / netMonth) * 4.33)) : 0;
+          return { pillar: t.name, currency, projectCost, runCostMonthly: runCost, netMonthlySavings: netMonth, paybackWeeks, bookingUrl: t.cal };
+        }
+      });
+
+      navigator.modelContext.registerTool({
+        name: 'search_faq',
+        description: 'Search DeveloperBee pricing, Week-1 deliverables, IP ownership, and engineering FAQs.',
+        inputSchema: {
+          type: 'object',
+          properties: { query: { type: 'string' } },
+          required: ['query']
+        },
+        execute: async ({ query = '' }) => {
+          const needle = String(query).toLowerCase();
+          const items = Array.from(document.querySelectorAll('.faq-item, #buyerTrustHub [data-dd-q]')).map((el) => ({
+            question: (el.querySelector('.faq-question, .ax-dd-q-title')?.textContent || '').trim(),
+            answer: (el.querySelector('.faq-answer, .ax-dd-q-ans')?.textContent || '').trim()
+          }));
+          const matches = items.filter((it) => !needle || it.question.toLowerCase().includes(needle) || it.answer.toLowerCase().includes(needle));
+          return { matches: matches.slice(0, 6) };
+        }
+      });
+    } catch (_) {
+      // Fail quietly if WebMCP registry rejects duplicate registrations
+    }
   }
 });

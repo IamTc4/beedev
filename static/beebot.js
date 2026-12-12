@@ -12,17 +12,17 @@ document.addEventListener('DOMContentLoaded', () => {
     // Determine bee image path by detecting depth via base tag or meta
     const beePath = (function () {
         // Use window.__beebotBase if set in the page, otherwise detect from scriptSrc or stylesheets
-        if (window.__beebotBase) return window.__beebotBase + 'bee (1).png';
+        if (window.__beebotBase) return window.__beebotBase + 'bee.webp';
         if (scriptSrc && scriptSrc.includes('/static/beebot.js')) {
-            return scriptSrc.replace('/static/beebot.js', '/bee (1).png');
+            return scriptSrc.replace('/static/beebot.js', '/bee.webp');
         }
         const links = document.querySelectorAll('link[rel=stylesheet]');
         for (let l of links) {
             if (l.href && l.href.includes('/static/')) {
-                return l.href.replace(/\/static\/.*$/, '/bee (1).png');
+                return l.href.replace(/\/static\/.*$/, '/bee.webp');
             }
         }
-        return 'bee (1).png';
+        return 'bee.webp';
     })();
 
     // 1. Create and inject the Chatbot HTML structure dynamically if not present
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="beebot-float-wrapper" id="beebotWrapper">
                 <div class="beebot-cta-label" id="beebotCta">Ask DevBee</div>
                 <div class="beebot-float-btn" id="beebotTrigger" aria-label="Open AI Chatbot" role="button" tabindex="0">
-                    <img src="${beePath}" alt="BeeBot AI" class="beebot-bee-img" />
+                    <img src="${beePath}" alt="BeeBot AI" class="beebot-bee-img" width="56" height="56" loading="lazy" />
                 </div>
             </div>
 
@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="beebot-header">
                     <div class="beebot-profile">
                         <div class="beebot-avatar">
-                            <img src="${beePath}" alt="BeeBot AI" class="beebot-bee-img" />
+                            <img src="${beePath}" alt="BeeBot AI" class="beebot-bee-img" width="36" height="36" loading="lazy" />
                         </div>
                         <div class="beebot-info">
                             <span class="beebot-name">BeeBot AI</span>
