@@ -1,65 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-   <url>
-     <loc>https://developerbee.online/</loc>
-     <video:video>
-       <video:thumbnail_loc>https://developerbee.online/static/Design.webp</video:thumbnail_loc>
-       <video:title>DeveloperBee Promotional Video</video:title>
-       <video:description>Introductory video for DeveloperBee, a leading software development company in Mumbai.</video:description>
-       <video:player_loc>https://developerbee.online/static/bs4.mp4</video:player_loc>
-       <video:duration>60</video:duration>
-       <video:publication_date>2025-11-30</video:publication_date>
-     </video:video>
-   </url>
-   <url>
-     <loc>https://developerbee.online/projects/project-mobile-app-design</loc>
-     <video:video>
-       <video:thumbnail_loc>https://developerbee.online/static/Design.webp</video:thumbnail_loc>
-       <video:title>Mobile App Design Showcase</video:title>
-       <video:description>Complete UI/UX design for fitness tracking app.</video:description>
-       <video:player_loc>https://developerbee.online/static/photo/fitness_app.mp4</video:player_loc>
-       <video:publication_date>2025-11-30</video:publication_date>
-     </video:video>
-   </url>
-   <url>
-     <loc>https://developerbee.online/projects/project-healthcare-portal</loc>
-     <video:video>
-       <video:thumbnail_loc>https://developerbee.online/static/Design.webp</video:thumbnail_loc>
-       <video:title>Healthcare Portal Showcase</video:title>
-       <video:description>Patient management system with intuitive interface.</video:description>
-       <video:player_loc>https://developerbee.online/static/photo/healthcare_portal.mp4</video:player_loc>
-       <video:publication_date>2025-11-30</video:publication_date>
-     </video:video>
-   </url>
-   <url>
-     <loc>https://developerbee.online/projects/project-e-learning-platform</loc>
-     <video:video>
-       <video:thumbnail_loc>https://developerbee.online/static/Design.webp</video:thumbnail_loc>
-       <video:title>E-Learning Platform Showcase</video:title>
-       <video:description>Interactive learning management system design.</video:description>
-       <video:player_loc>https://developerbee.online/static/photo/e_learning_platform.mp4</video:player_loc>
-       <video:publication_date>2025-11-30</video:publication_date>
-     </video:video>
-   </url>
-   <url>
-     <loc>https://developerbee.online/projects/project-tech-startup-brand</loc>
-     <video:video>
-       <video:thumbnail_loc>https://developerbee.online/static/Design.webp</video:thumbnail_loc>
-       <video:title>Tech Startup Brand Showcase</video:title>
-       <video:description>Complete brand identity for AI-powered startup.</video:description>
-       <video:player_loc>https://developerbee.online/static/photo/startup.mp4</video:player_loc>
-       <video:publication_date>2025-11-30</video:publication_date>
-     </video:video>
-   </url>
-   <url>
-     <loc>https://developerbee.online/projects/project-fintech-dashboard</loc>
-     <video:video>
-       <video:thumbnail_loc>https://developerbee.online/static/Design.webp</video:thumbnail_loc>
-       <video:title>Fintech Dashboard Showcase</video:title>
-       <video:description>Real-time financial analytics and reporting platform.</video:description>
-       <video:player_loc>https://developerbee.online/static/photo/fintech.mp4</video:player_loc>
-       <video:publication_date>2025-11-30</video:publication_date>
-     </video:video>
-   </url>
+  <url>
+    <loc>https://developerbee.online/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://developerbee.online/static/photo/blog-why-automation.webp</video:thumbnail_loc>
+      <video:title>DeveloperBee Engineering &amp; AI Showcase</video:title>
+      <video:description>Custom CRM AI agents, LLM security audits, and fast web platforms engineered on fixed milestones.</video:description>
+      <video:content_loc>https://developerbee.online/static/bs4.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:publication_date>2026-12-08T09:00:00+05:30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://developerbee.online/projects/project-mobile-app-design</loc>
+    <video:video>
+      <video:thumbnail_loc>https://developerbee.online/static/photo/proj-project-mobile-app-design.webp</video:thumbnail_loc>
+      <video:title>Fitness Mobile App UI Showcase</video:title>
+      <video:description>Interactive mobile UI/UX design walkthrough engineered by DeveloperBee.</video:description>
+      <video:content_loc>https://developerbee.online/static/photo/fitness_app.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:publication_date>2026-12-08T09:00:00+05:30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://developerbee.online/projects/project-healthcare-portal</loc>
+    <video:video>
+      <video:thumbnail_loc>https://developerbee.online/static/photo/proj-project-healthcare-portal.webp</video:thumbnail_loc>
+      <video:title>Healthcare Portal Architecture Showcase</video:title>
+      <video:description>Patient appointment and clinical management system showcase.</video:description>
+      <video:content_loc>https://developerbee.online/static/photo/healthcare_portal.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:publication_date>2026-12-08T09:00:00+05:30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://developerbee.online/projects/project-e-learning-platform</loc>
+    <video:video>
+      <video:thumbnail_loc>https://developerbee.online/static/photo/proj-project-e-learning-platform.webp</video:thumbnail_loc>
+      <video:title>Interactive E-Learning Platform Showcase</video:title>
+      <video:description>Modular learning platform interface and assessment flow demo.</video:description>
+      <video:content_loc>https://developerbee.online/static/photo/e_learning_platform.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:publication_date>2026-12-08T09:00:00+05:30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://developerbee.online/projects/project-tech-startup-brand</loc>
+    <video:video>
+      <video:thumbnail_loc>https://developerbee.online/static/photo/proj-project-tech-startup-brand.webp</video:thumbnail_loc>
+      <video:title>Tech Startup Brand &amp; Web Identity Demo</video:title>
+      <video:description>Identity design system and high-conversion web showcase.</video:description>
+      <video:content_loc>https://developerbee.online/static/photo/startup.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:publication_date>2026-12-08T09:00:00+05:30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://developerbee.online/projects/project-fintech-dashboard</loc>
+    <video:video>
+      <video:thumbnail_loc>https://developerbee.online/static/photo/proj-project-fintech-dashboard.webp</video:thumbnail_loc>
+      <video:title>Fintech Telemetry Dashboard Showcase</video:title>
+      <video:description>Real-time portfolio and financial analytics dashboard walkthrough.</video:description>
+      <video:content_loc>https://developerbee.online/static/photo/fintech.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:publication_date>2026-12-08T09:00:00+05:30</video:publication_date>
+    </video:video>
+  </url>
 </urlset>

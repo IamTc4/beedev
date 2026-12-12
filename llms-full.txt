@@ -3,9 +3,9 @@
 > DeveloperBee is an AI systems, cybersecurity, Edge IoT, and web engineering studio led by founder Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT + Diploma in Data Science), headquartered at Dynasty Business Park, Andheri East, Mumbai 400059, India. Serving teams across India, the United States, the United Kingdom, and Singapore.
 
 - Canonical Website: https://developerbee.online/
-- Pricing & Calculators: https://developerbee.online/pricing.html
-- Pricing & Refund Policy: https://developerbee.online/pricing-policy.html
-- Privacy Policy: https://developerbee.online/privacy-policy.html
+- Pricing & Calculators: https://developerbee.online/pricing
+- Pricing & Refund Policy: https://developerbee.online/pricing-policy
+- Privacy Policy: https://developerbee.online/privacy-policy
 - Direct Email: hello@developerbee.online
 - Direct Phone / WhatsApp: +91 7021975373
 - Booking Tracks:
@@ -38,21 +38,21 @@
 - Payment structure: Fixed milestone sprints (40/30/30 or 50/30/20 per agreement) or 3-month sprint splits.
 - Ownership: 100% source code, prompt templates, and deployment ownership transferred to the client upon final payment; zero vendor lock-in.
 - Confidentiality: Mutual NDA available prior to technical discovery via https://cal.com/developerbee/secret.
-- Post-launch support: 15–30 days complimentary maintenance window for scope bug fixes (details at https://developerbee.online/pricing-policy.html).
+- Post-launch support: 15–30 days complimentary maintenance window for scope bug fixes (details at https://developerbee.online/pricing-policy).
 
 ## Flagship Vertical Systems (12 Published Case Studies)
-1. **IntelliOps (Real Estate OS)** — https://developerbee.online/projects/intelliops.html — Accounts ledger AI, RERA compliance, lead CRM, FinanceGPT & BoardGPT dashboards.
-2. **LexAI (CA & Legal Contract Intelligence)** — https://developerbee.online/projects/lexai.html — 45-second agreement scanning across 22 Indian Contract Act 1872 risk categories.
-3. **FraudShield (Automated VAPT & Compliance OS)** — https://developerbee.online/projects/fraudshield.html — OSINT recon, subdomain discovery, Nmap scanning mapped to DPDP Act, RBI, and CERT-In.
-4. **BizBot (Outbound Voice AI)** — https://developerbee.online/projects/bizbot.html — Hinglish outbound qualification dialer handling high-volume lead filtering.
-5. **HireIQ (TalentOS)** — https://developerbee.online/projects/hireiq.html — AI resume screening and structured candidate scoring.
-6. **HealthOps (DentaFlow)** — https://developerbee.online/projects/healthops.html — Clinic booking, waitlist fill-up, and AI receptionist workflows.
-7. **AgriOS** — https://developerbee.online/projects/agriculture-soil-monitoring.html — IoT soil sensor and crop metrics portal.
-8. **FactoryOS** — https://developerbee.online/projects/manufacturing-iot-dashboard.html — Industrial IoT telemetry and assembly analytics.
-9. **FintechOS** — https://developerbee.online/projects/fintech-dashboard-revamp.html — Portfolio and cash reconciliation analytics.
-10. **LogisticsOS** — https://developerbee.online/projects/logistics-tracking-platform.html — Fleet routing and wholesale supply-chain metrics.
-11. **EduOS** — https://developerbee.online/projects/edtech-learning-portal.html — Student portal and LMS automation.
-12. **MediaOS** — https://developerbee.online/projects/video-streaming-analytics.html — Video streaming and media publishing telemetry.
+1. **IntelliOps (Real Estate OS)** — https://developerbee.online/projects/intelliops — Accounts ledger AI, RERA compliance, lead CRM, FinanceGPT & BoardGPT dashboards.
+2. **LexAI (CA & Legal Contract Intelligence)** — https://developerbee.online/projects/lexai — 45-second agreement scanning across 22 Indian Contract Act 1872 risk categories.
+3. **FraudShield (Automated VAPT & Compliance OS)** — https://developerbee.online/projects/fraudshield — OSINT recon, subdomain discovery, Nmap scanning mapped to DPDP Act, RBI, and CERT-In.
+4. **BizBot (Outbound Voice AI)** — https://developerbee.online/projects/bizbot — Hinglish outbound qualification dialer handling high-volume lead filtering.
+5. **HireIQ (TalentOS)** — https://developerbee.online/projects/hireiq — AI resume screening and structured candidate scoring.
+6. **HealthOps (DentaFlow)** — https://developerbee.online/projects/healthops — Clinic booking, waitlist fill-up, and AI receptionist workflows.
+7. **AgriOS** — https://developerbee.online/projects/agriculture-soil-monitoring — IoT soil sensor and crop metrics portal.
+8. **FactoryOS** — https://developerbee.online/projects/manufacturing-iot-dashboard — Industrial IoT telemetry and assembly analytics.
+9. **FintechOS** — https://developerbee.online/projects/fintech-dashboard-revamp — Portfolio and cash reconciliation analytics.
+10. **LogisticsOS** — https://developerbee.online/projects/logistics-tracking-platform — Fleet routing and wholesale supply-chain metrics.
+11. **EduOS** — https://developerbee.online/projects/edtech-learning-portal — Student portal and LMS automation.
+12. **MediaOS** — https://developerbee.online/projects/video-streaming-analytics — Video streaming and media publishing telemetry.
 
 ## Verified Google Reviews Summary
 - Rating: 5.0 / 5 across 18 Google Reviews (Google Business Profile).

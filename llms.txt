@@ -12,37 +12,37 @@ Phone / WhatsApp: +91 7021975373
 ## Core Engineering Pillars
 
 - [Services Hub](https://developerbee.online/services/): Full capability overview across Autonomous AI Agents, Agentic Cybersecurity, Edge AI + IoT, Blockchain Provenance, and Web/GEO.
-- [Autonomous AI Agents & MCP](https://developerbee.online/services/agentic-ai-automation.html): Multi-agent business operations wired into CRMs/ERPs, scoped Model Context Protocol (MCP) servers, guardrailed RAG, and quantized SLMs (from INR 65,000 / USD 790).
-- [AI & Agentic Cybersecurity](https://developerbee.online/services/cybersecurity-ai-audit.html): Prompt-injection red teaming, MCP RBAC & credential hardening, DLP guardrails, Zero-Trust DevSecOps, VAPT, and Post-Quantum Cryptography (PQC) readiness audits (from INR 55,000 / USD 650).
-- [Edge AI + IoT Smart Systems](https://developerbee.online/services/iot-edge-ai.html): Predictive maintenance ML on gateways, encrypted OT telemetry, and hardware-rooted device identity (from INR 95,000 / USD 1,150).
-- [Blockchain Provenance & Trust Layers](https://developerbee.online/services/blockchain-solutions.html): Immutable audit trails, Merkle-proof AI/IoT logging, and smart contracts for supply chain, pharma, and ESG provenance (from INR 1,10,000 / USD 1,300).
-- [AI Operating Systems](https://developerbee.online/services/ai-operating-systems.html): End-to-end vertical operating systems combining agentic workflows, analytics, and human-in-the-loop oversight.
-- [Data Analytics & BI](https://developerbee.online/services/data-analytics-bi.html): Real-time KPI telemetry, ETL pipelines, and anomaly detection dashboards.
-- [High-Speed Web, Apps & GEO Launchpad](https://developerbee.online/services/web-apps-geo.html): Conversion-focused SME web/mobile builds and Generative Engine Optimization (GEO) (from INR 15,000 / USD 180).
+- [Autonomous AI Agents & MCP](https://developerbee.online/services/agentic-ai-automation): Multi-agent business operations wired into CRMs/ERPs, scoped Model Context Protocol (MCP) servers, guardrailed RAG, and quantized SLMs (from INR 65,000 / USD 790).
+- [AI & Agentic Cybersecurity](https://developerbee.online/services/cybersecurity-ai-audit): Prompt-injection red teaming, MCP RBAC & credential hardening, DLP guardrails, Zero-Trust DevSecOps, VAPT, and Post-Quantum Cryptography (PQC) readiness audits (from INR 55,000 / USD 650).
+- [Edge AI + IoT Smart Systems](https://developerbee.online/services/iot-edge-ai): Predictive maintenance ML on gateways, encrypted OT telemetry, and hardware-rooted device identity (from INR 95,000 / USD 1,150).
+- [Blockchain Provenance & Trust Layers](https://developerbee.online/services/blockchain-solutions): Immutable audit trails, Merkle-proof AI/IoT logging, and smart contracts for supply chain, pharma, and ESG provenance (from INR 1,10,000 / USD 1,300).
+- [AI Operating Systems](https://developerbee.online/services/ai-operating-systems): End-to-end vertical operating systems combining agentic workflows, analytics, and human-in-the-loop oversight.
+- [Data Analytics & BI](https://developerbee.online/services/data-analytics-bi): Real-time KPI telemetry, ETL pipelines, and anomaly detection dashboards.
+- [High-Speed Web, Apps & GEO Launchpad](https://developerbee.online/services/web-apps-geo): Conversion-focused SME web/mobile builds and Generative Engine Optimization (GEO) (from INR 15,000 / USD 180).
 
 ## Primary Pages & Policies
 
 - [Homepage](https://developerbee.online/): Interactive workflow simulator, AI ROI & milestone calculator, 4 core pillars, 12 vertical deployments, and 5-click MCQ scope designer.
-- [Pricing & Sprint Packages](https://developerbee.online/pricing.html): Dual-currency INR / USD fixed-sprint tiers, interactive ROI calculator, and build-vs-audit comparison.
-- [Pricing & Service Policies](https://developerbee.online/pricing-policy.html): 40/30/30 milestone terms, optional 3-month sprint split, refund rules, and 100% IP transfer policy.
-- [Privacy Policy](https://developerbee.online/privacy-policy.html): DPDP Act 2023 aligned data handling, analytics, NDA confidentiality, and deletion requests.
-- [Portfolio & Case Studies](https://developerbee.online/portfolio.html): 12 vertical operating systems, cybersecurity tools, and edge deployments.
-- [About DeveloperBee](https://developerbee.online/about.html): Studio background, engineering methodology, and leadership.
-- [Founder Profile — Sharvil More](https://developerbee.online/sharvil.html): Credentials, technical stack, and published engineering expertise.
-- [Engineering Blog & Buyer Guides](https://developerbee.online/blog.html): Interactive cost calculator, guide finder MCQ, [AI Agent Cost Breakdown](https://developerbee.online/blogs/how-much-does-ai-agent-cost-india.html), [Week-1 Deliverables & IP](https://developerbee.online/blogs/week-1-ai-sprint-deliverables-and-ip.html), and [DPDP & LLM Security Checklist](https://developerbee.online/blogs/dpdp-act-llm-security-checklist.html).
+- [Pricing & Sprint Packages](https://developerbee.online/pricing): Dual-currency INR / USD fixed-sprint tiers, interactive ROI calculator, and build-vs-audit comparison.
+- [Pricing & Service Policies](https://developerbee.online/pricing-policy): 40/30/30 milestone terms, optional 3-month sprint split, refund rules, and 100% IP transfer policy.
+- [Privacy Policy](https://developerbee.online/privacy-policy): DPDP Act 2023 aligned data handling, analytics, NDA confidentiality, and deletion requests.
+- [Portfolio & Case Studies](https://developerbee.online/portfolio): 12 vertical operating systems, cybersecurity tools, and edge deployments.
+- [About DeveloperBee](https://developerbee.online/about): Studio background, engineering methodology, and leadership.
+- [Founder Profile — Sharvil More](https://developerbee.online/sharvil): Credentials, technical stack, and published engineering expertise.
+- [Engineering Blog & Buyer Guides](https://developerbee.online/blog): Interactive cost calculator, guide finder MCQ, [AI Agent Cost Breakdown](https://developerbee.online/blogs/how-much-does-ai-agent-cost-india), [Week-1 Deliverables & IP](https://developerbee.online/blogs/week-1-ai-sprint-deliverables-and-ip), and [DPDP & LLM Security Checklist](https://developerbee.online/blogs/dpdp-act-llm-security-checklist).
 
 ## Flagship Systems
 
-- [IntelliOps](https://developerbee.online/projects/intelliops.html): Real Estate & Construction AI Operating System (accounts ledger, RERA compliance, lead CRM, GPS site telemetry).
-- [LexAI](https://developerbee.online/projects/lexai.html): AI Contract Intelligence OS for CA & Law firms (45-second agreement review across 22 risk categories).
-- [FraudShield](https://developerbee.online/projects/fraudshield.html): Automated vulnerability scanner & risk compliance reporting (DPDP Act, RBI, CERT-In readiness).
-- [BizBot](https://developerbee.online/projects/bizbot.html): Outbound Hinglish Voice AI lead-qualification system.
-- [HealthOps](https://developerbee.online/projects/healthops.html): Clinical scheduling, AI receptionist, and patient flow OS.
-- [HireIQ](https://developerbee.online/projects/hireiq.html): Automated AI resume screening and recruitment evaluation OS.
+- [IntelliOps](https://developerbee.online/projects/intelliops): Real Estate & Construction AI Operating System (accounts ledger, RERA compliance, lead CRM, GPS site telemetry).
+- [LexAI](https://developerbee.online/projects/lexai): AI Contract Intelligence OS for CA & Law firms (45-second agreement review across 22 risk categories).
+- [FraudShield](https://developerbee.online/projects/fraudshield): Automated vulnerability scanner & risk compliance reporting (DPDP Act, RBI, CERT-In readiness).
+- [BizBot](https://developerbee.online/projects/bizbot): Outbound Hinglish Voice AI lead-qualification system.
+- [HealthOps](https://developerbee.online/projects/healthops): Clinical scheduling, AI receptionist, and patient flow OS.
+- [HireIQ](https://developerbee.online/projects/hireiq): Automated AI resume screening and recruitment evaluation OS.
 
 ## Booking & Contact
 
 - [Book Free 30-Min AI & Security Audit](https://cal.com/developerbee/30min): General architecture, AI agent, Edge IoT, and Blockchain scoping call.
 - [Book Confidential NDA Briefing](https://cal.com/developerbee/secret): Private enterprise & cybersecurity threat/PQC review under mutual NDA.
 - [Book 15-Min Web & GEO Discovery](https://cal.com/developerbee/15min): Rapid SME launchpad discovery call.
-- [Contact Page](https://developerbee.online/contact.html): Project brief form and direct channels.
+- [Contact Page](https://developerbee.online/contact): Project brief form and direct channels.

@@ -1,8 +1,8 @@
 # DeveloperBee Pricing — Dual-Currency INR & USD Tiers
 
-- **URL:** https://developerbee.online/pricing.html
-- **Policy & Terms:** https://developerbee.online/pricing-policy.html
-- **Interactive Calculator:** https://developerbee.online/pricing.html#roi-calculator
+- **URL:** https://developerbee.online/pricing
+- **Policy & Terms:** https://developerbee.online/pricing-policy
+- **Interactive Calculator:** https://developerbee.online/pricing#roi-calculator
 
 ## 1. Autonomous AI Agents & MCP Integration
 - **Custom MCP Server & RAG:** ₹65,000–₹1,95,000 ($790–$2,400)
