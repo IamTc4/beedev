@@ -4,13 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>DPDP Act 2023 &amp; LLM Security Checklist | DeveloperBee</title>
-<meta content="Practical engineering checklist for LLM prompt injection testing, MCP RBAC permissions, PII redaction, and technical alignment with India's DPDP Act 2023." name="description"/>
-<meta content="DPDP Act 2023 AI checklist, LLM red teaming checklist India, MCP server RBAC security, prompt injection defense" name="keywords"/>
+<title>DPDP Act &amp; LLM Security Checklist | DeveloperBee</title>
+<meta content="Practical engineering checklist for LLM prompt-injection testing, MCP RBAC scoping, PII redaction, and DPDP Act compliance." name="description"/>
+<meta content="DPDP Act LLM security, prompt injection testing India, MCP RBAC hardening, AI security audit Mumbai, PII masking LLM" name="keywords"/>
 <meta content="Sharvil More" name="author"/>
 <meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/>
 <meta content="2026-12-12T18:30:00+05:30" property="article:modified_time"/>
-
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
 <script defer="" src="../static/header.js"></script>
 <link href="../static/style.css" rel="stylesheet"/>
@@ -21,16 +20,14 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
 <meta content="article" property="og:type"/>
 <meta content="https://developerbee.online/blogs/dpdp-act-llm-security-checklist" property="og:url"/>
-<meta content="DPDP Act 2023 &amp; LLM Security Checklist | DeveloperBee" property="og:title"/>
-<meta content="Practical MCP RBAC, PII redaction, and OWASP LLM red-teaming engineering checks aligned with DPDP Act 2023." property="og:description"/>
-<meta content="https://developerbee.online/static/photo/crm.webp" property="og:image"/>
+<meta content="DPDP Act &amp; LLM Security Audit Checklist | DeveloperBee" property="og:title"/>
+<meta content="Practical engineering checklist for LLM prompt-injection testing, MCP RBAC scoping, PII redaction, and DPDP Act compliance." property="og:description"/>
+<meta content="https://developerbee.online/static/photo/blog-dpdp-security.webp" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="DPDP Act 2023 &amp; LLM Security Checklist | DeveloperBee" name="twitter:title"/>
-<meta content="Practical MCP RBAC, PII redaction, and OWASP LLM red-teaming engineering checks aligned with DPDP Act 2023." name="twitter:description"/>
-<meta content="https://developerbee.online/static/photo/crm.webp" name="twitter:image"/>
-
-<link href="https://developerbee.online/blogs/dpdp-act-llm-security-checklist" rel="canonical"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">
-{
+<meta content="DPDP Act &amp; LLM Security Audit Checklist | DeveloperBee" name="twitter:title"/>
+<meta content="Practical engineering checklist for LLM prompt-injection testing, MCP RBAC scoping, PII redaction, and DPDP Act compliance." name="twitter:description"/>
+<meta content="https://developerbee.online/static/photo/blog-dpdp-security.webp" name="twitter:image"/>
+<link href="https://developerbee.online/blogs/dpdp-act-llm-security-checklist" rel="canonical"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -86,27 +83,33 @@
         "@type": "WebPage",
         "@id": "https://developerbee.online/blogs/dpdp-act-llm-security-checklist"
       },
-      "name": "DPDP Act 2023 & LLM Security Checklist: What We Actually Audit",
-      "description": "Practical engineering checklist for LLM prompt injection testing, MCP RBAC permissions, PII redaction, and technical alignment with India's DPDP Act 2023.",
-      "image": "https://developerbee.online/static/photo/crm.webp",
-      "wordCount": 537,
-      "datePublished": "2026-12-08",
-      "dateModified": "2026-12-12",
+      "name": "DPDP Act & LLM Security Checklist for Production Teams",
+      "headline": "DPDP Act & LLM Security Checklist for Production Teams",
+      "description": "Practical engineering checklist for LLM prompt-injection testing, MCP RBAC scoping, PII redaction, and DPDP Act compliance.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://developerbee.online/static/photo/blog-dpdp-security.webp",
+        "width": 1280,
+        "height": 720,
+        "caption": "Pre-LLM PII redaction and scoped MCP permissions block data exfiltration before inference."
+      },
+      "wordCount": 702,
+      "datePublished": "2026-12-08T09:00:00+05:30",
+      "dateModified": "2026-12-12T23:50:00+05:30",
       "inLanguage": "en-IN",
       "publisher": {
         "@id": "https://developerbee.online/#organization"
+      },
+      "author": {
+        "@id": "https://developerbee.online/#author"
       },
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "h1",
-          "#ai-showcase",
-          "#subpage-citability"
+          ".blog-tldr-box",
+          "#ai-showcase"
         ]
-      },
-      "headline": "DPDP Act 2023 & LLM Security Checklist: What We Actually Audit",
-      "author": {
-        "@id": "https://developerbee.online/#author"
       }
     },
     {
@@ -127,101 +130,82 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "DPDP Act 2023 & LLM Security Checklist: What We Actually Aud",
+          "name": "DPDP & LLM Security",
           "item": "https://developerbee.online/blogs/dpdp-act-llm-security-checklist"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "name": "DPDP Act 2023 & LLM Security Checklist: What We Ac FAQ",
-      "description": "Engineering scoping, pricing, and launch details for DPDP Act 2023 & LLM Security Checklist: What We Actuall.",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What does DPDP Act 2023 & LLM Security Checklist: What We Actuall cover?",
-          "text": "What does DPDP Act 2023 & LLM Security Checklist: What We Actuall cover?",
-          "dateCreated": "2026-12-08",
-          "upvoteCount": 12,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Practical engineering checklist for LLM prompt injection testing, MCP RBAC permissions, PII redaction, and technical alignment with India's DPDP Act 2023."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How to Scope and Launch This Solution in 4 Steps?",
-          "text": "How to Scope and Launch This Solution in 4 Steps?",
-          "dateCreated": "2026-12-08",
-          "upvoteCount": 10,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Book a 30-minute audit or Confidential NDA briefing, lock deliverables inside a Week-1 blueprint, test a live staging build, and roll out with full repository handover."
-          }
         }
       ]
     }
   ]
-}
-</script></head>
+}</script><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="1280" property="og:image:width"/><meta content="720" property="og:image:height"/><meta content="Architectural cybersecurity shield layers intercepting geometric packets before reaching an encrypted vault core" property="og:image:alt"/><meta content="https://developerbee.online/blogs/dpdp-act-llm-security-checklist" name="twitter:url"/><meta content="Architectural cybersecurity shield layers intercepting geometric packets before reaching an encrypted vault core" name="twitter:image:alt"/><link href="../static/blog-showcase.css" rel="stylesheet"/></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="island-header" id="mainHeader">
 <div class="island-logo">
-<a aria-label="DeveloperBee Home" href="../index.html" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" width="1024"/>
+<a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
+<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
 </a>
 </div>
 <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
 <nav aria-label="Primary navigation">
 <ul class="island-nav" id="headerNav">
-<li><a href="../index.html">Home</a></li>
+<li><a href="/">Home</a></li>
 <li tabindex="0">
-<a href="../services/index.html">Services</a>
+<a href="/services/">Services</a>
 <div class="services-dropdown">
-<a aria-label="AI Operating Systems" href="../services/ai-operating-systems.html">AI Operating Systems</a>
-<a aria-label="Agentic AI and MCP" href="../services/agentic-ai-automation.html">Agentic AI &amp; MCP</a>
-<a aria-label="Data Analytics and BI" href="../services/data-analytics-bi.html">Data Analytics &amp; BI</a>
-<a aria-label="AI and Agentic Cybersecurity" href="../services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a>
-<a aria-label="Edge AI and IoT Systems" href="../services/iot-edge-ai.html">Edge AI + IoT Systems</a>
-<a aria-label="Blockchain Provenance" href="../services/blockchain-solutions.html">Blockchain Provenance</a>
-<a aria-label="Web, Apps and GEO" href="../services/web-apps-geo.html">Web, Apps &amp; GEO</a>
+<a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
+<a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
+<a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
+<a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
+<a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI + IoT Systems</a>
+<a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
+<a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
 </div>
 </li>
-<li><a href="../portfolio.html">Portfolio</a></li>
-<li><a href="../about.html">About Us</a></li>
-<li><a href="../contact.html">Contact</a></li>
-<li><a href="../pricing.html">Pricing</a></li>
-<li><a class="nav-link" href="../blog.html">Blog</a></li>
+<li><a href="/portfolio">Portfolio</a></li>
+<li><a href="/about">About Us</a></li>
+<li><a href="/contact">Contact</a></li>
+<li><a href="/pricing">Pricing</a></li>
+<li><a class="nav-link" href="/blog">Blog</a></li>
 </ul>
 </nav>
 <div class="island-action">
-<a class="nav-contact-btn" href="../contact.html">Contact Us</a>
+<a class="nav-contact-btn" href="/contact">Contact Us</a>
 </div>
 </header>
 <main id="main-content">
 <div class="blog-container">
-<article class="blog-post">
+<article class="blog-post blog-editorial">
+
 <header class="blog-header">
-<nav aria-label="Breadcrumb" style="font-size:0.82rem;color:#8695a4;margin-bottom:10px;">
-<a href="../index.html" style="color:#5FF7FF;text-decoration:none;">Home</a> /
-    <a href="../blog.html" style="color:#5FF7FF;text-decoration:none;">Blog</a> /
-    <span aria-current="page">DPDP Act &amp; LLM Security</span>
+<span class="blog-category">AI Cybersecurity</span>
+<nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb">
+<a href="/">Home</a> <span aria-hidden="true">/</span>
+<a href="/blog">Blog</a> <span aria-hidden="true">/</span>
+<span aria-current="page">DPDP &amp; LLM Security</span>
 </nav>
-<h1 id="post-title">DPDP Act 2023 &amp; LLM Security Checklist: What We Actually Audit</h1>
-<div class="meta-info">
-<span><i class="far fa-calendar"></i> <time datetime="2026-12-12">December 12, 2026</time></span> ·
-    <span><i class="far fa-clock"></i> 6 min read</span> ·
-    <span>By <a href="../sharvil.html" style="color:#5FF7FF;text-decoration:none;">Sharvil More</a></span>
+<h1 id="post-title">DPDP Act &amp; LLM Security Checklist for Production Teams</h1>
+<div class="blog-editorial-meta-row">
+<span>By <a href="/sharvil">Sharvil More</a></span>
+<span><time datetime="2026-12-12">Updated Dec 12, 2026</time></span>
+<span class="be-meta-badge">6 min read</span>
+<span class="be-meta-badge">Verified Playbook</span>
 </div>
-<nav aria-label="Table of contents" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;font-size:0.84rem;">
-<a href="#mcp-rbac" style="color:#5FF7FF;">1. MCP RBAC</a>
-<a href="#pii-masking" style="color:#5FF7FF;">2. PII Redaction</a>
-<a href="#red-teaming" style="color:#5FF7FF;">3. Red Teaming</a>
-<a href="#security-faq" style="color:#5FF7FF;">4. FAQ</a>
-</nav>
+<div style="margin-top:1.1rem;">
+<a class="btn" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
+</div>
 </header>
-<div class="blog-content">
+<figure class="blog-cover-figure">
+<img alt="Architectural cybersecurity shield layers intercepting geometric packets before reaching an encrypted vault core" decoding="async" fetchpriority="high" height="720" src="../static/photo/blog-dpdp-security.webp" title="DPDP &amp; LLM Security — DeveloperBee" width="1280"/>
+<figcaption>Pre-LLM PII redaction and scoped MCP permissions block data exfiltration before inference.</figcaption>
+</figure>
+<div class="blog-content"><section aria-label="Executive Answer" class="blog-tldr-box">
+<span class="blog-tldr-label">Quick Answer · Executive Summary</span>
+<p>Technical security controls make DPDP Act 2023 compliance verifiable in production. Before connecting any LLM to customer tables, enforce three non-negotiables: least-privilege MCP RBAC scopes, pre-inference PII redaction, and adversarial PDF/email prompt-injection testing.</p>
+<div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>Zero Admin Keys</strong><span>Scoped per-tool RBAC only</span></div><div class="blog-tldr-kpi"><strong>Pre-LLM Masking</strong><span>PII redacted before API calls</span></div><div class="blog-tldr-kpi"><strong>₹55,000 ($650)</strong><span>Fixed red-team audit sprint</span></div></div>
+</section><nav aria-label="Table of contents" class="blog-toc">
+<div class="blog-toc-title">On This Page · DPDP &amp; LLM Security</div>
+<ol class="blog-toc-list"><li><a href="#mcp-rbac">1. Scoped MCP Tool Permissions</a></li><li><a href="#pii-masking">2. Pre-LLM PII Redaction</a></li><li><a href="#red-teaming">3. Prompt-Injection Red Teaming</a></li><li><a href="#security-faq">4. Security &amp; Hardening FAQs</a></li><li><a href="#ai-showcase">5. Test Firewall Trace Demo</a></li></ol>
+</nav>
 <p>An enterprise LLM security checklist is a concrete set of technical guardrails—covering access permissions, data masking, and prompt-injection tests—that keep customer records safe. Software engineering never replaces legal counsel; instead, we deliver verifiable code controls under India's DPDP Act 2023.</p>
 <h2 id="mcp-rbac">1. Scoped MCP Tool Permissions (Zero Over-Privilege)</h2>
 <p>Never give an AI workflow raw database admin keys. Every Model Context Protocol server we deploy enforces scoped read/write permissions, row-level tenant checks, and human confirmation before writes or exports.</p>
@@ -287,7 +271,7 @@
 <div class="ax-showcase-head">
 <div>
 <span class="ax-showcase-kicker">Interactive AI Demo · Sample Trace</span>
-<h2 id="ai-showcase-heading">Live AI Workflow &amp; ROI Showcase</h2>
+<h2 id="ai-showcase-heading">Live AI Workflow &amp; ROI Demo: DPDP &amp; LLM Security</h2>
 <p class="ax-showcase-sub">Test how DeveloperBee automates workflows related to DPDP Act 2023 &amp; LLM Security Checklist: What We Actually Audit with guardrailed MCP access, security checks, and transparent payback math.</p>
 </div>
 </div>
@@ -333,7 +317,7 @@
 </div>
 <div class="ax-scope-cta-row">
 <a class="ax-scope-cta ax-scope-cta--primary" data-role="scope-book" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
-<a class="ax-scope-cta ax-scope-cta--ghost" href="../pricing.html">View Pricing</a>
+<a class="ax-scope-cta ax-scope-cta--ghost" href="/pricing">View Pricing</a>
 </div>
 </form>
 </div>
@@ -343,7 +327,12 @@
 <p>Inspect a redacted VAPT deliverable and map prompt-injection risks before opening AI workflows to customers.</p>
 <a class="btn-primary" href="https://cal.com/developerbee/secret" rel="noopener" target="_blank">Book Confidential NDA Briefing →</a>
 </div>
-</div>
+
+<section aria-label="Related guides and next steps" class="blog-related-section">
+<h2 id="related-guides-dpdp-act-llm-security-checklist">Related Playbooks &amp; Service Pillars: DPDP &amp; LLM Security</h2>
+<p>Explore companion engineering benchmarks or review fixed-milestone execution on <a href="/services/cybersecurity-ai-audit">Explore AI Security &amp; VAPT Audits</a>.</p>
+<div class="blog-related-grid"><a class="blog-related-card" href="/blogs/website-security-checklist-for-2025"><div><span class="be-rel-tag">Checklist</span><strong>Modern Website &amp; API Security Checklist (2026)</strong></div><span>Read Guide →</span></a><a class="blog-related-card" href="/blogs/week-1-ai-sprint-deliverables-and-ip"><div><span class="be-rel-tag">Governance</span><strong>NDA Governance, Repo Custody &amp; Week-1 Deliverables</strong></div><span>Read Guide →</span></a><a class="blog-related-card" href="/blogs/how-much-does-ai-agent-cost-india"><div><span class="be-rel-tag">Pricing</span><strong>AI Security Audit &amp; Custom Build Pricing in India</strong></div><span>Read Guide →</span></a></div>
+</section></div>
 </article>
 </div>
 </main>
@@ -351,7 +340,7 @@
 <div class="footer-content">
 <div class="footer-top">
 <div class="footer-brand">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" width="1024"/>
+<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
 <span class="footer-brand-name">DeveloperBee</span>
 <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
 <span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
@@ -359,34 +348,34 @@
 <div class="footer-links">
 <h3 id="footer-quick-links">Quick Links</h3>
 <ul>
-<li><a href="../index.html">Home</a></li>
-<li><a href="../portfolio.html">Portfolio</a></li>
-<li><a href="../about.html">About Us</a></li>
-<li><a href="../pricing.html">Pricing</a></li>
-<li><a href="../blog.html">Blog</a></li>
-<li><a href="../privacy-policy.html">Privacy Policy</a></li>
-<li><a href="../terms.html">Terms of Service</a></li>
-<li><a href="../developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
+<li><a href="/">Home</a></li>
+<li><a href="/portfolio">Portfolio</a></li>
+<li><a href="/about">About Us</a></li>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/blog">Blog</a></li>
+<li><a href="/privacy-policy">Privacy Policy</a></li>
+<li><a href="/terms">Terms of Service</a></li>
+<li><a href="/developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
 </ul>
 </div>
 <div class="footer-links">
 <h3 id="footer-our-expertise">Our Expertise</h3>
 <ul>
-<li><a href="../services/ai-operating-systems.html">AI Operating Systems</a></li>
-<li><a href="../services/agentic-ai-automation.html">Autonomous AI Agents &amp; MCP</a></li>
-<li><a href="../services/cybersecurity-ai-audit.html">AI &amp; Agentic Cybersecurity</a></li>
-<li><a href="../services/iot-edge-ai.html">Edge AI + IoT Systems</a></li>
-<li><a href="../services/blockchain-solutions.html">Blockchain Provenance</a></li>
-<li><a href="../services/data-analytics-bi.html">Data Analytics &amp; BI</a></li>
-<li><a href="../services/web-apps-geo.html">Web, Apps &amp; GEO</a></li>
+<li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
+<li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
+<li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
+<li><a href="/services/iot-edge-ai">Edge AI + IoT Systems</a></li>
+<li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
+<li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
+<li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
 </ul>
 </div>
 <div class="footer-links">
 <h3 id="footer-locations">Locations</h3>
 <ul>
-<li><a href="../geo/mumbai.html">Mumbai (HQ)</a></li>
-<li><a href="../geo/andheri.html">Andheri East</a></li>
-<li><a href="../geo/bandra.html">Bandra West</a></li>
+<li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
+<li><a href="/geo/andheri">Andheri East</a></li>
+<li><a href="/geo/bandra">Bandra West</a></li>
 </ul>
 </div>
 <div class="footer-contact">

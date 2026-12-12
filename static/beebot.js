@@ -137,11 +137,11 @@ Key Guidelines for Responses:
 - Examples of links to use:
   - Free 30-min AI & Security Audit: <a href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="color:#5FF7FF;text-decoration:underline;">Book 30-Min Audit</a>
   - Confidential NDA Briefing: <a href="https://cal.com/developerbee/secret" target="_blank" rel="noopener" style="color:#5FF7FF;text-decoration:underline;">NDA Briefing</a>
-  - Contact Page: <a href="contact.html" style="color:#5FF7FF;text-decoration:underline;">Contact Page</a>
-  - About our team and company: <a href="about.html" style="color:#5FF7FF;text-decoration:underline;">About Us</a>
-  - Founder Sharvil More's profile: <a href="sharvil.html" style="color:#5FF7FF;text-decoration:underline;">Sharvil's Profile</a>
-  - Our pricing details: <a href="pricing.html" style="color:#5FF7FF;text-decoration:underline;">Pricing Page</a>
-  - Our portfolio: <a href="portfolio.html" style="color:#5FF7FF;text-decoration:underline;">Portfolio Page</a>
+  - Contact Page: <a href="/contact" style="color:#5FF7FF;text-decoration:underline;">Contact Page</a>
+  - About our team and company: <a href="/about" style="color:#5FF7FF;text-decoration:underline;">About Us</a>
+  - Founder Sharvil More's profile: <a href="/sharvil" style="color:#5FF7FF;text-decoration:underline;">Sharvil's Profile</a>
+  - Our pricing details: <a href="/pricing" style="color:#5FF7FF;text-decoration:underline;">Pricing Page</a>
+  - Our portfolio: <a href="/portfolio" style="color:#5FF7FF;text-decoration:underline;">Portfolio Page</a>
 - Use <strong> or <b> tags for bolding key terms.
 - Be polite, professional, and act as a representative of DeveloperBee.
 - Proactively guide users to book on Cal.com or contact DeveloperBee at hello@developerbee.online or via WhatsApp (+91 7021975373).
@@ -437,16 +437,16 @@ Key Guidelines for Responses:
     // =========================================================================
     (function initPopupCro() {
         const path = (window.location.pathname || '/').toLowerCase();
-        const isExcluded = /\/(contact|pricing-policy|link-in-bio|404)\.html$/i.test(path);
+        const isExcluded = /\/(contact|pricing-policy|link-in-bio|404)(?:\.html)?$/i.test(path);
         if (isExcluded) return;
 
         const isExitTarget =
-            /\/(pricing|portfolio)\.html$/i.test(path) ||
+            /\/(pricing|portfolio)(?:\.html)?$/i.test(path) ||
             /\/services\/?$/i.test(path) ||
-            /\/services\/.+\.html$/i.test(path);
+            /\/services\/.+(?:\.html)?$/i.test(path);
         const isSlideTarget =
-            /\/blog\.html$/i.test(path) ||
-            /\/(blogs|projects)\/.+\.html$/i.test(path);
+            /\/blog(?:\.html)?$/i.test(path) ||
+            /\/(blogs|projects)\/.+(?:\.html)?$/i.test(path);
 
         if (!isExitTarget && !isSlideTarget) return;
 

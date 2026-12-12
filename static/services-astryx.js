@@ -204,31 +204,31 @@
       name: 'Agentic AI & MCP Automation',
       timeline: '3–4 Weeks',
       week1: 'Click-through workflow map, MCP connector spec, and fixed 40/30/30 milestone quote.',
-      link: 'agentic-ai-automation.html'
+      link: '/services/agentic-ai-automation'
     },
     analytics: {
       name: 'Data Analytics & Live BI',
       timeline: '2–3 Weeks',
       week1: 'Tally / ERP schema audit, KPI metric dictionary, and live prototype board.',
-      link: 'data-analytics-bi.html'
+      link: '/services/data-analytics-bi'
     },
     security: {
       name: 'Cybersecurity & AI Security Audit',
       timeline: '1–2 Weeks',
       week1: 'OWASP LLM red-team scan, RBAC permission review, and prioritized fix report.',
-      link: 'cybersecurity-ai-audit.html'
+      link: '/services/cybersecurity-ai-audit'
     },
     iot: {
       name: 'IoT & Edge AI Systems',
       timeline: '4–6 Weeks',
       week1: 'Sensor telemetry spec, edge model benchmark, and field POC scope.',
-      link: 'iot-edge-ai.html'
+      link: '/services/iot-edge-ai'
     },
     web: {
       name: 'Web, Apps & GEO Launchpad',
       timeline: '2–3 Weeks',
       week1: 'Sub-second Next.js wireframe, Schema.org graph, and AI search metadata.',
-      link: 'web-apps-geo.html'
+      link: '/services/web-apps-geo'
     }
   };
 
