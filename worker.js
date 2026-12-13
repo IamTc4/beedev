@@ -322,6 +322,18 @@ export default {
     const url = new URL(request.url);
     const { pathname } = url;
 
+    if (url.hostname === 'www.developerbee.online') {
+      const targetPath = pathname.endsWith('.html') && pathname !== '/404.html'
+        ? (pathname === '/index.html' ? '/' : pathname.slice(0, -5))
+        : pathname;
+      return Response.redirect(`https://developerbee.online${targetPath}${url.search}`, 301);
+    }
+
+    if ((request.method === 'GET' || request.method === 'HEAD') && pathname.endsWith('.html') && pathname !== '/404.html') {
+      const cleanPath = pathname === '/index.html' ? '/' : pathname.slice(0, -5);
+      return Response.redirect(`${url.origin}${cleanPath}${url.search}`, 301);
+    }
+
     if (pathname === '/mcp/server-card') {
       if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
       return jsonResponse(SERVER_CARD, 200, { 'content-type': 'application/mcp-server-card+json; charset=utf-8' });

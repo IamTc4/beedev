@@ -23,7 +23,7 @@
       "/mcp",
       "/mcp/*",
       "/",
-      "/index.html",
+      "/*.html",
       "/about",
       "/blog",
       "/contact",
