@@ -8,6 +8,7 @@
 <meta content="Profile of Sharvil More, Founder &amp; AI Systems Builder at DeveloperBee. Built 50+ AI workflows, security audits, and Edge systems." name="description">
 <meta content="Sharvil More, AI Systems Builder, DeveloperBee founder, IIT Madras Data Science, Cybersecurity Mumbai, AI agent developer India" name="keywords">
 <link href="https://developerbee.online/sharvil" rel="canonical"/>
+<link href="https://developerbee.online/sharvil.md" rel="alternate" type="text/markdown"/>
 <!-- Open Graph / Facebook -->
 <meta content="profile" property="og:type"/>
 <meta content="https://developerbee.online/sharvil" property="og:url"/>
@@ -2089,6 +2090,7 @@
 <link href="static/services-astryx.css" rel="stylesheet">
 </link></link></meta></meta></head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="island-header" id="mainHeader">
 <div class="island-logo">
 <a href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
@@ -2098,6 +2100,7 @@
 <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0">
 <span></span><span></span><span></span>
 </button>
+<nav aria-label="Primary navigation">
 <ul class="island-nav" id="headerNav">
 <li><a href="/">Home</a></li>
 <li tabindex="0">
@@ -2118,11 +2121,12 @@
 <li><a href="/pricing">Pricing</a></li>
 <li><a class="nav-link" href="/blog">Blog</a></li>
 </ul>
+</nav>
 <div class="island-action">
 <a class="nav-contact-btn" href="/contact">Contact Us</a>
 </div>
 </header>
-<main>
+<main id="main-content">
 <!-- HERO -->
 <section id="hero">
 <canvas id="neural"></canvas>
@@ -2915,22 +2919,22 @@
 </a>
 </div>
 </div>
-<form class="contact-form" onsubmit="handleSubmit(event)">
+<form class="contact-form" id="founderContactForm" onsubmit="handleSubmit(event)" tooldescription="Prepare an inquiry brief for DeveloperBee founder Sharvil More and display booking, email, and WhatsApp follow-up links for user confirmation." toolname="submit_founder_inquiry">
 <div class="form-group">
-<label class="form-label">Your Name</label>
-<input class="form-input" id="f-name" placeholder="Rahul Mehta" required="" type="text"/>
+<label class="form-label" for="f-name">Your Name</label>
+<input class="form-input" id="f-name" name="name" placeholder="Rahul Mehta" required="" toolparamdescription="Full name of the person reaching out." type="text"/>
 </div>
 <div class="form-group">
-<label class="form-label">Company &amp; Industry</label>
-<input class="form-input" id="f-company" placeholder="Mehta Constructions · Real Estate" required="" type="text"/>
+<label class="form-label" for="f-company">Company &amp; Industry</label>
+<input class="form-input" id="f-company" name="company" placeholder="Mehta Constructions · Real Estate" required="" toolparamdescription="Company name and business sector or vertical." type="text"/>
 </div>
 <div class="form-group">
-<label class="form-label">Email</label>
-<input class="form-input" id="f-email" placeholder="rahul@mehtaconstructions.com" required="" type="email"/>
+<label class="form-label" for="f-email">Email</label>
+<input class="form-input" id="f-email" name="email" placeholder="rahul@mehtaconstructions.com" required="" toolparamdescription="Work or business email address." type="email"/>
 </div>
 <div class="form-group">
-<label class="form-label">What's your biggest operational problem?</label>
-<textarea class="form-textarea" id="f-problem" placeholder="We manage 4 sites and have no visibility on procurement spend until month end..." required=""></textarea>
+<label class="form-label" for="f-problem">What's your biggest operational problem?</label>
+<textarea class="form-textarea" id="f-problem" name="problem" placeholder="We manage 4 sites and have no visibility on procurement spend until month end..." required="" toolparamdescription="Description of the operational bottleneck, stack, or workflow to automate."></textarea>
 </div>
 <button class="form-submit" type="submit">Send Message →</button>
 </form>

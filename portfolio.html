@@ -12,6 +12,7 @@
 <meta content="2026-04-01T09:00:00+05:30" property="article:published_time"/>
 <meta content="2026-12-12T18:20:00+05:30" property="article:modified_time"/>
 <link href="https://developerbee.online/portfolio" rel="canonical"/>
+<link href="https://developerbee.online/portfolio.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
 <meta content="software case studies, AI portfolio projects, web development case studies, app systems DeveloperBee" name="keywords"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
@@ -932,16 +933,19 @@
         matcherForm.addEventListener('change', updateMatcher);
       }
 
-      if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+      const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+      if (mc && typeof mc.registerTool === 'function') {
         try {
-          navigator.modelContext.registerTool({
+          mc.registerTool({
             name: 'filter_case_studies',
+            title: 'Filter DeveloperBee Case Studies',
             description: 'Filters portfolio case studies by engineering category and returns matching case study guidance by sector.',
+            annotations: { readOnlyHint: true },
             inputSchema: {
               type: 'object',
               properties: {
-                category: { type: 'string', enum: ['all', 'web-development', 'ui-ux', 'branding', 'automation', 'analytics'] },
-                sector: { type: 'string', enum: ['fintech', 'healthcare', 'ecommerce', 'manufacturing', 'saas'] }
+                category: { type: 'string', enum: ['all', 'web-development', 'ui-ux', 'branding', 'automation', 'analytics'], description: 'Portfolio engineering category filter.' },
+                sector: { type: 'string', enum: ['fintech', 'healthcare', 'ecommerce', 'manufacturing', 'saas'], description: 'Target industry sector for matching case studies.' }
               }
             },
             execute: (args) => {

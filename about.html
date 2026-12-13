@@ -33,6 +33,7 @@
 <meta content="2026-04-01T09:00:00+05:30" property="article:published_time"/>
 <meta content="2026-12-12T18:35:00+05:30" property="article:modified_time"/>
 <link href="https://developerbee.online/about" rel="canonical"/>
+<link href="https://developerbee.online/about.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
 <meta content="about DeveloperBee, Sharvil More, autonomous AI agents, agentic cybersecurity, edge AI IoT, blockchain provenance" name="keywords"/>
 <link href="static/style.css" rel="stylesheet"/>
@@ -604,12 +605,21 @@
           form.addEventListener('change', updateFit);
           updateFit();
         }
-        if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+        var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+        if (mc && typeof mc.registerTool === 'function') {
           try {
-            navigator.modelContext.registerTool({
+            mc.registerTool({
               name: 'check_studio_fit',
+              title: 'Check DeveloperBee Studio Fit',
               description: 'Checks engagement fit and returns Week-1 proof summary and booking link.',
-              inputSchema: { type: 'object', properties: { need: { type: 'string' }, governance: { type: 'string' } } },
+              annotations: { readOnlyHint: true },
+              inputSchema: {
+                type: 'object',
+                properties: {
+                  need: { type: 'string', enum: ['ai-ops', 'security-audit', 'edge-iot', 'web-geo'], description: 'Primary engineering need: ai-ops, security-audit, edge-iot, or web-geo.' },
+                  governance: { type: 'string', enum: ['standard-sow', 'mutual-nda'], description: 'Security and governance mode: standard-sow or mutual-nda.' }
+                }
+              },
               execute: function (args) {
                 if (needEl && args.need) needEl.value = args.need;
                 if (govEl && args.governance) govEl.value = args.governance;

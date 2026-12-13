@@ -862,18 +862,21 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ========================================================================
      8. Imperative WebMCP Tool Registration (AI Agent Interactivity)
      ======================================================================== */
-  if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+  const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+  if (mc && typeof mc.registerTool === 'function') {
     try {
-      navigator.modelContext.registerTool({
+      mc.registerTool({
         name: 'calculate_ai_roi',
+        title: 'Calculate AI Project ROI & Payback',
         description: 'Estimate monthly net savings, payback weeks, and 40/30/30 milestone split for an AI agent, security audit, edge IoT, or web sprint.',
+        annotations: { readOnlyHint: true },
         inputSchema: {
           type: 'object',
           properties: {
-            pillar: { type: 'string', enum: ['agents', 'multi', 'security', 'edge', 'blockchain', 'web'] },
-            teamSize: { type: 'number' },
-            hoursPerWeek: { type: 'number' },
-            currency: { type: 'string', enum: ['INR', 'USD'] }
+            pillar: { type: 'string', enum: ['agents', 'multi', 'security', 'edge', 'blockchain', 'web'], description: 'Target engineering pillar: agents, multi, security, edge, blockchain, or web.' },
+            teamSize: { type: 'number', description: 'Number of team members performing the manual workflow.' },
+            hoursPerWeek: { type: 'number', description: 'Weekly manual hours spent per team member.' },
+            currency: { type: 'string', enum: ['INR', 'USD'], description: 'Output currency for build cost and monthly savings: INR or USD.' }
           }
         },
         execute: async ({ pillar = 'agents', teamSize = 4, hoursPerWeek = 6, currency = 'INR' }) => {
@@ -883,16 +886,19 @@ document.addEventListener('DOMContentLoaded', () => {
           const runCost = currency === 'USD' ? t.runUsd : t.runInr;
           const netMonth = Math.max(0, Math.round(teamSize * hoursPerWeek * 4.33 * 0.75 * rate - runCost));
           const paybackWeeks = netMonth > 0 ? Math.max(1, Math.round((projectCost / netMonth) * 4.33)) : 0;
-          return { pillar: t.name, currency, projectCost, runCostMonthly: runCost, netMonthlySavings: netMonth, paybackWeeks, bookingUrl: t.cal };
+          const payload = { pillar: t.name, currency, projectCost, runCostMonthly: runCost, netMonthlySavings: netMonth, paybackWeeks, bookingUrl: t.cal };
+          return { content: [{ type: 'text', text: JSON.stringify(payload) }] };
         }
       });
 
-      navigator.modelContext.registerTool({
+      mc.registerTool({
         name: 'search_faq',
+        title: 'Search DeveloperBee Pricing & Engineering FAQs',
         description: 'Search DeveloperBee pricing, Week-1 deliverables, IP ownership, and engineering FAQs.',
+        annotations: { readOnlyHint: true },
         inputSchema: {
           type: 'object',
-          properties: { query: { type: 'string' } },
+          properties: { query: { type: 'string', description: 'Topic or keyword to search in FAQs (e.g. Week-1, IP, DPDP, refund, SLA).' } },
           required: ['query']
         },
         execute: async ({ query = '' }) => {
@@ -902,7 +908,7 @@ document.addEventListener('DOMContentLoaded', () => {
             answer: (el.querySelector('.faq-answer, .ax-dd-q-ans')?.textContent || '').trim()
           }));
           const matches = items.filter((it) => !needle || it.question.toLowerCase().includes(needle) || it.answer.toLowerCase().includes(needle));
-          return { matches: matches.slice(0, 6) };
+          return { content: [{ type: 'text', text: JSON.stringify({ matches: matches.slice(0, 6) }) }] };
         }
       });
     } catch (_) {

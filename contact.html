@@ -35,6 +35,7 @@
 <!-- Open Graph / Facebook -->
 <meta content="en_IN" property="og:locale"/>
 <link href="https://developerbee.online/contact" rel="canonical"/>
+<link href="https://developerbee.online/contact.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
 <meta content="contact web developers Mumbai, hire AI developers India, digital agency contact Mumbai, Andheri web design studio" name="keywords"/>
 <script type="application/ld+json">
@@ -543,11 +544,14 @@
 <script defer="" src="static/script.js"></script>
 <script>
       document.addEventListener('DOMContentLoaded', function () {
-        if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+        var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+        if (mc && typeof mc.registerTool === 'function') {
           try {
-            navigator.modelContext.registerTool({
+            mc.registerTool({
               name: 'get_booking_links',
+              title: 'Get DeveloperBee Booking & Contact Channels',
               description: 'Returns DeveloperBee direct booking URLs (15-min Web/GEO, 30-min AI Audit, Confidential NDA Briefing) and direct contact channels.',
+              annotations: { readOnlyHint: true },
               inputSchema: { type: 'object', properties: {} },
               execute: function () {
                 return { content: [{ type: 'text', text: JSON.stringify({ aiAudit: 'https://cal.com/developerbee/30min', webDiscovery: 'https://cal.com/developerbee/15min', ndaBriefing: 'https://cal.com/developerbee/secret', whatsapp: 'https://wa.me/917021975373', email: 'hello@developerbee.online' }) }] };

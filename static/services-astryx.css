@@ -1296,3 +1296,52 @@
   .ax-svc-eyebrow .ax-dot, .ax-hero-enter, .ax-hero-enter-delay-1, .ax-hero-enter-delay-2 { animation: none; }
   .ax-svc-card, .ax-svc-card::before, .ax-svc-ic, .ax-svc-foot i, .ax-process-rail-fill { transition: none; }
 }
+
+/* ── Accessibility Landmarks & Skip Link ── */
+.island-header nav {
+  display: contents;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 10050;
+}
+
+.skip-link:focus-visible {
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  opacity: 1;
+  pointer-events: auto;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--ax-accent, #5ff7ff);
+  color: #04080c;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+}

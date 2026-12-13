@@ -111,16 +111,19 @@
       });
       updateScope();
 
-      if (idx === 0 && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+      const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+      if (idx === 0 && mc && typeof mc.registerTool === 'function') {
         try {
-          navigator.modelContext.registerTool({
+          mc.registerTool({
             name: 'simulate_ai_showcase',
+            title: 'Simulate AI Workflow & Payback',
             description: 'Simulates an AI workflow trace or calculates net monthly operational savings and recommended audit track.',
+            annotations: { readOnlyHint: true },
             inputSchema: {
               type: 'object',
               properties: {
-                teamSize: { type: 'number', description: 'Weekly manual team hours saved (15, 30, 60)' },
-                deployMode: { type: 'string', enum: ['standard', 'nda'] }
+                teamSize: { type: 'number', description: 'Weekly manual team hours saved (15, 30, 60).' },
+                deployMode: { type: 'string', enum: ['standard', 'nda'], description: 'Deployment confidentiality tier: standard or nda.' }
               }
             },
             execute: function (args) {

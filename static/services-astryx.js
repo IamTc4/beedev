@@ -292,17 +292,20 @@
     renderRecommendation();
   }
 
-  if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+  const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+  if (mc && typeof mc.registerTool === 'function') {
     try {
-      navigator.modelContext.registerTool({
+      mc.registerTool({
         name: 'recommend_service_system',
+        title: 'Recommend DeveloperBee Service System',
         description: 'Recommends the right DeveloperBee AI system, timeline, and booking route from bottleneck, stack, and compliance tier.',
+        annotations: { readOnlyHint: true },
         inputSchema: {
           type: 'object',
           properties: {
-            goal: { type: 'string', enum: ['automation', 'analytics', 'security', 'iot', 'web'] },
-            stack: { type: 'string', enum: ['whatsapp', 'crm', 'erp', 'custom'] },
-            sensitivity: { type: 'string', enum: ['standard', 'dpdp', 'nda'] }
+            goal: { type: 'string', enum: ['automation', 'analytics', 'security', 'iot', 'web'], description: 'Primary operational goal: automation, analytics, security, iot, or web.' },
+            stack: { type: 'string', enum: ['whatsapp', 'crm', 'erp', 'custom'], description: 'Primary existing software stack: whatsapp, crm, erp, or custom.' },
+            sensitivity: { type: 'string', enum: ['standard', 'dpdp', 'nda'], description: 'Data governance and confidentiality level: standard, dpdp, or nda.' }
           },
           required: ['goal']
         },

@@ -27,7 +27,8 @@
 <meta content="AI Agent Cost in India: Build &amp; Token Guide | DeveloperBee" name="twitter:title"/>
 <meta content="Transparent Indian AI agent cost breakdown: ₹65,000 fixed build sprints, ₹3,500-₹8,500 API costs, and 3-month split terms." name="twitter:description"/>
 <meta content="https://developerbee.online/static/photo/blog-ai-agent-cost.webp" name="twitter:image"/>
-<link href="https://developerbee.online/blogs/how-much-does-ai-agent-cost-india" rel="canonical"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
+<link href="https://developerbee.online/blogs/how-much-does-ai-agent-cost-india" rel="canonical"/>
+<link href="https://developerbee.online/blogs/how-much-does-ai-agent-cost-india.md" rel="alternate" type="text/markdown"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -459,12 +460,21 @@ document.addEventListener('DOMContentLoaded', function () {
     form.addEventListener('input', render);
     render();
   }
-  if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+  var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+  if (mc && typeof mc.registerTool === 'function') {
     try {
-      navigator.modelContext.registerTool({
+      mc.registerTool({
         name: 'estimate_agent_payback',
+        title: 'Estimate AI Agent Monthly Payback',
         description: 'Calculates net INR monthly savings and break-even weeks on a ₹65,000 AI build after deducting ₹4,500 API token run cost.',
-        inputSchema: { type: 'object', properties: { hoursPerWeek: { type: 'number' }, hourlyRateInr: { type: 'number' } } },
+        annotations: { readOnlyHint: true },
+        inputSchema: {
+          type: 'object',
+          properties: {
+            hoursPerWeek: { type: 'number', description: 'Weekly manual team hours saved across follow-ups or data entry.' },
+            hourlyRateInr: { type: 'number', description: 'Average blended hourly team cost in INR.' }
+          }
+        },
         execute: function (args) {
           var res = calcPayback(Number(args.hoursPerWeek || 24), Number(args.hourlyRateInr || 600));
           return { content: [{ type: 'text', text: JSON.stringify(res) }] };
