@@ -26,7 +26,7 @@ Phone / WhatsApp: +91 7021975373
 - [Pricing & Sprint Packages](https://developerbee.online/pricing): Dual-currency INR / USD fixed-sprint tiers, interactive ROI calculator, and build-vs-audit comparison.
 - [Pricing & Service Policies](https://developerbee.online/pricing-policy): 40/30/30 milestone terms, optional 3-month sprint split, refund rules, and 100% IP transfer policy.
 - [Privacy Policy](https://developerbee.online/privacy-policy): DPDP Act 2023 aligned data handling, analytics, NDA confidentiality, and deletion requests.
-- [Portfolio & Case Studies](https://developerbee.online/portfolio): 12 vertical operating systems, cybersecurity tools, and edge deployments.
+- [Portfolio & Case Studies](https://developerbee.online/portfolio): 9 Agent Harness & MCP Reference Builds (TallyBridge MCP, ITC Rakshak Agent, PayOps Guard, WhatsApp CRM Lead Agent, MCP Attack Lab, DeveloperBee Skills Library, Private Agent Workspace, Factory Edge MCP, AgentOps Console), 12 delivered case studies, and 50 industry blueprints.
 - [About DeveloperBee](https://developerbee.online/about): Studio background, engineering methodology, and leadership.
 - [Founder Profile — Sharvil More](https://developerbee.online/sharvil): Credentials, technical stack, and published engineering expertise.
 - [Engineering Blog & Buyer Guides](https://developerbee.online/blog): Interactive cost calculator, guide finder MCQ, [AI Agent Cost Breakdown](https://developerbee.online/blogs/how-much-does-ai-agent-cost-india), [Week-1 Deliverables & IP](https://developerbee.online/blogs/week-1-ai-sprint-deliverables-and-ip), and [DPDP & LLM Security Checklist](https://developerbee.online/blogs/dpdp-act-llm-security-checklist).

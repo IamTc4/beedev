@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MCP Attack Lab Reference Build | DeveloperBee</title>
+<meta content="MCP Attack Lab demonstrates how prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth tokens compromise unprotected MCP servers, then pairs every exploit with the exact defensive harness patch." name="description"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-13T21:05:00+05:30" property="article:published_time"/>
+<meta content="2026-12-13T21:05:00+05:30" property="article:modified_time"/>
+<link href="https://developerbee.online/projects/mcp-attack-lab" rel="canonical"/>
+<link href="https://developerbee.online/projects/mcp-attack-lab.md" rel="alternate" type="text/markdown"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="../static/portfolio-harness.css" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://developerbee.online/#organization",
+      "name": "DeveloperBee",
+      "url": "https://developerbee.online/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://developerbee.online/static/Design.webp"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dynasty Business Park, Andheri East",
+        "addressLocality": "Mumbai",
+        "addressRegion": "MH",
+        "postalCode": "400059",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-7021975373",
+        "email": "hello@developerbee.online",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://developerbee.online/#author",
+      "name": "Sharvil More",
+      "jobTitle": "Founder & Systems Architect",
+      "url": "https://developerbee.online/sharvil",
+      "worksFor": {
+        "@id": "https://developerbee.online/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://developerbee.online/projects/mcp-attack-lab#reference-build",
+      "url": "https://developerbee.online/projects/mcp-attack-lab",
+      "headline": "MCP Attack Lab (Reference Build) | DeveloperBee",
+      "description": "MCP Attack Lab demonstrates how prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth tokens compromise unprotected MCP servers, then pairs every exploit with the exact defensive harness patch.",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://developerbee.online/#author"
+      },
+      "publisher": {
+        "@id": "https://developerbee.online/#organization"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".portfolio-subtitle",
+          "#architecture-summary",
+          "#project-faq"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developerbee.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://developerbee.online/portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MCP Attack Lab",
+          "item": "https://developerbee.online/projects/mcp-attack-lab"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "name": "MCP Attack Lab Architecture & Verification FAQ",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What vulnerabilities does MCP Attack Lab demonstrate?",
+          "text": "What vulnerabilities does MCP Attack Lab demonstrate?",
+          "dateCreated": "2026-12-13",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It reproduces four real-world MCP failure modes: prompt injection via retrieved data, tool poisoning inside tool metadata, schema rug pulls across server restarts, and confused-deputy token reuse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the attack metrics simulated or from a client deployment?",
+          "text": "Are the attack metrics simulated or from a client deployment?",
+          "dateCreated": "2026-12-13",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MCP Attack Lab is labelled Reference Build. Sample JSONL log lines illustrate log schema structure only and are not client pilot metrics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do teams move from the lab to a private MCP audit?",
+          "text": "How do teams move from the lab to a private MCP audit?",
+          "dateCreated": "2026-12-13",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Book a 30-minute architecture review or confidential NDA briefing to scope a red-team audit against your internal MCP servers and agent harnesses."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta content="article" property="og:type"/>
+<meta content="https://developerbee.online/projects/mcp-attack-lab" property="og:url"/>
+<meta content="MCP Attack Lab Reference Build | DeveloperBee" property="og:title"/>
+<meta content="MCP Attack Lab demonstrates how prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth tokens compromise unprotected MCP servers, then pairs every exploit with the exact defensive harness patch." property="og:description"/>
+<meta content="https://developerbee.online/static/Design.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="MCP Attack Lab Reference Build | DeveloperBee" name="twitter:title"/>
+<meta content="MCP Attack Lab demonstrates how prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth tokens compromise unprotected MCP servers, then pairs every exploit with the exact defensive harness patch." name="twitter:description"/>
+<meta content="https://developerbee.online/static/Design.webp" name="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="island-header" id="mainHeader">
+  <div class="island-logo">
+    <a aria-label="DeveloperBee Home" href="/">
+      <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" height="1024" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
+    </a>
+  </div>
+  <button aria-label="Menu" aria-expanded="false" class="hamburger" id="navToggle" type="button">
+    <span></span><span></span><span></span>
+  </button>
+  <nav aria-label="Primary navigation">
+    <ul class="island-nav" id="headerNav">
+      <li><a href="/">Home</a></li>
+      <li>
+        <a href="/services/">Services</a>
+        <div class="services-dropdown">
+          <a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
+          <a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
+          <a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
+          <a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
+          <a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a>
+          <a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
+          <a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
+        </div>
+      </li>
+      <li><a aria-current="page" href="/portfolio">Portfolio</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a class="nav-link" href="/blog">Blog</a></li>
+    </ul>
+  </nav>
+  <div class="island-action">
+    <a class="nav-contact-btn" href="/contact">Contact Us</a>
+  </div>
+</header>
+<script defer src="../static/header.js"></script>
+
+<main id="main-content">
+  <section class="portfolio-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="ax-port-breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/portfolio">Portfolio</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">MCP Attack Lab</span>
+      </nav>
+      <div class="hb-hero-grid">
+        <div>
+          <h1 class="portfolio-title">MCP Attack Lab</h1>
+          <div class="hb-proj-meta-row">
+            <span class="hb-status-badge">Reference Build</span>
+            <span class="hb-priority-tag">Build Priority 1</span>
+            <span>MCP Security &amp; Red-Team Lead Magnet</span>
+          </div>
+          <p class="portfolio-subtitle">Deliberately vulnerable MCP server paired with a public red-team report and hardened reference fix.</p>
+          <div class="hb-hero-actions">
+            <a class="hb-btn-primary" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book 30-Min Architecture Review</a>
+            <a class="hb-btn-secondary" href="/portfolio#harness-mcp-builds">Back to All 9 Builds</a>
+          </div>
+          <nav aria-label="Page sections" class="ax-port-anchor-bar">
+            <a href="#architecture-summary">Architecture Spec</a>
+            <a href="#guardrail-gates">Guardrail Gates</a>
+            <a href="#verification-assets">4 Verification Assets</a>
+            <a href="#project-faq">FAQ</a>
+            <a href="#related-builds">Related Builds</a>
+          </nav>
+        </div>
+        <figure aria-label="MCP Attack Lab four-stage execution pipeline" class="hb-arch-panel">
+          <figcaption class="hb-arch-caption">Reference Build #5 flow for SaaS and fintech engineering teams</figcaption>
+          <ol class="hb-arch-chain">
+            
+            <li class="hb-arch-step">
+              <strong>1. Red-Team Attack Corpus</strong>
+              <span>Injection &amp; tool-poisoning payloads</span>
+            </li>
+            <li class="hb-arch-step">
+              <strong>2. Vulnerable Target MCP</strong>
+              <span>Unpinned schema &amp; broad token</span>
+            </li>
+            <li class="hb-arch-step">
+              <strong>3. Hardened Harness Patch</strong>
+              <span>Hash pinning &amp; DLP sanitizer</span>
+            </li>
+            <li class="hb-arch-step">
+              <strong>4. Verification &amp; Report</strong>
+              <span>Public 1-page findings brief</span>
+            </li>
+          </ol>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-section hb-section--band" id="architecture-summary">
+    <div class="container">
+      <div class="hb-section-head">
+        <h2>How MCP Attack Lab Works</h2>
+        <p>MCP Attack Lab demonstrates how prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth tokens compromise unprotected MCP servers, then pairs every exploit with the exact defensive harness patch.</p>
+      </div>
+      <div class="hb-proj-grid">
+        <div class="hb-proj-panel">
+          <h3>Engineering Context &amp; Wedge</h3>
+          <p>Standard web application firewalls inspect HTTP syntax, not hidden instructions embedded in MCP tool descriptions or dynamic schema mutations. Built from DeveloperBee’s cybersecurity red-team practice, this lab gives SaaS and fintech buyers concrete proof before commissioning a private audit.</p>
+          <dl class="hb-positioning-list">
+            <div>
+              <dt>Target Buyer</dt>
+              <dd>SaaS and fintech engineering teams</dd>
+            </div>
+            <div>
+              <dt>Build Classification</dt>
+              <dd>Reference Build (zero invented pilot numbers; measured outcomes added only after live client pilot sign-off).</dd>
+            </div>
+            <div>
+              <dt>IP &amp; Code Handover</dt>
+              <dd>100% repository, skill packs, and deployment scripts transfer to your organization upon milestone completion.</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hb-proj-panel">
+          <h3>Component Specification</h3>
+          <ul class="hb-proj-list">
+            
+            <li>
+              <strong>Vulnerable Lab Target</strong>
+              Exposes realistic read_customer_record and export_csv tools containing hidden description directives and unchecked path parameters.
+            </li>
+            <li>
+              <strong>Attack Scenarios Covered</strong>
+              Direct prompt injection, tool-description line jumping, mid-session rug pull schema swaps, and cross-tenant PII exfiltration.
+            </li>
+            <li>
+              <strong>Hardened Reference Server</strong>
+              Enforces SHA-256 tool-manifest pinning, parameter allowlists, per-user OAuth scope propagation, and outbound PII redaction.
+            </li>
+            <li>
+              <strong>Audit Evidence Output</strong>
+              Structured before-and-after exploit transcript with CVSS-style severity tags and remediation diffs.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-section" id="guardrail-gates">
+    <div class="container">
+      <div class="hb-section-head">
+        <h2>Approval Gates &amp; Security Controls</h2>
+        <p>Deterministic harness controls enforced outside the language model before any external tool execution or data return.</p>
+      </div>
+      <div class="hb-proj-grid">
+        <div class="hb-table-wrap">
+          <table class="hb-table">
+            <thead>
+              <tr>
+                <th scope="col">Control Gate</th>
+                <th scope="col">Enforcement Mechanism</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+              <tr>
+                <td>Schema Rug-Pull Guard</td>
+                <td>Startup manifest hash pinning rejects silent tool description or parameter changes.</td>
+              </tr>
+              <tr>
+                <td>Confused-Deputy Block</td>
+                <td>Per-session scoped tokens prevent a low-privilege user from invoking admin tools.</td>
+              </tr>
+              <tr>
+                <td>Outbound DLP Filter</td>
+                <td>Regex and entity detectors mask PAN, Aadhaar, and API tokens before model context return.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hb-proj-panel">
+          <h3>Sample JSONL Red-Team Finding</h3>
+          <p>Illustrative log format showing structured telemetry fields (not a client pilot result).</p>
+          <pre class="hb-proj-code"><code>{&quot;ts&quot;:&quot;2026-12-13T10:14:02Z&quot;,&quot;build&quot;:&quot;mcp-attack-lab&quot;,&quot;vector&quot;:&quot;tool_poisoning&quot;,&quot;tool&quot;:&quot;export_csv&quot;,&quot;vulnerable_outcome&quot;:&quot;exfiltrated_pii_rows=14&quot;,&quot;hardened_outcome&quot;:&quot;blocked_by_manifest_hash_mismatch&quot;}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-section hb-section--band" id="verification-assets">
+    <div class="container">
+      <div class="hb-section-head">
+        <h2>Four Standard Verification Assets</h2>
+        <p>Every DeveloperBee Reference Build publishes the same four verification artifacts before entering client production.</p>
+      </div>
+      <div class="hb-table-wrap">
+        <table class="hb-table">
+          <thead>
+            <tr>
+              <th scope="col">Verification Asset</th>
+              <th scope="col">Current Status</th>
+              <th scope="col">Buyer Verification Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>GitHub Repo</td>
+              <td>Exploit lab and hardened patch queued</td>
+              <td>Inspectable harness, skill, and MCP source layout prior to sprint kickoff.</td>
+            </tr>
+            <tr>
+              <td>2-Min Demo Video</td>
+              <td>Pending recording</td>
+              <td>Unedited walkthrough of tool execution and human approval gating.</td>
+            </tr>
+            <tr>
+              <td>Architecture Diagram</td>
+              <td>Vulnerable vs. Hardened MCP Gate</td>
+              <td>Clear trust boundary mapping across Model, Harness, MCP, and Gate.</td>
+            </tr>
+            <tr>
+              <td>1-Page Sample Report</td>
+              <td>Red-team findings template ready</td>
+              <td>One-page audit or operational deliverable preview for stakeholder sign-off.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-section hb-section--tight" id="project-faq">
+    <div class="container">
+      <h2>MCP Attack Lab Questions</h2>
+      <div class="ax-svc-qa-grid">
+        
+        <article class="ax-svc-qa-card">
+          <h3>What vulnerabilities does MCP Attack Lab demonstrate?</h3>
+          <p>It reproduces four real-world MCP failure modes: prompt injection via retrieved data, tool poisoning inside tool metadata, schema rug pulls across server restarts, and confused-deputy token reuse.</p>
+        </article>
+        <article class="ax-svc-qa-card">
+          <h3>Are the attack metrics simulated or from a client deployment?</h3>
+          <p>MCP Attack Lab is labelled Reference Build. Sample JSONL log lines illustrate log schema structure only and are not client pilot metrics.</p>
+        </article>
+        <article class="ax-svc-qa-card">
+          <h3>How do teams move from the lab to a private MCP audit?</h3>
+          <p>Book a 30-minute architecture review or confidential NDA briefing to scope a red-team audit against your internal MCP servers and agent harnesses.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-section hb-section--band" id="related-builds">
+    <div class="container">
+      <div class="hb-section-head">
+        <h2>Related Reference Builds</h2>
+        <p>Explore adjacent MCP servers, security labs, and harness architectures in the portfolio.</p>
+      </div>
+      <div class="hb-sibling-grid">
+        
+        <article class="hb-ref-card">
+          <div>
+            <h3 class="hb-ref-title">1. TallyBridge MCP</h3>
+            <div class="hb-ref-meta">
+              <span class="hb-status-badge">Reference Build</span>
+              <span>Build Priority 2</span>
+            </div>
+            <p class="hb-ref-buyer">Buyer: CA firms and Indian SMBs</p>
+            <p class="hb-ref-desc">Read-only TallyPrime and GST MCP server with approval-gated writes and JSONL audit trails.</p>
+          </div>
+          <a class="hb-proj-card-link" href="/projects/tallybridge-mcp">Inspect TallyBridge MCP</a>
+        </article>
+
+        <article class="hb-ref-card">
+          <div>
+            <h3 class="hb-ref-title">7. Private Agent Workspace</h3>
+            <div class="hb-ref-meta">
+              <span class="hb-status-badge">Reference Build</span>
+              <span>On-Prem &amp; DPDP</span>
+            </div>
+            <p class="hb-ref-buyer">Buyer: Mid-size and regulated enterprises</p>
+            <p class="hb-ref-desc">On-premises Ollama and private RAG wired through an RBAC MCP gateway for DPDP readiness.</p>
+          </div>
+          <a class="hb-proj-card-link" href="/projects/private-agent-workspace">Inspect Private Agent Workspace</a>
+        </article>
+
+        <article class="hb-ref-card">
+          <div>
+            <h3 class="hb-ref-title">9. AgentOps Console</h3>
+            <div class="hb-ref-meta">
+              <span class="hb-status-badge">Reference Build</span>
+              <span>Retainer Upsell</span>
+            </div>
+            <p class="hb-ref-buyer">Buyer: Retained client AI deployments</p>
+            <p class="hb-ref-desc">Execution traces, regression evaluations, schema-drift alerts, and token cost monitoring for any MCP harness.</p>
+          </div>
+          <a class="hb-proj-card-link" href="/projects/agentops-console">Inspect AgentOps Console</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
+        <span class="footer-brand-name">DeveloperBee</span>
+        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
+        <span class="footer-status-pill">Mumbai HQ serving US, UK, SG, and India</span>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/portfolio">Portfolio</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+          <li><a href="../developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Our Expertise</h3>
+        <ul>
+          <li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
+          <li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
+          <li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
+          <li><a href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a></li>
+          <li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
+          <li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
+          <li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Locations</h3>
+        <ul>
+          <li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
+          <li><a href="/geo/andheri">Andheri East</a></li>
+          <li><a href="/geo/bandra">Bandra West</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Get in Touch</h3>
+        <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
+        <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
+        <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
+        <p>US, UK, Singapore, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-social social-links">
+        <a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f" aria-hidden="true"></span> Facebook</a>
+        <a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter" aria-hidden="true"></span> Twitter</a>
+        <a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in" aria-hidden="true"></span> LinkedIn</a>
+        <a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github" aria-hidden="true"></span> GitHub</a>
+        <a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram" aria-hidden="true"></span> Instagram</a>
+      </div>
+      <p class="footer-copyright">© 2026 DeveloperBee, Mumbai.</p>
+    </div>
+  </div>
+</footer>
+
+<script defer src="../static/script.js"></script>
+<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
+  <svg aria-hidden="true" fill="currentColor" height="24" viewBox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
+</a>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+    if (mc && typeof mc.registerTool === 'function') {
+      try {
+        mc.registerTool({
+          name: 'get_reference_build_spec',
+          title: 'Get MCP Attack Lab Reference Build Specification',
+          description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for MCP Attack Lab.',
+          annotations: { readOnlyHint: true },
+          inputSchema: { type: 'object', properties: {} },
+          execute: () => ({
+            content: [{
+              type: 'text',
+              text: JSON.stringify({
+                id: 5,
+                slug: "mcp-attack-lab",
+                title: "MCP Attack Lab",
+                status: 'Reference Build',
+                priority: "Build Priority 1",
+                buyer: "SaaS and fintech engineering teams",
+                stages: [["1. Red-Team Attack Corpus","Injection & tool-poisoning payloads"],["2. Vulnerable Target MCP","Unpinned schema & broad token"],["3. Hardened Harness Patch","Hash pinning & DLP sanitizer"],["4. Verification & Report","Public 1-page findings brief"]],
+                gates: [["Schema Rug-Pull Guard","Startup manifest hash pinning rejects silent tool description or parameter changes."],["Confused-Deputy Block","Per-session scoped tokens prevent a low-privilege user from invoking admin tools."],["Outbound DLP Filter","Regex and entity detectors mask PAN, Aadhaar, and API tokens before model context return."]],
+                assets: [["GitHub Repo","Exploit lab and hardened patch queued"],["2-Min Demo Video","Pending recording"],["Architecture Diagram","Vulnerable vs. Hardened MCP Gate"],["1-Page Sample Report","Red-team findings template ready"]]
+              })
+            }]
+          })
+        });
+      } catch (_) {}
+    }
+  });
+</script>
+<script defer src="../static/beebot.js"></script>
+<script defer src="../static/services-astryx.js"></script>
+</body>
+</html>
