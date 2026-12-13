@@ -1,0 +1,14 @@
+.git
+.github
+.hallmark
+temp_doc
+node_modules
+docs
+worker.js
+wrangler.jsonc
+package.json
+package-lock.json
+.gitignore
+*.py
+*.ps1
+*.mjs

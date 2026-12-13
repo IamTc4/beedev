@@ -1,0 +1,21 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:developerbee.online:mcp-server",
+      "displayName": "DeveloperBee Services, ROI & Booking MCP Server",
+      "description": "Read-only Model Context Protocol (MCP) server exposing DeveloperBee AI engineering pillars, fixed INR/USD sprint pricing, payback ROI estimator, verified case studies, and direct booking channels.",
+      "type": "application/mcp-server-card+json",
+      "url": "https://developerbee.online/mcp/server-card",
+      "representativeQueries": [
+        "What AI agent, cybersecurity, Edge IoT, and web services does DeveloperBee offer?",
+        "Estimate monthly ROI and 40/30/30 milestone pricing for a custom AI agent sprint",
+        "Show DeveloperBee flagship AI case studies such as IntelliOps, LexAI, and FraudShield",
+        "How do I book a DeveloperBee 30-min AI audit or Confidential NDA briefing?"
+      ],
+      "trustManifest": {
+        "identity": "https://developerbee.online/"
+      }
+    }
+  ]
+}
