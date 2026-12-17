@@ -485,8 +485,8 @@ img, video, iframe {
     .faq-section,
     .video-section,
     .content-section {
-        padding-top: 1.65rem !important;
-        padding-bottom: 1.65rem !important;
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
     }
     .scroll-buffer {
         height: 18vh !important;

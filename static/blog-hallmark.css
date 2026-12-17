@@ -669,22 +669,24 @@
   z-index: var(--z-sticky-nav);
 }
 
-.skip-link:focus-visible {
-  left: var(--space-md);
-  top: var(--space-md);
-  width: auto;
-  height: auto;
-  overflow: visible;
-  clip-path: none;
-  opacity: 1;
-  pointer-events: auto;
-  padding: var(--space-xs) var(--space-md);
-  border-radius: var(--radius-control);
-  background: var(--color-accent);
-  color: var(--color-accent-ink);
-  font-weight: 600;
-  font-size: var(--text-sm);
-  text-decoration: none;
+@media (hover: hover) and (pointer: fine) {
+  .skip-link:focus-visible {
+    left: var(--space-md);
+    top: var(--space-md);
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    opacity: 1;
+    pointer-events: auto;
+    padding: var(--space-xs) var(--space-md);
+    border-radius: var(--radius-control);
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+    font-weight: 600;
+    font-size: var(--text-sm);
+    text-decoration: none;
+  }
 }
 
 .hm-meta-stamp {
@@ -919,7 +921,9 @@
 }
 
 .footer-links h3,
-.footer-contact h3 {
+.footer-links h4,
+.footer-contact h3,
+.footer-contact h4 {
   font-size: var(--text-sm);
   font-weight: 700;
   color: var(--color-ink);
@@ -1019,9 +1023,20 @@
   .hm-spread,
   .hm-citability-grid,
   .blog-grid,
-  .footer-top,
   .hm-fig-row,
   .ax-tool-kpis {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .main-footer {
+    padding-bottom: 84px;
+  }
+  .footer-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-lg) var(--space-md);
+  }
+  .footer-brand {
+    grid-column: 1 / -1;
+    padding-bottom: var(--space-sm);
+    border-bottom: var(--rule-hair) solid var(--color-rule);
   }
 }

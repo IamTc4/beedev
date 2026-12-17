@@ -3548,21 +3548,23 @@ label {
     z-index: 10050;
 }
 
-.skip-link:focus-visible {
-    left: 16px;
-    top: 16px;
-    width: auto;
-    height: auto;
-    overflow: visible;
-    clip-path: none;
-    opacity: 1;
-    pointer-events: auto;
-    padding: 10px 16px;
-    border-radius: 10px;
-    background: var(--accent-color, #5ff7ff);
-    color: #04080c;
-    font-weight: 700;
-    font-size: 0.85rem;
-    text-decoration: none;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+@media (hover: hover) and (pointer: fine) {
+    .skip-link:focus-visible {
+        left: 16px;
+        top: 16px;
+        width: auto;
+        height: auto;
+        overflow: visible;
+        clip-path: none;
+        opacity: 1;
+        pointer-events: auto;
+        padding: 10px 16px;
+        border-radius: 10px;
+        background: var(--accent-color, #5ff7ff);
+        color: #04080c;
+        font-weight: 700;
+        font-size: 0.85rem;
+        text-decoration: none;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+    }
 }
