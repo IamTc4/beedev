@@ -1,7 +1,0 @@
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s01_hook.padded.wav'
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s02_problem.padded.wav'
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s03_fix1.padded.wav'
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s04_fix2.padded.wav'
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s05_fix3.padded.wav'
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s06_payoff.padded.wav'
-file 'C:/work/2027bee/reels-studio/temp_audio_ad09/s07_cta.padded.wav'
