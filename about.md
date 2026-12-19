@@ -1,11 +1,11 @@
 # Engineering Secure AI, Cyber & Edge Systems
 
-> DeveloperBee is a Mumbai engineering studio led by Sharvil More building AI agents, cybersecurity audits, Edge IoT ML, and blockchain systems.
+> DeveloperBee is a Mumbai engineering studio building AI agents, cybersecurity audits, Edge IoT ML, and blockchain systems.
 
 - **Canonical URL:** https://developerbee.online/about
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
 
-DeveloperBee is an independent engineering studio led by Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science. We design autonomous AI operations, LLM/MCP security audits, Edge IoT ML, and blockchain trust layers for teams across the US, UK, Singapore, and India.
+DeveloperBee is an independent engineering studio designing autonomous AI operations, LLM/MCP security audits, Edge IoT ML, and blockchain trust layers.
 
 ## Engineering Focus and Engagement Overview
 

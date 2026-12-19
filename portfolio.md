@@ -4,7 +4,7 @@
 
 - **Canonical URL:** https://developerbee.online/portfolio
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
-- **Author:** Sharvil More, Founder & Systems Architect
+- **Author:** DeveloperBee
 - **Updated:** 2026-12-13
 
 ## Why Software Automation Is Shifting to Harnesses, Skills, and MCP

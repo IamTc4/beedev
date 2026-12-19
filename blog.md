@@ -35,7 +35,7 @@ Security and DPDP Act 2023: scoped MCP permissions, PII tokenization prior to ex
 | 40 / 30 / 30 Milestones | 40% Kickoff, 30% Staging, 30% Launch | 2 to 4 weeks | 100% repo and keys |
 | 3-Month Sprint Split | 3 equal monthly payments (₹65k+) | 12 weeks | Milestone sign-off gates |
 | AgentOps Retainer | Fixed monthly ops retainer | Month to month | Cancel anytime |
-By Sharvil More · Updated December 12, 2026
+By DeveloperBee · Updated December 12, 2026
 
 ### Key Playbook Definitions
 - **What is an MCP Server?:** An MCP Server is a scoped permission gateway connecting AI agents to CRMs, ERPs, or SQL tools without exposing admin keys.

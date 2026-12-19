@@ -27,7 +27,7 @@ hello@developerbee.online
 Discovery & Architecture Specifications
 
 ## How DeveloperBee Scopes Your Audit, NDA Call & Sprint Timeline
-Every project inquiry is reviewed directly by Sharvil More and senior systems engineers in Mumbai. Typical production builds use fast Next.js interfaces, scoped MCP connectors, REST or GraphQL APIs, automated checks, and full client code ownership.
+Every project inquiry is reviewed directly by the DeveloperBee engineering team in Mumbai. Typical production builds use fast Next.js interfaces, scoped MCP connectors, REST or GraphQL APIs, automated checks, and full client code ownership.
 
 ### Which Consultation Slot Should You Choose?
 

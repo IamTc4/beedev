@@ -8,7 +8,7 @@
 Clear contractual expectations, 40/30/30 milestone gates, 100% code IP transfer, and refund protections for DeveloperBee clients.
 
 ## 1. Scope & Studio Governance
-DeveloperBee engagements are led by Founder & Lead Architect Sharvil More (Dynasty Business Park, Andheri East, Mumbai 400059). Every engagement starts with a documented Statement of Work (SOW), fixed INR or USD milestone schedule, and signed Mutual NDA upon request prior to kickoff.
+DeveloperBee operates from Dynasty Business Park, Andheri East, Mumbai 400059. Every engagement starts with a documented Statement of Work (SOW), fixed INR or USD milestone schedule, and signed Mutual NDA upon request prior to kickoff.
 
 ## 2. Milestone Payment Schedule
 

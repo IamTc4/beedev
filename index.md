@@ -3,7 +3,6 @@
 > Turn manual operations into secure AI systems that win customers. Custom CRM & WhatsApp AI agents, LLM security guardrails, Edge IoT ML, and high-converting web platforms built on fixed milestones with 100% source code ownership.
 
 - **Canonical URL:** https://developerbee.online/
-- **Founder & Lead Architect:** Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT + Diploma in Data Science) — [Profile](https://developerbee.online/sharvil)
 - **Headquarters:** Dynasty Business Park, Andheri East, Mumbai 400059, India (serving India, US, UK, and Singapore)
 - **Contact:** hello@developerbee.online | +91 7021975373
 - **Book Audit:** [30-Min AI & Security Audit](https://cal.com/developerbee/30min) | [Confidential NDA Briefing](https://cal.com/developerbee/secret) | [15-Min Web & GEO Discovery](https://cal.com/developerbee/15min)

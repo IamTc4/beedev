@@ -51,7 +51,7 @@ Accepted Payment Methods: UPI, Bank Transfer (NEFT/IMPS/SWIFT), PayPal, Stripe, 
 
 ## 2B. Vendor Governance, Week-1 Deliverables & IP Ownership
 
-- Studio Identity & Office: DeveloperBee is led by Founder & Lead Architect Sharvil More from Dynasty Business Park, Andheri East, Mumbai 400059. Formal studio invoicing, tax billing details, and written Statement of Work (SOW) / Master Service Agreement (MSA) are shared prior to any kickoff payment.
+- Studio Identity & Office: DeveloperBee operates from Dynasty Business Park, Andheri East, Mumbai 400059. Formal studio invoicing, tax billing details, and written Statement of Work (SOW) / Master Service Agreement (MSA) are shared prior to any kickoff payment.
 - Week-1 Tangible Deliverables: Signed Mutual NDA (when requested), scoped API/MCP architecture blueprint, staging repository setup, and milestone acceptance checklist.
 - 100% Client IP & Code Ownership: Full code repository, prompts, custom MCP tool definitions, and cloud configs transfer exclusively to the client upon final milestone settlement—zero vendor lock-in.
 
