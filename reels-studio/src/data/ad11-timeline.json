@@ -1,0 +1,245 @@
+{
+  "fps": 30,
+  "totalFrames": 883,
+  "durationSeconds": 29.433,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "mood": "shock",
+      "startFrame": 0,
+      "durationInFrames": 281,
+      "speechStartFrame": 1,
+      "speechEndFrame": 280,
+      "lines": [
+        {
+          "startFrame": 1,
+          "endFrame": 146,
+          "words": [
+            {
+              "text": "Mumbai: 12 din, 63 txns —",
+              "serif": false,
+              "startFrame": 1,
+              "endFrame": 84
+            },
+            {
+              "text": "₹10.4 Crore lost!",
+              "serif": true,
+              "startFrame": 84,
+              "endFrame": 146
+            }
+          ]
+        },
+        {
+          "startFrame": 146,
+          "endFrame": 280,
+          "words": [
+            {
+              "text": "Police ke mutabik:",
+              "serif": false,
+              "startFrame": 146,
+              "endFrame": 206
+            },
+            {
+              "text": "WhatsApp par fake DP.",
+              "serif": true,
+              "startFrame": 206,
+              "endFrame": 280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02_problem",
+      "mood": "shock",
+      "startFrame": 281,
+      "durationInFrames": 81,
+      "speechStartFrame": 282,
+      "speechEndFrame": 361,
+      "lines": [
+        {
+          "startFrame": 282,
+          "endFrame": 361,
+          "words": [
+            {
+              "text": "Jab tak asli director se poochha,",
+              "serif": false,
+              "startFrame": 282,
+              "endFrame": 331
+            },
+            {
+              "text": "paisa ja chuka tha!",
+              "serif": true,
+              "startFrame": 331,
+              "endFrame": 361
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03_fix1",
+      "mood": "smart",
+      "startFrame": 362,
+      "durationInFrames": 147,
+      "speechStartFrame": 363,
+      "speechEndFrame": 508,
+      "lines": [
+        {
+          "startFrame": 363,
+          "endFrame": 508,
+          "words": [
+            {
+              "text": "Payment instruction",
+              "serif": false,
+              "startFrame": 363,
+              "endFrame": 418
+            },
+            {
+              "text": "approval flow se,",
+              "serif": true,
+              "startFrame": 418,
+              "endFrame": 471
+            },
+            {
+              "text": "chat se nahi!",
+              "serif": false,
+              "startFrame": 471,
+              "endFrame": 508
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04_fix2",
+      "mood": "excited",
+      "startFrame": 509,
+      "durationInFrames": 83,
+      "speechStartFrame": 510,
+      "speechEndFrame": 591,
+      "lines": [
+        {
+          "startFrame": 510,
+          "endFrame": 591,
+          "words": [
+            {
+              "text": "Naya ya badla bank account?",
+              "serif": false,
+              "startFrame": 510,
+              "endFrame": 561
+            },
+            {
+              "text": "Alag approval!",
+              "serif": true,
+              "startFrame": 561,
+              "endFrame": 591
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05_fix3",
+      "mood": "proud",
+      "startFrame": 592,
+      "durationInFrames": 74,
+      "speechStartFrame": 593,
+      "speechEndFrame": 664,
+      "lines": [
+        {
+          "startFrame": 593,
+          "endFrame": 664,
+          "words": [
+            {
+              "text": "Har approval ka record:",
+              "serif": false,
+              "startFrame": 593,
+              "endFrame": 639
+            },
+            {
+              "text": "kisne, kab.",
+              "serif": true,
+              "startFrame": 639,
+              "endFrame": 664
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06_payoff",
+      "mood": "proud",
+      "startFrame": 666,
+      "durationInFrames": 90,
+      "speechStartFrame": 667,
+      "speechEndFrame": 754,
+      "lines": [
+        {
+          "startFrame": 667,
+          "endFrame": 754,
+          "words": [
+            {
+              "text": "WhatsApp par boss ka message",
+              "serif": false,
+              "startFrame": 667,
+              "endFrame": 717
+            },
+            {
+              "text": "approval nahi hota!",
+              "serif": true,
+              "startFrame": 717,
+              "endFrame": 754
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07_cta",
+      "mood": "cta",
+      "startFrame": 756,
+      "durationInFrames": 127,
+      "speechStartFrame": 757,
+      "speechEndFrame": 839,
+      "lines": [
+        {
+          "startFrame": 757,
+          "endFrame": 805,
+          "words": [
+            {
+              "text": "Payment-approval",
+              "serif": false,
+              "startFrame": 757,
+              "endFrame": 790
+            },
+            {
+              "text": "check?",
+              "serif": true,
+              "startFrame": 790,
+              "endFrame": 805
+            }
+          ]
+        },
+        {
+          "startFrame": 805,
+          "endFrame": 839,
+          "words": [
+            {
+              "text": "Comment karo",
+              "serif": false,
+              "startFrame": 805,
+              "endFrame": 828
+            },
+            {
+              "text": "PAY!",
+              "serif": true,
+              "startFrame": 828,
+              "endFrame": 839
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

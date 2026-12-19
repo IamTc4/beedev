@@ -114,4 +114,58 @@
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
+<url>
+        <loc>https://developerbee.online/projects/revvix</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/rewio</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/metrocardz</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/akhandelite</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/accessos</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/krishi-ai</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/ai-traffic-signal</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/digital-forensics-toolkit</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+<url>
+        <loc>https://developerbee.online/projects/ai-judiciary-system</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
 </urlset>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Forensics Toolkit: AI Investigation Suite | DeveloperBee</title>
+<meta content="Technical case study of our Digital Forensics Toolkit: FastAPI backend, SHA-256 chain of custody, forensic artifact extraction, and LangChain investigator reports." name="description"/>
+<link href="https://developerbee.online/projects/digital-forensics-toolkit" rel="canonical"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Digital Forensics Toolkit — AI Investigation Suite",
+      "description": "FastAPI evidence parsing, SHA-256 chain-of-custody ledger, UTC timeline correlation, and hash-anchored forensic brief drafts.",
+      "url": "https://developerbee.online/projects/digital-forensics-toolkit",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "Digital Forensics Toolkit", "item": "https://developerbee.online/projects/digital-forensics-toolkit" }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#live-launches">R&amp;D Lab</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Digital Forensics Toolkit</span>
+        </nav>
+        <h1>SHA-256 chain of custody and hash-anchored forensic briefs</h1>
+        <p class="bz-hero-lead">Automates read-only evidence intake, UTC timeline correlation across extracted artifacts, and LangChain investigator drafts gated strictly behind human analyst sign-off.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#custody-console">Inspect custody console</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book security call</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/forincins.webp" alt="Digital Forensics Toolkit evidence backend and custody interface preview" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>FastAPI case backend separating immutable raw disk slices from working analysis and draft reports.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">SHA-256</span>
+        <span class="bz-stat-lbl">Recorded at intake</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Read-only</span>
+        <span class="bz-stat-lbl">Raw evidence posture</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">FastAPI</span>
+        <span class="bz-stat-lbl">Structured case backend</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Human gate</span>
+        <span class="bz-stat-lbl">Required before export</span>
+      </div>
+    </section>
+
+    <section class="bz-section" id="custody-console" aria-labelledby="console-heading">
+      <div class="bz-section-head">
+        <h2 id="console-heading">Custody &amp; Report Console</h2>
+        <p>Case #DF-2026-04. Switch workflow stages to inspect aligned evidence records.</p>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Stage</th>
+                <th>Record</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-active" onclick="selectStage('ingest', this)">
+                <td>Evidence Intake</td>
+                <td class="bz-mono">3 artifacts</td>
+                <td><span class="bz-outcome-good">Hash verified</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStage('ingest', this.closest('tr'))">View</button></td>
+              </tr>
+              <tr onclick="selectStage('timeline', this)">
+                <td>Timeline Correlation</td>
+                <td class="bz-mono">UTC normalized</td>
+                <td><span class="bz-outcome-accent">Mapped</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStage('timeline', this.closest('tr'))">View</button></td>
+              </tr>
+              <tr onclick="selectStage('report', this)">
+                <td>Forensic Brief Draft</td>
+                <td class="bz-mono">Cited hashes</td>
+                <td><span class="bz-outcome-drop">Sign-off req</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStage('report', this.closest('tr'))">View</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane bz-transcript-pane--flush" aria-live="polite">
+          <div class="bz-pane-bar">
+            <strong id="dfTitle">Evidence custody ledger</strong>
+            <span id="dfMeta">Integrity: OK</span>
+          </div>
+          <div class="bz-table-scroll">
+            <table class="bz-table" id="dfDetailTable">
+              <thead>
+                <tr>
+                  <th>Artifact</th>
+                  <th>SHA-256 prefix</th>
+                  <th>Mode</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="bz-mono">EV-001 · disk_slice_01.img</td><td class="bz-mono">e3b0c442…b855</td><td>Read-only</td></tr>
+                <tr><td class="bz-mono">EV-002 · browser_hist.sqlite</td><td class="bz-mono">9f86d081…00a8</td><td>Read-only</td></tr>
+                <tr><td class="bz-mono">EV-003 · auth_syslog.log</td><td class="bz-mono">4b227777…27f8</td><td>Read-only</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p id="dfNote" class="bz-pane-note">Raw evidence digests are computed on acquisition and logged with analyst ID, timestamp, and storage path. AI summaries can never alter original artifacts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Pipeline architecture</h2>
+        <p>Built for corporate DFIR teams, law firms, and cyber crime cells</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>Read-only ingest &amp; hash</h3>
+          <p>Separates immutable source copies from working analysis and records SHA-256 digests immediately on intake.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>FastAPI case orchestrator</h3>
+          <p>Exposes structured endpoints for artifact extraction status, UTC timelines, and controlled exports.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Hash-anchored drafts</h3>
+          <p>LangChain drafts investigator briefs with inline evidence IDs, strictly gated behind human sign-off.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Continue through the R&amp;D Lab</h2>
+          <p>Final build: AI Judiciary System powered by LangGraph and the Indian Kanoon API.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="/projects/ai-judiciary-system">Next: AI Judiciary</a>
+          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var STAGES = {
+      ingest: {
+        title: "Evidence custody ledger",
+        meta: "Integrity: OK",
+        head: ["Artifact", "SHA-256 prefix", "Mode"],
+        rows: [
+          ["EV-001 · disk_slice_01.img", "e3b0c442…b855", "Read-only"],
+          ["EV-002 · browser_hist.sqlite", "9f86d081…00a8", "Read-only"],
+          ["EV-003 · auth_syslog.log", "4b227777…27f8", "Read-only"]
+        ],
+        note: "Raw evidence digests are computed on acquisition and logged with analyst ID, timestamp, and storage path. AI summaries can never alter original artifacts."
+      },
+      timeline: {
+        title: "Correlated UTC event sequence",
+        meta: "3 sources merged",
+        head: ["Timestamp (UTC)", "Source", "Event"],
+        rows: [
+          ["2026-12-14 09:12:04", "EV-003", "SSH session opened from remote IP"],
+          ["2026-12-14 09:14:28", "EV-001", "Archive created in temp directory"],
+          ["2026-12-14 09:18:51", "EV-002", "External upload endpoint accessed"]
+        ],
+        note: "Normalizes timestamps across heterogeneous logs and disk metadata into one chronological table for rapid triage."
+      },
+      report: {
+        title: "Citation verification matrix",
+        meta: "Draft only · human gate",
+        head: ["Brief section", "Cited artifact", "Gate"],
+        rows: [
+          ["1. Acquisition summary", "EV-001, EV-002, EV-003", "Analyst sign-off"],
+          ["2. Access timeline", "EV-003 · 09:12 UTC", "Analyst sign-off"],
+          ["3. File staging notes", "EV-001 · 09:14 UTC", "Analyst sign-off"]
+        ],
+        note: "Every executive claim links directly to verified artifact hashes. PDF and Markdown export unlocks only after human review."
+      }
+    };
+    function selectStage(id, row) {
+      var d = STAGES[id];
+      if (!d) return;
+      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+      if (row) row.classList.add('is-active');
+      document.getElementById('dfTitle').textContent = d.title;
+      document.getElementById('dfMeta').textContent = d.meta;
+      document.getElementById('dfNote').textContent = d.note;
+      var ths = d.head.map(function (h) { return '<th>' + h + '</th>'; }).join('');
+      var trs = d.rows.map(function (r) {
+        return '<tr><td class="bz-mono">' + r[0] + '</td><td class="bz-mono">' + r[1] + '</td><td>' + r[2] + '</td></tr>';
+      }).join('');
+      document.getElementById('dfDetailTable').innerHTML = '<thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody>';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Judiciary System: Legal Research &amp; Case Workspace | DeveloperBee</title>
+<meta content="Case study of our AI Judiciary System built with LangGraph, RAG, Indian Kanoon API, and React. Submitted under e-Courts Mission Mode for judicial research acceleration." name="description"/>
+<link href="https://developerbee.online/projects/ai-judiciary-system" rel="canonical"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AI Judiciary System — Legal Research & Case Workspace",
+      "description": "LangGraph + Indian Kanoon API RAG workspace for grounded legal precedent research. Submitted under e-Courts Mission Mode.",
+      "url": "https://developerbee.online/projects/ai-judiciary-system",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "AI Judiciary System", "item": "https://developerbee.online/projects/ai-judiciary-system" }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#live-launches">R&amp;D Lab</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">AI Judiciary System</span>
+        </nav>
+        <h1>Citation-grounded legal research built on the Indian Kanoon API</h1>
+        <p class="bz-hero-lead">Stateful LangGraph workflows decompose pleadings into statutory issues and retrieve real judgments side-by-side inside a React split workspace. Submitted under e-Courts Mission Mode.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#precedent-ws">Open precedent workspace</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book legal AI call</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/juge.webp" alt="AI Judiciary System precedent workspace preview" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Split-pane React workspace keeping pleadings beside verified Indian Kanoon API judgment citations.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">50M+</span>
+        <span class="bz-stat-lbl">Pending cases context</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">LangGraph</span>
+        <span class="bz-stat-lbl">Stateful research flow</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Kanoon API</span>
+        <span class="bz-stat-lbl">Live precedent retrieval</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Assistive</span>
+        <span class="bz-stat-lbl">Human review required</span>
+      </div>
+    </section>
+
+    <section class="bz-section" id="precedent-ws" aria-labelledby="ws-heading">
+      <div class="bz-section-head">
+        <h2 id="ws-heading">Precedent Workspace</h2>
+        <p>Step through the three-stage retrieval flow designed to block hallucinated case citations.</p>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Step</th>
+                <th>Engine</th>
+                <th>State</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-active" onclick="selectStep('framing', this)">
+                <td>Issue Framing</td>
+                <td class="bz-mono">LangGraph</td>
+                <td><span class="bz-outcome-accent">Parsed</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStep('framing', this.closest('tr'))">Open</button></td>
+              </tr>
+              <tr onclick="selectStep('kanoon', this)">
+                <td>Kanoon API Lookup</td>
+                <td class="bz-mono">Live RAG</td>
+                <td><span class="bz-outcome-good">Grounded</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStep('kanoon', this.closest('tr'))">Open</button></td>
+              </tr>
+              <tr onclick="selectStep('brief', this)">
+                <td>Research Brief</td>
+                <td class="bz-mono">Human gate</td>
+                <td><span class="bz-outcome-drop">Review req</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStep('brief', this.closest('tr'))">Open</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane bz-transcript-pane--flush" aria-live="polite">
+          <div class="bz-pane-bar">
+            <strong id="jTitle">Extracted matter graph</strong>
+            <span id="jMeta">Matter isolated</span>
+          </div>
+          <div class="bz-table-scroll">
+            <table class="bz-table" id="jDetailTable">
+              <thead>
+                <tr>
+                  <th>Node</th>
+                  <th>Extracted item</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="bz-mono">Issue 01</td><td>Limitation period applicability on notice date</td><td>Parsed</td></tr>
+                <tr><td class="bz-mono">Issue 02</td><td>Specific relief vs damages threshold</td><td>Parsed</td></tr>
+                <tr><td class="bz-mono">Statute</td><td>Contract Act &amp; Limitation Act references</td><td>Indexed</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p id="jNote" class="bz-pane-note">Decomposes an uploaded pleading into discrete statutory questions without leaking context across client matters.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Pipeline architecture</h2>
+        <p>Strictly decision-support tooling, never autonomous adjudication</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>LangGraph issue tree</h3>
+          <p>Splits dense pleadings into structured facts, dates, cited acts, and testable legal questions.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Indian Kanoon RAG</h3>
+          <p>Fetches authoritative case-law excerpts directly via API and drops unverified model recall automatically.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>React split workspace</h3>
+          <p>Displays pleadings beside clickable citations, ratio highlights, and counsel-editable research briefs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Need custom legal or compliance AI?</h2>
+          <p>See our commercial contract-review product LexAI or book a private scoping session.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="/projects/lexai">View LexAI</a>
+          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var STEPS = {
+      framing: {
+        title: "Extracted matter graph",
+        meta: "Matter isolated",
+        head: ["Node", "Extracted item", "Status"],
+        rows: [
+          ["ISSUE-01", "Limitation period applicability on notice date", "Parsed"],
+          ["ISSUE-02", "Specific relief vs damages threshold", "Parsed"],
+          ["STATUTE", "Contract Act & Limitation Act references", "Indexed"]
+        ],
+        note: "Decomposes an uploaded pleading into discrete statutory questions without leaking context across client matters."
+      },
+      kanoon: {
+        title: "Retrieved source records",
+        meta: "Hallucination blocked",
+        head: ["Source", "API verification", "Status"],
+        rows: [
+          ["KANOON-API", "Matched ratio excerpt linked to judgment ID", "Grounded"],
+          ["STATUTE-DB", "Cross-referenced section text attached", "Grounded"],
+          ["UNVERIFIED", "Model-only recall suppressed automatically", "Dropped"]
+        ],
+        note: "Every excerpt links directly to real retrieved judgment metadata so fake case numbers cannot enter the brief."
+      },
+      brief: {
+        title: "Brief export checklist",
+        meta: "Assistive mode",
+        head: ["Section", "Grounding", "Gate"],
+        rows: [
+          ["Case facts & chronology", "Pleading linked", "Human review"],
+          ["Supporting precedents", "Kanoon ID linked", "Human review"],
+          ["Open legal questions", "Counsel editable", "Human review"]
+        ],
+        note: "Presents structured preparation notes for counsel or judicial review. Submitted to e-Courts Mission Mode."
+      }
+    };
+    function selectStep(id, row) {
+      var d = STEPS[id];
+      if (!d) return;
+      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+      if (row) row.classList.add('is-active');
+      document.getElementById('jTitle').textContent = d.title;
+      document.getElementById('jMeta').textContent = d.meta;
+      document.getElementById('jNote').textContent = d.note;
+      var ths = d.head.map(function (h) { return '<th>' + h + '</th>'; }).join('');
+      var trs = d.rows.map(function (r) {
+        return '<tr><td class="bz-mono">' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>';
+      }).join('');
+      document.getElementById('jDetailTable').innerHTML = '<thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody>';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+{
+  "fps": 30,
+  "totalFrames": 1043,
+  "durationSeconds": 34.767,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "mood": "shock",
+      "startFrame": 0,
+      "durationInFrames": 226,
+      "speechStartFrame": 1,
+      "speechEndFrame": 224,
+      "lines": [
+        {
+          "startFrame": 1,
+          "endFrame": 108,
+          "words": [
+            {
+              "text": "2023 mein",
+              "serif": false,
+              "startFrame": 1,
+              "endFrame": 26
+            },
+            {
+              "text": "Samsung",
+              "serif": true,
+              "startFrame": 26,
+              "endFrame": 50
+            },
+            {
+              "text": "ne ChatGPT ban kiya —",
+              "serif": false,
+              "startFrame": 50,
+              "endFrame": 108
+            }
+          ]
+        },
+        {
+          "startFrame": 108,
+          "endFrame": 224,
+          "words": [
+            {
+              "text": "employees",
+              "serif": false,
+              "startFrame": 108,
+              "endFrame": 130
+            },
+            {
+              "text": "confidential code",
+              "serif": true,
+              "startFrame": 130,
+              "endFrame": 176
+            },
+            {
+              "text": "paste kar rahe the!",
+              "serif": false,
+              "startFrame": 176,
+              "endFrame": 224
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02_problem",
+      "mood": "shock",
+      "startFrame": 226,
+      "durationInFrames": 215,
+      "speechStartFrame": 227,
+      "speechEndFrame": 439,
+      "lines": [
+        {
+          "startFrame": 227,
+          "endFrame": 333,
+          "words": [
+            {
+              "text": "Global survey:",
+              "serif": true,
+              "startFrame": 227,
+              "endFrame": 261
+            },
+            {
+              "text": "zyadatar teams AI use karti hain,",
+              "serif": false,
+              "startFrame": 261,
+              "endFrame": 333
+            }
+          ]
+        },
+        {
+          "startFrame": 333,
+          "endFrame": 439,
+          "words": [
+            {
+              "text": "par",
+              "serif": false,
+              "startFrame": 333,
+              "endFrame": 342
+            },
+            {
+              "text": "formal rule",
+              "serif": true,
+              "startFrame": 342,
+              "endFrame": 379
+            },
+            {
+              "text": "bahut kam jagah hai.",
+              "serif": false,
+              "startFrame": 379,
+              "endFrame": 439
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03_fix1",
+      "mood": "smart",
+      "startFrame": 441,
+      "durationInFrames": 139,
+      "speechStartFrame": 442,
+      "speechEndFrame": 578,
+      "lines": [
+        {
+          "startFrame": 442,
+          "endFrame": 578,
+          "words": [
+            {
+              "text": "Personal ChatGPT ki jagah —",
+              "serif": false,
+              "startFrame": 442,
+              "endFrame": 512
+            },
+            {
+              "text": "ek Company AI Workspace!",
+              "serif": true,
+              "startFrame": 512,
+              "endFrame": 578
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04_fix2",
+      "mood": "excited",
+      "startFrame": 580,
+      "durationInFrames": 57,
+      "speechStartFrame": 581,
+      "speechEndFrame": 635,
+      "lines": [
+        {
+          "startFrame": 581,
+          "endFrame": 635,
+          "words": [
+            {
+              "text": "Team ka kaam",
+              "serif": false,
+              "startFrame": 581,
+              "endFrame": 603
+            },
+            {
+              "text": "utni hi speed",
+              "serif": true,
+              "startFrame": 603,
+              "endFrame": 630
+            },
+            {
+              "text": "se!",
+              "serif": false,
+              "startFrame": 630,
+              "endFrame": 635
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05_fix3",
+      "mood": "proud",
+      "startFrame": 637,
+      "durationInFrames": 108,
+      "speechStartFrame": 638,
+      "speechEndFrame": 743,
+      "lines": [
+        {
+          "startFrame": 638,
+          "endFrame": 743,
+          "words": [
+            {
+              "text": "Data aapke",
+              "serif": false,
+              "startFrame": 638,
+              "endFrame": 658
+            },
+            {
+              "text": "company account",
+              "serif": true,
+              "startFrame": 658,
+              "endFrame": 692
+            },
+            {
+              "text": "mein —",
+              "serif": false,
+              "startFrame": 692,
+              "endFrame": 704
+            },
+            {
+              "text": "aapke control mein!",
+              "serif": false,
+              "startFrame": 704,
+              "endFrame": 743
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06_payoff",
+      "mood": "proud",
+      "startFrame": 745,
+      "durationInFrames": 114,
+      "speechStartFrame": 746,
+      "speechEndFrame": 856,
+      "lines": [
+        {
+          "startFrame": 746,
+          "endFrame": 856,
+          "words": [
+            {
+              "text": "AI band nahi karna —",
+              "serif": false,
+              "startFrame": 746,
+              "endFrame": 790
+            },
+            {
+              "text": "bas control",
+              "serif": true,
+              "startFrame": 790,
+              "endFrame": 818
+            },
+            {
+              "text": "aapke haath mein!",
+              "serif": false,
+              "startFrame": 818,
+              "endFrame": 856
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07_cta",
+      "mood": "cta",
+      "startFrame": 859,
+      "durationInFrames": 184,
+      "speechStartFrame": 860,
+      "speechEndFrame": 999,
+      "lines": [
+        {
+          "startFrame": 860,
+          "endFrame": 949,
+          "words": [
+            {
+              "text": "Free 30-min",
+              "serif": false,
+              "startFrame": 860,
+              "endFrame": 886
+            },
+            {
+              "text": "AI exposure check",
+              "serif": true,
+              "startFrame": 886,
+              "endFrame": 930
+            },
+            {
+              "text": "chahiye?",
+              "serif": false,
+              "startFrame": 930,
+              "endFrame": 949
+            }
+          ]
+        },
+        {
+          "startFrame": 949,
+          "endFrame": 999,
+          "words": [
+            {
+              "text": "Comment karo",
+              "serif": false,
+              "startFrame": 949,
+              "endFrame": 981
+            },
+            {
+              "text": "LEAK!",
+              "serif": true,
+              "startFrame": 981,
+              "endFrame": 999
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

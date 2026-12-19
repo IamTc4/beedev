@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rewio (Stamp) — Installable Digital Stamp Card PWA | DeveloperBee</title>
+<meta content="Technical case study of rewio.in (Stamp — Metro Cardz): standalone installable Progressive Web App with zero app-store friction for local loyalty programs." name="description"/>
+<meta content="rewio.in, Stamp PWA, Progressive Web App, Web App Manifest, digital stamp card, Metro Cardz" name="keywords"/>
+<link href="https://developerbee.online/projects/rewio" rel="canonical"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="../static/project-details-universal.css" rel="stylesheet"/>
+<link href="../static/mobile-optimization.css" rel="stylesheet"/>
+<link href="../static/beebot.css" rel="stylesheet"/>
+<link href="../static/style.css" rel="stylesheet"/>
+<link href="../static/polish.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<script defer src="../static/header.js"></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Rewio (Stamp) — Installable Digital Stamp Card PWA",
+      "description": "Technical case study of rewio.in (Stamp — Metro Cardz): standalone installable Progressive Web App with zero app-store friction for local loyalty programs.",
+      "url": "https://developerbee.online/projects/rewio",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Person",
+        "name": "Sharvil More",
+        "url": "https://developerbee.online/sharvil"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DeveloperBee",
+        "url": "https://developerbee.online/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developerbee.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://developerbee.online/portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Rewio (Stamp) — Installable Digital Stamp Card PWA",
+          "item": "https://developerbee.online/projects/rewio"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is rewio.in different from a regular website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It ships with a full Web App Manifest and standalone metadata so phones launch it like a native app without visiting an app store."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<style>
+  .tabs-container { display:flex; justify-content:center; gap:12px; margin:24px auto; max-width:960px; flex-wrap:wrap; padding:0 12px; }
+  .tab-button { background:rgba(255,255,255,0.03); border:1px solid rgba(95,247,255,0.2); color:#fff; padding:11px 24px; border-radius:50px; font-weight:600; cursor:pointer; transition:all 0.25s ease; font-family:'Montserrat',sans-serif; font-size:0.9rem; }
+  .tab-button.active, .tab-button:hover { background:rgba(95,247,255,0.15); border-color:#5FF7FF; color:#5FF7FF; box-shadow:0 0 15px rgba(95,247,255,0.2); }
+  .tab-pane { display:none; }
+  .tab-pane.active { display:block; }
+  .demo-window { background:rgba(20,25,30,0.8); border:1px solid rgba(95,247,255,0.22); border-radius:16px; padding:24px; margin:16px auto 36px; max-width:920px; backdrop-filter:blur(10px); box-shadow:0 15px 45px rgba(0,0,0,0.45); }
+  .demo-header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:14px; margin-bottom:18px; }
+  .demo-title-bar { display:flex; align-items:center; gap:10px; }
+  .demo-status { width:8px; height:8px; background:#34A853; border-radius:50%; display:inline-block; }
+  .screener-split { display:grid; grid-template-columns:34% 66%; gap:18px; min-height:310px; }
+  .candidate-list { border-right:1px solid rgba(255,255,255,0.1); padding-right:14px; display:flex; flex-direction:column; gap:10px; }
+  .candidate-item { background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:12px; cursor:pointer; transition:all 0.2s; }
+  .candidate-item:hover, .candidate-item.active { background:rgba(95,247,255,0.08); border-color:#5FF7FF; }
+  .candidate-name { font-weight:700; color:#fff; font-size:0.92rem; margin-bottom:3px; }
+  .candidate-role { font-size:0.78rem; color:#a0a0a0; margin-bottom:6px; }
+  .candidate-score-pill { font-size:0.72rem; padding:3px 8px; border-radius:6px; display:inline-block; font-weight:700; }
+  .pill-green { background:rgba(52,168,83,0.16); color:#6ee7b7; }
+  .pill-cyan { background:rgba(95,247,255,0.14); color:#5FF7FF; }
+  .pill-amber { background:rgba(251,188,5,0.16); color:#fcd34d; }
+  .details-header { display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px; margin-bottom:14px; }
+  .details-section-title { color:#5FF7FF; font-size:0.78rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; font-weight:700; }
+  .details-card { background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:14px; margin-bottom:14px; color:#e5e7eb; font-size:0.9rem; line-height:1.55; }
+  .tags-cloud { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag-pill { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); color:#eafffa; font-size:0.78rem; padding:5px 11px; border-radius:20px; }
+  .scorecard-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .scorecard-item { text-align:center; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px 6px; }
+  .scorecard-val { font-size:1.1rem; font-weight:700; color:#fff; }
+  .scorecard-lbl { font-size:0.68rem; color:#94a3b8; text-transform:uppercase; margin-top:2px; }
+  @media (max-width:768px) {
+    .demo-window { padding:16px; }
+    .screener-split { grid-template-columns:1fr; }
+    .candidate-list { border-right:none; border-bottom:1px solid rgba(255,255,255,0.1); padding-right:0; padding-bottom:12px; flex-direction:row; overflow-x:auto; }
+    .candidate-item { min-width:190px; flex-shrink:0; }
+    .scorecard-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+    .scorecard-val { font-size:0.95rem; }
+    .tab-button { padding:9px 16px; font-size:0.82rem; }
+  }
+</style>
+  <link href="../static/authentic-polish.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="island-header" id="mainHeader">
+  <div class="island-logo">
+    <a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
+      <img alt="DeveloperBee Logo" height="42" loading="lazy" src="../static/Design.webp" width="42"/>
+    </a>
+  </div>
+  <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
+  <nav aria-label="Primary navigation">
+    <ul class="island-nav" id="headerNav">
+      <li><a href="/">Home</a></li>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+  </nav>
+  <div class="island-action">
+    <a class="nav-contact-btn" href="/contact">Contact Us</a>
+  </div>
+</header>
+
+<main id="main-content">
+  <div class="hero">
+    <div class="hero-content">
+      <nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">Rewio (Stamp) — Installable Digital Stamp Card PWA</span></nav>
+      <h1 class="hero-title">Rewio (Stamp) — Installable Digital Stamp Card PWA</h1>
+      <div class="hero-meta">Vite + React • Installable PWA • Web App Manifest • Metro Cardz</div>
+      <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;"><a class="btn" href="https://rewio.in/" rel="noopener noreferrer" target="_blank">Visit rewio.in ↗</a> <a class="btn" style="background:transparent;border:1px solid rgba(95,247,255,0.35);color:#5ff7ff;" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Architecture Audit →</a></div>
+    </div>
+  </div>
+
+  <a class="back-link" href="/#live-launches">← Back to Featured Builds</a>
+
+  <div class="tabs-container">
+    <button class="tab-button active" onclick="switchTab('case-study', event)">Case Study</button>
+    <button class="tab-button" onclick="switchTab('demo-preview', event)">Interactive Demo Preview</button>
+  </div>
+
+  <div class="container">
+    <!-- TAB 1: CASE STUDY -->
+    <div class="tab-pane active" id="case-study-pane">
+      <section aria-label="System Summary" class="blog-tldr-box">
+        <span class="blog-tldr-label">System Outcomes &amp; Technical Scope</span>
+        <p>A lightweight Vite + React Progressive Web App (`display: standalone`, portrait orientation, `#1F5E4A` theme) giving local shops installable digital stamp cards straight from the browser.</p>
+        <div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>Standalone</strong><span>Web App Manifest</span></div><div class="blog-tldr-kpi"><strong>0 MB Store</strong><span>No Play/App Store</span></div><div class="blog-tldr-kpi"><strong>iOS + Android</strong><span>Safe-area ready</span></div></div>
+      </section>
+
+      <div class="section">
+        <h2>Project Overview</h2>
+        <p>Paper punch cards get lost in wallets, while native loyalty apps struggle to justify app-store downloads for a neighborhood coffee shop or salon.</p>
+        <p><strong>Rewio</strong> (brand name: Stamp — Metro Cardz) solves this with a standards-compliant Progressive Web App served over `hcdn` that pins straight to customer home screens with native-like portrait chrome.</p>
+      </div>
+      
+      <div class="section">
+        <h2>Why Traditional Stamp Cards Fail</h2>
+        <ul class="challenges"><li><strong>Lost Paper Cards:</strong> Repeat customers forget or lose physical punch cards before earning their free visit.</li>
+<li><strong>App-Store Friction:</strong> Asking first-time visitors to install a native app causes massive checkout drop-off.</li>
+<li><strong>Notch &amp; Gesture Clipping:</strong> Poorly configured mobile web apps clip bottom CTAs behind iOS/Android gesture bars.</li></ul>
+      </div>
+
+      <div class="section">
+        <h2>Core Technical Features</h2>
+        <div class="feature-grid"><div class="feature-card"><h3>Web App Manifest (PWA)</h3><p>Configured for `standalone` display, portrait lock, branded theme `#1F5E4A`, and 192/512 icons.</p></div>
+<div class="feature-card"><h3>Safe-Area Mobile Chrome</h3><p>Uses `viewport-fit=cover` plus Apple/Android web-app-capable metadata for clean framing.</p></div>
+<div class="feature-card"><h3>Content-Hashed SPA Bundle</h3><p>Lightweight Vite + React bundle with immutable asset hashing for instant repeat opens.</p></div></div>
+      </div>
+
+      <div class="section">
+        <h2>Architecture &amp; Status</h2>
+        <ul class="results-list"><li><strong>Stack:</strong> Vite, React SPA, Web App Manifest, hcdn edge delivery, minimal permission footprint.</li>
+<li><strong>UX Speed:</strong> One-tap home-screen launch without store redirects or bloated binary updates.</li>
+<li><strong>Status:</strong> Live in production at rewio.in as part of the Metro Cardz loyalty suite.</li></ul>
+      </div>
+
+      <div class="section">
+        <h2>Related Builds</h2>
+        <div class="tags-cloud"><a class="tag-pill" style="text-decoration:none;" href="/projects/revvix">Revvix (revvix.in) →</a>
+<a class="tag-pill" style="text-decoration:none;" href="/projects/metrocardz">MetroCardz Platform →</a>
+<a class="tag-pill" style="text-decoration:none;" href="/projects/akhandelite">Techton Akhand →</a></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: INTERACTIVE DEMO PREVIEW -->
+    <div class="tab-pane" id="demo-preview-pane">
+      <div class="demo-window">
+        <div class="demo-header">
+          <div class="demo-title-bar">
+            <span class="demo-status"></span>
+            <strong style="color:#fff;font-family:'Montserrat',sans-serif;">Rewio Stamp Card PWA Simulator v1.0</strong>
+          </div>
+          <span style="font-size:0.78rem;color:#94a3b8;">Live Preview • Installable Pass</span>
+        </div>
+        <div class="screener-split">
+          <div class="candidate-list"><div class="candidate-item active" onclick="showDemoItem('manifest', this)">
+<div class="candidate-name">PWA Install Config</div>
+<div class="candidate-role">manifest.webmanifest</div>
+<span class="candidate-score-pill pill-green">Standalone</span>
+</div>
+<div class="candidate-item " onclick="showDemoItem('stamp', this)">
+<div class="candidate-name">Active Stamp Card</div>
+<div class="candidate-role">Customer Pass View</div>
+<span class="candidate-score-pill pill-cyan">7 / 8 Stamps</span>
+</div>
+<div class="candidate-item " onclick="showDemoItem('ecosystem', this)">
+<div class="candidate-name">Metro Cardz Link</div>
+<div class="candidate-role">Companion Platform</div>
+<span class="candidate-score-pill pill-amber">Connected</span>
+</div></div>
+          <div class="candidate-details">
+            <div class="details-header">
+              <div>
+                <h3 id="detName" style="color:#fff;margin:0 0 4px 0;">Home-Screen Installation</h3>
+                <p id="detRole" style="color:#94a3b8;margin:0;font-size:0.84rem;">Display: standalone • Orientation: portrait</p>
+              </div>
+              <span class="candidate-score-pill pill-green" id="detScore">Theme: #1F5E4A</span>
+            </div>
+            <div class="details-section-title">Technical Highlights</div>
+            <div class="details-card"><div class="tags-cloud" id="detSkills"><span class="tag-pill">manifest.webmanifest</span><span class="tag-pill">192px &amp; 512px Icons</span><span class="tag-pill">apple-touch-icon</span><span class="tag-pill">viewport-fit=cover</span></div></div>
+            <div class="details-section-title">Flow Summary</div>
+            <div class="details-card" id="detSummary">Customers tap &#x27;Add to Home Screen&#x27; once and open Stamp directly from their app grid with no browser URL bar.</div>
+            <div class="details-section-title">Key Metrics</div>
+            <div class="scorecard-grid" id="detMetrics"><div class="scorecard-item"><div class="scorecard-val">Standalone</div><div class="scorecard-lbl">Display</div></div><div class="scorecard-item"><div class="scorecard-val">Portrait</div><div class="scorecard-lbl">Orientation</div></div><div class="scorecard-item"><div class="scorecard-val">#1F5E4A</div><div class="scorecard-lbl">Theme</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<section class="db-stats-block" aria-label="Industry benchmarks and statistics">
+  <div class="db-stats-head">
+    <h2>WhatsApp & AI automation vs legacy channels</h2>
+    <span class="db-stats-kicker">India Conversational Commerce · 2025–2026</span>
+  </div>
+  <div class="db-stats-grid"><div class="db-stat-tile"><div class="db-stat-val">500M+</div><div class="db-stat-lbl">Active WhatsApp users in India</div></div><div class="db-stat-tile"><div class="db-stat-val">15M+</div><div class="db-stat-lbl">Indian businesses on WhatsApp Business</div></div><div class="db-stat-tile"><div class="db-stat-val">3x</div><div class="db-stat-lbl">Reported conversion lift vs static forms</div></div></div>
+  <div class="db-chart-rows"><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">WhatsApp message open rate</span><span class="db-chart-num">98%</span></div><div class="db-chart-track"><div class="db-chart-fill db-chart-fill--green" style="width:98%;"></div></div></div><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">Opted-in WhatsApp AI reply rate</span><span class="db-chart-num">45%</span></div><div class="db-chart-track"><div class="db-chart-fill" style="width:45%;"></div></div></div><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">Traditional email open rate</span><span class="db-chart-num">22%</span></div><div class="db-chart-track"><div class="db-chart-fill db-chart-fill--muted" style="width:22%;"></div></div></div></div>
+  <p class="db-stats-source">Sources: India WhatsApp Business SMB benchmarks & conversational commerce reports (2025–2026).</p>
+</section>
+</main>
+
+<script>
+  var DEMO_DATA = {"manifest": {"id": "manifest", "name": "PWA Install Config", "sub": "manifest.webmanifest", "pill": "Standalone", "pill_tone": "green", "heading": "Home-Screen Installation", "role": "Display: standalone • Orientation: portrait", "score": "Theme: #1F5E4A", "tags": ["manifest.webmanifest", "192px & 512px Icons", "apple-touch-icon", "viewport-fit=cover"], "summary": "Customers tap 'Add to Home Screen' once and open Stamp directly from their app grid with no browser URL bar.", "metrics": [["Standalone", "Display"], ["Portrait", "Orientation"], ["#1F5E4A", "Theme"]]}, "stamp": {"id": "stamp", "name": "Active Stamp Card", "sub": "Customer Pass View", "pill": "7 / 8 Stamps", "pill_tone": "cyan", "heading": "Digital Punch Progress", "role": "Flow: Next visit unlocks free reward", "score": "Sync: Instant", "tags": ["Zero Paper", "Instant Sync", "One-Tap Open", "Browser Sandbox"], "summary": "Tracks every verified merchant stamp cleanly inside a mobile-safe card view optimized for thumb reach.", "metrics": [["7 / 8", "Progress"], ["Zero", "App Store"], ["Live", "rewio.in"]]}, "ecosystem": {"id": "ecosystem", "name": "Metro Cardz Link", "sub": "Companion Platform", "pill": "Connected", "pill_tone": "amber", "heading": "Ecosystem Architecture", "role": "Pairs with revvix.in & metrocardz.com", "score": "Unified Suite", "tags": ["Physical PVC", "QR Check-In", "Digital Stamps", "Merchant POS"], "summary": "Works alongside MetroCardz physical membership cards and Revvix QR OTP check-in for omnichannel retention.", "metrics": [["3 Sites", "Suite"], ["hcdn", "Edge CDN"], ["PWA", "Standards"]]}};
+  function switchTab(name, ev) {
+    document.querySelectorAll('.tab-button').forEach(function (b) { b.classList.remove('active'); });
+    document.querySelectorAll('.tab-pane').forEach(function (p) { p.classList.remove('active'); });
+    if (ev && ev.currentTarget) ev.currentTarget.classList.add('active');
+    var pane = document.getElementById(name + '-pane');
+    if (pane) pane.classList.add('active');
+  }
+  function showDemoItem(id, el) {
+    var d = DEMO_DATA[id];
+    if (!d) return;
+    document.querySelectorAll('.candidate-item').forEach(function (c) { c.classList.remove('active'); });
+    if (el) el.classList.add('active');
+    document.getElementById('detName').textContent = d.heading;
+    document.getElementById('detRole').textContent = d.role;
+    var score = document.getElementById('detScore');
+    score.textContent = d.score;
+    score.className = 'candidate-score-pill pill-' + d.pill_tone;
+    document.getElementById('detSkills').innerHTML = d.tags.map(function (t) {
+      return '<span class="tag-pill">' + t + '</span>';
+    }).join('');
+    document.getElementById('detSummary').textContent = d.summary;
+    document.getElementById('detMetrics').innerHTML = d.metrics.map(function (m) {
+      return '<div class="scorecard-item"><div class="scorecard-val">' + m[0] + '</div><div class="scorecard-lbl">' + m[1] + '</div></div>';
+    }).join('');
+  }
+</script>
+<script defer src="../static/script.js"></script>
+<script defer src="../static/beebot.js"></script>
+</body>
+</html>

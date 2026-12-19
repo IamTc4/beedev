@@ -12,3 +12,4 @@ package-lock.json
 *.py
 *.ps1
 *.mjs
+reels-studio

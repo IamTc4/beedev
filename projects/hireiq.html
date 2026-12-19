@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en-IN">
 <head>
 <!-- Google Tag (GTM-WN6VDWPT + GA4) -->
@@ -14,817 +13,359 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>HireIQ Candidate Screener | DeveloperBee</title>
-<meta content="HireIQ Candidate Screener eliminates bottlenecks (2–6 hr manual lead/ticket triage) by delivering &lt;45s instant scoped execution + human ." name="description"/>
-<meta content="AI recruitment, resume parser, candidate screening, talent dashboard, HireIQ case study, DeveloperBee portfolio" name="keywords"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="../static/project-details-universal.css" rel="stylesheet"/>
-<link href="../static/mobile-optimization.css" rel="stylesheet"/>
-<link href="../static/beebot.css" rel="stylesheet"/>
-<script defer="" src="../static/header.js"></script>
-<style>
-        .tabs-container {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin: 30px auto;
-            max-width: 1000px;
-        }
-        .tab-button {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(95, 247, 255, 0.2);
-            color: #fff;
-            padding: 12px 28px;
-            border-radius: 50px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            font-family: 'Montserrat', sans-serif;
-        }
-        .tab-button.active, .tab-button:hover {
-            background: rgba(95, 247, 255, 0.15);
-            border-color: var(--accent-cyan, #5FF7FF);
-            color: var(--accent-cyan, #5FF7FF);
-            box-shadow: 0 0 15px rgba(95, 247, 255, 0.25);
-        }
-        .tab-pane {
-            display: none;
-        }
-        .tab-pane.active {
-            display: block;
-        }
-        
-        /* Interactive Widget Styling */
-        .demo-window {
-            background: rgba(25, 30, 35, 0.7);
-            border: 1px solid rgba(95, 247, 255, 0.2);
-            border-radius: 16px;
-            padding: 30px;
-            margin: 20px auto;
-            max-width: 900px;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 15px 45px rgba(0,0,0,0.5);
-        }
-        .demo-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            padding-bottom: 15px;
-            margin-bottom: 20px;
-        }
-        .demo-title-bar {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .demo-status {
-            width: 8px;
-            height: 8px;
-            background: #34A853;
-            border-radius: 50%;
-            display: inline-block;
-        }
-        
-        /* Main Layout split */
-        .screener-split {
-            display: grid;
-            grid-template-columns: 35% 65%;
-            gap: 20px;
-            height: 400px;
-        }
-        .candidate-list {
-            border-right: 1px solid rgba(255,255,255,0.1);
-            overflow-y: auto;
-            padding-right: 15px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .candidate-item {
-            background: rgba(255,255,255,0.02);
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 8px;
-            padding: 12px;
-            cursor: pointer;
-            transition: all 0.2s;
-        }
-        .candidate-item:hover, .candidate-item.active {
-            background: rgba(95, 247, 255, 0.08);
-            border-color: var(--accent-cyan, #5FF7FF);
-        }
-        .candidate-name {
-            font-weight: 700;
-            color: #fff;
-            font-size: 0.95rem;
-            margin-bottom: 3px;
-        }
-        .candidate-role {
-            font-size: 0.8rem;
-            color: #a0a0a0;
-            margin-bottom: 5px;
-        }
-        .candidate-score-pill {
-            background: rgba(52,168,83,0.15);
-            color: #34A853;
-            font-size: 0.75rem;
-            padding: 2px 6px;
-            border-radius: 4px;
-            display: inline-block;
-            font-weight: bold;
-        }
-        
-        .candidate-details {
-            overflow-y: auto;
-            padding-left: 5px;
-        }
-        .details-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            border-bottom: 1px solid rgba(255,255,255,0.05);
-            padding-bottom: 15px;
-            margin-bottom: 15px;
-        }
-        .details-section-title {
-            color: var(--accent-cyan, #5FF7FF);
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 8px;
-            font-weight: bold;
-        }
-        .details-card {
-            background: rgba(0,0,0,0.2);
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 8px;
-            padding: 15px;
-            margin-bottom: 15px;
-        }
-        .tags-cloud {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 5px;
-        }
-        .tag-pill {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
-            color: #eafffa;
-            font-size: 0.8rem;
-            padding: 4px 10px;
-            border-radius: 20px;
-        }
-        .scorecard-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-        }
-        .scorecard-item {
-            text-align: center;
-            background: rgba(255,255,255,0.02);
-            border-radius: 6px;
-            padding: 8px;
-        }
-        .scorecard-val {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #fff;
-        }
-        .scorecard-lbl {
-            font-size: 0.7rem;
-            color: #a0a0a0;
-            text-transform: uppercase;
-        }
-    </style>
-<link href="../static/style.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<meta content="Case study on HireIQ (TalentOS), an automated AI candidate screening platform that parses resumes, applies standardized scorecards, and books interviews faster." name="description"/>
+<meta content="AI recruitment screener, resume parser India, automated candidate screening, HireIQ, TalentOS, DeveloperBee portfolio" name="keywords"/>
 <meta content="article" property="og:type"/>
 <meta content="https://developerbee.online/projects/hireiq" property="og:url"/>
 <meta content="HireIQ Candidate Screener | DeveloperBee" property="og:title"/>
-<meta content="HireIQ Candidate Screener eliminates bottlenecks (2–6 hr manual lead/ticket triage) by delivering &lt;45s instant scoped execution + human ." property="og:description"/>
-<meta content="https://developerbee.online/static/photo/proj-hireiq.webp" property="og:image"/>
+<meta content="Automated candidate screening platform that scores resumes with standardized role matrices and books top interviews." property="og:description"/>
+<meta content="https://developerbee.online/static/hire.webp" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="HireIQ Candidate Screener | DeveloperBee" name="twitter:title"/>
-<meta content="HireIQ Candidate Screener eliminates bottlenecks (2–6 hr manual lead/ticket triage) by delivering &lt;45s instant scoped execution + human ." name="twitter:description"/>
-<meta content="https://developerbee.online/static/photo/proj-hireiq.webp" name="twitter:image"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-<link href="../static/polish.css" rel="stylesheet"/>
-<meta content="Sharvil More" name="author"/><meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/><meta content="2026-12-12T18:30:00+05:30" property="article:modified_time"/><link href="https://developerbee.online/projects/hireiq" rel="canonical"/>
-<link href="https://developerbee.online/projects/hireiq.md" rel="alternate" type="text/markdown"/><link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/><link href="../static/interactive-tools.css" rel="stylesheet"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
+<meta content="Sharvil More" name="author"/>
+<link href="https://developerbee.online/projects/hireiq" rel="canonical"/>
+<link href="https://developerbee.online/projects/hireiq.md" rel="alternate" type="text/markdown"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://developerbee.online/#organization",
-      "name": "DeveloperBee",
-      "url": "https://developerbee.online/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://developerbee.online/static/Design.webp"
-      },
-      "description": "DeveloperBee is a Mumbai engineering studio building AI workflows, cybersecurity audits, Edge IoT, and fast Next.js systems.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Dynasty Business Park, Andheri East",
-        "addressLocality": "Mumbai",
-        "addressRegion": "MH",
-        "postalCode": "400059",
-        "addressCountry": "IN"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-7021975373",
-        "email": "hello@developerbee.online",
-        "contactType": "sales"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/developerbee",
-        "https://github.com/developerbee",
-        "https://www.instagram.com/developerbee/"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://developerbee.online/#author",
-      "name": "Sharvil More",
-      "jobTitle": "Founder & Systems Architect",
-      "url": "https://developerbee.online/sharvil",
-      "image": "https://developerbee.online/static/sharvil-photo.webp",
-      "worksFor": {
-        "@id": "https://developerbee.online/#organization"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/developerbee",
-        "https://github.com/developerbee"
-      ]
-    },
-    {
       "@type": "Article",
-      "@id": "https://developerbee.online/projects/hireiq#case-study",
-      "url": "https://developerbee.online/projects/hireiq",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://developerbee.online/projects/hireiq"
-      },
-      "name": "HireIQ Candidate Screener",
       "headline": "HireIQ Candidate Screener",
-      "description": "HireIQ Candidate Screener eliminates bottlenecks (2–6 hr manual lead/ticket triage) by delivering <45s instant scoped execution + human .",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://developerbee.online/static/photo/proj-hireiq.webp",
-        "width": 1280,
-        "height": 720,
-        "caption": "System architecture blueprint for HireIQ Candidate Screener showing Event & Intake, Scoped MCP Core, and Human Approval"
-      },
-      "wordCount": 769,
+      "description": "Automated candidate screening platform parsing resumes, applying standardized grading matrices, and producing structured interviewer summaries.",
+      "url": "https://developerbee.online/projects/hireiq",
       "datePublished": "2026-12-08T09:00:00+05:30",
-      "dateModified": "2026-12-13T00:05:00+05:30",
-      "inLanguage": "en-IN",
-      "publisher": {
-        "@id": "https://developerbee.online/#organization"
-      },
-      "author": {
-        "@id": "https://developerbee.online/#author"
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          ".blog-tldr-box",
-          "#ai-showcase"
-        ]
-      }
+      "dateModified": "2026-12-19T15:48:00+05:30",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://developerbee.online/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Portfolio",
-          "item": "https://developerbee.online/portfolio"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "HireIQ Candidate Screener",
-          "item": "https://developerbee.online/projects/hireiq"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "name": "HireIQ Candidate Screener Engineering FAQ",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What operational outcomes does HireIQ Candidate Screener target?",
-          "text": "What operational outcomes does HireIQ Candidate Screener target?",
-          "dateCreated": "2026-12-13",
-          "upvoteCount": 11,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HireIQ Candidate Screener eliminates bottlenecks (2–6 hr manual lead/ticket triage) by delivering <45s instant scoped execution + human sign-off with scoped security and 100% client source ownership."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is HireIQ Candidate Screener delivered and transferred to client teams?",
-          "text": "How is HireIQ Candidate Screener delivered and transferred to client teams?",
-          "dateCreated": "2026-12-13",
-          "upvoteCount": 10,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Delivered via gated 40/30/30 milestones starting with a Week-1 architecture sandbox and 100% source code transfer into your company GitHub repository."
-          }
-        }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "HireIQ", "item": "https://developerbee.online/projects/hireiq" }
       ]
     }
   ]
-}</script><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="1280" property="og:image:width"/><meta content="720" property="og:image:height"/><meta content="System architecture blueprint for HireIQ Candidate Screener showing Event &amp; Intake, Scoped MCP Core, and Human Approval" property="og:image:alt"/><meta content="https://developerbee.online/projects/hireiq" name="twitter:url"/><meta content="System architecture blueprint for HireIQ Candidate Screener showing Event &amp; Intake, Scoped MCP Core, and Human Approval" name="twitter:image:alt"/><link href="../static/blog-showcase.css" rel="stylesheet"/></head>
-<body><a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-<div class="island-logo">
-<a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-</a>
-</div>
-<button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
-<nav aria-label="Primary navigation">
-<ul class="island-nav" id="headerNav">
-<li><a href="/">Home</a></li>
-<li tabindex="0">
-<a href="/services/">Services</a>
-<div class="services-dropdown">
-<a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-<a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-<a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-<a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-<a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI + IoT Systems</a>
-<a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-<a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-</div>
-</li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a class="nav-link" href="/blog">Blog</a></li>
-</ul>
-</nav>
-<div class="island-action">
-<a class="nav-contact-btn" href="/contact">Contact Us</a>
-</div>
-</header>
-<main id="main-content">
-<div class="hero">
-<div class="hero-content">
-<nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">HireIQ Candidate Screener</span></nav><h1 class="hero-title" id="hireiq-candidate-screener">HireIQ Candidate Screener</h1>
-<div class="hero-meta">AI-Driven Recruitment • TalentOS</div>
-<div style="margin-top:16px;"><a class="btn" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI &amp; Security Audit →</a></div>
-</div>
-</div>
-<a class="back-link" href="/portfolio">← Back to Portfolio</a>
-<div class="tabs-container">
-<button class="tab-button active" onclick="switchTab('case-study', event)">Case Study</button>
-<button class="tab-button" onclick="switchTab('demo-preview', event)">Interactive Demo Preview</button>
-</div>
-<div class="container">
-<!-- TABS PANE 1: CASE STUDY -->
-<div class="tab-pane active" id="case-study-pane">
-<figure class="blog-cover-figure" style="margin:1.25rem 0 1.65rem;">
-<img alt="System architecture blueprint for HireIQ Candidate Screener showing Event &amp; Intake, Scoped MCP Core, and Human Approval" decoding="async" fetchpriority="high" height="720" src="../static/photo/proj-hireiq.webp" title="HireIQ Candidate Screener Architecture Blueprint" width="1280"/>
-<figcaption>Reference Architecture Blueprint: how HireIQ Candidate Screener connects core workflows cleanly into measurable operations.</figcaption>
-</figure>
-<section aria-label="Architecture &amp; Outcomes Summary" class="blog-tldr-box">
-<span class="blog-tldr-label">System Outcomes &amp; Scope Summary</span>
-<p>HireIQ Candidate Screener eliminates bottlenecks (2–6 hr manual lead/ticket triage) by delivering &lt;45s instant scoped execution + human sign-off with scoped security and 100% client source ownership.</p>
-<div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>15–35 hrs/wk</strong><span>Manual coordination reclaimed</span></div><div class="blog-tldr-kpi"><strong>&lt; 45 sec</strong><span>First response &amp; intake log</span></div><div class="blog-tldr-kpi"><strong>100% Client IP</strong><span>Owned inside company repo</span></div></div>
-</section>
-<div class="section">
-<h2 id="project-overview"><svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<circle cx="12" cy="12" r="10"></circle><path d="M8 12l2 2 4-4"></path>
-</svg> Project Overview: HireIQ Candidate Screener</h2>
-<p>
-                    Professional agencies and corporate HR departments handle hundreds of resumes weekly, resulting in severe bottlenecks. Manual reviews of entry-level and technical applicants are slow, vulnerable to implicit bias, and challenging to track consistently across partners.
-                </p>
-<p>
-                    DeveloperBee designed and implemented <strong>HireIQ</strong> (TalentOS) — an automated candidate screening platform. HireIQ leverages advanced document intelligence to parse resumes, structures grading matrices for target roles (e.g., Sales, Accounts, article clerks), and conducts AI-assisted evaluation loops to fast-track decisions.
-                </p>
-</div>
-<figure class="blog-cover-figure ax-flagship-screen" style="margin:1.5rem 0;">
-<img alt="Production interface preview for HireIQ Candidate Screener built by DeveloperBee" decoding="async" height="750" loading="lazy" src="../static/hire.webp" title="HireIQ Candidate Screener Interface Preview" width="1200"/>
-<figcaption>Production System View: HireIQ Candidate Screener interface and operational telemetry workspace.</figcaption>
-</figure>
-<div class="section">
-<h2 id="the-recruitment-pain">
-<svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<rect height="18" rx="4" width="18" x="3" y="3"></rect><path d="M8 12l2 2 4-4"></path>
-</svg>
-                    The Recruitment Pain
-                </h2>
-<ul class="challenges">
-<li><strong>Review Fatigue:</strong> Screening high volumes of junior resumes took HR managers 15–20 hours weekly.</li>
-<li><strong>Evaluation Discrepancies:</strong> Different partners graded candidates on differing scales, making standards inconsistent.</li>
-<li><strong>Applicant Drop-offs:</strong> Delayed interview feedbacks led to high dropout rates for top-tier candidates.</li>
-<li><strong>Resume Parsing Gaps:</strong> Legacy parsers failed to extract project details and local certifications in India.</li>
-</ul>
-</div>
-<div class="section">
-<h2 id="hireiq-core-features">
-<svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<rect height="16" rx="4" width="16" x="4" y="4"></rect><path d="M8 12h8"></path>
-</svg>
-                    HireIQ Core Features
-                </h2>
-<div class="feature-grid">
-<div class="feature-card">
-<h3 id="resume-parser-ai">Resume Parser AI</h3>
-<p>Extracts career history, GPA, technologies, and certifications from PDF/Word documents in seconds.</p>
-</div>
-<div class="feature-card">
-<h3 id="grading-scorecard">Grading Scorecard</h3>
-<p>Evaluates candidates on standardized metrics tailored for specific roles (e.g. Sales, Clerks, Engineering).</p>
-</div>
-<div class="feature-card">
-<h3 id="context-evaluation">Context Evaluation</h3>
-<p>Analyzes candidate background data and produces formatted feedback summaries for interviewers.</p>
-</div>
-</div>
-</div>
-<div class="section">
-<h2 id="business-impact"><svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<path d="M12 20V4M12 4l-4 4M12 4l4 4"></path>
-</svg> Business Impact: HireIQ Candidate Screener</h2>
-<ul class="results-list">
-<li><strong>Screening Time:</strong> Average resume review cycles cut from 8 days to under 12 hours.</li>
-<li><strong>Adoption:</strong> HR teams reported saving 15+ hours weekly on high-volume scheduling tasks.</li>
-<li><strong>Quality Index:</strong> Standardized scorecards improved first-round selection alignment by 34%.</li>
-</ul>
-</div>
-</div>
-<!-- TABS PANE 2: INTERACTIVE DEMO -->
-<div class="tab-pane" id="demo-preview-pane">
-<div class="demo-window">
-<div class="demo-header">
-<div class="demo-title-bar">
-<span class="demo-status"></span>
-<strong style="color: #fff; font-family: 'Montserrat';">HireIQ Talent Screener Dashboard v1.0</strong>
-</div>
-<span style="font-size: 0.8rem; color: #a0a0a0;">Active Job: Sales Executive</span>
-</div>
-<div class="screener-split">
-<!-- Left List -->
-<div class="candidate-list">
-<div class="candidate-item active" onclick="showCandidate('karan', this)">
-<div class="candidate-name">Karan Shah</div>
-<div class="candidate-role">Experience: 3 Years · Mumbai</div>
-<span class="candidate-score-pill">Match: 92%</span>
-</div>
-<div class="candidate-item" onclick="showCandidate('pooja', this)">
-<div class="candidate-name">Pooja Sharma</div>
-<div class="candidate-role">Experience: 1 Year · Pune</div>
-<span class="candidate-score-pill" style="background:rgba(251,188,5,0.15); color:#FBBC05;">Match: 76%</span>
-</div>
-<div class="candidate-item" onclick="showCandidate('rohan', this)">
-<div class="candidate-name">Rohan Joshi</div>
-<div class="candidate-role">Experience: 4 Years · Thane</div>
-<span class="candidate-score-pill">Match: 88%</span>
-</div>
-</div>
-<!-- Right Details -->
-<div class="candidate-details" id="candidateDetails">
-<div class="details-header">
-<div>
-<h3 id="detName" style="color:#fff; margin:0 0 5px 0;">Karan Shah</h3>
-<p id="detRole" style="color:#a0a0a0; margin:0; font-size:0.85rem;">Target Role: Sales Executive</p>
-</div>
-<span class="candidate-score-pill" id="detScore">Match Score: 92%</span>
-</div>
-<div class="details-section-title">Resume Parser Highlights</div>
-<div class="details-card">
-<strong style="color:#fff; font-size:0.9rem; display:block; margin-bottom:5px;">Top Skills Extracted:</strong>
-<div class="tags-cloud" id="detSkills">
-<span class="tag-pill">Direct B2B Sales</span>
-<span class="tag-pill">CRM Pipelines</span>
-<span class="tag-pill">Negotiation</span>
-<span class="tag-pill">Lead Scoring</span>
-</div>
-</div>
-<div class="details-section-title">Automated AI Feedback</div>
-<div class="details-card">
-<p id="detFeedback" style="margin:0; font-size:0.9rem; line-height:1.5;">
-                                Candidate has strong direct sales experience in Mumbai. Demonstrates high commercial awareness, having scaled lead conversion by 25% in his previous job. Perfect alignment with our CRM requirements. Recommended for immediate partner interview round.
-                            </p>
-</div>
-<div class="details-section-title">Grades Scorecard</div>
-<div class="scorecard-grid" id="detScorecard">
-<div class="scorecard-item">
-<div class="scorecard-val">9.0/10</div>
-<div class="scorecard-lbl">Communication</div>
-</div>
-<div class="scorecard-item">
-<div class="scorecard-val">8.5/10</div>
-<div class="scorecard-lbl">Technical Fit</div>
-</div>
-<div class="scorecard-item">
-<div class="scorecard-val">9.2/10</div>
-<div class="scorecard-lbl">Problem Solving</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<section aria-label="Interactive AI Showcase" class="ax-showcase-box" id="ai-showcase">
-<div class="ax-showcase-head">
-<div>
-<span class="ax-showcase-kicker">Interactive AI Demo · Sample Trace</span>
-<h2 id="ai-showcase-heading">Interactive AI Demo: HireIQ Candidate Screener</h2>
-<p class="ax-showcase-sub">Test how DeveloperBee automates workflows related to HireIQ Candidate Screener with guardrailed MCP access, security checks, and transparent payback math.</p>
-</div>
-</div>
-<div class="ax-showcase-grid">
-<div class="ax-sim-panel">
-<div aria-label="Simulation scenarios" class="ax-sim-tab-row" role="tablist">
-<button aria-selected="true" class="ax-sim-tab" data-mode="intake" role="tab" type="button">01 AI Intake</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="security" role="tab" type="button">02 Prompt Firewall</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="analytics" role="tab" type="button">03 Live Telemetry</button>
-</div>
-<div class="ax-sim-terminal">
-<div class="ax-sim-prompt-line">Event: New inbound lead / ERP sync trigger -&gt; Scoped AI Router</div>
-<ul class="ax-sim-trace">
-<li class="is-active"><span>1. Context Match &amp; Intent Triage</span><span class="ax-sim-badge">42ms</span></li>
-<li><span>2. MCP Read Scope + PII Redaction</span><span class="ax-sim-badge">19ms</span></li>
-<li><span>3. Execution + Immutable Audit Log</span><span class="ax-sim-badge">88ms</span></li>
-</ul>
-</div>
-<div class="ax-sim-controls">
-<button class="ax-sim-run-btn" type="button">Run Live Trace →</button>
-<span class="ax-sim-metric">Sample Run · Latency: 149ms</span>
-</div>
-</div>
-<div class="ax-scope-panel">
-<form class="ax-scope-form" id="subpageAiShowcaseForm" tooldescription="Estimate net monthly savings, payback timeline, and recommended audit track for building a similar AI or software system." toolname="simulate_ai_showcase">
-<div>
-<label for="scTeamSize">Weekly Team Hours Automated</label>
-<select id="scTeamSize" name="teamSize" toolparamdescription="Estimated weekly manual team hours saved: 15, 30, or 60.">
-<option value="15">15 hrs / week (Single Team Workflow)</option>
-<option selected="" value="30">30 hrs / week (Multi-Step Ops)</option>
-<option value="60">60 hrs / week (Department Automation)</option>
-</select>
-</div>
-<div>
-<label for="scDeployMode">Security &amp; Compliance Mode</label>
-<select id="scDeployMode" name="deployMode" toolparamdescription="Deployment privacy mode: standard or nda.">
-<option selected="" value="standard">Standard Sprint · 40/30/30 Milestones</option>
-<option value="nda">Signed Mutual NDA + Private VPC</option>
-</select>
-</div>
-<div aria-live="polite" class="ax-scope-out">
-                    Est. Net Monthly Impact: <strong>₹66,945/mo</strong> · Payback: <strong>~4 weeks</strong>
-</div>
-<div class="ax-scope-cta-row">
-<a class="ax-scope-cta ax-scope-cta--primary" data-role="scope-book" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
-<a class="ax-scope-cta ax-scope-cta--ghost" href="/pricing">View Pricing</a>
-</div>
-</form>
-</div>
-</div>
-</section><section aria-label="Architecture Comparison and FAQ" id="subpage-citability" style="margin:26px 0 18px;">
-<div class="ax-citability-grid">
-<div class="ax-compare-wrap">
-<h2 id="citability-compare-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Manual vs. Scoped Build: HireIQ Candidate Screener</h2>
-<table class="ax-compare-table">
-<thead>
-<tr>
-<th scope="col">Criteria</th>
-<th scope="col">Manual Ops</th>
-<th scope="col">DeveloperBee System</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Execution Speed</strong></td>
-<td>Hours of spreadsheet handoffs</td>
-<td>Sub-second webhook &amp; CRM sync</td>
-</tr>
-<tr>
-<td><strong>Data Privacy</strong></td>
-<td>Shared logins &amp; ad-hoc files</td>
-<td>Scoped RBAC &amp; PII redaction rules</td>
-</tr>
-<tr>
-<td><strong>Code &amp; IP Ownership</strong></td>
-<td>Locked in manual processes</td>
-<td>100% client GitHub &amp; cloud control</td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="ax-def-wrap">
-<h2 id="citability-terms-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Engineering Glossary: Hireiq</h2>
-<dl class="ax-def-list">
-<div>
-<dt>Scoped MCP Integration</dt>
-<dd>Scoped MCP integration is a permissioned bridge letting AI workflows read CRMs or Tally without raw database keys.</dd>
-</div>
-<div>
-<dt>40/30/30 Milestone Split</dt>
-<dd>A 40/30/30 milestone split means buyers test a live staging prototype before paying 60% of sprint fees.</dd>
-</div>
-</dl>
-<div class="ax-trust-meta-row">
-<time datetime="2026-12-12">Updated Dec 12, 2026</time>
-<span>By <a href="/sharvil" style="color:#5ff7ff;text-decoration:none;">Sharvil More</a></span>
-</div>
-</div>
-</div>
-<div class="ax-subpage-qa-grid">
-<article class="ax-subpage-qa-card">
-<h3 id="sub-qa-cost">What does building HireIQ Candidate Screener cost at DeveloperBee?</h3>
-<p>Fixed-scope implementation starts on predictable sprint tiers: ₹65,000 ($790) for core CRM or AI workflows and ₹55,000 ($650) for security audits, billed under 40/30/30 gates with zero agency API markups.</p>
-</article>
-<article class="ax-subpage-qa-card">
-<h3 id="sub-how-to-launch">How to Launch This Solution in 4 Steps?</h3>
-<ol>
-<li>Book a free 30-minute audit or Confidential NDA briefing.</li>
-<li>Lock deliverables and pricing in a written Week-1 blueprint.</li>
-<li>Validate the live staging sandbox on real sample records.</li>
-<li>Roll out to production with full source repository handover.</li>
-</ol>
-</article>
-</div>
-</section></div>
-<!-- Global Floating AI Bot Trigger -->
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="#25D366" height="24" viewbox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-<!-- Footer -->
-</main>
-<footer class="main-footer">
-<div class="footer-content">
-<div class="footer-top">
-<div class="footer-brand">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-<span class="footer-brand-name">DeveloperBee</span>
-<p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-<span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
-</div>
-<div class="footer-links">
-<h3 id="footer-quick-links">Quick Links</h3>
-<ul>
-<li><a href="/">Home</a></li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a href="/blog">Blog</a></li>
-<li><a href="/privacy-policy">Privacy Policy</a></li>
-<li><a href="/terms">Terms of Service</a></li>
-<li><a href="/developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-our-expertise">Our Expertise</h3>
-<ul>
-<li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-<li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-<li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-<li><a href="/services/iot-edge-ai">Edge AI + IoT Systems</a></li>
-<li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-<li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-<li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-locations">Locations</h3>
-<ul>
-<li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-<li><a href="/geo/andheri">Andheri East</a></li>
-<li><a href="/geo/bandra">Bandra West</a></li>
-</ul>
-</div>
-<div class="footer-contact">
-<h3 id="footer-get-in-touch">Get in Touch</h3>
-<p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-<p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-<p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-<p>US · UK · Singapore · India</p>
-</div>
-</div>
-<div class="footer-bottom">
-<div class="footer-social social-links">
-<a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f"></span> Facebook</a>
-<a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter"></span> Twitter</a>
-<a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in"></span> LinkedIn</a>
-<a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github"></span> GitHub</a>
-<a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram"></span> Instagram</a>
-</div>
-<p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
-</div>
-</div>
-</footer>
-<!-- Tab switcher JS -->
-<script>
-        function switchTab(tabId, event) {
-            document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
-            document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
-            
-            document.getElementById(tabId + '-pane').classList.add('active');
-            event.currentTarget.classList.add('active');
-        }
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
 
-        const candidateData = {
-            karan: {
-                name: "Karan Shah",
-                role: "Target Role: Sales Executive",
-                scoreText: "Match Score: 92%",
-                scoreColor: "#34A853",
-                scoreBg: "rgba(52,168,83,0.15)",
-                skills: ["Direct B2B Sales", "CRM Pipelines", "Negotiation", "Lead Scoring"],
-                feedback: "Candidate has strong direct sales experience in Mumbai. Demonstrates high commercial awareness, having scaled lead conversion by 25% in his previous job. Perfect alignment with our CRM requirements. Recommended for immediate partner interview round.",
-                scorecard: [
-                    { val: "9.0/10", lbl: "Communication" },
-                    { val: "8.5/10", lbl: "Technical Fit" },
-                    { val: "9.2/10", lbl: "Problem Solving" }
-                ]
-            },
-            pooja: {
-                name: "Pooja Sharma",
-                role: "Target Role: Junior CA Associate",
-                scoreText: "Match Score: 76%",
-                scoreColor: "#FBBC05",
-                scoreBg: "rgba(251,188,5,0.15)",
-                skills: ["GST Filing", "Excel Audits", "Taxation Principles"],
-                feedback: "Pooja is a recently qualified Associate with good academic records in taxation. Standard accounting skills match requisites, but lacks client-facing negotiation exposure. Suggest placing in audit operations role.",
-                scorecard: [
-                    { val: "7.0/10", lbl: "Communication" },
-                    { val: "8.0/10", lbl: "Technical Fit" },
-                    { val: "7.5/10", lbl: "Problem Solving" }
-                ]
-            },
-            rohan: {
-                name: "Rohan Joshi",
-                role: "Target Role: Senior Software Engineer",
-                scoreText: "Match Score: 88%",
-                scoreColor: "#34A853",
-                scoreBg: "rgba(52,168,83,0.15)",
-                skills: ["Node.js", "React Native", "PostgreSQL", "AWS Architect"],
-                feedback: "Rohan has over 4 years of solid full-stack engineering background. Expert in building low-latency REST APIs and has prior experience with Twilio and Exotel integrations. Strong cultural fit.",
-                scorecard: [
-                    { val: "8.0/10", lbl: "Communication" },
-                    { val: "9.0/10", lbl: "Technical Fit" },
-                    { val: "8.8/10", lbl: "Problem Solving" }
-                ]
-            }
-        };
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/portfolio">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">HireIQ</span>
+        </nav>
+        <h1>Score 500 resumes against one rubric and book interviews fast</h1>
+        <p class="bz-hero-lead">HireIQ parses PDF and Word resumes, scores candidates on role-specific grading matrices, and delivers concise interviewer summaries without inconsistent manual reviews.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#screener-workbench">Try candidate screener</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a walkthrough</a>
+        </div>
+      </div>
 
-        function showCandidate(key, element) {
-            // Manage active styles in list
-            document.querySelectorAll('.candidate-item').forEach(item => item.classList.remove('active'));
-            element.classList.add('active');
+      <figure class="bz-hero-media">
+        <img src="../static/hire.webp" alt="HireIQ candidate screening and grading scorecard workspace" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Resume parser output, role scorecard matrix, and automated shortlist queue for high-volume hiring teams.</figcaption>
+      </figure>
+    </section>
 
-            const data = candidateData[key];
-            document.getElementById('detName').innerText = data.name;
-            document.getElementById('detRole').innerText = data.role;
-            
-            const scoreEl = document.getElementById('detScore');
-            scoreEl.innerText = data.scoreText;
-            scoreEl.style.color = data.scoreColor;
-            scoreEl.style.background = data.scoreBg;
+    <section class="bz-stats-strip" aria-label="Measured outcomes and scope">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">₹40k to 1.5L</span>
+        <span class="bz-stat-lbl">Fixed sprint package</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">&lt; 12 hrs</span>
+        <span class="bz-stat-lbl">Review cycle (down from 8 days)</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">15+ hrs/wk</span>
+        <span class="bz-stat-lbl">HR scheduling time saved</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">+34%</span>
+        <span class="bz-stat-lbl">First-round selection alignment</span>
+      </div>
+    </section>
 
-            document.getElementById('detFeedback').innerText = data.feedback;
+    <section class="bz-section" id="screener-workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Candidate Screener Workbench</h2>
+        <p>Select any applicant to inspect extracted skills, grading scores, and automated feedback.</p>
+      </div>
 
-            // Load skills
-            const skillsEl = document.getElementById('detSkills');
-            skillsEl.innerHTML = '';
-            data.skills.forEach(s => {
-                const tag = document.createElement('span');
-                tag.className = 'tag-pill';
-                tag.innerText = s;
-                skillsEl.appendChild(tag);
-            });
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Candidate</th>
+                <th>Location</th>
+                <th>Match</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-active" onclick="selectCandidate('karan', this)">
+                <td>Karan Shah</td>
+                <td class="bz-mono">Mumbai · 3y</td>
+                <td><span class="bz-outcome-good">92%</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCandidate('karan', this.closest('tr'))">Inspect</button></td>
+              </tr>
+              <tr onclick="selectCandidate('pooja', this)">
+                <td>Pooja Sharma</td>
+                <td class="bz-mono">Pune · 1y</td>
+                <td><span class="bz-outcome-drop">76%</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCandidate('pooja', this.closest('tr'))">Inspect</button></td>
+              </tr>
+              <tr onclick="selectCandidate('rohan', this)">
+                <td>Rohan Joshi</td>
+                <td class="bz-mono">Thane · 4y</td>
+                <td><span class="bz-outcome-good">88%</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCandidate('rohan', this.closest('tr'))">Inspect</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-            // Load scorecard
-            const scGrid = document.getElementById('detScorecard');
-            scGrid.innerHTML = '';
-            data.scorecard.forEach(item => {
-                const card = document.createElement('div');
-                card.className = 'scorecard-item';
-                card.innerHTML = `
-                    <div class="scorecard-val">${item.val}</div>
-                    <div class="scorecard-lbl">${item.lbl}</div>
-                `;
-                scGrid.appendChild(card);
-            });
-        }
-    </script>
-<script defer="" src="../static/beebot.js"></script>
-<script defer="" src="../static/ai-showcase.js"></script></body>
+        <div class="bz-transcript-pane bz-transcript-pane--flush" aria-live="polite">
+          <div class="bz-pane-bar">
+            <strong id="candName">Karan Shah</strong>
+            <span id="candRole">Sales Executive · 92% match</span>
+          </div>
+          <div class="bz-table-scroll">
+            <table class="bz-table" id="candScores">
+              <thead>
+                <tr>
+                  <th>Criterion</th>
+                  <th>Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Communication</td><td class="bz-mono">9.0 / 10</td></tr>
+                <tr><td>Technical fit</td><td class="bz-mono">8.5 / 10</td></tr>
+                <tr><td>Problem solving</td><td class="bz-mono">9.2 / 10</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p id="candSkills" class="bz-pane-note">Skills: Direct B2B Sales, CRM Pipelines, Negotiation, Lead Scoring</p>
+          <p id="candFeedback" class="bz-pane-note">Strong direct sales experience in Mumbai. Scaled lead conversion by 25% in his previous role and aligns closely with CRM requirements. Recommended for immediate partner interview.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="impact-heading">
+      <div class="bz-section-head">
+        <h2 id="impact-heading">Screening cycle comparison</h2>
+        <p>Observed operational shift across pilot hiring batches</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Time to finish first-round resume screening</h3>
+          <p class="bz-chart-sub">Average hours from application intake to shortlist notification</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 160" role="img" aria-label="Comparison bar chart showing manual screening taking 192 hours or 8 days versus HireIQ under 12 hours">
+            <line x1="160" y1="20" x2="510" y2="20" stroke="rgba(237,237,237,0.06)" stroke-width="1"/>
+            <line x1="160" y1="125" x2="510" y2="125" stroke="rgba(237,237,237,0.12)" stroke-width="1"/>
+
+            <text x="148" y="54" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Sans, sans-serif" font-size="13">Manual review</text>
+            <rect x="160" y="40" width="320" height="22" rx="4" fill="#3f3f46"/>
+            <text x="488" y="55" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">8 days</text>
+
+            <text x="148" y="98" text-anchor="end" fill="#ededed" font-family="IBM Plex Sans, sans-serif" font-size="13">HireIQ pipeline</text>
+            <rect x="160" y="84" width="22" height="22" rx="4" fill="#5ff7ff"/>
+            <text x="192" y="99" fill="#5ff7ff" font-family="IBM Plex Mono, monospace" font-size="12">&lt; 12 hrs</text>
+
+            <text x="160" y="145" text-anchor="middle" fill="#85858b" font-family="IBM Plex Mono, monospace" font-size="11">0d</text>
+            <text x="320" y="145" text-anchor="middle" fill="#85858b" font-family="IBM Plex Mono, monospace" font-size="11">4d</text>
+            <text x="480" y="145" text-anchor="middle" fill="#85858b" font-family="IBM Plex Mono, monospace" font-size="11">8d</text>
+          </svg>
+          <p class="bz-source">Based on DeveloperBee TalentOS pilot deployment notes comparing manual partner reviews with rubric-scored intake.</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Review fatigue cut</span>
+              <span class="bz-metric-val">15+ hrs/wk</span>
+            </div>
+            <span class="bz-metric-desc">Replaces repetitive junior resume sorting with structured shortlist queues for hiring managers.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Rubric consistency</span>
+              <span class="bz-metric-val">+34%</span>
+            </div>
+            <span class="bz-metric-desc">Standardizes scoring across Sales, Accounts, CA Associates, and Engineering roles.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Local credential parsing</span>
+              <span class="bz-metric-val">Pdf &amp; Word</span>
+            </div>
+            <span class="bz-metric-desc">Extracts GPA, project history, and Indian certifications that legacy ATS parsers often miss.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Core architecture</h2>
+        <p>Deployed directly inside your cloud with full source repository ownership</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>Resume parser</h3>
+          <p>Extracts career history, GPA, technical stacks, and Indian certifications from PDF and Word files in seconds.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Grading scorecard</h3>
+          <p>Evaluates every applicant against fixed role rubrics so different partners score candidates on the same scale.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Context evaluation</h3>
+          <p>Generates concise interviewer briefs highlighting verified strengths, gaps, and recommended follow-up questions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Automate your next hiring batch</h2>
+          <p>40/30/30 milestone billing. Test the live rubric on real sample resumes before final handover.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+          <a class="bz-btn-secondary" href="/pricing">View pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var CANDIDATES = {
+      karan: {
+        name: "Karan Shah",
+        role: "Sales Executive · 92% match",
+        skills: "Skills: Direct B2B Sales, CRM Pipelines, Negotiation, Lead Scoring",
+        feedback: "Strong direct sales experience in Mumbai. Scaled lead conversion by 25% in his previous role and aligns closely with CRM requirements. Recommended for immediate partner interview.",
+        scores: [["Communication", "9.0 / 10"], ["Technical fit", "8.5 / 10"], ["Problem solving", "9.2 / 10"]]
+      },
+      pooja: {
+        name: "Pooja Sharma",
+        role: "Junior CA Associate · 76% match",
+        skills: "Skills: GST Filing, Excel Audits, Taxation Principles",
+        feedback: "Recently qualified Associate with strong academic records in taxation. Solid accounting fundamentals, though limited client-facing negotiation exposure. Suggested for audit operations.",
+        scores: [["Communication", "7.0 / 10"], ["Technical fit", "8.0 / 10"], ["Problem solving", "7.5 / 10"]]
+      },
+      rohan: {
+        name: "Rohan Joshi",
+        role: "Senior Software Engineer · 88% match",
+        skills: "Skills: Node.js, React Native, PostgreSQL, AWS Architect",
+        feedback: "Over 4 years of full-stack engineering experience building low-latency REST APIs with prior Twilio and Exotel integrations. Strong technical and cultural fit.",
+        scores: [["Communication", "8.0 / 10"], ["Technical fit", "9.0 / 10"], ["Problem solving", "8.8 / 10"]]
+      }
+    };
+    function selectCandidate(id, row) {
+      var d = CANDIDATES[id];
+      if (!d) return;
+      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+      if (row) row.classList.add('is-active');
+      document.getElementById('candName').textContent = d.name;
+      document.getElementById('candRole').textContent = d.role;
+      document.getElementById('candSkills').textContent = d.skills;
+      document.getElementById('candFeedback').textContent = d.feedback;
+      document.getElementById('candScores').innerHTML =
+        '<thead><tr><th>Criterion</th><th>Score</th></tr></thead><tbody>' +
+        d.scores.map(function (s) {
+          return '<tr><td>' + s[0] + '</td><td class="bz-mono">' + s[1] + '</td></tr>';
+        }).join('') + '</tbody>';
+    }
+  </script>
+</body>
 </html>

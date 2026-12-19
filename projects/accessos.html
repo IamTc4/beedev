@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AccessOS: AI Navigation for Visually Impaired | DeveloperBee</title>
+<meta content="Technical case study of AccessOS: computer-vision navigation OS using OpenCV object detection, obstacle prioritization, and Hindi/regional-language TTS audio cues." name="description"/>
+<meta content="AccessOS, Accessibility AI, navigation for blind, OpenCV, computer vision, TTS Hindi, Microsoft AI for Accessibility" name="keywords"/>
+<link href="https://developerbee.online/projects/accessos" rel="canonical"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AccessOS — AI Navigation for Visually Impaired",
+      "description": "Technical case study of AccessOS: computer-vision navigation OS using OpenCV object detection, obstacle prioritization, and Hindi/regional-language TTS audio cues.",
+      "url": "https://developerbee.online/projects/accessos",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "AccessOS", "item": "https://developerbee.online/projects/accessos" }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#live-launches">R&amp;D Lab</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">AccessOS</span>
+        </nav>
+        <h1>Real-time hazard guidance built for unstructured Indian streets</h1>
+        <p class="bz-hero-lead">AccessOS pairs OpenCV spatial zoning with concise Hindi and regional TTS cues so visually impaired pedestrians hear urgent center-path obstacles without audio overload.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#hazard-sim">Try hazard simulator</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Discuss a pilot</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/accos.webp" alt="AccessOS spatial hazard detection interface preview" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>OpenCV frame analysis prioritizing center-path hazards before speaking regional voice cues.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">OpenCV</span>
+        <span class="bz-stat-lbl">Vision pipeline</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">3 Zones</span>
+        <span class="bz-stat-lbl">Left, center, right priority</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Hindi TTS</span>
+        <span class="bz-stat-lbl">Short earpiece voice cues</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">On-device</span>
+        <span class="bz-stat-lbl">No raw street video saved</span>
+      </div>
+    </section>
+
+    <section class="bz-section" id="hazard-sim" aria-labelledby="sim-heading">
+      <div class="bz-section-head">
+        <h2 id="sim-heading">Hazard Cue Simulator</h2>
+        <p>Select a street scenario to inspect zone classification and the exact audio prompt issued.</p>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Scenario</th>
+                <th>Zone</th>
+                <th>Priority</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-active" onclick="selectScenario('blocked', this)">
+                <td>Blocked Footpath</td>
+                <td class="bz-mono">Center · 1.8m</td>
+                <td><span class="bz-outcome-drop">High</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectScenario('blocked', this.closest('tr'))">Test</button></td>
+              </tr>
+              <tr onclick="selectScenario('stairs', this)">
+                <td>Unmarked Stairs</td>
+                <td class="bz-mono">Ahead · Edge</td>
+                <td><span class="bz-outcome-accent">Caution</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectScenario('stairs', this.closest('tr'))">Test</button></td>
+              </tr>
+              <tr onclick="selectScenario('clear', this)">
+                <td>Clear Corridor</td>
+                <td class="bz-mono">All zones</td>
+                <td><span class="bz-outcome-good">Quiet</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectScenario('clear', this.closest('tr'))">Test</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane" aria-live="polite">
+          <div class="bz-transcript-head">
+            <strong id="scTitle">Center-path obstacle alert</strong>
+            <span id="scMeta">Cooldown 2.5s · P1</span>
+          </div>
+          <div class="bz-turns" id="scBody">
+            <div class="bz-turn">
+              <span class="bz-turn-who">Zone matrix</span>
+              <p>Left: Clear. Center: Parked two-wheeler (1.8m). Right: Narrow.</p>
+            </div>
+            <div class="bz-turn">
+              <span class="bz-turn-who bz-turn-who--bot">Hindi TTS cue</span>
+              <p>“Aage rukawat hai, bayein side se jayein.” (Obstacle ahead, step left.)</p>
+            </div>
+            <div class="bz-turn">
+              <span class="bz-turn-who">Suppression rule</span>
+              <p>Peripheral clutter is muted while the center obstacle holds priority 1.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Pipeline architecture</h2>
+        <p>Built for low-latency wearable or handheld Android playback</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>OpenCV pre-processing</h3>
+          <p>Stabilizes handheld camera frames, normalizes uneven street lighting, and isolates foreground hazards.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Spatial priority queue</h3>
+          <p>Ranks immediate center-path threats above peripheral movement with strict cooldown timers.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Regional TTS output</h3>
+          <p>Speaks short, actionable Hindi and regional directions designed so ambient traffic stays audible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Explore the rest of the R&amp;D Lab</h2>
+          <p>Microsoft AI for Accessibility grant applicant built by Sharvil More at DeveloperBee.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="/projects/krishi-ai">Next: Krishi AI</a>
+          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var SCENARIOS = {
+      blocked: {
+        title: "Center-path obstacle alert",
+        meta: "Cooldown 2.5s · P1",
+        zones: "Left: Clear  |  Center: Parked two-wheeler (1.8m)  |  Right: Narrow",
+        cue: '"Aage rukawat hai — bayein side se jayein." (Obstacle ahead — step left.)',
+        rule: "Peripheral clutter is muted while the center obstacle holds priority 1."
+      },
+      stairs: {
+        title: "Elevation change detection",
+        meta: "Confidence High · Edge geometry",
+        zones: "Left: Wall edge  |  Center: Downward steps detected  |  Right: Handrail",
+        cue: '"Aage seedhiyan niche ja rahi hain — dheere chalen." (Steps going down — slow down.)',
+        rule: "Pairs stereo audio cue with short haptic pulse before step-down."
+      },
+      clear: {
+        title: "Pathway clear confirmation",
+        meta: "Silent mode · Battery safe",
+        zones: "Left: Clear  |  Center: Clear  |  Right: Clear",
+        cue: "No repetitive speech issued. Periodic soft confirmation ping only.",
+        rule: "Keeps cognitive load low so surrounding vehicle sounds remain audible."
+      }
+    };
+    function selectScenario(id, row) {
+      var d = SCENARIOS[id];
+      if (!d) return;
+      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+      if (row) row.classList.add('is-active');
+      document.getElementById('scTitle').textContent = d.title;
+      document.getElementById('scMeta').textContent = d.meta;
+      document.getElementById('scBody').innerHTML =
+        '<div class="bz-turn"><span class="bz-turn-who">Zone matrix</span><p>' + d.zones + '</p></div>' +
+        '<div class="bz-turn"><span class="bz-turn-who bz-turn-who--bot">Hindi TTS cue</span><p>' + d.cue + '</p></div>' +
+        '<div class="bz-turn"><span class="bz-turn-who">Suppression rule</span><p>' + d.rule + '</p></div>';
+    }
+  </script>
+</body>
+</html>

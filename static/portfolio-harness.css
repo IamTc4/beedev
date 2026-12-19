@@ -1287,6 +1287,34 @@
   .hb-btn-secondary {
     width: 100%;
   }
+
+  .portfolio-hero {
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-lg);
+  }
+
+  .hb-section {
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xl);
+  }
+
+  .hb-proj-panel,
+  .hb-arch-panel,
+  .hb-ref-card {
+    padding: var(--space-md);
+  }
+
+  .ax-port-anchor-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .ax-port-anchor-bar::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

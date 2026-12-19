@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Traffic Signal System: Adaptive Smart City IoT | DeveloperBee</title>
+<meta content="Case study of our adaptive AI Traffic Signal controller using YOLOv8, OpenCV ROI lane masking, and Raspberry Pi GPIO with watchdog fail-safe fallback." name="description"/>
+<link href="https://developerbee.online/projects/ai-traffic-signal" rel="canonical"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "AI Traffic Signal System — Adaptive Smart City IoT",
+      "description": "Edge-deployed YOLOv8 + OpenCV adaptive traffic signal controller with Raspberry Pi GPIO watchdog failover.",
+      "url": "https://developerbee.online/projects/ai-traffic-signal",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "AI Traffic Signal", "item": "https://developerbee.online/projects/ai-traffic-signal" }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#live-launches">R&amp;D Lab</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">AI Traffic Signal</span>
+        </nav>
+        <h1>Adaptive signal timing built for mixed Indian traffic, right on the edge</h1>
+        <p class="bz-hero-lead">Counts two-wheelers, autos, cars, and heavy vehicles per approach lane with YOLOv8 and adjusts Raspberry Pi GPIO green phases inside strict hardware safety bounds.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#phase-sim">Test phase simulator</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Discuss a pilot</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/traffic.webp" alt="AI Traffic Signal adaptive intersection controller preview" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>OpenCV lane ROI polygons and local GPIO controller with zero dependency on cloud GPU uptime.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Raspberry Pi</span>
+        <span class="bz-stat-lbl">Local GPIO edge controller</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">4 Lanes</span>
+        <span class="bz-stat-lbl">OpenCV perspective ROI</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Watchdog</span>
+        <span class="bz-stat-lbl">Auto fixed-timer fallback</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">0 Cloud</span>
+        <span class="bz-stat-lbl">Frames stay on device</span>
+      </div>
+    </section>
+
+    <section class="bz-section" id="phase-sim" aria-labelledby="sim-heading">
+      <div class="bz-section-head">
+        <h2 id="sim-heading">Adaptive Intersection Phase Simulator</h2>
+        <p>Switch junction conditions to inspect allocated green duration across all four approaches.</p>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Condition</th>
+                <th>Load</th>
+                <th>Mode</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-active" onclick="selectTraffic('peak', this)">
+                <td>Peak Hour Queue</td>
+                <td class="bz-mono">North heavy</td>
+                <td><span class="bz-outcome-drop">Adaptive</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectTraffic('peak', this.closest('tr'))">Run</button></td>
+              </tr>
+              <tr onclick="selectTraffic('balanced', this)">
+                <td>Balanced Flow</td>
+                <td class="bz-mono">Even 4-way</td>
+                <td><span class="bz-outcome-good">Nominal</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectTraffic('balanced', this.closest('tr'))">Run</button></td>
+              </tr>
+              <tr onclick="selectTraffic('fault', this)">
+                <td>Camera Fault Test</td>
+                <td class="bz-mono">Feed dropped</td>
+                <td><span class="bz-outcome-accent">Failover</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectTraffic('fault', this.closest('tr'))">Run</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane" aria-live="polite">
+          <div class="bz-transcript-head">
+            <strong id="tTitle">Dynamic green extension</strong>
+            <span id="tMeta">Bounds locked · amber safe</span>
+          </div>
+          <svg id="tChart" class="bz-svg-chart" viewBox="0 0 420 156" role="img" aria-label="Lane green phase duration bar chart">
+            <text x="58" y="30" text-anchor="end" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">North</text>
+            <rect id="barN" x="70" y="17" width="270" height="16" rx="3" fill="#e5a93b"/>
+            <text id="lblN" x="348" y="30" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">54s</text>
+
+            <text x="58" y="66" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Mono, monospace" font-size="12">South</text>
+            <rect id="barS" x="70" y="53" width="165" height="16" rx="3" fill="#5ff7ff"/>
+            <text id="lblS" x="243" y="66" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">33s</text>
+
+            <text x="58" y="102" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Mono, monospace" font-size="12">West</text>
+            <rect id="barW" x="70" y="89" width="135" height="16" rx="3" fill="#5ff7ff"/>
+            <text id="lblW" x="213" y="102" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">27s</text>
+
+            <text x="58" y="138" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Mono, monospace" font-size="12">East</text>
+            <rect id="barE" x="70" y="125" width="80" height="16" rx="3" fill="#5ff7ff"/>
+            <text id="lblE" x="158" y="138" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">16s</text>
+          </svg>
+          <p id="tNote" class="bz-pane-note">Extends North green phase up to the safety ceiling while trimming the low-density East phase. Amber and all-red clearance intervals cannot be skipped.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Pipeline architecture</h2>
+        <p>Targeted for campus intersections and Smart City pilots across Mumbai and Pune</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>OpenCV ROI masking</h3>
+          <p>Perspective polygons isolate each incoming approach lane and exclude sidewalks and oncoming queues.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Weighted vehicle count</h3>
+          <p>Scores two-wheelers, autos, cars, and heavy vehicles separately for accurate queue occupancy.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Fail-safe GPIO watchdog</h3>
+          <p>Reverts immediately to deterministic fixed timers if a camera feed drops or frame inference stalls.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Continue through the R&amp;D Lab</h2>
+          <p>Next build: Digital Forensics Toolkit with SHA-256 chain-of-custody ledger and brief drafting.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="/projects/digital-forensics-toolkit">Next: Digital Forensics</a>
+          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var TRAFFIC = {
+      peak: {
+        title: "Dynamic green extension",
+        meta: "Bounds locked · amber safe",
+        bars: [["N", 54, "#e5a93b"], ["S", 33, "#5ff7ff"], ["W", 27, "#5ff7ff"], ["E", 16, "#5ff7ff"]],
+        note: "Extends North green phase up to the safety ceiling while trimming the low-density East phase. Amber and all-red clearance intervals cannot be skipped."
+      },
+      balanced: {
+        title: "Standard balanced cycle",
+        meta: "All 4 approaches nominal",
+        bars: [["N", 30, "#4cc38a"], ["S", 30, "#4cc38a"], ["W", 30, "#4cc38a"], ["E", 30, "#4cc38a"]],
+        note: "Distributes green time evenly across all lanes with deterministic amber clearance between transitions."
+      },
+      fault: {
+        title: "Watchdog safe fallback",
+        meta: "Camera interrupted · static cycle",
+        bars: [["N", 30, "#6b7280"], ["S", 30, "#6b7280"], ["W", 30, "#6b7280"], ["E", 30, "#6b7280"]],
+        note: "Inference stall detected. Raspberry Pi controller reverted automatically to a safe fixed-timer cycle with zero lockup."
+      }
+    };
+    function selectTraffic(id, row) {
+      var d = TRAFFIC[id];
+      if (!d) return;
+      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+      if (row) row.classList.add('is-active');
+      document.getElementById('tTitle').textContent = d.title;
+      document.getElementById('tMeta').textContent = d.meta;
+      document.getElementById('tNote').textContent = d.note;
+      d.bars.forEach(function (b) {
+        var w = b[1] * 5;
+        var rect = document.getElementById('bar' + b[0]);
+        var lbl = document.getElementById('lbl' + b[0]);
+        rect.setAttribute('width', w);
+        rect.setAttribute('fill', b[2]);
+        lbl.setAttribute('x', 70 + w + 8);
+        lbl.textContent = b[1] + 's';
+      });
+    }
+  </script>
+</body>
+</html>

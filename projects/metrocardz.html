@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MetroCardz — Custom Loyalty Cards &amp; B2B Merchant Platform | DeveloperBee</title>
+<meta content="Technical case study of metrocardz.com: Next.js custom membership &amp; loyalty card platform unifying PVC/NFC/gold-foil printing, ROI calculator, merchant POS login, and B2C point checks." name="description"/>
+<meta content="metrocardz.com, custom membership cards India, loyalty card printing, Next.js B2B platform, NFC cards, QR check points" name="keywords"/>
+<link href="https://developerbee.online/projects/metrocardz" rel="canonical"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="../static/project-details-universal.css" rel="stylesheet"/>
+<link href="../static/mobile-optimization.css" rel="stylesheet"/>
+<link href="../static/beebot.css" rel="stylesheet"/>
+<link href="../static/style.css" rel="stylesheet"/>
+<link href="../static/polish.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<script defer src="../static/header.js"></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "MetroCardz — Custom Loyalty Cards & B2B Merchant Platform",
+      "description": "Technical case study of metrocardz.com: Next.js custom membership & loyalty card platform unifying PVC/NFC/gold-foil printing, ROI calculator, merchant POS login, and B2C point checks.",
+      "url": "https://developerbee.online/projects/metrocardz",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Person",
+        "name": "Sharvil More",
+        "url": "https://developerbee.online/sharvil"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DeveloperBee",
+        "url": "https://developerbee.online/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developerbee.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://developerbee.online/portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MetroCardz — Custom Loyalty Cards & B2B Merchant Platform",
+          "item": "https://developerbee.online/projects/metrocardz"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What portals exist inside metrocardz.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The B2B Merchant POS Suite, the zero-login Check My Points customer lookup, the card finish catalog, and an ROI calculator."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<style>
+  .tabs-container { display:flex; justify-content:center; gap:12px; margin:24px auto; max-width:960px; flex-wrap:wrap; padding:0 12px; }
+  .tab-button { background:rgba(255,255,255,0.03); border:1px solid rgba(95,247,255,0.2); color:#fff; padding:11px 24px; border-radius:50px; font-weight:600; cursor:pointer; transition:all 0.25s ease; font-family:'Montserrat',sans-serif; font-size:0.9rem; }
+  .tab-button.active, .tab-button:hover { background:rgba(95,247,255,0.15); border-color:#5FF7FF; color:#5FF7FF; box-shadow:0 0 15px rgba(95,247,255,0.2); }
+  .tab-pane { display:none; }
+  .tab-pane.active { display:block; }
+  .demo-window { background:rgba(20,25,30,0.8); border:1px solid rgba(95,247,255,0.22); border-radius:16px; padding:24px; margin:16px auto 36px; max-width:920px; backdrop-filter:blur(10px); box-shadow:0 15px 45px rgba(0,0,0,0.45); }
+  .demo-header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:14px; margin-bottom:18px; }
+  .demo-title-bar { display:flex; align-items:center; gap:10px; }
+  .demo-status { width:8px; height:8px; background:#34A853; border-radius:50%; display:inline-block; }
+  .screener-split { display:grid; grid-template-columns:34% 66%; gap:18px; min-height:310px; }
+  .candidate-list { border-right:1px solid rgba(255,255,255,0.1); padding-right:14px; display:flex; flex-direction:column; gap:10px; }
+  .candidate-item { background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:12px; cursor:pointer; transition:all 0.2s; }
+  .candidate-item:hover, .candidate-item.active { background:rgba(95,247,255,0.08); border-color:#5FF7FF; }
+  .candidate-name { font-weight:700; color:#fff; font-size:0.92rem; margin-bottom:3px; }
+  .candidate-role { font-size:0.78rem; color:#a0a0a0; margin-bottom:6px; }
+  .candidate-score-pill { font-size:0.72rem; padding:3px 8px; border-radius:6px; display:inline-block; font-weight:700; }
+  .pill-green { background:rgba(52,168,83,0.16); color:#6ee7b7; }
+  .pill-cyan { background:rgba(95,247,255,0.14); color:#5FF7FF; }
+  .pill-amber { background:rgba(251,188,5,0.16); color:#fcd34d; }
+  .details-header { display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px; margin-bottom:14px; }
+  .details-section-title { color:#5FF7FF; font-size:0.78rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; font-weight:700; }
+  .details-card { background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:14px; margin-bottom:14px; color:#e5e7eb; font-size:0.9rem; line-height:1.55; }
+  .tags-cloud { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag-pill { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); color:#eafffa; font-size:0.78rem; padding:5px 11px; border-radius:20px; }
+  .scorecard-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .scorecard-item { text-align:center; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px 6px; }
+  .scorecard-val { font-size:1.1rem; font-weight:700; color:#fff; }
+  .scorecard-lbl { font-size:0.68rem; color:#94a3b8; text-transform:uppercase; margin-top:2px; }
+  @media (max-width:768px) {
+    .demo-window { padding:16px; }
+    .screener-split { grid-template-columns:1fr; }
+    .candidate-list { border-right:none; border-bottom:1px solid rgba(255,255,255,0.1); padding-right:0; padding-bottom:12px; flex-direction:row; overflow-x:auto; }
+    .candidate-item { min-width:190px; flex-shrink:0; }
+    .scorecard-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+    .scorecard-val { font-size:0.95rem; }
+    .tab-button { padding:9px 16px; font-size:0.82rem; }
+  }
+</style>
+  <link href="../static/authentic-polish.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="island-header" id="mainHeader">
+  <div class="island-logo">
+    <a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
+      <img alt="DeveloperBee Logo" height="42" loading="lazy" src="../static/Design.webp" width="42"/>
+    </a>
+  </div>
+  <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
+  <nav aria-label="Primary navigation">
+    <ul class="island-nav" id="headerNav">
+      <li><a href="/">Home</a></li>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+  </nav>
+  <div class="island-action">
+    <a class="nav-contact-btn" href="/contact">Contact Us</a>
+  </div>
+</header>
+
+<main id="main-content">
+  <div class="hero">
+    <div class="hero-content">
+      <nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">MetroCardz — Custom Loyalty Cards &amp; B2B Merchant Platform</span></nav>
+      <h1 class="hero-title">MetroCardz — Custom Loyalty Cards &amp; B2B Merchant Platform</h1>
+      <div class="hero-meta">Next.js • B2B Commerce • POS Suite • Zero-Login QR Lookup</div>
+      <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;"><a class="btn" href="https://metrocardz.com/" rel="noopener noreferrer" target="_blank">Visit metrocardz.com ↗</a> <a class="btn" style="background:transparent;border:1px solid rgba(95,247,255,0.35);color:#5ff7ff;" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Architecture Audit →</a></div>
+    </div>
+  </div>
+
+  <a class="back-link" href="/#live-launches">← Back to Featured Builds</a>
+
+  <div class="tabs-container">
+    <button class="tab-button active" onclick="switchTab('case-study', event)">Case Study</button>
+    <button class="tab-button" onclick="switchTab('demo-preview', event)">Interactive Demo Preview</button>
+  </div>
+
+  <div class="container">
+    <!-- TAB 1: CASE STUDY -->
+    <div class="tab-pane active" id="case-study-pane">
+      <section aria-label="System Summary" class="blog-tldr-box">
+        <span class="blog-tldr-label">System Outcomes &amp; Technical Scope</span>
+        <p>A unified Next.js commercial platform combining custom PVC/gold-foil/NFC loyalty card manufacturing, an interactive ROI calculator, B2B merchant POS login, and zero-login customer point checks.</p>
+        <div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>8+ Finishes</strong><span>Foil, Holo &amp; NFC</span></div><div class="blog-tldr-kpi"><strong>Dual Portal</strong><span>B2B POS + B2C QR</span></div><div class="blog-tldr-kpi"><strong>24h Mockup</strong><span>Lead funnel</span></div></div>
+      </section>
+
+      <div class="section">
+        <h2>Project Overview</h2>
+        <p>Card printing vendors usually ship static brochure sites that separate physical card orders from ongoing digital retention software.</p>
+        <p><strong>MetroCardz</strong> (metrocardz.com) unifies both under one fast Next.js app — routing B2B merchants to POS login and mockup requests while letting cardholders check points instantly with zero login.</p>
+      </div>
+      
+      <div class="section">
+        <h2>The Print-to-Retention Gap</h2>
+        <ul class="challenges"><li><strong>Disconnected Vendors:</strong> Brands used one vendor to print cards and another tool to track points and rewards.</li>
+<li><strong>Unclear ROI:</strong> Store owners hesitated to order bulk loyalty cards without estimating repeat-visit payback.</li>
+<li><strong>Cardholder Login Friction:</strong> Requiring passwords just to check a point balance kills customer engagement.</li></ul>
+      </div>
+
+      <div class="section">
+        <h2>Core Technical Features</h2>
+        <div class="feature-grid"><div class="feature-card"><h3>Dual-Persona Routing</h3><p>Separates B2B Merchant POS Login from zero-login B2C Check My Points QR lookup.</p></div>
+<div class="feature-card"><h3>Luxury Finish Showcase</h3><p>Highlights 8+ custom specs: PVC, gold foil, holograms, QR serialization, and NFC chips.</p></div>
+<div class="feature-card"><h3>Interactive ROI Calculator</h3><p>Helps merchants model retention payback before submitting a 24-hour free mockup request.</p></div></div>
+      </div>
+
+      <div class="section">
+        <h2>Architecture &amp; Status</h2>
+        <ul class="results-list"><li><strong>Stack:</strong> Next.js SSR/SSG, hcdn Edge CDN, WhatsApp mockup funnel, isolated POS portal routes.</li>
+<li><strong>SEO:</strong> Server-rendered semantic markup targeting custom membership &amp; loyalty card intent across India.</li>
+<li><strong>Status:</strong> Live in production at metrocardz.com serving retail, salons, gyms, and hospitals.</li></ul>
+      </div>
+
+      <div class="section">
+        <h2>Related Builds</h2>
+        <div class="tags-cloud"><a class="tag-pill" style="text-decoration:none;" href="/projects/revvix">Revvix (revvix.in) →</a>
+<a class="tag-pill" style="text-decoration:none;" href="/projects/rewio">Rewio (Stamp PWA) →</a>
+<a class="tag-pill" style="text-decoration:none;" href="/projects/akhandelite">Techton Akhand →</a></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: INTERACTIVE DEMO PREVIEW -->
+    <div class="tab-pane" id="demo-preview-pane">
+      <div class="demo-window">
+        <div class="demo-header">
+          <div class="demo-title-bar">
+            <span class="demo-status"></span>
+            <strong style="color:#fff;font-family:'Montserrat',sans-serif;">MetroCardz Platform Router v1.0</strong>
+          </div>
+          <span style="font-size:0.78rem;color:#94a3b8;">Live Preview • B2B &amp; B2C Modes</span>
+        </div>
+        <div class="screener-split">
+          <div class="candidate-list"><div class="candidate-item active" onclick="showDemoItem('b2b', this)">
+<div class="candidate-name">B2B Merchant Suite</div>
+<div class="candidate-role">POS Login &amp; Cards</div>
+<span class="candidate-score-pill pill-green">Authenticated</span>
+</div>
+<div class="candidate-item " onclick="showDemoItem('b2c', this)">
+<div class="candidate-name">Check My Points</div>
+<div class="candidate-role">Customer QR Lookup</div>
+<span class="candidate-score-pill pill-cyan">No Login Req</span>
+</div>
+<div class="candidate-item " onclick="showDemoItem('catalog', this)">
+<div class="candidate-name">Custom Finish Specs</div>
+<div class="candidate-role">Free 24h Mockup</div>
+<span class="candidate-score-pill pill-amber">Commercial</span>
+</div></div>
+          <div class="candidate-details">
+            <div class="details-header">
+              <div>
+                <h3 id="detName" style="color:#fff;margin:0 0 4px 0;">Merchant POS Counter</h3>
+                <p id="detRole" style="color:#94a3b8;margin:0;font-size:0.84rem;">Issue member cards &amp; automate WhatsApp rewards</p>
+              </div>
+              <span class="candidate-score-pill pill-green" id="detScore">Portal: Isolated</span>
+            </div>
+            <div class="details-section-title">Technical Highlights</div>
+            <div class="details-card"><div class="tags-cloud" id="detSkills"><span class="tag-pill">POS Login</span><span class="tag-pill">Card Issuance</span><span class="tag-pill">WhatsApp Rewards</span><span class="tag-pill">Multi-Outlet</span></div></div>
+            <div class="details-section-title">Flow Summary</div>
+            <div class="details-card" id="detSummary">Dedicated merchant portal for issuing physical/digital loyalty cards, redeeming rewards, and managing store outlets.</div>
+            <div class="details-section-title">Key Metrics</div>
+            <div class="scorecard-grid" id="detMetrics"><div class="scorecard-item"><div class="scorecard-val">POS</div><div class="scorecard-lbl">Auth Gate</div></div><div class="scorecard-item"><div class="scorecard-val">WhatsApp</div><div class="scorecard-lbl">Automation</div></div><div class="scorecard-item"><div class="scorecard-val">8+</div><div class="scorecard-lbl">Finishes</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<section class="db-stats-block" aria-label="Industry benchmarks and statistics">
+  <div class="db-stats-head">
+    <h2>WhatsApp & AI automation vs legacy channels</h2>
+    <span class="db-stats-kicker">India Conversational Commerce · 2025–2026</span>
+  </div>
+  <div class="db-stats-grid"><div class="db-stat-tile"><div class="db-stat-val">500M+</div><div class="db-stat-lbl">Active WhatsApp users in India</div></div><div class="db-stat-tile"><div class="db-stat-val">15M+</div><div class="db-stat-lbl">Indian businesses on WhatsApp Business</div></div><div class="db-stat-tile"><div class="db-stat-val">3x</div><div class="db-stat-lbl">Reported conversion lift vs static forms</div></div></div>
+  <div class="db-chart-rows"><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">WhatsApp message open rate</span><span class="db-chart-num">98%</span></div><div class="db-chart-track"><div class="db-chart-fill db-chart-fill--green" style="width:98%;"></div></div></div><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">Opted-in WhatsApp AI reply rate</span><span class="db-chart-num">45%</span></div><div class="db-chart-track"><div class="db-chart-fill" style="width:45%;"></div></div></div><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">Traditional email open rate</span><span class="db-chart-num">22%</span></div><div class="db-chart-track"><div class="db-chart-fill db-chart-fill--muted" style="width:22%;"></div></div></div></div>
+  <p class="db-stats-source">Sources: India WhatsApp Business SMB benchmarks & conversational commerce reports (2025–2026).</p>
+</section>
+</main>
+
+<script>
+  var DEMO_DATA = {"b2b": {"id": "b2b", "name": "B2B Merchant Suite", "sub": "POS Login & Cards", "pill": "Authenticated", "pill_tone": "green", "heading": "Merchant POS Counter", "role": "Issue member cards & automate WhatsApp rewards", "score": "Portal: Isolated", "tags": ["POS Login", "Card Issuance", "WhatsApp Rewards", "Multi-Outlet"], "summary": "Dedicated merchant portal for issuing physical/digital loyalty cards, redeeming rewards, and managing store outlets.", "metrics": [["POS", "Auth Gate"], ["WhatsApp", "Automation"], ["8+", "Finishes"]]}, "b2c": {"id": "b2c", "name": "Check My Points", "sub": "Customer QR Lookup", "pill": "No Login Req", "pill_tone": "cyan", "heading": "Zero-Login Balance Lookup", "role": "Instant QR scan for customer point status", "score": "Friction: Zero", "tags": ["QR Scan", "No Password", "Privacy Safe", "Mobile First"], "summary": "Cardholders view current reward points and offers instantly from their phone without creating an account.", "metrics": [["0", "Logins Req"], ["QR", "Instant"], ["SSR", "Next.js"]]}, "catalog": {"id": "catalog", "name": "Custom Finish Specs", "sub": "Free 24h Mockup", "pill": "Commercial", "pill_tone": "amber", "heading": "PVC, Gold Foil & NFC Spec", "role": "Restaurants, salons, gyms, retail & hospitals", "score": "Mockup: 24h", "tags": ["Gold Foil", "Holograms", "NFC Smart Chip", "ROI Calculator"], "summary": "Converts high-intent B2B buyers with finish specs, ROI modeling, and direct WhatsApp mockup requests.", "metrics": [["24h", "Mockup"], ["India", "Delivery"], ["Live", "metrocardz.com"]]}};
+  function switchTab(name, ev) {
+    document.querySelectorAll('.tab-button').forEach(function (b) { b.classList.remove('active'); });
+    document.querySelectorAll('.tab-pane').forEach(function (p) { p.classList.remove('active'); });
+    if (ev && ev.currentTarget) ev.currentTarget.classList.add('active');
+    var pane = document.getElementById(name + '-pane');
+    if (pane) pane.classList.add('active');
+  }
+  function showDemoItem(id, el) {
+    var d = DEMO_DATA[id];
+    if (!d) return;
+    document.querySelectorAll('.candidate-item').forEach(function (c) { c.classList.remove('active'); });
+    if (el) el.classList.add('active');
+    document.getElementById('detName').textContent = d.heading;
+    document.getElementById('detRole').textContent = d.role;
+    var score = document.getElementById('detScore');
+    score.textContent = d.score;
+    score.className = 'candidate-score-pill pill-' + d.pill_tone;
+    document.getElementById('detSkills').innerHTML = d.tags.map(function (t) {
+      return '<span class="tag-pill">' + t + '</span>';
+    }).join('');
+    document.getElementById('detSummary').textContent = d.summary;
+    document.getElementById('detMetrics').innerHTML = d.metrics.map(function (m) {
+      return '<div class="scorecard-item"><div class="scorecard-val">' + m[0] + '</div><div class="scorecard-lbl">' + m[1] + '</div></div>';
+    }).join('');
+  }
+</script>
+<script defer src="../static/script.js"></script>
+<script defer src="../static/beebot.js"></script>
+</body>
+</html>

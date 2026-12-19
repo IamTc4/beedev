@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en-IN">
 <head>
 <!-- Google Tag (GTM-WN6VDWPT + GA4) -->
@@ -14,749 +13,265 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>HealthOps Clinic OS | DeveloperBee</title>
-<meta content="Case study on HealthOps (DentaFlow AI), a smart practice management and appointment scheduling OS incorporating AI receptionists and." name="description"/>
-<meta content="practice management, dental CRM, scheduling AI, waitlist automation, HealthOps case study, DeveloperBee portfolio" name="keywords"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="../static/project-details-universal.css" rel="stylesheet"/>
-<link href="../static/mobile-optimization.css" rel="stylesheet"/>
-<link href="../static/beebot.css" rel="stylesheet"/>
-<script defer="" src="../static/header.js"></script>
-<style>
-        .tabs-container {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin: 30px auto;
-            max-width: 1000px;
-        }
-        .tab-button {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(95, 247, 255, 0.2);
-            color: #fff;
-            padding: 12px 28px;
-            border-radius: 50px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            font-family: 'Montserrat', sans-serif;
-        }
-        .tab-button.active, .tab-button:hover {
-            background: rgba(95, 247, 255, 0.15);
-            border-color: var(--accent-cyan, #5FF7FF);
-            color: var(--accent-cyan, #5FF7FF);
-            box-shadow: 0 0 15px rgba(95, 247, 255, 0.25);
-        }
-        .tab-pane {
-            display: none;
-        }
-        .tab-pane.active {
-            display: block;
-        }
-        
-        /* Interactive Widget Styling */
-        .demo-window {
-            background: rgba(25, 30, 35, 0.7);
-            border: 1px solid rgba(95, 247, 255, 0.2);
-            border-radius: 16px;
-            padding: 30px;
-            margin: 20px auto;
-            max-width: 900px;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 15px 45px rgba(0,0,0,0.5);
-        }
-        .demo-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            padding-bottom: 15px;
-            margin-bottom: 20px;
-        }
-        .demo-title-bar {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .demo-status {
-            width: 8px;
-            height: 8px;
-            background: #34A853;
-            border-radius: 50%;
-            display: inline-block;
-        }
-        
-        /* Calendar schedule */
-        .calendar-list {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-bottom: 25px;
-        }
-        .calendar-slot {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 8px;
-            padding: 15px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            transition: all 0.3s ease;
-        }
-        .slot-time {
-            font-family: monospace;
-            color: var(--accent-cyan, #5FF7FF);
-            font-weight: 700;
-            font-size: 1rem;
-            min-width: 90px;
-        }
-        .slot-info {
-            flex: 1;
-            margin-left: 15px;
-        }
-        .patient-name {
-            font-weight: 700;
-            color: #fff;
-            margin-bottom: 3px;
-        }
-        .treatment-type {
-            font-size: 0.8rem;
-            color: #a0a0a0;
-        }
-        .cancel-btn {
-            background: rgba(234, 67, 53, 0.15);
-            border: 1px solid rgba(234, 67, 53, 0.3);
-            color: #EA4335;
-            padding: 6px 12px;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 0.8rem;
-            font-family: 'Montserrat', sans-serif;
-            transition: all 0.2s;
-        }
-        .cancel-btn:hover {
-            background: #EA4335;
-            color: #fff;
-        }
-        
-        /* Waitlist & Automation flow box */
-        .waitlist-section {
-            background: rgba(0, 0, 0, 0.3);
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 12px;
-            padding: 20px;
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-        .queue-col {
-            flex: 1;
-            min-width: 250px;
-        }
-        .automation-logs {
-            flex: 1.2;
-            min-width: 300px;
-            border-left: 1px solid rgba(255,255,255,0.1);
-            padding-left: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            font-family: monospace;
-            font-size: 0.85rem;
-            color: #88ff88;
-        }
-        .log-entry {
-            border-bottom: 1px dashed rgba(255,255,255,0.05);
-            padding-bottom: 5px;
-            opacity: 0;
-            animation: fadeInLog 0.5s ease forwards;
-        }
-        @keyframes fadeInLog {
-            to { opacity: 1; }
-        }
-        .waitlist-badge {
-            background: rgba(255,255,255,0.05);
-            padding: 5px 10px;
-            border-radius: 4px;
-            font-size: 0.8rem;
-            color: #eafffa;
-            margin-bottom: 5px;
-            display: block;
-        }
-    </style>
-<link href="../static/style.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-<meta content="article" property="og:type"/>
-<meta content="https://developerbee.online/projects/healthops" property="og:url"/>
-<meta content="HealthOps Clinic OS | DeveloperBee" property="og:title"/>
-<meta content="Case study on HealthOps (DentaFlow AI), a smart practice management and appointment scheduling OS incorporating AI receptionists and." property="og:description"/>
-<meta content="https://developerbee.online/static/photo/proj-healthops.webp" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="HealthOps Clinic OS | DeveloperBee" name="twitter:title"/>
-<meta content="Case study on HealthOps (DentaFlow AI), a smart practice management and appointment scheduling OS incorporating AI receptionists and." name="twitter:description"/>
-<meta content="https://developerbee.online/static/photo/proj-healthops.webp" name="twitter:image"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
-<link href="../static/polish.css" rel="stylesheet"/>
-<meta content="Sharvil More" name="author"/><meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/><meta content="2026-12-12T18:30:00+05:30" property="article:modified_time"/><link href="https://developerbee.online/projects/healthops" rel="canonical"/>
-<link href="https://developerbee.online/projects/healthops.md" rel="alternate" type="text/markdown"/><link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/><link href="../static/interactive-tools.css" rel="stylesheet"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
+<meta content="Case study on HealthOps (DentaFlow AI), a full-stack clinic management OS with 24/7 AI receptionist, real-time calendar, and smart WhatsApp waitlist automation." name="description"/>
+<link href="https://developerbee.online/projects/healthops" rel="canonical"/>
+<link href="https://developerbee.online/projects/healthops.md" rel="alternate" type="text/markdown"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://developerbee.online/#organization",
-      "name": "DeveloperBee",
-      "url": "https://developerbee.online/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://developerbee.online/static/Design.webp"
-      },
-      "description": "DeveloperBee is a Mumbai engineering studio building AI workflows, cybersecurity audits, Edge IoT, and fast Next.js systems.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Dynasty Business Park, Andheri East",
-        "addressLocality": "Mumbai",
-        "addressRegion": "MH",
-        "postalCode": "400059",
-        "addressCountry": "IN"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-7021975373",
-        "email": "hello@developerbee.online",
-        "contactType": "sales"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/developerbee",
-        "https://github.com/developerbee",
-        "https://www.instagram.com/developerbee/"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://developerbee.online/#author",
-      "name": "Sharvil More",
-      "jobTitle": "Founder & Systems Architect",
-      "url": "https://developerbee.online/sharvil",
-      "image": "https://developerbee.online/static/sharvil-photo.webp",
-      "worksFor": {
-        "@id": "https://developerbee.online/#organization"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/developerbee",
-        "https://github.com/developerbee"
-      ]
-    },
-    {
       "@type": "Article",
-      "@id": "https://developerbee.online/projects/healthops#case-study",
-      "url": "https://developerbee.online/projects/healthops",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://developerbee.online/projects/healthops"
-      },
-      "name": "HealthOps Clinic OS",
       "headline": "HealthOps Clinic OS",
-      "description": "Case study on HealthOps (DentaFlow AI), a smart practice management and appointment scheduling OS incorporating AI receptionists and.",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://developerbee.online/static/photo/proj-healthops.webp",
-        "width": 1280,
-        "height": 720,
-        "caption": "System architecture blueprint for HealthOps Clinic OS showing Role & Consent Gate, Workflow Engine, and Compliance Archive"
-      },
-      "wordCount": 755,
+      "description": "Full-stack dental and clinic practice management OS with 24/7 AI receptionist and smart waitlist slot recovery.",
+      "url": "https://developerbee.online/projects/healthops",
       "datePublished": "2026-12-08T09:00:00+05:30",
-      "dateModified": "2026-12-13T00:05:00+05:30",
-      "inLanguage": "en-IN",
-      "publisher": {
-        "@id": "https://developerbee.online/#organization"
-      },
-      "author": {
-        "@id": "https://developerbee.online/#author"
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          ".blog-tldr-box",
-          "#ai-showcase"
-        ]
-      }
+      "dateModified": "2026-12-19T15:56:00+05:30",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://developerbee.online/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Portfolio",
-          "item": "https://developerbee.online/portfolio"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "HealthOps Clinic OS",
-          "item": "https://developerbee.online/projects/healthops"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "name": "HealthOps Clinic OS Engineering FAQ",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What operational outcomes does HealthOps Clinic OS target?",
-          "text": "What operational outcomes does HealthOps Clinic OS target?",
-          "dateCreated": "2026-12-13",
-          "upvoteCount": 11,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "HealthOps Clinic OS eliminates bottlenecks (risky pdf email & spreadsheet delays) by delivering encrypted role-gated workflows & audit logs with scoped security and 100% client source ownership."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is HealthOps Clinic OS delivered and transferred to client teams?",
-          "text": "How is HealthOps Clinic OS delivered and transferred to client teams?",
-          "dateCreated": "2026-12-13",
-          "upvoteCount": 10,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Delivered via gated 40/30/30 milestones starting with a Week-1 architecture sandbox and 100% source code transfer into your company GitHub repository."
-          }
-        }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "HealthOps", "item": "https://developerbee.online/projects/healthops" }
       ]
     }
   ]
-}</script><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="1280" property="og:image:width"/><meta content="720" property="og:image:height"/><meta content="System architecture blueprint for HealthOps Clinic OS showing Role &amp; Consent Gate, Workflow Engine, and Compliance Archive" property="og:image:alt"/><meta content="https://developerbee.online/projects/healthops" name="twitter:url"/><meta content="System architecture blueprint for HealthOps Clinic OS showing Role &amp; Consent Gate, Workflow Engine, and Compliance Archive" name="twitter:image:alt"/><link href="../static/blog-showcase.css" rel="stylesheet"/></head>
-<body><a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-<div class="island-logo">
-<a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-</a>
-</div>
-<button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
-<nav aria-label="Primary navigation">
-<ul class="island-nav" id="headerNav">
-<li><a href="/">Home</a></li>
-<li tabindex="0">
-<a href="/services/">Services</a>
-<div class="services-dropdown">
-<a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-<a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-<a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-<a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-<a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI + IoT Systems</a>
-<a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-<a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-</div>
-</li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a class="nav-link" href="/blog">Blog</a></li>
-</ul>
-</nav>
-<div class="island-action">
-<a class="nav-contact-btn" href="/contact">Contact Us</a>
-</div>
-</header>
-<main id="main-content">
-<div class="hero">
-<div class="hero-content">
-<nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">HealthOps Clinic OS</span></nav><h1 class="hero-title" id="healthops-clinic-os">HealthOps Clinic OS</h1>
-<div class="hero-meta">Smart Dental Scheduling • Practice Management</div>
-<div style="margin-top:16px;"><a class="btn" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI &amp; Security Audit →</a></div>
-</div>
-</div>
-<a class="back-link" href="/portfolio">← Back to Portfolio</a>
-<div class="tabs-container">
-<button class="tab-button active" onclick="switchTab('case-study', event)">Case Study</button>
-<button class="tab-button" onclick="switchTab('demo-preview', event)">Interactive Demo Preview</button>
-</div>
-<div class="container">
-<!-- TABS PANE 1: CASE STUDY -->
-<div class="tab-pane active" id="case-study-pane">
-<figure class="blog-cover-figure" style="margin:1.25rem 0 1.65rem;">
-<img alt="System architecture blueprint for HealthOps Clinic OS showing Role &amp; Consent Gate, Workflow Engine, and Compliance Archive" decoding="async" fetchpriority="high" height="720" src="../static/photo/proj-healthops.webp" title="HealthOps Clinic OS Architecture Blueprint" width="1280"/>
-<figcaption>Reference Architecture Blueprint: how HealthOps Clinic OS connects core workflows cleanly into measurable operations.</figcaption>
-</figure>
-<section aria-label="Architecture &amp; Outcomes Summary" class="blog-tldr-box">
-<span class="blog-tldr-label">System Outcomes &amp; Scope Summary</span>
-<p>HealthOps Clinic OS eliminates bottlenecks (risky pdf email &amp; spreadsheet delays) by delivering encrypted role-gated workflows &amp; audit logs with scoped security and 100% client source ownership.</p>
-<div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>Encrypted PII</strong><span>Role-gated record access</span></div><div class="blog-tldr-kpi"><strong>Audit Ready</strong><span>Immutable mutation timeline</span></div><div class="blog-tldr-kpi"><strong>Zero Lock-In</strong><span>Clean cloud VPC deployment</span></div></div>
-</section>
-<div class="section">
-<h2 id="project-overview"><svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<circle cx="12" cy="12" r="10"></circle><path d="M8 12l2 2 4-4"></path>
-</svg> Project Overview: HealthOps Clinic OS</h2>
-<p>
-                    Dental and healthcare clinics rely heavily on phone lines for booking patient appointments. The problem is that clinics miss 20–35% of incoming calls during business hours and nearly 100% after hours, representing thousands of rupees in lost lifetime patient value.
-                </p>
-<p>
-                    DeveloperBee designed and built <strong>HealthOps</strong> (DentaFlow AI) — an intelligent, full-stack practice management system. It pairs a patient-facing mobile booking site, a 24/7 AI talking receptionist (voice &amp; chat), an admin calendar, and a smart waitlist automation engine that automatically fills cancellation gaps in seconds.
-                </p>
-</div>
-<figure class="blog-cover-figure ax-flagship-screen" style="margin:1.5rem 0;">
-<img alt="Production interface preview for HealthOps Clinic OS built by DeveloperBee" decoding="async" height="750" loading="lazy" src="../static/accos.webp" title="HealthOps Clinic OS Interface Preview" width="1200"/>
-<figcaption>Production System View: HealthOps Clinic OS interface and operational telemetry workspace.</figcaption>
-</figure>
-<div class="section">
-<h2 id="operational-challenges"><svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<rect height="18" rx="4" width="18" x="3" y="3"></rect><path d="M8 12l2 2 4-4"></path>
-</svg> Operational Challenges: HealthOps Clinic OS</h2>
-<ul class="challenges">
-<li><strong>Unanswered Calls:</strong> Receptionists missing calls during patient treatments, losing prospect bookings.</li>
-<li><strong>Double Bookings:</strong> Hand-written registers led to scheduling overlaps and increased patient wait times.</li>
-<li><strong>No-show Losses:</strong> Empty slots from late cancellations remained unfilled, hurting daily clinic revenue.</li>
-<li><strong>Manual Reminders:</strong> Staff spent hours calling patients to confirm slots, lowering overall productivity.</li>
-</ul>
-</div>
-<div class="section">
-<h2 id="healthops-capabilities">
-<svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<rect height="16" rx="4" width="16" x="4" y="4"></rect><path d="M8 12h8"></path>
-</svg>
-                    HealthOps Capabilities
-                </h2>
-<div class="feature-grid">
-<div class="feature-card">
-<h3 id="3-click-booking">3-Click Booking</h3>
-<p>Branded patient booking widget that updates the dentist's schedule in real time, preventing overlaps.</p>
-</div>
-<div class="feature-card">
-<h3 id="smart-waitlist-ai">Smart Waitlist AI</h3>
-<p>Instantly alerts waitlisted patients via WhatsApp or Voice call when an appointment slot is cancelled.</p>
-</div>
-<div class="feature-card">
-<h3 id="24-7-ai-receptionist">24/7 AI Receptionist</h3>
-<p>Trained to handle patient bookings, explain treatment costs, verify insurances, and triage urgent dental pain.</p>
-</div>
-</div>
-</div>
-<div class="section">
-<h2 id="project-impact-results"><svg fill="none" height="24" stroke="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<path d="M12 20V4M12 4l-4 4M12 4l4 4"></path>
-</svg> Project Impact &amp; Results: HealthOps Clinic OS</h2>
-<ul class="results-list">
-<li><strong>Call Containment:</strong> AI receptionist resolved 80% of routine appointment calls autonomously.</li>
-<li><strong>No-show Reduction:</strong> Automated SMS and WhatsApp reminders cut missed slots by 40%.</li>
-<li><strong>Revenue Preservation:</strong> Real-time waitlist fill-up recovered ₹1.8 Lakhs in potential monthly losses.</li>
-</ul>
-</div>
-</div>
-<!-- TABS PANE 2: INTERACTIVE DEMO -->
-<div class="tab-pane" id="demo-preview-pane">
-<div class="demo-window">
-<div class="demo-header">
-<div class="demo-title-bar">
-<span class="demo-status"></span>
-<strong style="color: #fff; font-family: 'Montserrat';">HealthOps Calendar &amp; Waitlist Command Center</strong>
-</div>
-<span style="font-size: 0.8rem; color: #a0a0a0;">Active Doctor: Dr. Mehta</span>
-</div>
-<div style="margin-bottom: 20px;">
-<h3 id="today-s-appointment-schedule" style="font-size: 1.1rem; color: #fff; margin-bottom: 5px;">Today's Appointment Schedule</h3>
-<p style="font-size: 0.85rem; color: #a0a0a0; margin: 0;">Click "Cancel Slot" to simulate a patient cancellation and watch the AI auto-fill the calendar slot from the waitlist.</p>
-</div>
-<!-- Calendar Slots list -->
-<div class="calendar-list">
-<div class="calendar-slot" id="slot10">
-<span class="slot-time">10:00 AM</span>
-<div class="slot-info">
-<div class="patient-name">Priya Shah</div>
-<div class="treatment-type">Teeth Cleaning &amp; Scaling</div>
-</div>
-<span style="color:#a0a0a0; font-size:0.85rem; margin-right:15px;">Completed</span>
-</div>
-<div class="calendar-slot" id="slot11">
-<span class="slot-time">11:00 AM</span>
-<div class="slot-info">
-<div class="patient-name" id="slot11Name">Vikram Malhotra</div>
-<div class="treatment-type" id="slot11Type">Root Canal Therapy</div>
-</div>
-<button class="cancel-btn" id="cancelBtn11" onclick="cancelAppointment()">Cancel Slot</button>
-</div>
-<div class="calendar-slot" id="slot12">
-<span class="slot-time">12:00 PM</span>
-<div class="slot-info">
-<div class="patient-name">Anjali Deshmukh</div>
-<div class="treatment-type">Consultation &amp; X-Ray</div>
-</div>
-<span style="color:#a0a0a0; font-size:0.85rem; margin-right:15px;">Confirmed</span>
-</div>
-</div>
-<!-- Waitlist and Logs -->
-<div class="waitlist-section">
-<div class="queue-col">
-<h4 id="pending-waitlist-queue" style="color:#fff; margin:0 0 10px 0; font-size:0.95rem;">Pending Waitlist Queue</h4>
-<div class="waitlist-badge">1. Rajan Mehta (Next - Root Canal)</div>
-<div class="waitlist-badge" style="opacity: 0.6;">2. Sneha Sen (Consultation)</div>
-<div class="waitlist-badge" style="opacity: 0.4;">3. Advait Rao (Cleaning)</div>
-</div>
-<div class="automation-logs" id="logsContainer">
-<span style="color:#a0a0a0; font-weight:bold; display:block; margin-bottom:5px;">AI Automation Pipeline logs</span>
-<!-- Log logs appended dynamically -->
-</div>
-</div>
-</div>
-</div>
-<section aria-label="Interactive AI Showcase" class="ax-showcase-box" id="ai-showcase">
-<div class="ax-showcase-head">
-<div>
-<span class="ax-showcase-kicker">Interactive AI Demo · Sample Trace</span>
-<h2 id="ai-showcase-heading">Interactive AI Demo: HealthOps Clinic OS</h2>
-<p class="ax-showcase-sub">Test how DeveloperBee automates workflows related to HealthOps Clinic OS with guardrailed MCP access, security checks, and transparent payback math.</p>
-</div>
-</div>
-<div class="ax-showcase-grid">
-<div class="ax-sim-panel">
-<div aria-label="Simulation scenarios" class="ax-sim-tab-row" role="tablist">
-<button aria-selected="true" class="ax-sim-tab" data-mode="intake" role="tab" type="button">01 AI Intake</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="security" role="tab" type="button">02 Prompt Firewall</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="analytics" role="tab" type="button">03 Live Telemetry</button>
-</div>
-<div class="ax-sim-terminal">
-<div class="ax-sim-prompt-line">Event: New inbound lead / ERP sync trigger -&gt; Scoped AI Router</div>
-<ul class="ax-sim-trace">
-<li class="is-active"><span>1. Context Match &amp; Intent Triage</span><span class="ax-sim-badge">42ms</span></li>
-<li><span>2. MCP Read Scope + PII Redaction</span><span class="ax-sim-badge">19ms</span></li>
-<li><span>3. Execution + Immutable Audit Log</span><span class="ax-sim-badge">88ms</span></li>
-</ul>
-</div>
-<div class="ax-sim-controls">
-<button class="ax-sim-run-btn" type="button">Run Live Trace →</button>
-<span class="ax-sim-metric">Sample Run · Latency: 149ms</span>
-</div>
-</div>
-<div class="ax-scope-panel">
-<form class="ax-scope-form" id="subpageAiShowcaseForm" tooldescription="Estimate net monthly savings, payback timeline, and recommended audit track for building a similar AI or software system." toolname="simulate_ai_showcase">
-<div>
-<label for="scTeamSize">Weekly Team Hours Automated</label>
-<select id="scTeamSize" name="teamSize" toolparamdescription="Estimated weekly manual team hours saved: 15, 30, or 60.">
-<option value="15">15 hrs / week (Single Team Workflow)</option>
-<option selected="" value="30">30 hrs / week (Multi-Step Ops)</option>
-<option value="60">60 hrs / week (Department Automation)</option>
-</select>
-</div>
-<div>
-<label for="scDeployMode">Security &amp; Compliance Mode</label>
-<select id="scDeployMode" name="deployMode" toolparamdescription="Deployment privacy mode: standard or nda.">
-<option selected="" value="standard">Standard Sprint · 40/30/30 Milestones</option>
-<option value="nda">Signed Mutual NDA + Private VPC</option>
-</select>
-</div>
-<div aria-live="polite" class="ax-scope-out">
-                    Est. Net Monthly Impact: <strong>₹66,945/mo</strong> · Payback: <strong>~4 weeks</strong>
-</div>
-<div class="ax-scope-cta-row">
-<a class="ax-scope-cta ax-scope-cta--primary" data-role="scope-book" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
-<a class="ax-scope-cta ax-scope-cta--ghost" href="/pricing">View Pricing</a>
-</div>
-</form>
-</div>
-</div>
-</section><section aria-label="Architecture Comparison and FAQ" id="subpage-citability" style="margin:26px 0 18px;">
-<div class="ax-citability-grid">
-<div class="ax-compare-wrap">
-<h2 id="citability-compare-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Manual vs. Scoped Build: HealthOps Clinic OS</h2>
-<table class="ax-compare-table">
-<thead>
-<tr>
-<th scope="col">Criteria</th>
-<th scope="col">Manual Ops</th>
-<th scope="col">DeveloperBee System</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Execution Speed</strong></td>
-<td>Hours of spreadsheet handoffs</td>
-<td>Sub-second webhook &amp; CRM sync</td>
-</tr>
-<tr>
-<td><strong>Data Privacy</strong></td>
-<td>Shared logins &amp; ad-hoc files</td>
-<td>Scoped RBAC &amp; PII redaction rules</td>
-</tr>
-<tr>
-<td><strong>Code &amp; IP Ownership</strong></td>
-<td>Locked in manual processes</td>
-<td>100% client GitHub &amp; cloud control</td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="ax-def-wrap">
-<h2 id="citability-terms-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Engineering Glossary: Healthops</h2>
-<dl class="ax-def-list">
-<div>
-<dt>Scoped MCP Integration</dt>
-<dd>Scoped MCP integration is a permissioned bridge letting AI workflows read CRMs or Tally without raw database keys.</dd>
-</div>
-<div>
-<dt>40/30/30 Milestone Split</dt>
-<dd>A 40/30/30 milestone split means buyers test a live staging prototype before paying 60% of sprint fees.</dd>
-</div>
-</dl>
-<div class="ax-trust-meta-row">
-<time datetime="2026-12-12">Updated Dec 12, 2026</time>
-<span>By <a href="/sharvil" style="color:#5ff7ff;text-decoration:none;">Sharvil More</a></span>
-</div>
-</div>
-</div>
-<div class="ax-subpage-qa-grid">
-<article class="ax-subpage-qa-card">
-<h3 id="sub-qa-cost">What does building HealthOps Clinic OS cost at DeveloperBee?</h3>
-<p>Fixed-scope implementation starts on predictable sprint tiers: ₹65,000 ($790) for core CRM or AI workflows and ₹55,000 ($650) for security audits, billed under 40/30/30 gates with zero agency API markups.</p>
-</article>
-<article class="ax-subpage-qa-card">
-<h3 id="sub-how-to-launch">How to Launch This Solution in 4 Steps?</h3>
-<ol>
-<li>Book a free 30-minute audit or Confidential NDA briefing.</li>
-<li>Lock deliverables and pricing in a written Week-1 blueprint.</li>
-<li>Validate the live staging sandbox on real sample records.</li>
-<li>Roll out to production with full source repository handover.</li>
-</ol>
-</article>
-</div>
-</section></div>
-<!-- Global Floating AI Bot Trigger -->
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="#25D366" height="24" viewbox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-<!-- Footer -->
-</main>
-<footer class="main-footer">
-<div class="footer-content">
-<div class="footer-top">
-<div class="footer-brand">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-<span class="footer-brand-name">DeveloperBee</span>
-<p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-<span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
-</div>
-<div class="footer-links">
-<h3 id="footer-quick-links">Quick Links</h3>
-<ul>
-<li><a href="/">Home</a></li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a href="/blog">Blog</a></li>
-<li><a href="/privacy-policy">Privacy Policy</a></li>
-<li><a href="/terms">Terms of Service</a></li>
-<li><a href="/developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-our-expertise">Our Expertise</h3>
-<ul>
-<li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-<li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-<li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-<li><a href="/services/iot-edge-ai">Edge AI + IoT Systems</a></li>
-<li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-<li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-<li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-locations">Locations</h3>
-<ul>
-<li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-<li><a href="/geo/andheri">Andheri East</a></li>
-<li><a href="/geo/bandra">Bandra West</a></li>
-</ul>
-</div>
-<div class="footer-contact">
-<h3 id="footer-get-in-touch">Get in Touch</h3>
-<p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-<p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-<p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-<p>US · UK · Singapore · India</p>
-</div>
-</div>
-<div class="footer-bottom">
-<div class="footer-social social-links">
-<a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f"></span> Facebook</a>
-<a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter"></span> Twitter</a>
-<a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in"></span> LinkedIn</a>
-<a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github"></span> GitHub</a>
-<a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram"></span> Instagram</a>
-</div>
-<p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
-</div>
-</div>
-</footer>
-<!-- Tab switcher JS -->
-<script>
-        function switchTab(tabId, event) {
-            document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
-            document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
-            
-            document.getElementById(tabId + '-pane').classList.add('active');
-            event.currentTarget.classList.add('active');
-        }
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
 
-        function cancelAppointment() {
-            // Update UI status
-            const cancelBtn = document.getElementById('cancelBtn11');
-            cancelBtn.style.display = 'none';
-            
-            document.getElementById('slot11Name').style.textDecoration = 'line-through';
-            document.getElementById('slot11Name').style.color = '#EA4335';
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/portfolio">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">HealthOps</span>
+        </nav>
+        <h1>Fill cancelled clinic slots automatically and stop missing patient calls</h1>
+        <p class="bz-hero-lead">Pairs a 3-click patient booking page, 24/7 voice and WhatsApp receptionist, and smart waitlist automation that replaces late cancellations in seconds.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#waitlist-sim">Try waitlist recovery</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a demo</a>
+        </div>
+      </div>
 
-            const logs = [
-                "[INFO] Appointment slot 11:00 AM marked as CANCELLED.",
-                "[TRIGGER] Activating Smart Waitlist Real-Time Fill engine.",
-                "[AI AGENT] Contacting Rajan Mehta (+91 98334 *****) via WhatsApp...",
-                "[AI AGENT] Patient replied: 'YES, please reserve the slot.'",
-                "[INFO] Calendar updated! Rajan Mehta booked for 11:00 AM Root Canal.",
-                "[SUCCESS] No-show slot successfully filled in 8.4 seconds."
-            ];
+      <figure class="bz-hero-media">
+        <img src="../static/accos.webp" alt="HealthOps clinic scheduling and waitlist automation preview" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Live doctor calendar synchronized with automated WhatsApp reminders and priority waitlist recovery.</figcaption>
+      </figure>
+    </section>
 
-            const container = document.getElementById('logsContainer');
-            
-            let line = 0;
-            const printLog = () => {
-                if (line < logs.length) {
-                    const l = document.createElement('div');
-                    l.className = 'log-entry';
-                    l.innerText = logs[line];
-                    container.appendChild(l);
-                    line++;
-                    setTimeout(printLog, 600);
-                } else {
-                    // Update Slot to the new patient
-                    setTimeout(() => {
-                        document.getElementById('slot11Name').innerText = "Rajan Mehta";
-                        document.getElementById('slot11Name').style.textDecoration = 'none';
-                        document.getElementById('slot11Name').style.color = '#fff';
-                        document.getElementById('slot11Type').innerText = "Root Canal (Filled from Waitlist)";
-                        
-                        const statusSpan = document.createElement('span');
-                        statusSpan.style.color = '#34A853';
-                        statusSpan.style.fontSize = '0.85rem';
-                        statusSpan.style.fontWeight = 'bold';
-                        statusSpan.innerText = "Filled by AI";
-                        
-                        document.getElementById('slot11').appendChild(statusSpan);
-                    }, 400);
-                }
-            };
+    <section class="bz-stats-strip" aria-label="Measured clinic outcomes">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">80%</span>
+        <span class="bz-stat-lbl">Routine calls resolved by AI</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">40%</span>
+        <span class="bz-stat-lbl">Reduction in patient no-shows</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">₹1.8L/mo</span>
+        <span class="bz-stat-lbl">Recovered cancellation revenue</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">24/7</span>
+        <span class="bz-stat-lbl">Voice and WhatsApp intake</span>
+      </div>
+    </section>
 
-            printLog();
-        }
-    </script>
-<script defer="" src="../static/beebot.js"></script>
-<script defer="" src="../static/ai-showcase.js"></script></body>
+    <section class="bz-section" id="waitlist-sim" aria-labelledby="sim-heading">
+      <div class="bz-section-head">
+        <h2 id="sim-heading">Smart Waitlist Recovery Simulator</h2>
+        <p>Active doctor: Dr. Mehta. Cancel the 11:00 AM slot to watch the waitlist refill it automatically.</p>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Patient</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="bz-mono">10:00 AM</td>
+                <td>Priya Shah · Cleaning</td>
+                <td><span class="bz-outcome-good">Completed</span></td>
+                <td></td>
+              </tr>
+              <tr class="is-active" id="slotRow">
+                <td class="bz-mono">11:00 AM</td>
+                <td id="slotPatient">Vikram Malhotra · Root Canal</td>
+                <td id="slotStatus"><span class="bz-outcome-accent">Confirmed</span></td>
+                <td><button type="button" class="bz-row-btn" id="slotAction" onclick="toggleCancel()">Cancel slot</button></td>
+              </tr>
+              <tr>
+                <td class="bz-mono">12:00 PM</td>
+                <td>Anjali Deshmukh · Consult</td>
+                <td><span class="bz-outcome-good">Confirmed</span></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane" aria-live="polite">
+          <div class="bz-transcript-head">
+            <strong>Automation pipeline log</strong>
+            <span id="logState">Idle · monitoring</span>
+          </div>
+          <div class="bz-turns" id="logBody">
+            <div class="bz-turn">
+              <span class="bz-turn-who">Pending waitlist #1</span>
+              <p>Rajan Mehta (Root Canal) is queued for any morning opening.</p>
+            </div>
+            <div class="bz-turn">
+              <span class="bz-turn-who">Pending waitlist #2</span>
+              <p>Sneha Sen (Consultation) is next in queue.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Core architecture</h2>
+        <p>Built for dental and specialty clinics replacing paper registers</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>3-click booking</h3>
+          <p>Mobile-first patient booking widget updates the doctor schedule in real time to eliminate double bookings.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Smart waitlist engine</h3>
+          <p>Messages waitlisted patients on WhatsApp the moment a cancellation opens and confirms the first taker.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>24/7 AI receptionist</h3>
+          <p>Answers routine calls, explains treatment pricing, checks insurance info, and triages urgent pain.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var cancelled = false;
+    function toggleCancel() {
+      var patient = document.getElementById('slotPatient');
+      var status = document.getElementById('slotStatus');
+      var btn = document.getElementById('slotAction');
+      var state = document.getElementById('logState');
+      var body = document.getElementById('logBody');
+      if (!cancelled) {
+        cancelled = true;
+        patient.textContent = "Rajan Mehta · Root Canal";
+        status.innerHTML = '<span class="bz-outcome-good">Auto-filled</span>';
+        btn.textContent = "Reset";
+        state.textContent = "Recovered in 42s";
+        body.innerHTML =
+          '<div class="bz-turn"><span class="bz-turn-who">00:01 · Cancellation detected</span><p>Vikram Malhotra released 11:00 AM Root Canal slot.</p></div>' +
+          '<div class="bz-turn"><span class="bz-turn-who bz-turn-who--bot">00:03 · WhatsApp dispatched</span><p>Sent instant offer to waitlist #1 (Rajan Mehta).</p></div>' +
+          '<div class="bz-turn"><span class="bz-turn-who bz-turn-who--bot">00:42 · Slot confirmed</span><p>Rajan Mehta replied YES. Calendar updated automatically.</p></div>';
+      } else {
+        cancelled = false;
+        patient.textContent = "Vikram Malhotra · Root Canal";
+        status.innerHTML = '<span class="bz-outcome-accent">Confirmed</span>';
+        btn.textContent = "Cancel slot";
+        state.textContent = "Idle · monitoring";
+        body.innerHTML =
+          '<div class="bz-turn"><span class="bz-turn-who">Pending waitlist #1</span><p>Rajan Mehta (Root Canal) is queued for any morning opening.</p></div>' +
+          '<div class="bz-turn"><span class="bz-turn-who">Pending waitlist #2</span><p>Sneha Sen (Consultation) is next in queue.</p></div>';
+      }
+    }
+  </script>
+</body>
 </html>

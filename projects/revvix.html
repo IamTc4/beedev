@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revvix — Mobile QR Loyalty &amp; Walk-In Passes | DeveloperBee</title>
+<meta content="Technical case study of revvix.in: app-free Next.js QR loyalty, SMS OTP check-in, 5-min expiring cashier PINs, anti-gating feedback routing, and DPDP consent." name="description"/>
+<meta content="revvix.in, QR loyalty platform, DPDP Act 2023, Next.js SaaS, SMS OTP check-in, Google anti-gating review routing, Metro Cardz" name="keywords"/>
+<link href="https://developerbee.online/projects/revvix" rel="canonical"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="../static/project-details-universal.css" rel="stylesheet"/>
+<link href="../static/mobile-optimization.css" rel="stylesheet"/>
+<link href="../static/beebot.css" rel="stylesheet"/>
+<link href="../static/style.css" rel="stylesheet"/>
+<link href="../static/polish.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<script defer src="../static/header.js"></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Revvix — Mobile QR Loyalty & Walk-In Passes",
+      "description": "Technical case study of revvix.in: app-free Next.js QR loyalty, SMS OTP check-in, 5-min expiring cashier PINs, anti-gating feedback routing, and DPDP consent.",
+      "url": "https://developerbee.online/projects/revvix",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Person",
+        "name": "Sharvil More",
+        "url": "https://developerbee.online/sharvil"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DeveloperBee",
+        "url": "https://developerbee.online/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developerbee.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://developerbee.online/portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Revvix — Mobile QR Loyalty & Walk-In Passes",
+          "item": "https://developerbee.online/projects/revvix"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do customers need to install an app for revvix.in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — it runs completely in the mobile browser after scanning a counter QR code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Revvix prevent reused screenshots?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cashier unlock codes use expiring 6-digit PINs with a 5-minute TTL bound to the verified visit session."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<style>
+  .tabs-container { display:flex; justify-content:center; gap:12px; margin:24px auto; max-width:960px; flex-wrap:wrap; padding:0 12px; }
+  .tab-button { background:rgba(255,255,255,0.03); border:1px solid rgba(95,247,255,0.2); color:#fff; padding:11px 24px; border-radius:50px; font-weight:600; cursor:pointer; transition:all 0.25s ease; font-family:'Montserrat',sans-serif; font-size:0.9rem; }
+  .tab-button.active, .tab-button:hover { background:rgba(95,247,255,0.15); border-color:#5FF7FF; color:#5FF7FF; box-shadow:0 0 15px rgba(95,247,255,0.2); }
+  .tab-pane { display:none; }
+  .tab-pane.active { display:block; }
+  .demo-window { background:rgba(20,25,30,0.8); border:1px solid rgba(95,247,255,0.22); border-radius:16px; padding:24px; margin:16px auto 36px; max-width:920px; backdrop-filter:blur(10px); box-shadow:0 15px 45px rgba(0,0,0,0.45); }
+  .demo-header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:14px; margin-bottom:18px; }
+  .demo-title-bar { display:flex; align-items:center; gap:10px; }
+  .demo-status { width:8px; height:8px; background:#34A853; border-radius:50%; display:inline-block; }
+  .screener-split { display:grid; grid-template-columns:34% 66%; gap:18px; min-height:310px; }
+  .candidate-list { border-right:1px solid rgba(255,255,255,0.1); padding-right:14px; display:flex; flex-direction:column; gap:10px; }
+  .candidate-item { background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:12px; cursor:pointer; transition:all 0.2s; }
+  .candidate-item:hover, .candidate-item.active { background:rgba(95,247,255,0.08); border-color:#5FF7FF; }
+  .candidate-name { font-weight:700; color:#fff; font-size:0.92rem; margin-bottom:3px; }
+  .candidate-role { font-size:0.78rem; color:#a0a0a0; margin-bottom:6px; }
+  .candidate-score-pill { font-size:0.72rem; padding:3px 8px; border-radius:6px; display:inline-block; font-weight:700; }
+  .pill-green { background:rgba(52,168,83,0.16); color:#6ee7b7; }
+  .pill-cyan { background:rgba(95,247,255,0.14); color:#5FF7FF; }
+  .pill-amber { background:rgba(251,188,5,0.16); color:#fcd34d; }
+  .details-header { display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:12px; margin-bottom:14px; }
+  .details-section-title { color:#5FF7FF; font-size:0.78rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; font-weight:700; }
+  .details-card { background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:14px; margin-bottom:14px; color:#e5e7eb; font-size:0.9rem; line-height:1.55; }
+  .tags-cloud { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag-pill { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); color:#eafffa; font-size:0.78rem; padding:5px 11px; border-radius:20px; }
+  .scorecard-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .scorecard-item { text-align:center; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px 6px; }
+  .scorecard-val { font-size:1.1rem; font-weight:700; color:#fff; }
+  .scorecard-lbl { font-size:0.68rem; color:#94a3b8; text-transform:uppercase; margin-top:2px; }
+  @media (max-width:768px) {
+    .demo-window { padding:16px; }
+    .screener-split { grid-template-columns:1fr; }
+    .candidate-list { border-right:none; border-bottom:1px solid rgba(255,255,255,0.1); padding-right:0; padding-bottom:12px; flex-direction:row; overflow-x:auto; }
+    .candidate-item { min-width:190px; flex-shrink:0; }
+    .scorecard-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+    .scorecard-val { font-size:0.95rem; }
+    .tab-button { padding:9px 16px; font-size:0.82rem; }
+  }
+</style>
+  <link href="../static/authentic-polish.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="island-header" id="mainHeader">
+  <div class="island-logo">
+    <a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
+      <img alt="DeveloperBee Logo" height="42" loading="lazy" src="../static/Design.webp" width="42"/>
+    </a>
+  </div>
+  <button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
+  <nav aria-label="Primary navigation">
+    <ul class="island-nav" id="headerNav">
+      <li><a href="/">Home</a></li>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+  </nav>
+  <div class="island-action">
+    <a class="nav-contact-btn" href="/contact">Contact Us</a>
+  </div>
+</header>
+
+<main id="main-content">
+  <div class="hero">
+    <div class="hero-content">
+      <nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">Revvix — Mobile QR Loyalty &amp; Walk-In Passes</span></nav>
+      <h1 class="hero-title">Revvix — Mobile QR Loyalty &amp; Walk-In Passes</h1>
+      <div class="hero-meta">Next.js • QR Loyalty • DPDP Act 2023 • Metro Cardz</div>
+      <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;"><a class="btn" href="https://revvix.in/" rel="noopener noreferrer" target="_blank">Visit revvix.in ↗</a> <a class="btn" style="background:transparent;border:1px solid rgba(95,247,255,0.35);color:#5ff7ff;" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Architecture Audit →</a></div>
+    </div>
+  </div>
+
+  <a class="back-link" href="/#live-launches">← Back to Featured Builds</a>
+
+  <div class="tabs-container">
+    <button class="tab-button active" onclick="switchTab('case-study', event)">Case Study</button>
+    <button class="tab-button" onclick="switchTab('demo-preview', event)">Interactive Demo Preview</button>
+  </div>
+
+  <div class="container">
+    <!-- TAB 1: CASE STUDY -->
+    <div class="tab-pane active" id="case-study-pane">
+      <section aria-label="System Summary" class="blog-tldr-box">
+        <span class="blog-tldr-label">System Outcomes &amp; Technical Scope</span>
+        <p>Replaces friction-heavy loyalty apps with a 20-second browser QR check-in, SMS OTP verification, Google anti-gating review routing, and 5-minute expiring cashier PINs — operated by Metro Cardz, designed by DeveloperBee.</p>
+        <div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>20 sec</strong><span>Browser QR check-in</span></div><div class="blog-tldr-kpi"><strong>6-digit PIN</strong><span>5-min expiring unlock</span></div><div class="blog-tldr-kpi"><strong>EN / HI / MR</strong><span>DPDP consent flows</span></div></div>
+      </section>
+
+      <div class="section">
+        <h2>Project Overview</h2>
+        <p>Walk-in businesses like salons, cafés, clinics, opticians, and gyms lose repeat customers when loyalty programs demand app-store downloads or collect phone numbers without clear consent.</p>
+        <p><strong>Revvix</strong> (revvix.in) runs a fast Next.js browser pass behind counter QR codes. Customers verify via SMS OTP, submit honest 1–5★ feedback (with 1–3★ complaints routed privately to the owner inbox), and unlock rewards using time-bound cashier PINs.</p>
+      </div>
+      
+      <div class="section">
+        <h2>The Walk-In Retention Problem</h2>
+        <ul class="challenges"><li><strong>App-Install Drop-Off:</strong> Customers refuse to download a 40 MB native app just to collect a haircut or coffee stamp.</li>
+<li><strong>Google Review Gating Risk:</strong> Hiding reward unlocks behind positive-only ratings violates Google Business Profile policies.</li>
+<li><strong>Replay &amp; Staff Fraud:</strong> Static redemption screens get screenshotted and reused across visits.</li>
+<li><strong>DPDP Consent Gaps:</strong> Unlogged phone capture exposes merchants to compliance risk under India&#x27;s DPDP Act 2023.</li></ul>
+      </div>
+
+      <div class="section">
+        <h2>Core Technical Features</h2>
+        <div class="feature-grid"><div class="feature-card"><h3>Next.js Zero-Install Pass</h3><p>Fast server-rendered mobile UI built for mid-range Android phones on variable 4G.</p></div>
+<div class="feature-card"><h3>Anti-Gating Feedback Router</h3><p>Unlocks rewards on any 1–5★ rating while escalating 1–3★ issues privately to owners.</p></div>
+<div class="feature-card"><h3>Expiring 6-Digit Cashier PIN</h3><p>5-minute TTL unlock tokens block screenshots, replay attacks, and unauthorized stamps.</p></div></div>
+      </div>
+
+      <div class="section">
+        <h2>Architecture &amp; Status</h2>
+        <ul class="results-list"><li><strong>Stack:</strong> Next.js, Edge CDN (hcdn), SMS OTP, EN/HI/MR DPDP consent notices, AI review composer.</li>
+<li><strong>Compliance:</strong> Built for Google anti-gating safety and India&#x27;s DPDP Act 2023 notice/consent posture.</li>
+<li><strong>Status:</strong> Live in production at revvix.in across salons, cafés, clinics, opticians, gyms, and retail.</li></ul>
+      </div>
+
+      <div class="section">
+        <h2>Related Builds</h2>
+        <div class="tags-cloud"><a class="tag-pill" style="text-decoration:none;" href="/projects/rewio">Rewio (Stamp PWA) →</a>
+<a class="tag-pill" style="text-decoration:none;" href="/projects/metrocardz">MetroCardz Platform →</a>
+<a class="tag-pill" style="text-decoration:none;" href="/projects/bizbot">BizBot WhatsApp AI →</a></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: INTERACTIVE DEMO PREVIEW -->
+    <div class="tab-pane" id="demo-preview-pane">
+      <div class="demo-window">
+        <div class="demo-header">
+          <div class="demo-title-bar">
+            <span class="demo-status"></span>
+            <strong style="color:#fff;font-family:'Montserrat',sans-serif;">Revvix Counter Flow Simulator v1.0</strong>
+          </div>
+          <span style="font-size:0.78rem;color:#94a3b8;">Live Preview • Walk-In Verticals</span>
+        </div>
+        <div class="screener-split">
+          <div class="candidate-list"><div class="candidate-item active" onclick="showDemoItem('salon', this)">
+<div class="candidate-name">5G Glow Studio</div>
+<div class="candidate-role">Salon • Bandra</div>
+<span class="candidate-score-pill pill-green">OTP Verified</span>
+</div>
+<div class="candidate-item " onclick="showDemoItem('cafe', this)">
+<div class="candidate-name">Brew Corner Café</div>
+<div class="candidate-role">Café • Andheri</div>
+<span class="candidate-score-pill pill-cyan">Anti-Gating Safe</span>
+</div>
+<div class="candidate-item " onclick="showDemoItem('clinic', this)">
+<div class="candidate-name">Apex Dental Care</div>
+<div class="candidate-role">Clinic • Powai</div>
+<span class="candidate-score-pill pill-amber">DPDP-Ready</span>
+</div></div>
+          <div class="candidate-details">
+            <div class="details-header">
+              <div>
+                <h3 id="detName" style="color:#fff;margin:0 0 4px 0;">Salon Walk-In Pass</h3>
+                <p id="detRole" style="color:#94a3b8;margin:0;font-size:0.84rem;">Flow: QR Scan → SMS OTP → 15% Next Visit</p>
+              </div>
+              <span class="candidate-score-pill pill-green" id="detScore">PIN TTL: 04:58</span>
+            </div>
+            <div class="details-section-title">Technical Highlights</div>
+            <div class="details-card"><div class="tags-cloud" id="detSkills"><span class="tag-pill">EN/HI/MR Consent</span><span class="tag-pill">AI Humanize</span><span class="tag-pill">5-Min PIN</span><span class="tag-pill">Stamp History</span></div></div>
+            <div class="details-section-title">Flow Summary</div>
+            <div class="details-card" id="detSummary">Customer scans counter QR, verifies phone via SMS OTP in 20s, leaves feedback (any 1–5★ unlocks reward), and shows the expiring 6-digit cashier PIN at checkout.</div>
+            <div class="details-section-title">Key Metrics</div>
+            <div class="scorecard-grid" id="detMetrics"><div class="scorecard-item"><div class="scorecard-val">20s</div><div class="scorecard-lbl">Check-In</div></div><div class="scorecard-item"><div class="scorecard-val">6-Digit</div><div class="scorecard-lbl">Cashier PIN</div></div><div class="scorecard-item"><div class="scorecard-val">₹0/mo</div><div class="scorecard-lbl">Starter Tier</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<section class="db-stats-block" aria-label="Industry benchmarks and statistics">
+  <div class="db-stats-head">
+    <h2>Why security architecture is a balance-sheet decision</h2>
+    <span class="db-stats-kicker">Cybersecurity & DPDP Benchmarks · 2025–2026</span>
+  </div>
+  <div class="db-stats-grid"><div class="db-stat-tile"><div class="db-stat-val">₹22 Cr</div><div class="db-stat-lbl">Avg India data breach cost (IBM 2025)</div></div><div class="db-stat-tile"><div class="db-stat-val">38,200</div><div class="db-stat-lbl">Avg records exposed per incident</div></div><div class="db-stat-tile"><div class="db-stat-val">₹250 Cr</div><div class="db-stat-lbl">Max DPDP Act security-lapse penalty</div></div></div>
+  <div class="db-chart-rows"><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">IBM India avg breach cost YoY rise (2024 → 2025)</span><span class="db-chart-num">13% YoY</span></div><div class="db-chart-track"><div class="db-chart-fill db-chart-fill--amber" style="width:65%;"></div></div></div><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">DPDP consent-loop adoption in structured WhatsApp flows</span><span class="db-chart-num">64%+</span></div><div class="db-chart-track"><div class="db-chart-fill db-chart-fill--green" style="width:64%;"></div></div></div><div class="db-chart-row"><div class="db-chart-meta"><span class="db-chart-label">IBM India avg breach cost trend (2025 → 2026: ₹25.5 Cr)</span><span class="db-chart-num">16% YoY</span></div><div class="db-chart-track"><div class="db-chart-fill" style="width:78%;"></div></div></div></div>
+  <p class="db-stats-source">Sources: IBM Cost of a Data Breach Report (India 2025–2026) and India Digital Personal Data Protection (DPDP) Act framework.</p>
+</section>
+</main>
+
+<script>
+  var DEMO_DATA = {"salon": {"id": "salon", "name": "5G Glow Studio", "sub": "Salon • Bandra", "pill": "OTP Verified", "pill_tone": "green", "heading": "Salon Walk-In Pass", "role": "Flow: QR Scan → SMS OTP → 15% Next Visit", "score": "PIN TTL: 04:58", "tags": ["EN/HI/MR Consent", "AI Humanize", "5-Min PIN", "Stamp History"], "summary": "Customer scans counter QR, verifies phone via SMS OTP in 20s, leaves feedback (any 1–5★ unlocks reward), and shows the expiring 6-digit cashier PIN at checkout.", "metrics": [["20s", "Check-In"], ["6-Digit", "Cashier PIN"], ["₹0/mo", "Starter Tier"]]}, "cafe": {"id": "cafe", "name": "Brew Corner Café", "sub": "Café • Andheri", "pill": "Anti-Gating Safe", "pill_tone": "cyan", "heading": "Café Feedback & Stamp Flow", "role": "Flow: 1–3★ Private Escalation + Stamp Unlock", "score": "Policy: Safe", "tags": ["Private Owner Inbox", "Digital Stamps", "No App Download", "Zero Gating"], "summary": "A 2★ slow-service complaint routes privately to the owner's WhatsApp/inbox for instant recovery while still unlocking the customer's digital stamp per Google policy.", "metrics": [["1–5★", "Reward Rule"], ["Private", "1–3★ Inbox"], ["Browser", "Zero Install"]]}, "clinic": {"id": "clinic", "name": "Apex Dental Care", "sub": "Clinic • Powai", "pill": "DPDP-Ready", "pill_tone": "amber", "heading": "Clinic Consent & Check-In", "role": "Flow: Multilingual Notice → Follow-Up Pass", "score": "DPDP: Notice On", "tags": ["Purpose-Limited", "Marathi/Hindi/EN", "SMS OTP", "Audit Ready"], "summary": "Explicit multilingual notice is presented before phone capture, recording timestamped consent before issuing a digital follow-up pass.", "metrics": [["3 Langs", "Notice UI"], ["Opt-In", "Phone Bind"], ["Live", "revvix.in"]]}};
+  function switchTab(name, ev) {
+    document.querySelectorAll('.tab-button').forEach(function (b) { b.classList.remove('active'); });
+    document.querySelectorAll('.tab-pane').forEach(function (p) { p.classList.remove('active'); });
+    if (ev && ev.currentTarget) ev.currentTarget.classList.add('active');
+    var pane = document.getElementById(name + '-pane');
+    if (pane) pane.classList.add('active');
+  }
+  function showDemoItem(id, el) {
+    var d = DEMO_DATA[id];
+    if (!d) return;
+    document.querySelectorAll('.candidate-item').forEach(function (c) { c.classList.remove('active'); });
+    if (el) el.classList.add('active');
+    document.getElementById('detName').textContent = d.heading;
+    document.getElementById('detRole').textContent = d.role;
+    var score = document.getElementById('detScore');
+    score.textContent = d.score;
+    score.className = 'candidate-score-pill pill-' + d.pill_tone;
+    document.getElementById('detSkills').innerHTML = d.tags.map(function (t) {
+      return '<span class="tag-pill">' + t + '</span>';
+    }).join('');
+    document.getElementById('detSummary').textContent = d.summary;
+    document.getElementById('detMetrics').innerHTML = d.metrics.map(function (m) {
+      return '<div class="scorecard-item"><div class="scorecard-val">' + m[0] + '</div><div class="scorecard-lbl">' + m[1] + '</div></div>';
+    }).join('');
+  }
+</script>
+<script defer src="../static/script.js"></script>
+<script defer src="../static/beebot.js"></script>
+</body>
+</html>

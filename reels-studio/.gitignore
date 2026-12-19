@@ -1,0 +1,13 @@
+node_modules/
+.remotion/
+out/preview_frames/
+out/preview_frames_r02/
+out/preview_frames_r03/
+out/preview_frames_ad01/
+temp_audio/
+temp_audio_r02/
+temp_audio_r03/
+temp_audio_ad01/
+.venv-tts/
+voices/
+.env

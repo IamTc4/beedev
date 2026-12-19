@@ -1,0 +1,221 @@
+/* Global Authentic UI & Benchmark Chart Polish
+ * Applied across project, service, and blog pages.
+ * Keeps hero layouts intact while removing neon glass/glow slop and adding crisp data charts.
+ */
+
+/* De-slop legacy glowing tabs & demo windows on project pages */
+.tab-button {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 0 !important;
+  color: #8695a4 !important;
+  padding: 10px 4px !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+  transition: color 0.18s ease, border-color 0.18s ease !important;
+}
+
+.tab-button.active,
+.tab-button:hover {
+  background: transparent !important;
+  border-bottom-color: #5ff7ff !important;
+  color: #f1f6f9 !important;
+  box-shadow: none !important;
+}
+
+.tabs-container {
+  gap: 24px !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding-bottom: 0 !important;
+}
+
+.demo-window {
+  background: #0c1117 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 14px !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+.candidate-item {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 8px !important;
+}
+
+.candidate-item:hover,
+.candidate-item.active {
+  background: #111820 !important;
+  border-color: rgba(95, 247, 255, 0.28) !important;
+}
+
+.details-card,
+.scorecard-item {
+  background: #070a0e !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: none !important;
+}
+
+.details-section-title,
+.scorecard-lbl {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace !important;
+}
+
+.wave-bar.active {
+  animation: none !important;
+  background: #5ff7ff !important;
+  height: 12px !important;
+}
+
+/* Reusable Authentic Benchmark & Stats Module */
+.db-stats-block {
+  max-width: 1120px;
+  margin: 36px auto;
+  padding: 28px;
+  border-radius: 14px;
+  background: #0c1117;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.db-stats-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.db-stats-head h2,
+.db-stats-head h3 {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: 1.2rem !important;
+  font-weight: 600 !important;
+  color: #f1f6f9 !important;
+  letter-spacing: -0.015em !important;
+}
+
+.db-stats-head h2::after,
+.db-stats-head h3::after {
+  display: none !important;
+}
+
+.db-stats-kicker {
+  font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.74rem;
+  color: #5ff7ff;
+}
+
+.db-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.db-stat-tile {
+  padding: 16px;
+  border-radius: 10px;
+  background: #070a0e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.db-stat-val {
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #f1f6f9;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.db-stat-lbl {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: #8695a4;
+  line-height: 1.4;
+}
+
+.db-chart-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.db-chart-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.db-chart-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.84rem;
+}
+
+.db-chart-label {
+  color: rgba(232, 242, 246, 0.82);
+}
+
+.db-chart-num {
+  font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #f1f6f9;
+  font-variant-numeric: tabular-nums;
+}
+
+.db-chart-track {
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+
+.db-chart-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: #5ff7ff;
+}
+
+.db-chart-fill--green { background: #34d399; }
+.db-chart-fill--amber { background: #fbbf24; }
+.db-chart-fill--muted { background: #52606d; }
+
+.db-stats-source {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  color: #8695a4;
+  line-height: 1.45;
+}
+
+@media (max-width: 760px) {
+  .db-stats-block {
+    margin: 24px 12px;
+    padding: 20px;
+  }
+  .db-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Blog article compact width variant */
+.blog-content .db-stats-block {
+  margin: 28px 0;
+  padding: 22px;
+}

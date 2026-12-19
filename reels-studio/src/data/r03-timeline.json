@@ -1,0 +1,373 @@
+{
+  "fps": 30,
+  "totalFrames": 1416,
+  "durationSeconds": 47.2,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "mood": "shock",
+      "startFrame": 0,
+      "durationInFrames": 190,
+      "speechStartFrame": 1,
+      "speechEndFrame": 188,
+      "lines": [
+        {
+          "startFrame": 1,
+          "endFrame": 83,
+          "words": [
+            {
+              "text": "Business kharab quality se nahi —",
+              "serif": false,
+              "startFrame": 1,
+              "endFrame": 83
+            }
+          ]
+        },
+        {
+          "startFrame": 83,
+          "endFrame": 188,
+          "words": [
+            {
+              "text": "WhatsApp pe",
+              "serif": false,
+              "startFrame": 83,
+              "endFrame": 107
+            },
+            {
+              "text": "dabe hue chats",
+              "serif": true,
+              "startFrame": 107,
+              "endFrame": 141
+            },
+            {
+              "text": "se paise kho raha hai!",
+              "serif": false,
+              "startFrame": 141,
+              "endFrame": 188
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02_stat",
+      "mood": "shock",
+      "startFrame": 190,
+      "durationInFrames": 180,
+      "speechStartFrame": 191,
+      "speechEndFrame": 368,
+      "lines": [
+        {
+          "startFrame": 191,
+          "endFrame": 368,
+          "words": [
+            {
+              "text": "60% customers ko",
+              "serif": true,
+              "startFrame": 191,
+              "endFrame": 256
+            },
+            {
+              "text": "kabhi",
+              "serif": false,
+              "startFrame": 256,
+              "endFrame": 274
+            },
+            {
+              "text": "2nd follow-up",
+              "serif": true,
+              "startFrame": 274,
+              "endFrame": 327
+            },
+            {
+              "text": "nahi jaata!",
+              "serif": false,
+              "startFrame": 327,
+              "endFrame": 368
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03_truth",
+      "mood": "proud",
+      "startFrame": 370,
+      "durationInFrames": 166,
+      "speechStartFrame": 371,
+      "speechEndFrame": 533,
+      "lines": [
+        {
+          "startFrame": 371,
+          "endFrame": 478,
+          "words": [
+            {
+              "text": "WhatsApp parivar ke liye bana tha,",
+              "serif": false,
+              "startFrame": 371,
+              "endFrame": 432
+            },
+            {
+              "text": "sales track",
+              "serif": true,
+              "startFrame": 432,
+              "endFrame": 454
+            },
+            {
+              "text": "ke liye nahi.",
+              "serif": false,
+              "startFrame": 454,
+              "endFrame": 478
+            }
+          ]
+        },
+        {
+          "startFrame": 478,
+          "endFrame": 533,
+          "words": [
+            {
+              "text": "Ye dekho",
+              "serif": false,
+              "startFrame": 478,
+              "endFrame": 499
+            },
+            {
+              "text": "simple fix!",
+              "serif": true,
+              "startFrame": 499,
+              "endFrame": 533
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04_day0",
+      "mood": "smart",
+      "startFrame": 536,
+      "durationInFrames": 145,
+      "speechStartFrame": 537,
+      "speechEndFrame": 679,
+      "lines": [
+        {
+          "startFrame": 537,
+          "endFrame": 679,
+          "words": [
+            {
+              "text": "Day 0:",
+              "serif": true,
+              "startFrame": 537,
+              "endFrame": 559
+            },
+            {
+              "text": "Price poocha → turant",
+              "serif": false,
+              "startFrame": 559,
+              "endFrame": 619
+            },
+            {
+              "text": "quotation & brochure!",
+              "serif": false,
+              "startFrame": 619,
+              "endFrame": 679
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05_day2",
+      "mood": "smart",
+      "startFrame": 681,
+      "durationInFrames": 212,
+      "speechStartFrame": 682,
+      "speechEndFrame": 891,
+      "lines": [
+        {
+          "startFrame": 682,
+          "endFrame": 891,
+          "words": [
+            {
+              "text": "Day 2:",
+              "serif": true,
+              "startFrame": 682,
+              "endFrame": 711
+            },
+            {
+              "text": "48 hrs baad polite reminder",
+              "serif": false,
+              "startFrame": 711,
+              "endFrame": 815
+            },
+            {
+              "text": "& reviews auto-sent!",
+              "serif": false,
+              "startFrame": 815,
+              "endFrame": 891
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06_day5",
+      "mood": "smart",
+      "startFrame": 893,
+      "durationInFrames": 114,
+      "speechStartFrame": 894,
+      "speechEndFrame": 1005,
+      "lines": [
+        {
+          "startFrame": 894,
+          "endFrame": 1005,
+          "words": [
+            {
+              "text": "Day 5:",
+              "serif": true,
+              "startFrame": 894,
+              "endFrame": 910
+            },
+            {
+              "text": "Quick nudge —",
+              "serif": false,
+              "startFrame": 910,
+              "endFrame": 938
+            },
+            {
+              "text": "\"Is week call schedule karein?\"",
+              "serif": false,
+              "startFrame": 938,
+              "endFrame": 1005
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07_alert",
+      "mood": "excited",
+      "startFrame": 1007,
+      "durationInFrames": 103,
+      "speechStartFrame": 1008,
+      "speechEndFrame": 1108,
+      "lines": [
+        {
+          "startFrame": 1008,
+          "endFrame": 1108,
+          "words": [
+            {
+              "text": "Customer ne",
+              "serif": false,
+              "startFrame": 1008,
+              "endFrame": 1029
+            },
+            {
+              "text": "\"Haan\"",
+              "serif": true,
+              "startFrame": 1029,
+              "endFrame": 1044
+            },
+            {
+              "text": "bola → turant",
+              "serif": false,
+              "startFrame": 1044,
+              "endFrame": 1069
+            },
+            {
+              "text": "aapke phone pe bell!",
+              "serif": false,
+              "startFrame": 1069,
+              "endFrame": 1108
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08_result",
+      "mood": "proud",
+      "startFrame": 1110,
+      "durationInFrames": 151,
+      "speechStartFrame": 1111,
+      "speechEndFrame": 1258,
+      "lines": [
+        {
+          "startFrame": 1111,
+          "endFrame": 1258,
+          "words": [
+            {
+              "text": "₹0 extra ad",
+              "serif": true,
+              "startFrame": 1111,
+              "endFrame": 1142
+            },
+            {
+              "text": "— sirf puraane leads se",
+              "serif": false,
+              "startFrame": 1142,
+              "endFrame": 1199
+            },
+            {
+              "text": "sales badhne lagti hain!",
+              "serif": false,
+              "startFrame": 1199,
+              "endFrame": 1258
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09_cta",
+      "mood": "cta",
+      "startFrame": 1261,
+      "durationInFrames": 155,
+      "speechStartFrame": 1262,
+      "speechEndFrame": 1373,
+      "lines": [
+        {
+          "startFrame": 1262,
+          "endFrame": 1329,
+          "words": [
+            {
+              "text": "Exact",
+              "serif": false,
+              "startFrame": 1262,
+              "endFrame": 1270
+            },
+            {
+              "text": "5-step follow-up",
+              "serif": true,
+              "startFrame": 1270,
+              "endFrame": 1299
+            },
+            {
+              "text": "blueprint chahiye?",
+              "serif": false,
+              "startFrame": 1299,
+              "endFrame": 1329
+            }
+          ]
+        },
+        {
+          "startFrame": 1329,
+          "endFrame": 1373,
+          "words": [
+            {
+              "text": "Comment karo",
+              "serif": false,
+              "startFrame": 1329,
+              "endFrame": 1355
+            },
+            {
+              "text": "FOLLOW!",
+              "serif": true,
+              "startFrame": 1355,
+              "endFrame": 1373
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

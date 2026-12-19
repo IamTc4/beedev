@@ -1,0 +1,257 @@
+{
+  "fps": 30,
+  "totalFrames": 762,
+  "durationSeconds": 25.4,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "mood": "shock",
+      "startFrame": 0,
+      "durationInFrames": 183,
+      "speechStartFrame": 1,
+      "speechEndFrame": 182,
+      "lines": [
+        {
+          "startFrame": 1,
+          "endFrame": 102,
+          "words": [
+            {
+              "text": "Reports ke mutabik: Sky Gold subsidiary",
+              "serif": false,
+              "startFrame": 1,
+              "endFrame": 68
+            },
+            {
+              "text": "₹10.70 Crore lost!",
+              "serif": true,
+              "startFrame": 68,
+              "endFrame": 102
+            }
+          ]
+        },
+        {
+          "startFrame": 102,
+          "endFrame": 182,
+          "words": [
+            {
+              "text": "Wajah:",
+              "serif": false,
+              "startFrame": 102,
+              "endFrame": 121
+            },
+            {
+              "text": "Director deepfake!",
+              "serif": true,
+              "startFrame": 121,
+              "endFrame": 182
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02_problem",
+      "mood": "shock",
+      "startFrame": 183,
+      "durationInFrames": 136,
+      "speechStartFrame": 184,
+      "speechEndFrame": 317,
+      "lines": [
+        {
+          "startFrame": 184,
+          "endFrame": 245,
+          "words": [
+            {
+              "text": "Awaaz aur chehra",
+              "serif": false,
+              "startFrame": 184,
+              "endFrame": 214
+            },
+            {
+              "text": "asli lagta hai,",
+              "serif": true,
+              "startFrame": 214,
+              "endFrame": 245
+            }
+          ]
+        },
+        {
+          "startFrame": 245,
+          "endFrame": 317,
+          "words": [
+            {
+              "text": "sirf video ya voice",
+              "serif": false,
+              "startFrame": 245,
+              "endFrame": 288
+            },
+            {
+              "text": "kaafi nahi!",
+              "serif": true,
+              "startFrame": 288,
+              "endFrame": 317
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03_fix1",
+      "mood": "smart",
+      "startFrame": 319,
+      "durationInFrames": 139,
+      "speechStartFrame": 320,
+      "speechEndFrame": 457,
+      "lines": [
+        {
+          "startFrame": 320,
+          "endFrame": 457,
+          "words": [
+            {
+              "text": "Bank detail change se pehle,",
+              "serif": false,
+              "startFrame": 320,
+              "endFrame": 383
+            },
+            {
+              "text": "registered number par callback!",
+              "serif": true,
+              "startFrame": 383,
+              "endFrame": 457
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04_fix2",
+      "mood": "excited",
+      "startFrame": 458,
+      "durationInFrames": 58,
+      "speechStartFrame": 459,
+      "speechEndFrame": 514,
+      "lines": [
+        {
+          "startFrame": 459,
+          "endFrame": 514,
+          "words": [
+            {
+              "text": "Approval hamesha",
+              "serif": false,
+              "startFrame": 459,
+              "endFrame": 485
+            },
+            {
+              "text": "alag channel se!",
+              "serif": true,
+              "startFrame": 485,
+              "endFrame": 514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05_fix3",
+      "mood": "proud",
+      "startFrame": 516,
+      "durationInFrames": 73,
+      "speechStartFrame": 517,
+      "speechEndFrame": 588,
+      "lines": [
+        {
+          "startFrame": 517,
+          "endFrame": 588,
+          "words": [
+            {
+              "text": "Callback aur approval ka",
+              "serif": false,
+              "startFrame": 517,
+              "endFrame": 561
+            },
+            {
+              "text": "pakka record!",
+              "serif": true,
+              "startFrame": 561,
+              "endFrame": 588
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06_payoff",
+      "mood": "proud",
+      "startFrame": 589,
+      "durationInFrames": 53,
+      "speechStartFrame": 590,
+      "speechEndFrame": 640,
+      "lines": [
+        {
+          "startFrame": 590,
+          "endFrame": 640,
+          "words": [
+            {
+              "text": "Chehra asli lage,",
+              "serif": false,
+              "startFrame": 590,
+              "endFrame": 612
+            },
+            {
+              "text": "tab bhi verify karo!",
+              "serif": true,
+              "startFrame": 612,
+              "endFrame": 640
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07_cta",
+      "mood": "cta",
+      "startFrame": 642,
+      "durationInFrames": 120,
+      "speechStartFrame": 643,
+      "speechEndFrame": 718,
+      "lines": [
+        {
+          "startFrame": 643,
+          "endFrame": 685,
+          "words": [
+            {
+              "text": "Verification flow",
+              "serif": false,
+              "startFrame": 643,
+              "endFrame": 667
+            },
+            {
+              "text": "dekhna hai?",
+              "serif": true,
+              "startFrame": 667,
+              "endFrame": 685
+            }
+          ]
+        },
+        {
+          "startFrame": 685,
+          "endFrame": 718,
+          "words": [
+            {
+              "text": "Comment karo",
+              "serif": false,
+              "startFrame": 685,
+              "endFrame": 704
+            },
+            {
+              "text": "VERIFY!",
+              "serif": true,
+              "startFrame": 704,
+              "endFrame": 718
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

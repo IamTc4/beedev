@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Krishi AI: Multilingual Crop Advisory System | DeveloperBee</title>
+<meta content="Award-winning AgriTech AI case study: WhatsApp-based crop disease detection using YOLOv8, LangChain RAG, and Hindi/regional treatment advisories. 2nd Place National Hackathon." name="description"/>
+<link href="https://developerbee.online/projects/krishi-ai" rel="canonical"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Krishi AI — Multilingual Crop Advisory System",
+      "description": "WhatsApp-first crop disease detection using YOLOv8, LangChain RAG, and Hindi/regional responses.",
+      "url": "https://developerbee.online/projects/krishi-ai",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
+      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "Krishi AI", "item": "https://developerbee.online/projects/krishi-ai" }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#live-launches">R&amp;D Lab</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Krishi AI</span>
+        </nav>
+        <h1>Crop disease diagnosis over WhatsApp, grounded in agronomy RAG</h1>
+        <p class="bz-hero-lead">Farmers send a leaf photo in WhatsApp and receive concise Hindi or Marathi guidance backed by YOLOv8 classification and vetted LangChain retrieval. Won 2nd Place at a national AgriTech hackathon.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#wa-sim">Try WhatsApp simulator</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book scoping call</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/krishiai.webp" alt="Krishi AI crop disease detection and WhatsApp advisory preview" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Leaf scan classification routed through a Flask WhatsApp webhook with low-confidence retake guards.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">2nd Place</span>
+        <span class="bz-stat-lbl">National AgriTech hackathon</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">YOLOv8</span>
+        <span class="bz-stat-lbl">Leaf pathology vision</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">WhatsApp</span>
+        <span class="bz-stat-lbl">Zero-install farmer channel</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">RAG Guard</span>
+        <span class="bz-stat-lbl">Refuses blurry guesses</span>
+      </div>
+    </section>
+
+    <section class="bz-section" id="wa-sim" aria-labelledby="sim-heading">
+      <div class="bz-section-head">
+        <h2 id="sim-heading">WhatsApp Advisory Simulator</h2>
+        <p>Select a sample leaf submission to inspect classification confidence and vernacular output.</p>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Submission</th>
+                <th>Language</th>
+                <th>Result</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-active" onclick="selectCase('wheat', this)">
+                <td>Wheat Yellow Rust</td>
+                <td class="bz-mono">Hindi</td>
+                <td><span class="bz-outcome-drop">Detected</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCase('wheat', this.closest('tr'))">Open</button></td>
+              </tr>
+              <tr onclick="selectCase('tomato', this)">
+                <td>Tomato Early Blight</td>
+                <td class="bz-mono">Marathi</td>
+                <td><span class="bz-outcome-good">Detected</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCase('tomato', this.closest('tr'))">Open</button></td>
+              </tr>
+              <tr onclick="selectCase('blur', this)">
+                <td>Blurry Photo Guard</td>
+                <td class="bz-mono">Auto</td>
+                <td><span class="bz-outcome-accent">Retake</span></td>
+                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCase('blur', this.closest('tr'))">Open</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane" aria-live="polite">
+          <div class="bz-transcript-head">
+            <strong id="kTitle">Wheat Yellow Rust</strong>
+            <span id="kMeta">YOLOv8 + RAG · Hindi</span>
+          </div>
+          <div class="bz-turns" id="kBody">
+            <div class="bz-turn">
+              <span class="bz-turn-who">Farmer · image/jpeg</span>
+              <p>Sent close-up wheat leaf photo showing yellow stripe lesions along the blade.</p>
+            </div>
+            <div class="bz-turn">
+              <span class="bz-turn-who bz-turn-who--bot">Krishi AI · RAG grounded</span>
+              <p>Yellow rust stripe pattern detected. Isolate affected rows, improve airflow, and confirm vetted fungicide dosage with your local agri-officer before spraying.</p>
+            </div>
+            <div class="bz-turn">
+              <span class="bz-turn-who">Safety guard</span>
+              <p>Unverified chemical dosages are blocked; replies stay strictly anchored to vetted agronomy notes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-section-head">
+        <h2>Pipeline architecture</h2>
+        <p>Built for low-storage Android devices and intermittent rural 3G/4G connections</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>YOLOv8 leaf classifier</h3>
+          <p>Runs pathology detection on compressed smartphone photos with a strict confidence floor before answering.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>LangChain agronomic RAG</h3>
+          <p>Retrieves curated preventive and treatment references so the model never hallucinates pesticide quantities.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Flask WhatsApp webhook</h3>
+          <p>Receives inbound media reliably and sends short, readable Hindi and Marathi follow-up steps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Continue through the R&amp;D Lab</h2>
+          <p>Next build: adaptive YOLOv8 traffic signal controller running fully on Raspberry Pi edge hardware.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="/projects/ai-traffic-signal">Next: AI Traffic Signal</a>
+          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var CASES = {
+      wheat: {
+        title: "Wheat Yellow Rust",
+        meta: "YOLOv8 + RAG · Hindi",
+        inText: "Sent close-up wheat leaf photo showing yellow stripe lesions along the blade.",
+        outText: "Yellow rust stripe pattern detected. Isolate affected rows, improve airflow, and confirm vetted fungicide dosage with your local agri-officer before spraying.",
+        guard: "Unverified chemical dosages are blocked; replies stay strictly anchored to vetted agronomy notes."
+      },
+      tomato: {
+        title: "Tomato Early Blight",
+        meta: "Flask webhook · Marathi",
+        inText: "Sent tomato leaf photo with concentric brown spots on lower foliage.",
+        outText: "Early blight spotted. Prune infected lower leaves, avoid overhead evening watering, and apply preventive moisture-control steps formatted for mobile reading.",
+        guard: "Compressed WhatsApp image normalized prior to inference; fast low-bandwidth delivery."
+      },
+      blur: {
+        title: "Blurry Photo Guard",
+        meta: "Low confidence · No guess issued",
+        inText: "Sent motion-blurred leaf photo taken in low evening light.",
+        outText: "Confidence is too low for a safe diagnosis. Please send a daylight close-up photo of one affected leaf instead of risking a wrong treatment.",
+        guard: "Anti-hallucination threshold triggered. Zero chemical treatment suggested."
+      }
+    };
+    function selectCase(id, row) {
+      var d = CASES[id];
+      if (!d) return;
+      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+      if (row) row.classList.add('is-active');
+      document.getElementById('kTitle').textContent = d.title;
+      document.getElementById('kMeta').textContent = d.meta;
+      document.getElementById('kBody').innerHTML =
+        '<div class="bz-turn"><span class="bz-turn-who">Farmer · image/jpeg</span><p>' + d.inText + '</p></div>' +
+        '<div class="bz-turn"><span class="bz-turn-who bz-turn-who--bot">Krishi AI · RAG grounded</span><p>' + d.outText + '</p></div>' +
+        '<div class="bz-turn"><span class="bz-turn-who">Safety guard</span><p>' + d.guard + '</p></div>';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,497 @@
+{
+  "fps": 30,
+  "totalFrames": 1567,
+  "durationSeconds": 52.233,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "startFrame": 0,
+      "durationInFrames": 217,
+      "speechFrames": 212,
+      "lines": [
+        {
+          "startFrame": 0,
+          "endFrame": 64,
+          "words": [
+            {
+              "text": "Client",
+              "serif": false,
+              "startFrame": 0,
+              "endFrame": 27
+            },
+            {
+              "text": "ne",
+              "serif": false,
+              "startFrame": 27,
+              "endFrame": 36
+            },
+            {
+              "text": "pucha:",
+              "serif": false,
+              "startFrame": 36,
+              "endFrame": 64
+            }
+          ]
+        },
+        {
+          "startFrame": 64,
+          "endFrame": 212,
+          "words": [
+            {
+              "text": "raat",
+              "serif": false,
+              "startFrame": 64,
+              "endFrame": 76
+            },
+            {
+              "text": "11:42 PM",
+              "serif": true,
+              "startFrame": 76,
+              "endFrame": 105
+            },
+            {
+              "text": "ke",
+              "serif": false,
+              "startFrame": 105,
+              "endFrame": 111
+            },
+            {
+              "text": "WhatsApp leads",
+              "serif": false,
+              "startFrame": 111,
+              "endFrame": 153
+            },
+            {
+              "text": "ka",
+              "serif": false,
+              "startFrame": 153,
+              "endFrame": 159
+            },
+            {
+              "text": "bill",
+              "serif": true,
+              "startFrame": 159,
+              "endFrame": 176
+            },
+            {
+              "text": "kitna",
+              "serif": false,
+              "startFrame": 176,
+              "endFrame": 191
+            },
+            {
+              "text": "aayega?",
+              "serif": false,
+              "startFrame": 191,
+              "endFrame": 212
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02_zero",
+      "startFrame": 217,
+      "durationInFrames": 98,
+      "speechFrames": 89,
+      "lines": [
+        {
+          "startFrame": 217,
+          "endFrame": 306,
+          "words": [
+            {
+              "text": "Humne",
+              "serif": false,
+              "startFrame": 217,
+              "endFrame": 234
+            },
+            {
+              "text": "kaha:",
+              "serif": false,
+              "startFrame": 234,
+              "endFrame": 251
+            },
+            {
+              "text": "extra staff",
+              "serif": false,
+              "startFrame": 251,
+              "endFrame": 289
+            },
+            {
+              "text": "₹0.",
+              "serif": true,
+              "startFrame": 289,
+              "endFrame": 306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03_scale",
+      "startFrame": 315,
+      "durationInFrames": 132,
+      "speechFrames": 102,
+      "lines": [
+        {
+          "startFrame": 315,
+          "endFrame": 417,
+          "words": [
+            {
+              "text": "10,000",
+              "serif": true,
+              "startFrame": 315,
+              "endFrame": 334
+            },
+            {
+              "text": "leads tak —",
+              "serif": false,
+              "startFrame": 334,
+              "endFrame": 361
+            },
+            {
+              "text": "sirf",
+              "serif": false,
+              "startFrame": 361,
+              "endFrame": 371
+            },
+            {
+              "text": "140 ms",
+              "serif": true,
+              "startFrame": 371,
+              "endFrame": 390
+            },
+            {
+              "text": "mein reply.",
+              "serif": false,
+              "startFrame": 390,
+              "endFrame": 417
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04_proof",
+      "startFrame": 447,
+      "durationInFrames": 127,
+      "speechFrames": 101,
+      "lines": [
+        {
+          "startFrame": 447,
+          "endFrame": 548,
+          "words": [
+            {
+              "text": "DeveloperBee",
+              "serif": true,
+              "startFrame": 447,
+              "endFrame": 473
+            },
+            {
+              "text": "ne abhi ek",
+              "serif": false,
+              "startFrame": 473,
+              "endFrame": 492
+            },
+            {
+              "text": "CRM AI agent",
+              "serif": false,
+              "startFrame": 492,
+              "endFrame": 515
+            },
+            {
+              "text": "aise hi",
+              "serif": false,
+              "startFrame": 515,
+              "endFrame": 528
+            },
+            {
+              "text": "live",
+              "serif": true,
+              "startFrame": 528,
+              "endFrame": 538
+            },
+            {
+              "text": "kiya.",
+              "serif": false,
+              "startFrame": 538,
+              "endFrame": 548
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05_receipt",
+      "startFrame": 574,
+      "durationInFrames": 47,
+      "speechFrames": 28,
+      "lines": [
+        {
+          "startFrame": 574,
+          "endFrame": 602,
+          "words": [
+            {
+              "text": "Stack",
+              "serif": true,
+              "startFrame": 574,
+              "endFrame": 585
+            },
+            {
+              "text": "note",
+              "serif": false,
+              "startFrame": 585,
+              "endFrame": 592
+            },
+            {
+              "text": "kar",
+              "serif": false,
+              "startFrame": 592,
+              "endFrame": 597
+            },
+            {
+              "text": "lo.",
+              "serif": false,
+              "startFrame": 597,
+              "endFrame": 602
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06_trigger",
+      "startFrame": 621,
+      "durationInFrames": 157,
+      "speechFrames": 136,
+      "lines": [
+        {
+          "startFrame": 621,
+          "endFrame": 757,
+          "words": [
+            {
+              "text": "Lead capture:",
+              "serif": false,
+              "startFrame": 621,
+              "endFrame": 653
+            },
+            {
+              "text": "WhatsApp Cloud API,",
+              "serif": true,
+              "startFrame": 653,
+              "endFrame": 704
+            },
+            {
+              "text": "24/7 instant trigger.",
+              "serif": false,
+              "startFrame": 704,
+              "endFrame": 757
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07_mcp",
+      "startFrame": 778,
+      "durationInFrames": 155,
+      "speechFrames": 133,
+      "lines": [
+        {
+          "startFrame": 778,
+          "endFrame": 911,
+          "words": [
+            {
+              "text": "Inventory & pricing:",
+              "serif": false,
+              "startFrame": 778,
+              "endFrame": 827
+            },
+            {
+              "text": "Scoped CRM MCP,",
+              "serif": true,
+              "startFrame": 827,
+              "endFrame": 867
+            },
+            {
+              "text": "zero wrong quotes.",
+              "serif": false,
+              "startFrame": 867,
+              "endFrame": 911
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08_shield",
+      "startFrame": 933,
+      "durationInFrames": 114,
+      "speechFrames": 98,
+      "lines": [
+        {
+          "startFrame": 933,
+          "endFrame": 1031,
+          "words": [
+            {
+              "text": "Security:",
+              "serif": false,
+              "startFrame": 933,
+              "endFrame": 952
+            },
+            {
+              "text": "DPDP PII Shield",
+              "serif": true,
+              "startFrame": 952,
+              "endFrame": 986
+            },
+            {
+              "text": "+ Human approval gate.",
+              "serif": false,
+              "startFrame": 986,
+              "endFrame": 1031
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09_booking",
+      "startFrame": 1047,
+      "durationInFrames": 175,
+      "speechFrames": 156,
+      "lines": [
+        {
+          "startFrame": 1047,
+          "endFrame": 1203,
+          "words": [
+            {
+              "text": "Site visit:",
+              "serif": false,
+              "startFrame": 1047,
+              "endFrame": 1082
+            },
+            {
+              "text": "Cal.com",
+              "serif": true,
+              "startFrame": 1082,
+              "endFrame": 1109
+            },
+            {
+              "text": "auto-books slot",
+              "serif": false,
+              "startFrame": 1109,
+              "endFrame": 1156
+            },
+            {
+              "text": "+ closer alert.",
+              "serif": false,
+              "startFrame": 1156,
+              "endFrame": 1203
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10_roi",
+      "startFrame": 1222,
+      "durationInFrames": 150,
+      "speechFrames": 143,
+      "lines": [
+        {
+          "startFrame": 1222,
+          "endFrame": 1365,
+          "words": [
+            {
+              "text": "₹62,000",
+              "serif": true,
+              "startFrame": 1222,
+              "endFrame": 1245
+            },
+            {
+              "text": "burn khatam —",
+              "serif": false,
+              "startFrame": 1245,
+              "endFrame": 1279
+            },
+            {
+              "text": "7 hafton mein",
+              "serif": true,
+              "startFrame": 1279,
+              "endFrame": 1317
+            },
+            {
+              "text": "poora ROI payback.",
+              "serif": false,
+              "startFrame": 1317,
+              "endFrame": 1365
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11_cta",
+      "startFrame": 1372,
+      "durationInFrames": 195,
+      "speechFrames": 145,
+      "lines": [
+        {
+          "startFrame": 1372,
+          "endFrame": 1456,
+          "words": [
+            {
+              "text": "Poora",
+              "serif": false,
+              "startFrame": 1372,
+              "endFrame": 1385
+            },
+            {
+              "text": "AI Agent",
+              "serif": false,
+              "startFrame": 1385,
+              "endFrame": 1406
+            },
+            {
+              "text": "blueprint",
+              "serif": true,
+              "startFrame": 1406,
+              "endFrame": 1434
+            },
+            {
+              "text": "chahiye?",
+              "serif": false,
+              "startFrame": 1434,
+              "endFrame": 1456
+            }
+          ]
+        },
+        {
+          "startFrame": 1456,
+          "endFrame": 1517,
+          "words": [
+            {
+              "text": "Comment",
+              "serif": false,
+              "startFrame": 1456,
+              "endFrame": 1480
+            },
+            {
+              "text": "karo",
+              "serif": false,
+              "startFrame": 1480,
+              "endFrame": 1494
+            },
+            {
+              "text": "LEAD.",
+              "serif": true,
+              "startFrame": 1494,
+              "endFrame": 1517
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
