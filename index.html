@@ -1124,36 +1124,21 @@
                 </div>
             </section>
 
-            <!-- Live Production Launches, AI Products & R&D Lab (Compact Tabbed Showcase) -->
+            <!-- Live Client Platforms -->
             <section class="ax-live-section" id="live-launches" aria-labelledby="live-launches-title">
                 <div class="ax-frame-box ax-reveal">
                     <div class="ax-live-header">
                         <div>
-                            <div class="ax-live-kicker"><span class="ax-live-dot" aria-hidden="true"></span>Shipped Work
-                                &amp; Products</div>
-                            <h2 id="live-launches-title">Featured Builds</h2>
-                            <p>Browse live client launches, ready-to-deploy AI products, and R&amp;D systems. Swipe on
-                                mobile or switch tabs.</p>
+                            <div class="ax-live-kicker"><span class="ax-live-dot" aria-hidden="true"></span>Shipped in
+                                Production</div>
+                            <h2 id="live-launches-title">Live Sites</h2>
+                            <p>Production client launches currently running in the wild. Swipe on mobile to browse.</p>
                         </div>
                         <a href="/portfolio" class="btn outline-btn"
                             style="padding:0.45rem 0.95rem;font-size:0.82rem;min-height:36px;">Full Portfolio →</a>
                     </div>
 
-                    <div class="ax-showcase-tabs" role="tablist" aria-label="Filter featured builds">
-                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="true"
-                            aria-controls="panel-live" id="tab-live" data-showcase-tab="panel-live">Live Sites <span
-                                class="ax-tab-count">4</span></button>
-                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="false"
-                            aria-controls="panel-products" id="tab-products" data-showcase-tab="panel-products">AI
-                            Products <span class="ax-tab-count">5</span></button>
-                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="false"
-                            aria-controls="panel-rd" id="tab-rd" data-showcase-tab="panel-rd">R&amp;D Lab <span
-                                class="ax-tab-count">5</span></button>
-                    </div>
-
-                    <!-- TAB 1: Live Client Platforms -->
-                    <div class="ax-showcase-panel" id="panel-live" role="tabpanel" aria-labelledby="tab-live">
-                        <div class="ax-live-grid">
+                    <div class="ax-live-grid">
                             <article class="ax-live-card">
                                 <div class="ax-live-card-top">
                                     <span class="ax-live-domain">revvix.in</span>
@@ -1234,11 +1219,33 @@
                                 </div>
                             </article>
                         </div>
+                </div>
+            </section>
+
+            <!-- AI Products & R&D Lab (2-Tab Radio Toggle Showcase) -->
+            <section class="ax-live-section" id="featured-builds" aria-labelledby="featured-builds-title">
+                <div class="ax-frame-box ax-reveal">
+                    <div class="ax-live-header">
+                        <div>
+                            <div class="ax-live-kicker"><span class="ax-live-dot" aria-hidden="true"></span>Shipped Work
+                                &amp; Products</div>
+                            <h2 id="featured-builds-title">Featured Builds</h2>
+                            <p>Browse ready-to-deploy AI products and R&amp;D systems. Switch tabs to explore.</p>
+                        </div>
+                        <a href="/portfolio" class="btn outline-btn"
+                            style="padding:0.45rem 0.95rem;font-size:0.82rem;min-height:36px;">Full Portfolio →</a>
                     </div>
 
-                    <!-- TAB 2: AI Products -->
-                    <div class="ax-showcase-panel" id="panel-products" role="tabpanel" aria-labelledby="tab-products"
-                        hidden>
+                    <div class="ax-showcase-tabs ax-radio-toggle" role="tablist" aria-label="Filter featured builds">
+                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="true"
+                            aria-controls="panel-products" id="tab-products" data-showcase-tab="panel-products">AI
+                            Products</button>
+                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="false"
+                            aria-controls="panel-rd" id="tab-rd" data-showcase-tab="panel-rd">R&amp;D Lab</button>
+                    </div>
+
+                    <!-- TAB 1: AI Products -->
+                    <div class="ax-showcase-panel" id="panel-products" role="tabpanel" aria-labelledby="tab-products">
                         <div class="ax-rd-grid" id="products">
                             <article class="ax-rd-card">
                                 <div class="ax-rd-media">
