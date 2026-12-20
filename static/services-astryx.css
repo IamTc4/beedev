@@ -1956,3 +1956,73 @@
     -webkit-line-clamp: 3;
   }
 }
+
+/* ── Live Site Browser-Frame Iframe Previews ── */
+.ax-live-preview {
+  display: block;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ax-border-strong);
+  background: #0d1016;
+  text-decoration: none;
+  transition: border-color 0.2s var(--ax-ease), transform 0.2s var(--ax-ease);
+}
+
+.ax-live-preview:hover {
+  border-color: var(--ax-accent);
+  transform: translateY(-2px);
+}
+
+.ax-live-chrome {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid var(--ax-border);
+}
+
+.ax-live-dots {
+  display: inline-flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ax-live-dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.ax-live-url {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--ax-mono);
+  font-size: 0.7rem;
+  color: var(--ax-text-secondary);
+}
+
+.ax-live-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0d1016;
+}
+
+.ax-live-viewport iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 400%;
+  height: 400%;
+  border: 0;
+  transform: scale(0.25);
+  transform-origin: 0 0;
+  pointer-events: none;
+}
