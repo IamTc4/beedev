@@ -84,7 +84,7 @@
     <meta content="nosniff" http-equiv="X-Content-Type-Options" />
     <meta content="1; mode=block" http-equiv="X-XSS-Protection" />
     <!-- Stylesheets -->
-    <link href="static/style.css" rel="stylesheet" />
+    <link href="static/style.css?v=20261223b" rel="stylesheet" />
     <link href="static/mobile-optimization.css" rel="stylesheet" />
     <link href="static/beebot.css" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap"
@@ -370,8 +370,8 @@
         }
     </style>
     <meta content="strict-origin-when-cross-origin" name="referrer" />
-    <link href="static/polish.css" rel="stylesheet" />
-    <link href="static/services-astryx.css" rel="stylesheet" />
+    <link href="static/polish.css?v=20261223b" rel="stylesheet" />
+    <link href="static/services-astryx.css?v=20261223b" rel="stylesheet" />
     <link href="static/interactive-tools.css" rel="stylesheet" />
 </head>
 
@@ -1620,6 +1620,7 @@
                         tabs.forEach(function (tab) {
                             tab.addEventListener('click', function () {
                                 var target = tab.getAttribute('data-showcase-tab');
+                                section.setAttribute('data-active-tab', target);
                                 tabs.forEach(function (t) {
                                     var active = t === tab ? 'true' : 'false';
                                     t.setAttribute('aria-selected', active);
@@ -2782,7 +2783,7 @@
             integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg=="
             referrerpolicy="no-referrer" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js">
             </script>
-        <script defer="" src="static/header.js">
+        <script defer="" src="static/header.js?v=20261223b">
         </script>
         <script defer="" src="static/script.js">
         </script>
@@ -2837,7 +2838,7 @@
             </svg>
         </a>
     </div>
-    <script defer src="static/services-astryx.js"></script>
+    <script defer src="static/services-astryx.js?v=20261223b"></script>
     <script defer src="static/tools-roi-mcq.js"></script>
 </body>
 

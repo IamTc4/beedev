@@ -1,25 +1,35 @@
 /* Studio Architecture, Global Mobile Un-Squeeze & Footer Polish */
 :root {
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --studio-bg: #030609;
-  --studio-surface: #0a0f14;
-  --studio-surface-2: #10171f;
-  --studio-border: rgba(255, 255, 255, 0.085);
-  --studio-border-accent: rgba(95, 247, 255, 0.32);
+  --studio-bg: #05070b;
+  --studio-surface: #111824;
+  --studio-surface-2: #172131;
+  --studio-border: rgba(255, 255, 255, 0.10);
+  --studio-border-accent: rgba(95, 247, 255, 0.34);
   --studio-text: #f1f6f9;
-  --studio-text-sec: rgba(232, 242, 246, 0.74);
-  --studio-text-muted: #8695a4;
+  --studio-text-sec: rgba(232, 242, 246, 0.78);
+  --studio-text-muted: #93a3b4;
   --studio-accent: #5ff7ff;
+  --studio-amber: #f5b73b;
+  --studio-emerald: #34d399;
+  --studio-indigo: #818cf8;
+  --studio-coral: #fb7185;
+  --studio-alabaster: #f4f1ea;
+  --studio-ink-dark: #0e141c;
 }
 
 html, body {
   overflow-x: clip;
 }
 
+/* Recessed architectural dot-matrix canvas so smooth elevated containers clearly pop */
 body {
-  background:
-    radial-gradient(circle at 18% 12%, rgba(95, 247, 255, 0.045), transparent 42%),
-    var(--studio-bg);
+  background-color: var(--studio-bg);
+  background-image:
+    radial-gradient(circle at 14% 8%, rgba(95, 247, 255, 0.06), transparent 38%),
+    radial-gradient(circle at 86% 24%, rgba(245, 183, 59, 0.045), transparent 36%),
+    radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
   color: var(--studio-text);
 }
 
@@ -305,8 +315,8 @@ body footer.main-footer .footer-status-pill {
   margin-top: 8px;
   padding: 5px 11px;
   border-radius: 999px;
-  background: rgba(95, 247, 255, 0.06);
-  border: 1px solid rgba(95, 247, 255, 0.18);
+  background: rgba(245, 183, 59, 0.06);
+  border: 1px solid rgba(245, 183, 59, 0.18);
   font-size: 0.75rem;
   font-weight: 500;
   color: var(--studio-text-sec);
@@ -412,7 +422,7 @@ body footer.main-footer .footer-social a {
 body footer.main-footer .footer-social a:hover {
   color: var(--studio-accent) !important;
   border-color: var(--studio-border-accent) !important;
-  background: rgba(95, 247, 255, 0.06) !important;
+  background: rgba(245, 183, 59, 0.06) !important;
 }
 
 body footer.main-footer .footer-copyright {

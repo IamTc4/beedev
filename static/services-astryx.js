@@ -317,5 +317,39 @@
     } catch (_) {}
   }
 
+  /* 8. Tactile 3D Perspective Tilt + Specular Sheen (Desktop Fine Pointer Only) */
+  var canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (canHover && !prefersReduced) {
+    var tiltCards = document.querySelectorAll('.ax-svc-card, .ax-rd-card, .ax-guide-card, .ax-matrix-tile, .ax-process-card');
+    var MAX_TILT = 4.2;
+
+    tiltCards.forEach(function (card) {
+      card.classList.add('ax-3d-tilt');
+
+      card.addEventListener('pointermove', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        var rect = card.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        var px = (e.clientX - rect.left) / rect.width;
+        var py = (e.clientY - rect.top) / rect.height;
+        var rotY = (px - 0.5) * (MAX_TILT * 2);
+        var rotX = (0.5 - py) * (MAX_TILT * 2);
+
+        card.classList.add('is-tilting');
+        card.style.transform =
+          'perspective(950px) rotateX(' + rotX.toFixed(2) + 'deg) rotateY(' + rotY.toFixed(2) + 'deg) translateY(-3px)';
+        card.style.setProperty('--glare-x', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--glare-y', (py * 100).toFixed(1) + '%');
+        card.style.setProperty('--glare-o', '1');
+      });
+
+      card.addEventListener('pointerleave', function () {
+        card.classList.remove('is-tilting');
+        card.style.transform = '';
+        card.style.setProperty('--glare-o', '0');
+      });
+    });
+  }
+
   updateScrollChoreography();
 })();

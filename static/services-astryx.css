@@ -1,18 +1,24 @@
 /* Astryx + Linear/Wiz Inspired Interactive Containers, Scroll Choreography & Mobile Density */
 :root {
-  --ax-surface: #0a0e13;
-  --ax-surface-raised: #0f151c;
-  --ax-surface-hover: #141c25;
-  --ax-container-bg: #070a0e;
-  --ax-border: rgba(255, 255, 255, 0.085);
-  --ax-border-strong: rgba(255, 255, 255, 0.14);
-  --ax-border-hover: rgba(95, 247, 255, 0.42);
+  --ax-surface: #151e2c;
+  --ax-surface-raised: #1b2738;
+  --ax-surface-hover: #213045;
+  --ax-container-bg: #101722;
+  --ax-border: rgba(255, 255, 255, 0.105);
+  --ax-border-strong: rgba(255, 255, 255, 0.18);
+  --ax-border-hover: rgba(95, 247, 255, 0.44);
   --ax-accent: #5ff7ff;
-  --ax-accent-dim: rgba(95, 247, 255, 0.09);
-  --ax-accent-border: rgba(95, 247, 255, 0.24);
+  --ax-accent-dim: rgba(95, 247, 255, 0.11);
+  --ax-accent-border: rgba(95, 247, 255, 0.28);
+  --ax-amber: #f5b73b;
+  --ax-emerald: #34d399;
+  --ax-indigo: #818cf8;
+  --ax-coral: #fb7185;
+  --ax-alabaster: #f4f1ea;
+  --ax-ink-dark: #0e141c;
   --ax-text-primary: #f1f6f9;
-  --ax-text-secondary: rgba(232, 242, 246, 0.75);
-  --ax-text-muted: #8695a4;
+  --ax-text-secondary: rgba(232, 242, 246, 0.80);
+  --ax-text-muted: #93a3b4;
   --ax-radius-xl: 22px;
   --ax-radius-card: 16px;
   --ax-radius-control: 10px;
@@ -35,17 +41,22 @@
   will-change: transform;
 }
 
-/* ── Architectural Framed Section Container ── */
+/* ── Architectural Framed Section Container (Elevated over recessed canvas) ── */
 .ax-frame-box {
   position: relative;
   max-width: 1200px;
   margin: 0 auto;
-  background: var(--ax-container-bg);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035) 0%, rgba(16, 23, 34, 0.98) 26%, var(--ax-container-bg) 100%);
   border: 1px solid var(--ax-border);
+  border-top-color: rgba(255, 255, 255, 0.17);
   border-radius: var(--ax-radius-xl);
   padding: 40px 36px;
   text-align: left;
   overflow: hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 60px -18px rgba(0, 0, 0, 0.78);
 }
 
 @media (max-width: 820px) {
@@ -1952,11 +1963,16 @@
   .ax-live-section .ax-rd-grid::-webkit-scrollbar {
     display: none;
   }
-  .ax-live-section .ax-live-card,
+  .ax-live-section .ax-live-card:not(.ax-marquee-card),
   .ax-live-section .ax-rd-card {
     flex: 0 0 84%;
     max-width: 310px;
     scroll-snap-align: start;
+  }
+  .ax-live-section .ax-marquee-card {
+    flex: 0 0 280px;
+    width: 280px;
+    max-width: 280px;
   }
   .ax-live-section .ax-live-card p,
   .ax-live-section .ax-rd-body p {
@@ -2068,4 +2084,419 @@
   transform: scale(0.25);
   transform-origin: 0 0;
   pointer-events: none;
+}
+
+
+/* ==========================================================================
+   OPTION B — EDITORIAL MULTI-COLOR SYSTEM, LIGHT BREAKS & TACTILE 3D DEPTH
+   (Restrained semantic accents, WCAG AA contrast, zero AI-slop glow clutter)
+   ========================================================================== */
+
+/* 1. Architecture Video Frame — Indigo Engineering Accent */
+.ax-video-showcase .ax-video-frame {
+  background: #0d1222;
+  border-color: rgba(129, 140, 248, 0.24);
+  box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.78);
+}
+
+.ax-video-showcase .ax-video-chrome {
+  background: #131a30;
+  border-bottom-color: rgba(129, 140, 248, 0.2);
+}
+
+.ax-video-showcase .ax-chrome-status,
+.ax-video-showcase .ax-chrome-dots span:last-child {
+  color: var(--ax-indigo);
+}
+
+.ax-video-showcase .ax-chrome-dots span:last-child {
+  background: var(--ax-indigo);
+}
+
+/* 2. Services Section — Per-Pillar Semantic Accents (Subtle top bar + icon tint) */
+.ax-svc-card[data-pillar="security"] {
+  --pillar-accent: var(--ax-coral);
+  --pillar-tint: rgba(251, 113, 133, 0.10);
+}
+.ax-svc-card[data-pillar="iot"] {
+  --pillar-accent: var(--ax-amber);
+  --pillar-tint: rgba(245, 183, 59, 0.11);
+}
+.ax-svc-card[data-pillar="blockchain"] {
+  --pillar-accent: var(--ax-indigo);
+  --pillar-tint: rgba(129, 140, 248, 0.11);
+}
+.ax-svc-card[data-pillar="bi"] {
+  --pillar-accent: var(--ax-emerald);
+  --pillar-tint: rgba(52, 211, 153, 0.10);
+}
+.ax-svc-card[data-pillar="os"] {
+  --pillar-accent: var(--ax-amber);
+  --pillar-tint: rgba(245, 183, 59, 0.10);
+}
+
+.ax-svc-card[data-pillar="security"]::before,
+.ax-svc-card[data-pillar="iot"]::before,
+.ax-svc-card[data-pillar="blockchain"]::before,
+.ax-svc-card[data-pillar="bi"]::before,
+.ax-svc-card[data-pillar="os"]::before {
+  background: var(--pillar-accent);
+}
+
+.ax-svc-card[data-pillar="security"]:hover,
+.ax-svc-card[data-pillar="iot"]:hover,
+.ax-svc-card[data-pillar="blockchain"]:hover,
+.ax-svc-card[data-pillar="bi"]:hover,
+.ax-svc-card[data-pillar="os"]:hover {
+  border-color: var(--pillar-accent);
+}
+
+.ax-svc-card[data-pillar="security"] .ax-svc-ic,
+.ax-svc-card[data-pillar="iot"] .ax-svc-ic,
+.ax-svc-card[data-pillar="blockchain"] .ax-svc-ic,
+.ax-svc-card[data-pillar="bi"] .ax-svc-ic,
+.ax-svc-card[data-pillar="os"] .ax-svc-ic {
+  color: var(--pillar-accent);
+  background: var(--pillar-tint);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ax-svc-card[data-pillar="security"] .ax-svc-foot,
+.ax-svc-card[data-pillar="iot"] .ax-svc-foot,
+.ax-svc-card[data-pillar="blockchain"] .ax-svc-foot,
+.ax-svc-card[data-pillar="bi"] .ax-svc-foot,
+.ax-svc-card[data-pillar="os"] .ax-svc-foot {
+  color: var(--pillar-accent);
+}
+
+/* 3. ROI & Cost Calculator — Signal Emerald Financial Console + Amber Milestones */
+#roi-calculator .ax-tool-top h2 span {
+  color: var(--ax-emerald);
+}
+
+#roi-calculator .ax-svc-eyebrow .ax-dot {
+  background: var(--ax-emerald);
+}
+
+#roi-calculator .ax-roi-shell,
+#roi-calculator .ax-tool-panel,
+#roi-calculator .ax-roi-card {
+  background: linear-gradient(180deg, #132022 0%, #0f181c 100%);
+  border-color: rgba(52, 211, 153, 0.22);
+}
+
+#roi-calculator .ax-roi-kpi strong,
+#roi-calculator .ax-tool-kpi-val {
+  color: var(--ax-emerald);
+}
+
+#roi-calculator .ax-tool-schedule li strong {
+  color: var(--ax-amber);
+}
+
+/* 4. LIGHT CONTRAST BREAK #1 — 5-Step Engineering Pipeline (Warm Alabaster) */
+.ax-process-section .ax-frame-box {
+  background: var(--ax-alabaster);
+  border: 1px solid rgba(14, 20, 28, 0.12);
+  box-shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.65);
+  color: var(--ax-ink-dark);
+}
+
+.ax-process-section .ax-process-top h2 {
+  color: var(--ax-ink-dark);
+}
+
+.ax-process-section .ax-process-top p {
+  color: #3f4b5a;
+}
+
+.ax-process-section .ax-step-tab {
+  background: #ffffff;
+  border-color: rgba(14, 20, 28, 0.14);
+  color: #3f4b5a;
+  min-height: 40px !important;
+}
+
+.ax-process-section .ax-step-tab:hover {
+  color: var(--ax-ink-dark);
+  border-color: rgba(14, 20, 28, 0.32);
+}
+
+.ax-process-section .ax-step-tab.is-active {
+  background: var(--ax-ink-dark);
+  border-color: var(--ax-ink-dark);
+  color: #fffbeb;
+}
+
+.ax-process-section .ax-process-rail {
+  background: rgba(14, 20, 28, 0.12);
+}
+
+.ax-process-section .ax-process-rail-fill {
+  background: linear-gradient(90deg, #b45309, #d97706);
+}
+
+.ax-process-section .ax-process-card {
+  background: #ffffff;
+  border: 1px solid rgba(14, 20, 28, 0.10);
+  box-shadow: 0 6px 18px rgba(14, 20, 28, 0.06);
+}
+
+.ax-process-section .ax-process-card:hover,
+.ax-process-section .ax-process-card.is-active {
+  background: #ffffff;
+  border-color: #d97706;
+  box-shadow: 0 14px 28px rgba(14, 20, 28, 0.12);
+}
+
+.ax-process-section .ax-process-num {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.ax-process-section .ax-process-dot {
+  background: rgba(14, 20, 28, 0.16);
+}
+
+.ax-process-section .ax-process-card.is-active .ax-process-dot {
+  background: #d97706;
+}
+
+.ax-process-section .ax-process-card h3 {
+  color: var(--ax-ink-dark);
+}
+
+.ax-process-section .ax-process-card p {
+  color: #3f4b5a;
+}
+
+.ax-process-section .ax-process-out {
+  background: rgba(12, 116, 137, 0.09);
+  border-color: rgba(12, 116, 137, 0.24);
+  color: #0b5c6d;
+  font-weight: 600;
+}
+
+/* 5. Live Sites — Elevated Slate + Signal Emerald Live Indicators */
+#live-launches .ax-live-dot,
+#live-launches .ax-live-status {
+  color: var(--ax-emerald);
+}
+
+#live-launches .ax-live-dot {
+  background: var(--ax-emerald);
+}
+
+#live-launches .ax-frame-box {
+  background: linear-gradient(180deg, rgba(52, 211, 153, 0.045) 0%, #101823 28%, #0e1520 100%);
+  border-top-color: rgba(52, 211, 153, 0.28);
+}
+
+/* 6. Featured Builds — Dynamic Tab Accent (Cyan for AI Products, Indigo for R&D Lab) */
+#featured-builds[data-active-tab="panel-rd"] .ax-frame-box {
+  background: linear-gradient(180deg, rgba(129, 140, 248, 0.07) 0%, #111629 30%, #0e1322 100%);
+  border-top-color: rgba(129, 140, 248, 0.35);
+}
+
+#featured-builds[data-active-tab="panel-rd"] .ax-live-dot {
+  background: var(--ax-indigo);
+}
+
+#featured-builds[data-active-tab="panel-rd"] .ax-radio-toggle .ax-showcase-tab[aria-selected="true"] {
+  background: linear-gradient(180deg, rgba(129, 140, 248, 0.26), rgba(129, 140, 248, 0.12));
+  border-color: rgba(129, 140, 248, 0.6);
+  box-shadow: 0 0 18px rgba(129, 140, 248, 0.24);
+}
+
+#featured-builds[data-active-tab="panel-rd"] .ax-radio-toggle .ax-showcase-tab[aria-selected="true"]::before {
+  border-color: var(--ax-indigo);
+  background: var(--ax-indigo);
+}
+
+/* 7. Case Studies, Reviews & Authority — DeveloperBee Honey Amber Warmth */
+.ax-cases-section .ax-case-metric,
+.ax-cases-section .ax-case-tag,
+.reviews-section .review-stars,
+.reviews-section .star,
+.ax-authority-section .ax-matrix-kicker {
+  color: var(--ax-amber);
+}
+
+.ax-authority-section .ax-frame-box,
+.ax-authority-section .ax-bento-card {
+  background: linear-gradient(180deg, rgba(245, 183, 59, 0.055) 0%, #14171f 28%, #10141c 100%);
+  border-top-color: rgba(245, 183, 59, 0.28);
+}
+
+/* 8. Buyer Trust Hub — Elevated Slate + Emerald Verification */
+#buyer-trust .ax-tool-top h2 span,
+#buyer-trust .ax-dd-week1-kicker {
+  color: var(--ax-emerald);
+}
+
+#buyer-trust .ax-svc-eyebrow .ax-dot {
+  background: var(--ax-emerald);
+}
+
+/* 9. LIGHT CONTRAST BREAK #2 — Buyer Playbooks & Engineering Blog (Warm Alabaster) */
+#buyer-guides > .container {
+  background: var(--ax-alabaster);
+  border: 1px solid rgba(14, 20, 28, 0.12);
+  border-radius: var(--ax-radius-xl);
+  padding: 40px 36px;
+  box-shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.65);
+  color: var(--ax-ink-dark);
+}
+
+@media (max-width: 820px) {
+  #buyer-guides > .container {
+    padding: 24px 16px;
+    border-radius: 18px;
+  }
+}
+
+#buyer-guides .ax-svc-eyebrow {
+  color: #92400e;
+  background: rgba(217, 119, 6, 0.12);
+  border-color: rgba(217, 119, 6, 0.28);
+}
+
+#buyer-guides .ax-svc-eyebrow .ax-dot {
+  background: #d97706;
+}
+
+#buyer-guides .ax-tool-top h2 {
+  color: var(--ax-ink-dark);
+}
+
+#buyer-guides .ax-tool-top h2 span {
+  color: #0b5c6d;
+}
+
+#buyer-guides .ax-tool-sub {
+  color: #3f4b5a;
+}
+
+#buyer-guides .outline-btn {
+  color: var(--ax-ink-dark) !important;
+  border-color: rgba(14, 20, 28, 0.28) !important;
+  background: #ffffff !important;
+}
+
+#buyer-guides .outline-btn:hover {
+  background: var(--ax-ink-dark) !important;
+  color: #ffffff !important;
+}
+
+#buyer-guides .ax-guide-card {
+  background: #ffffff;
+  border: 1px solid rgba(14, 20, 28, 0.10);
+  box-shadow: 0 8px 22px rgba(14, 20, 28, 0.06);
+}
+
+#buyer-guides .ax-guide-card h3 {
+  color: var(--ax-ink-dark);
+}
+
+#buyer-guides .ax-guide-card p {
+  color: #3f4b5a;
+}
+
+#buyer-guides .ax-guide-tag {
+  background: rgba(180, 83, 9, 0.10);
+  color: #92400e;
+  border: 1px solid rgba(180, 83, 9, 0.22);
+}
+
+#buyer-guides .ax-guide-link {
+  color: #0b5c6d;
+  font-weight: 700;
+}
+
+#buyer-guides .ax-quick-pulse {
+  background: #ffffff;
+  border: 1px solid rgba(14, 20, 28, 0.12);
+  box-shadow: 0 10px 26px rgba(14, 20, 28, 0.07);
+}
+
+#buyer-guides .ax-quick-pulse h3 {
+  color: var(--ax-ink-dark) !important;
+}
+
+#buyer-guides .ax-quick-pulse p {
+  color: #3f4b5a !important;
+}
+
+#buyer-guides .ax-quick-pulse .ax-filter-btn {
+  background: #f4f1ea;
+  border-color: rgba(14, 20, 28, 0.16);
+  color: var(--ax-ink-dark);
+  min-height: 42px;
+}
+
+#buyer-guides .ax-quick-pulse .ax-filter-btn.is-active {
+  background: var(--ax-ink-dark);
+  border-color: var(--ax-ink-dark);
+  color: #ffffff;
+}
+
+#buyer-guides .ax-quick-pulse .ax-dd-week1-box {
+  background: #0f1722;
+  color: #f1f6f9;
+  border-color: rgba(14, 20, 28, 0.14);
+}
+
+#buyer-guides .ax-quick-pulse .ax-dd-week1-box p {
+  color: rgba(232, 242, 246, 0.88) !important;
+}
+
+#buyer-guides .ax-quick-pulse .ax-dd-week1-kicker {
+  color: var(--ax-amber);
+}
+
+/* 10. Tactile 3D Perspective Tilt + Specular Light Glint (Desktop Fine-Pointer Only) */
+@media (hover: hover) and (pointer: fine) {
+  .ax-3d-tilt {
+    position: relative;
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.28s ease;
+  }
+
+  .ax-3d-tilt.is-tilting {
+    transition: transform 0.08s linear, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .ax-3d-tilt::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: var(--glare-o, 0);
+    background: radial-gradient(
+      260px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+      rgba(255, 255, 255, 0.11),
+      transparent 62%
+    );
+    transition: opacity 0.25s ease;
+    z-index: 3;
+  }
+
+  .ax-process-section .ax-3d-tilt::after,
+  #buyer-guides .ax-3d-tilt::after {
+    background: radial-gradient(
+      260px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+      rgba(217, 119, 6, 0.10),
+      transparent 62%
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ax-3d-tilt,
+  .ax-3d-tilt::after {
+    transform: none !important;
+    transition: none !important;
+  }
 }
