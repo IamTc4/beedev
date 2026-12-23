@@ -459,9 +459,8 @@
                             ownership.
                         </p>
                         <div class="hero-cta">
-                            <a aria-label="Book a Free 30-Min AI Agent and Security Readiness Audit on Cal.com"
-                                class="btn btn-primary hero-contact-btn" href="https://cal.com/developerbee/30min"
-                                target="_blank" rel="noopener"
+                            <a aria-label="Request a Free 30-Min AI Agent and Security Readiness Audit via Project Form"
+                                class="btn btn-primary hero-contact-btn" href="#contact-form"
                                 onclick="gtag('event','book_call_click',{'event_category':'CTA','event_label':'hero_30min_audit'});">
                                 Free 30-Min AI &amp; Security Audit
                             </a>
@@ -1056,8 +1055,7 @@
                             </ul>
 
                             <div class="ax-tool-actions">
-                                <a id="roiBookBtn" class="btn btn-primary" href="https://cal.com/developerbee/30min"
-                                    target="_blank" rel="noopener">Book 30-Min Scope Call →</a>
+                                <a id="roiBookBtn" class="btn btn-primary" href="#contact-form">Scope via Project Form →</a>
                                 <a id="roiWaBtn" class="btn outline-btn" href="https://wa.me/917021975373"
                                     target="_blank" rel="noopener">Send Estimate to WhatsApp</a>
                             </div>
@@ -1125,37 +1123,23 @@
                 </div>
             </section>
 
-            <!-- Live Production Launches, AI Products & R&D Lab (Compact Tabbed Showcase) -->
+            <!-- Live Client Launches (Auto-scrolling Marquee) -->
             <section class="ax-live-section" id="live-launches" aria-labelledby="live-launches-title">
                 <div class="ax-frame-box ax-reveal">
                     <div class="ax-live-header">
                         <div>
                             <div class="ax-live-kicker"><span class="ax-live-dot" aria-hidden="true"></span>Shipped Work
-                                &amp; Products</div>
-                            <h2 id="live-launches-title">Featured Builds</h2>
-                            <p>Browse live client launches, ready-to-deploy AI products, and R&amp;D systems. Swipe on
-                                mobile or switch tabs.</p>
+                                &amp; Client Launches</div>
+                            <h2 id="live-launches-title">Live Sites</h2>
+                            <p>Production client websites and platforms currently running in the wild.</p>
                         </div>
                         <a href="/portfolio" class="btn outline-btn"
                             style="padding:0.45rem 0.95rem;font-size:0.82rem;min-height:36px;">Full Portfolio →</a>
                     </div>
 
-                    <div class="ax-showcase-tabs" role="tablist" aria-label="Filter featured builds">
-                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="true"
-                            aria-controls="panel-live" id="tab-live" data-showcase-tab="panel-live">Live Sites <span
-                                class="ax-tab-count">4</span></button>
-                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="false"
-                            aria-controls="panel-products" id="tab-products" data-showcase-tab="panel-products">AI
-                            Products <span class="ax-tab-count">5</span></button>
-                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="false"
-                            aria-controls="panel-rd" id="tab-rd" data-showcase-tab="panel-rd">R&amp;D Lab <span
-                                class="ax-tab-count">5</span></button>
-                    </div>
-
-                    <!-- TAB 1: Live Client Platforms -->
-                    <div class="ax-showcase-panel" id="panel-live" role="tabpanel" aria-labelledby="tab-live">
-                        <div class="ax-live-grid">
-                            <article class="ax-live-card">
+                    <div class="ax-marquee-viewport">
+                        <div class="ax-marquee-track">
+                            <article class="ax-live-card ax-marquee-card">
                                 <a class="ax-live-preview" href="https://revvix.in/" target="_blank"
                                     rel="noopener noreferrer" aria-label="Open revvix.in live preview">
                                     <div class="ax-live-chrome">
@@ -1164,8 +1148,13 @@
                                         <span class="ax-live-status">● Live</span>
                                     </div>
                                     <div class="ax-live-viewport">
-                                        <iframe src="https://revvix.in/" title="Revvix live preview" loading="lazy"
-                                            sandbox="allow-scripts allow-same-origin" tabindex="-1"></iframe>
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">revvix.in</span>
+                                            <span class="ax-live-fallback-sub">QR Loyalty &amp; Walk-In Passes</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Frevvix.in%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="Revvix live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
                                     </div>
                                 </a>
                                 <h3>Revvix — QR Loyalty &amp; Passes</h3>
@@ -1183,7 +1172,7 @@
                                 </div>
                             </article>
 
-                            <article class="ax-live-card">
+                            <article class="ax-live-card ax-marquee-card">
                                 <a class="ax-live-preview" href="https://rewio.in/" target="_blank"
                                     rel="noopener noreferrer" aria-label="Open rewio.in live preview">
                                     <div class="ax-live-chrome">
@@ -1192,8 +1181,13 @@
                                         <span class="ax-live-status">● Live</span>
                                     </div>
                                     <div class="ax-live-viewport">
-                                        <iframe src="https://rewio.in/" title="Rewio live preview" loading="lazy"
-                                            sandbox="allow-scripts allow-same-origin" tabindex="-1"></iframe>
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">rewio.in</span>
+                                            <span class="ax-live-fallback-sub">Digital Stamp Card PWA</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Frewio.in%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="Rewio live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
                                     </div>
                                 </a>
                                 <h3>Rewio — Digital Stamp PWA</h3>
@@ -1211,7 +1205,7 @@
                                 </div>
                             </article>
 
-                            <article class="ax-live-card">
+                            <article class="ax-live-card ax-marquee-card">
                                 <a class="ax-live-preview" href="https://metrocardz.com/" target="_blank"
                                     rel="noopener noreferrer" aria-label="Open metrocardz.com live preview">
                                     <div class="ax-live-chrome">
@@ -1220,9 +1214,13 @@
                                         <span class="ax-live-status">● Live</span>
                                     </div>
                                     <div class="ax-live-viewport">
-                                        <iframe src="https://metrocardz.com/" title="MetroCardz live preview"
-                                            loading="lazy" sandbox="allow-scripts allow-same-origin"
-                                            tabindex="-1"></iframe>
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">metrocardz.com</span>
+                                            <span class="ax-live-fallback-sub">B2B Custom Loyalty Platform</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Fmetrocardz.com%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="MetroCardz live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
                                     </div>
                                 </a>
                                 <h3>MetroCardz — Loyalty Platform</h3>
@@ -1240,7 +1238,7 @@
                                 </div>
                             </article>
 
-                            <article class="ax-live-card">
+                            <article class="ax-live-card ax-marquee-card">
                                 <a class="ax-live-preview" href="https://akhandelite.in/" target="_blank"
                                     rel="noopener noreferrer" aria-label="Open akhandelite.in live preview">
                                     <div class="ax-live-chrome">
@@ -1249,9 +1247,13 @@
                                         <span class="ax-live-status">● Live</span>
                                     </div>
                                     <div class="ax-live-viewport">
-                                        <iframe src="https://akhandelite.in/" title="Techton Akhand live preview"
-                                            loading="lazy" sandbox="allow-scripts allow-same-origin"
-                                            tabindex="-1"></iframe>
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">akhandelite.in</span>
+                                            <span class="ax-live-fallback-sub">MahaRERA Real Estate Launch</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Fakhandelite.in%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="Techton Akhand live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
                                     </div>
                                 </a>
                                 <h3>Techton Akhand — The Elite</h3>
@@ -1268,12 +1270,169 @@
                                         rel="noopener noreferrer">Visit ↗</a>
                                 </div>
                             </article>
+
+                            <!-- Duplicate set for seamless infinite marquee loop -->
+                            <article class="ax-live-card ax-marquee-card" aria-hidden="true">
+                                <a class="ax-live-preview" href="https://revvix.in/" target="_blank"
+                                    rel="noopener noreferrer" tabindex="-1">
+                                    <div class="ax-live-chrome">
+                                        <span class="ax-live-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="ax-live-url">revvix.in</span>
+                                        <span class="ax-live-status">● Live</span>
+                                    </div>
+                                    <div class="ax-live-viewport">
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">revvix.in</span>
+                                            <span class="ax-live-fallback-sub">QR Loyalty &amp; Walk-In Passes</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Frevvix.in%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="Revvix live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
+                                    </div>
+                                </a>
+                                <h3>Revvix — QR Loyalty &amp; Passes</h3>
+                                <p>App-free QR check-in, SMS OTP, 5-min cashier PINs, and DPDP-ready feedback for local
+                                    businesses.</p>
+                                <div class="ax-live-tags">
+                                    <span class="ax-live-tag">Next.js</span>
+                                    <span class="ax-live-tag">SMS OTP</span>
+                                    <span class="ax-live-tag">DPDP-Ready</span>
+                                </div>
+                                <div class="ax-rd-links">
+                                    <a href="/projects/revvix" tabindex="-1">Architecture Spec →</a>
+                                    <a class="ax-rd-secondary" href="https://revvix.in/" target="_blank"
+                                        rel="noopener noreferrer" tabindex="-1">Visit ↗</a>
+                                </div>
+                            </article>
+
+                            <article class="ax-live-card ax-marquee-card" aria-hidden="true">
+                                <a class="ax-live-preview" href="https://rewio.in/" target="_blank"
+                                    rel="noopener noreferrer" tabindex="-1">
+                                    <div class="ax-live-chrome">
+                                        <span class="ax-live-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="ax-live-url">rewio.in</span>
+                                        <span class="ax-live-status">● Live</span>
+                                    </div>
+                                    <div class="ax-live-viewport">
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">rewio.in</span>
+                                            <span class="ax-live-fallback-sub">Digital Stamp Card PWA</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Frewio.in%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="Rewio live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
+                                    </div>
+                                </a>
+                                <h3>Rewio — Digital Stamp PWA</h3>
+                                <p>Installable standalone PWA for digital stamp cards with zero app-store friction for
+                                    Metro Cardz.</p>
+                                <div class="ax-live-tags">
+                                    <span class="ax-live-tag">PWA</span>
+                                    <span class="ax-live-tag">Web Manifest</span>
+                                    <span class="ax-live-tag">Retention</span>
+                                </div>
+                                <div class="ax-rd-links">
+                                    <a href="/projects/rewio" tabindex="-1">Architecture Spec →</a>
+                                    <a class="ax-rd-secondary" href="https://rewio.in/" target="_blank"
+                                        rel="noopener noreferrer" tabindex="-1">Visit ↗</a>
+                                </div>
+                            </article>
+
+                            <article class="ax-live-card ax-marquee-card" aria-hidden="true">
+                                <a class="ax-live-preview" href="https://metrocardz.com/" target="_blank"
+                                    rel="noopener noreferrer" tabindex="-1">
+                                    <div class="ax-live-chrome">
+                                        <span class="ax-live-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="ax-live-url">metrocardz.com</span>
+                                        <span class="ax-live-status">● Live</span>
+                                    </div>
+                                    <div class="ax-live-viewport">
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">metrocardz.com</span>
+                                            <span class="ax-live-fallback-sub">B2B Custom Loyalty Platform</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Fmetrocardz.com%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="MetroCardz live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
+                                    </div>
+                                </a>
+                                <h3>MetroCardz — Loyalty Platform</h3>
+                                <p>B2B custom PVC/NFC card catalog, ROI calculator, merchant POS login, and zero-login
+                                    point checks.</p>
+                                <div class="ax-live-tags">
+                                    <span class="ax-live-tag">Next.js</span>
+                                    <span class="ax-live-tag">B2B POS</span>
+                                    <span class="ax-live-tag">QR Lookup</span>
+                                </div>
+                                <div class="ax-rd-links">
+                                    <a href="/projects/metrocardz" tabindex="-1">Architecture Spec →</a>
+                                    <a class="ax-rd-secondary" href="https://metrocardz.com/" target="_blank"
+                                        rel="noopener noreferrer" tabindex="-1">Visit ↗</a>
+                                </div>
+                            </article>
+
+                            <article class="ax-live-card ax-marquee-card" aria-hidden="true">
+                                <a class="ax-live-preview" href="https://akhandelite.in/" target="_blank"
+                                    rel="noopener noreferrer" tabindex="-1">
+                                    <div class="ax-live-chrome">
+                                        <span class="ax-live-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="ax-live-url">akhandelite.in</span>
+                                        <span class="ax-live-status">● Live</span>
+                                    </div>
+                                    <div class="ax-live-viewport">
+                                        <div class="ax-live-fallback" aria-hidden="true">
+                                            <span class="ax-live-fallback-domain">akhandelite.in</span>
+                                            <span class="ax-live-fallback-sub">MahaRERA Real Estate Launch</span>
+                                        </div>
+                                        <img src="https://api.microlink.io/?url=https%3A%2F%2Fakhandelite.in%2F&amp;screenshot=true&amp;meta=false&amp;embed=screenshot.url"
+                                            alt="Techton Akhand live website preview" loading="lazy"
+                                            onerror="this.style.display='none'" />
+                                    </div>
+                                </a>
+                                <h3>Techton Akhand — The Elite</h3>
+                                <p>MahaRERA real estate launch site for 3 G+33 towers in Vasai East, edge-hosted on
+                                    Netlify.</p>
+                                <div class="ax-live-tags">
+                                    <span class="ax-live-tag">Netlify Edge</span>
+                                    <span class="ax-live-tag">MahaRERA</span>
+                                    <span class="ax-live-tag">Lead Gen</span>
+                                </div>
+                                <div class="ax-rd-links">
+                                    <a href="/projects/akhandelite" tabindex="-1">Architecture Spec →</a>
+                                    <a class="ax-rd-secondary" href="https://akhandelite.in/" target="_blank"
+                                        rel="noopener noreferrer" tabindex="-1">Visit ↗</a>
+                                </div>
+                            </article>
                         </div>
                     </div>
+                </div>
+            </section>
 
-                    <!-- TAB 2: AI Products -->
-                    <div class="ax-showcase-panel" id="panel-products" role="tabpanel" aria-labelledby="tab-products"
-                        hidden>
+            <!-- Featured Builds: AI Products & R&D Lab (Separate Container) -->
+            <section class="ax-live-section" id="featured-builds" aria-labelledby="featured-builds-title">
+                <div class="ax-frame-box ax-reveal">
+                    <div class="ax-live-header">
+                        <div>
+                            <div class="ax-live-kicker"><span class="ax-live-dot" aria-hidden="true"></span>Shipped Work
+                                &amp; Products</div>
+                            <h2 id="featured-builds-title">Featured Builds</h2>
+                            <p>Browse ready-to-deploy AI products and R&amp;D systems. Swipe on mobile or switch tabs.</p>
+                        </div>
+                        <a href="/portfolio" class="btn outline-btn"
+                            style="padding:0.45rem 0.95rem;font-size:0.82rem;min-height:36px;">Full Portfolio →</a>
+                    </div>
+
+                    <div class="ax-showcase-tabs ax-radio-toggle" role="tablist" aria-label="Filter featured builds">
+                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="true"
+                            aria-checked="true" aria-controls="panel-products" id="tab-products"
+                            data-showcase-tab="panel-products">AI Products</button>
+                        <button type="button" class="ax-showcase-tab" role="tab" aria-selected="false"
+                            aria-checked="false" aria-controls="panel-rd" id="tab-rd"
+                            data-showcase-tab="panel-rd">R&amp;D Lab</button>
+                    </div>
+
+                    <!-- TAB 1: AI Products -->
+                    <div class="ax-showcase-panel" id="panel-products" role="tabpanel" aria-labelledby="tab-products">
                         <div class="ax-rd-grid" id="products">
                             <article class="ax-rd-card">
                                 <div class="ax-rd-media">
@@ -1454,7 +1613,7 @@
                 </div>
                 <script>
                     (function () {
-                        var section = document.getElementById('live-launches');
+                        var section = document.getElementById('featured-builds');
                         if (!section) return;
                         var tabs = section.querySelectorAll('[data-showcase-tab]');
                         var panels = section.querySelectorAll('.ax-showcase-panel');
@@ -1462,7 +1621,9 @@
                             tab.addEventListener('click', function () {
                                 var target = tab.getAttribute('data-showcase-tab');
                                 tabs.forEach(function (t) {
-                                    t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+                                    var active = t === tab ? 'true' : 'false';
+                                    t.setAttribute('aria-selected', active);
+                                    t.setAttribute('aria-checked', active);
                                 });
                                 panels.forEach(function (p) {
                                     p.hidden = p.id !== target;
@@ -1948,10 +2109,9 @@
                                 confidential NDA architecture briefings.
                             </p>
                             <div class="ax-bento-actions">
-                                <a class="btn" href="https://cal.com/developerbee/30min" target="_blank"
-                                    rel="noopener">Book Free 30-Min AI &amp; Security Audit</a>
-                                <a class="btn outline-btn" href="https://cal.com/developerbee/secret" target="_blank"
-                                    rel="noopener">Confidential NDA Briefing</a>
+                                <a class="btn" href="#contact-form">Request Free AI &amp; Security Audit</a>
+                                <a class="btn outline-btn" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20would%20like%20a%20Confidential%20NDA%20Architecture%20Briefing." target="_blank"
+                                    rel="noopener">WhatsApp NDA Briefing</a>
                             </div>
                         </div>
 
@@ -2165,8 +2325,7 @@
                                 <a id="ddVerifyWaBtn" class="btn btn-primary"
                                     href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20please%20share%20a%20sample%20Week-1%20blueprint%20and%20audit%20report%20for%20an%20AI%20Agent%20sprint."
                                     target="_blank" rel="noopener">Request Sample Report (WhatsApp) →</a>
-                                <a id="ddBookBtn" class="btn outline-btn" href="https://cal.com/developerbee/30min"
-                                    target="_blank" rel="noopener">Book Verification Call</a>
+                                <a id="ddBookBtn" class="btn outline-btn" href="#contact-form">Request via Project Form</a>
                             </div>
                         </div>
                     </div>
@@ -2356,10 +2515,10 @@
                             </button>
                             <div class="faq-answer">
                                 <p>
-                                    Every engagement starts with a free <a href="https://cal.com/developerbee/30min"
-                                        target="_blank" rel="noopener" style="color:#5FF7FF;">30-minute AI Agent &amp;
-                                        Security Readiness Audit</a> (or a <a href="https://cal.com/developerbee/secret"
-                                        target="_blank" rel="noopener" style="color:#5FF7FF;">confidential NDA
+                                    Every engagement starts with a free <a href="#contact-form"
+                                        style="color:#5FF7FF;">30-minute AI Agent &amp;
+                                        Security Readiness Audit</a> (or message us on <a href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20would%20like%20an%20NDA%20briefing."
+                                        target="_blank" rel="noopener" style="color:#5FF7FF;">WhatsApp for a confidential NDA
                                         briefing</a>), followed by architecture design, 2-week delivery sprints,
                                     red-team/QA validation, and monitored production launch.
                                 </p>
@@ -2412,15 +2571,15 @@
                                         href="/pricing">pricing page</a></span></li>
                         </ul>
                         <div class="ax-direct-tracks">
-                            <a class="ax-track-link" href="https://cal.com/developerbee/30min" target="_blank"
+                            <a class="ax-track-link" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20a%20free%2030-Min%20AI%20%26%20Security%20Audit." target="_blank"
                                 rel="noopener">
-                                <strong>Book 30-Min AI &amp; Security Audit</strong>
-                                <span>cal.com/30min →</span>
+                                <strong>Chat on WhatsApp (Instant Reply)</strong>
+                                <span>wa.me/917021975373 →</span>
                             </a>
-                            <a class="ax-track-link" href="https://cal.com/developerbee/secret" target="_blank"
-                                rel="noopener">
-                                <strong>Confidential NDA Enterprise Briefing</strong>
-                                <span>cal.com/secret →</span>
+                            <a class="ax-track-link" href="#contact-form"
+                                onclick="var f=document.getElementById('modeFormBtn');if(f)f.click();">
+                                <strong>Fill Direct Project Brief Form</strong>
+                                <span>Open project form →</span>
                             </a>
                         </div>
                     </div>
@@ -2459,8 +2618,8 @@
                                     <li><span>Target Timeline</span><strong>Waiting for Q4</strong></li>
                                 </ul>
                                 <div class="ax-tool-actions">
-                                    <a id="mcqCalBtn" class="btn btn-primary" href="https://cal.com/developerbee/30min"
-                                        target="_blank" rel="noopener">Book 30-Min AI Audit →</a>
+                                    <a id="mcqCalBtn" class="btn btn-primary" href="#contact-form"
+                                        onclick="var f=document.getElementById('modeFormBtn');if(f)f.click();">Fill Project Form →</a>
                                     <a id="mcqWaBtn" class="btn outline-btn" href="https://wa.me/917021975373"
                                         target="_blank" rel="noopener">Share on WhatsApp</a>
                                 </div>

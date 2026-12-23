@@ -268,7 +268,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const bookBtn = document.getElementById('roiBookBtn');
     const waBtn = document.getElementById('roiWaBtn');
-    if (bookBtn) bookBtn.href = t.cal;
+    if (bookBtn) {
+      bookBtn.href = '#contact-form';
+      bookBtn.removeAttribute('target');
+    }
     if (waBtn) {
       const planLabel = plan === 'monthly' ? '3-Month Sprint Split' : '40/30/30 Milestone Split';
       const msg = `Hi DeveloperBee, I ran the ROI & Milestone Calculator for ${t.name} (${team} team, ${hrs}h/wk @ ${fmt(rate, cur)}/hr). Est. net savings: ${fmt(netMonth, cur)}/mo, payback: ~${paybackWks} weeks, payment plan: ${planLabel} (${fmt(projectCost, cur)} base). Let's lock scope.`;
@@ -468,8 +471,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const calBtn = document.getElementById('mcqCalBtn');
     const waBtn = document.getElementById('mcqWaBtn');
     if (calBtn) {
-      calBtn.href = calUrl;
-      calBtn.textContent = calTxt;
+      calBtn.href = '#contact-form';
+      calBtn.removeAttribute('target');
+      calBtn.textContent = 'Fill Project Form →';
     }
     if (waBtn) {
       const waText = summaryLines
@@ -566,7 +570,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="ax-form-status-actions">
           <a class="btn btn-primary" href="${waHref}" target="_blank" rel="noopener" style="min-height:40px;padding:8px 14px;">Send Brief on WhatsApp →</a>
           <a class="btn outline-btn" href="${mailHref}" style="min-height:40px;padding:8px 14px;">Open in Email App</a>
-          <a class="btn outline-btn" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="min-height:40px;padding:8px 14px;">Book 30-Min Slot</a>
         </div>`;
       directStatus.hidden = false;
       if (typeof gtag === 'function') {
@@ -656,7 +659,10 @@ document.addEventListener('DOMContentLoaded', () => {
       ['Exit Safety', spec.exit]
     ].map(([k, v]) => `<li><span>${k}</span><strong>${v}</strong></li>`).join('');
 
-    if (ddBookBtn) ddBookBtn.href = spec.cal;
+    if (ddBookBtn) {
+      ddBookBtn.href = '#contact-form';
+      ddBookBtn.removeAttribute('target');
+    }
     if (ddVerifyWaBtn) {
       const msg = `Hi DeveloperBee, I checked the Week-1 Inspector for "${spec.title}" (${gate === 'split' ? '3-Month Split' : '40/30/30 Milestones'}). Can you share a sample SOW & redacted report?`;
       ddVerifyWaBtn.href = `https://wa.me/917021975373?text=${encodeURIComponent(msg)}`;

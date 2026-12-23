@@ -1860,6 +1860,13 @@
   width: 340px;
 }
 
+@media (max-width: 640px) {
+  .ax-marquee-card {
+    flex: 0 0 280px;
+    width: 280px;
+  }
+}
+
 @keyframes axMarqueeScroll {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
@@ -2013,6 +2020,42 @@
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #0d1016;
+}
+
+.ax-live-viewport img {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.ax-live-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px 18px;
+  gap: 6px;
+  background: radial-gradient(circle at 85% 18%, rgba(95, 247, 255, 0.18), transparent 55%),
+              linear-gradient(145deg, #0b121b, #111b27);
+}
+
+.ax-live-fallback-domain {
+  font-family: var(--ax-mono);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #5ff7ff;
+}
+
+.ax-live-fallback-sub {
+  font-size: 0.76rem;
+  color: var(--ax-text-secondary);
 }
 
 .ax-live-viewport iframe {
