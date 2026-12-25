@@ -181,6 +181,35 @@
     }
   }
 
+  function initVideoAutoplay() {
+    var videos = document.querySelectorAll('video');
+    if (!videos.length) return;
+
+    videos.forEach(function (v) {
+      v.playsInline = true;
+      v.setAttribute('playsinline', '');
+      if (!v.hasAttribute('loop')) {
+        v.loop = true;
+      }
+    });
+
+    if (prefersReduced || !('IntersectionObserver' in window)) return;
+
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var vid = entry.target;
+        if (entry.isIntersecting) {
+          var p = vid.play();
+          if (p && typeof p.catch === 'function') p.catch(function () {});
+        } else {
+          if (!vid.paused) vid.pause();
+        }
+      });
+    }, { threshold: 0.35 });
+
+    videos.forEach(function (v) { vio.observe(v); });
+  }
+
   window.ProjectHome = {
     withSkeleton: withSkeleton,
     optimisticAction: optimisticAction,
@@ -193,10 +222,12 @@
       initMobileNav();
       initSmoothTransitions();
       initScrollEffects();
+      initVideoAutoplay();
     });
   } else {
     initMobileNav();
     initSmoothTransitions();
     initScrollEffects();
+    initVideoAutoplay();
   }
 })();
