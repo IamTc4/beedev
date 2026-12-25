@@ -1,51 +1,34 @@
-# TallyBridge MCP (Reference Build)
+# Connect AI to TallyPrime. Zero Unapproved Vouchers.
 
-> Read-only TallyPrime and GST MCP server with approval-gated writes and JSONL audit trails.
+Canonical URL: https://developerbee.online/projects/tallybridge-mcp
+Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
 
-- **Canonical URL:** https://developerbee.online/projects/tallybridge-mcp
-- **Status:** Reference Build (Build Priority 2)
-- **Track:** Indian SMB Finance & Accounting Wedge
-- **Target Buyer:** CA firms and Indian SMBs
-- **Author:** Sharvil More, DeveloperBee (`hello@developerbee.online`)
+> Built for Indian CAs and SMB finance teams: TallyBridge MCP inspects GST ledgers in read-only mode on port 9000 and gates every voucher behind human approval.
 
 ## Overview
-TallyBridge MCP connects AI harnesses to TallyPrime’s local XML HTTP gateway on port 9000, defaulting every query to read-only inspection while staging ledger writes behind explicit human sign-off.
+TallyBridge MCP is a Model Context Protocol (MCP) server and Tally XML API automation gateway built for Chartered Accountants and Indian SMBs running TallyPrime on Windows servers. Because TallyPrime communicates via legacy TDL XML over local port 9000 rather than a modern REST API, unguarded AI scripts risk corrupting statutory books. TallyBridge solves this by defaulting every AI tool call to read-only inspection—pulling Trial Balances, Bills Receivable, and GSTR-2B/3B summaries under Section 16(2)(aa) rules—while staging proposed vouchers in a dual-party CA approval queue with immutable JSONL SHA-256 audit logs. Primary Protocol MCP → Tally XML (9000) Target Users CA Firms & Indian SMBs Write Governance Dual-Party Human Sign-Off Manual Entry Cut Up to 80% (Tally / AI) Time Saved / Staff 5.4 hrs / wk (Gartner) Audit Format Immutable JSONL + SHA
 
-TallyPrime has no modern REST API, forcing teams to parse legacy XML envelopes over a local gateway. Open-source connectors expose raw access without approval gates or CA-ready logs. TallyBridge adds managed tunneling, strict read/write separation, and immutable JSONL audit trails.
+## 4-Step Deployment Guide
+1. **Enable TallyPrime XML Port 9000**: Bind local XML HTTP requests over localhost or tailnet
+2. **Register TallyBridge in Your MCP Client**: Enforce TALLY_READ_ONLY=true & GSTIN scope rules
+3. **Run Read-Only GST & Ledger Queries**: Inspect Trial Balance, receivables & GSTR-3B safely
+4. **Approve Staged Vouchers & Archive JSONL**: Enforce GST period locks & sign off with SHA-256 trail
 
-## Four-Stage Architecture Flow
-- **1. Model & Tally Skill:** tally-ledger SOP loaded on demand
-- **2. Harness Policy Layer:** Read-only default & GSTIN scope
-- **3. TallyBridge MCP Server:** XML envelope builder & parser
-- **4. Approval & Audit Gate:** Human voucher sign-off + JSONL
+## Benchmark Sources
+Sources: TallySolutions & Indian GST automation benchmarks (2025–2026) for manual data entry reduction; McKinsey State of AI (2025) for HITL validation rates (65% AI high performers vs. 23% peers); Gartner Finance AI Survey (2025–2026) for corporate finance adoption (58%).
 
-## Component Specification
-- **Tally XML Gateway Bridge:** Translates structured MCP tool calls into TallyPrime XML TDL/Export requests over local port 9000 or an encrypted tailnet.
-- **Read-Only Tool Surface:** Supports get_trial_balance, list_overdue_receivables, get_ledger_vouchers, and get_gst_summary without mutation rights.
-- **Staged Write Gate:** Voucher creation or alteration never commits directly; the harness stages a draft payload for partner or accountant approval.
-- **CA Audit Trail:** Every XML request hash, user identity, timestamp, and approved voucher reference appends to a local JSONL audit file.
-
-## Guardrail & Approval Gates
-- **Read-First Execution:** All ledger mutation tools remain disabled unless explicitly enabled per company file.
-- **Period Lock Enforcement:** Rejects draft entries targeting closed GST filing periods or locked financial years.
-- **Dual-Party Voucher Sign-Off:** Writes require explicit human confirmation in the approval queue before XML import executes.
-
-## Four Verification Assets
-- **GitHub Repo:** XML gateway bridge spec queued
-- **2-Min Demo Video:** Pending recording
-- **Architecture Diagram:** Model to Harness to XML MCP to Gate
-- **1-Page Sample Report:** CA ledger audit sample ready
-
-## Questions & Answers
+## Frequently Asked Questions
 ### Does TallyBridge MCP work with TallyPrime on a local Windows server?
-Yes. TallyPrime exposes an XML HTTP port locally; TallyBridge connects locally or over an encrypted private tunnel without exposing Tally to the public internet.
+Yes. TallyPrime exposes an XML HTTP port locally on port 9000. TallyBridge connects over localhost on the same machine or through an encrypted private tailnet tunnel, keeping your Tally server completely off the public internet.
 
 ### Can an AI agent post accounting entries autonomously?
-No. By design, write actions are staged as pending drafts and require explicit human approval before Tally receives an import XML payload.
+No. Every tool defaults to read-only inspection. Any write tool such as stage_purchase_voucher places a draft payload into the Voucher Write Queue with approved_by: null until a human accountant or CA partner explicitly approves it.
 
-### What is the Reference Build status on TallyBridge MCP?
-TallyBridge MCP is a Reference Build documenting our verified XML bridge and guardrail architecture; pilot metrics will be published only after live CA firm deployments.
+### How does TallyBridge prevent edits to closed GST filing periods?
+The Harness Policy Layer validates target voucher dates against your configured GST filing lock dates and financial-year cutoffs before generating an Import Data XML envelope. Locked-period writes are blocked locally and logged to JSONL.
 
-## Next Steps
-- [All 9 Reference Builds](/portfolio#harness-mcp-builds)
-- [Book 30-Min Architecture Review](https://cal.com/developerbee/30min)
+### Which AI harnesses and MCP clients are compatible?
+TallyBridge implements the Model Context Protocol over stdio and local HTTP, working directly with Claude Desktop, Cursor, Antigravity, and custom Python or TypeScript internal harnesses.
+
+### What is delivered in a TallyBridge MCP deployment sprint?
+You receive 100% of the source repository, the tally-ledger SOP skill pack, Windows/Tailscale tunnel deployment scripts, and a JSONL audit exporter configured for your active company files and GSTINs.

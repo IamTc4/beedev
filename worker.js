@@ -339,6 +339,39 @@ export default {
       return jsonResponse(SERVER_CARD, 200, { 'content-type': 'application/mcp-server-card+json; charset=utf-8' });
     }
 
+    if (pathname === '/api/chat') {
+      if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
+      if (request.method !== 'POST') return jsonResponse({ error: 'Method not allowed' }, 405);
+      if (!env.GEMINI_API_KEY) {
+        return jsonResponse({ error: 'Chat backend not configured; use offline fallback' }, 503);
+      }
+      let body;
+      try {
+        body = await request.json();
+      } catch {
+        return jsonResponse({ error: 'Invalid JSON' }, 400);
+      }
+      const contents = Array.isArray(body && body.contents) ? body.contents.slice(-12) : [];
+      if (!contents.length) return jsonResponse({ error: 'Empty contents' }, 400);
+      const upstream = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`,
+        {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            contents,
+            systemInstruction: { parts: [{ text: String((body && body.systemPrompt) || '').slice(0, 4000) }] },
+            generationConfig: { maxOutputTokens: 600, temperature: 0.7 },
+          }),
+        }
+      );
+      if (!upstream.ok) return jsonResponse({ error: 'Upstream chat error' }, 502);
+      const data = await upstream.json();
+      const reply = data && data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts && data.candidates[0].content.parts[0] && data.candidates[0].content.parts[0].text;
+      if (!reply) return jsonResponse({ error: 'Empty model reply' }, 502);
+      return jsonResponse({ reply }, 200, { 'cache-control': 'no-store' });
+    }
+
     if (pathname === '/mcp') {
       console.log(JSON.stringify({ event: 'mcp_request', method: request.method, path: pathname }));
       return handleMcpRequest(request);

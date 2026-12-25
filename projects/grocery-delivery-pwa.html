@@ -1,37 +1,114 @@
 <!DOCTYPE html>
-
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Grocery Delivery PWA | DeveloperBee</title>
-<meta content="Case study: How DeveloperBee built the Grocery Delivery PWA using modern E-commerce technologies to solve complex business problems." name="description"/>
-<link href="../static/style.css" rel="stylesheet"/>
-<link href="../static/project-details-universal.css" rel="stylesheet"/>
-<link href="../static/mobile-optimization.css" rel="stylesheet"/>
-<script defer="" src="../static/header.js"></script>
-<link href="../static/beebot.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<title>Grocery Delivery PWA — Sub-1.5s Mobile Storefront, UPI &amp; ERP Sync | DeveloperBee</title>
+<meta content="Grocery Delivery PWA delivers sub-1.5s 4G storefronts, 1-tap Razorpay UPI checkout, WhatsApp cart recovery, and live multi-warehouse Tally ERP stock sync with 100% client source ownership." name="description"/>
+<meta content="Grocery Delivery PWA, quick commerce PWA India, hyperlocal grocery storefront, UPI intent checkout, Tally ERP inventory sync, WhatsApp cart recovery, DeveloperBee" name="keywords"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/>
+<meta content="2026-12-25T16:55:00+05:30" property="article:modified_time"/>
 <meta content="article" property="og:type"/>
 <meta content="https://developerbee.online/projects/grocery-delivery-pwa" property="og:url"/>
-<meta content="Grocery Delivery PWA | DeveloperBee" property="og:title"/>
-<meta content="Case study: How DeveloperBee built the Grocery Delivery PWA using modern E-commerce technologies to solve complex business problems." property="og:description"/>
+<meta content="Grocery Delivery PWA — Sub-1.5s Mobile Storefront, UPI &amp; ERP Sync | DeveloperBee" property="og:title"/>
+<meta content="Sub-1.5s 4G grocery storefront with 1-tap UPI checkout, WhatsApp cart recovery, and live multi-warehouse ERP inventory sync." property="og:description"/>
 <meta content="https://developerbee.online/static/photo/proj-grocery-delivery-pwa.webp" property="og:image"/>
+<meta content="1280" property="og:image:width"/>
+<meta content="720" property="og:image:height"/>
+<meta content="System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Grocery Delivery PWA | DeveloperBee" name="twitter:title"/>
-<meta content="Case study: How DeveloperBee built the Grocery Delivery PWA using modern E-commerce technologies to solve complex business problems." name="twitter:description"/>
+<meta content="https://developerbee.online/projects/grocery-delivery-pwa" name="twitter:url"/>
+<meta content="Grocery Delivery PWA — Sub-1.5s Mobile Storefront, UPI &amp; ERP Sync | DeveloperBee" name="twitter:title"/>
+<meta content="Sub-1.5s 4G grocery storefront with 1-tap UPI checkout, WhatsApp cart recovery, and live multi-warehouse ERP inventory sync." property="twitter:description"/>
 <meta content="https://developerbee.online/static/photo/proj-grocery-delivery-pwa.webp" name="twitter:image"/>
+<meta content="System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" name="twitter:image:alt"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-<link href="../static/polish.css" rel="stylesheet"/>
-<meta content="Grocery Delivery PWA, AI automation India, DeveloperBee" name="keywords"/><meta content="Sharvil More" name="author"/><meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/><meta content="2026-12-12T18:30:00+05:30" property="article:modified_time"/><link href="https://developerbee.online/projects/grocery-delivery-pwa" rel="canonical"/><link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/><link href="../static/interactive-tools.css" rel="stylesheet"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
+<link href="https://developerbee.online/projects/grocery-delivery-pwa" rel="canonical"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<style>
+  :root {
+    --bz-accent: #2dd4bf;
+  }
+  .gd-detail-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--bz-deep);
+    border: 1px solid var(--bz-line);
+  }
+  .gd-meta-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .gd-meta-lbl {
+    font-family: var(--bz-font-mono);
+    font-size: 0.7rem;
+    color: var(--bz-text-3);
+  }
+  .gd-meta-val {
+    font-family: var(--bz-font-mono);
+    font-size: 0.8rem;
+    color: var(--bz-text);
+  }
+  .gd-code-block {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--bz-deep);
+    border: 1px solid var(--bz-line);
+    font-family: var(--bz-font-mono);
+    font-size: 0.75rem;
+    line-height: 1.55;
+    color: var(--bz-text-2);
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .gd-stack-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .gd-stack-pill {
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--bz-line-strong);
+    background: var(--bz-surface);
+    font-family: var(--bz-font-mono);
+    font-size: 0.75rem;
+    color: var(--bz-text-2);
+  }
+  .gd-cta-actions {
+    padding-top: 0;
+  }
+  .gd-empty-row td {
+    text-align: center;
+    padding: 36px 16px;
+    color: var(--bz-text-3);
+  }
+</style>
+<script defer src="../static/project-home.js"></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -88,8 +165,8 @@
         "@id": "https://developerbee.online/projects/grocery-delivery-pwa"
       },
       "name": "Grocery Delivery PWA",
-      "headline": "Grocery Delivery PWA",
-      "description": "Case study: How DeveloperBee built the Grocery Delivery PWA using modern E-commerce technologies to solve complex business problems.",
+      "headline": "Grocery Delivery PWA — Sub-1.5s Mobile Storefront, UPI & ERP Sync",
+      "description": "Grocery Delivery PWA eliminates slow storefront scripts and manual stock updates by delivering sub-1.5s 4G pages, 1-tap UPI checkout, and live multi-warehouse ERP order sync with 100% client source ownership.",
       "image": {
         "@type": "ImageObject",
         "url": "https://developerbee.online/static/photo/proj-grocery-delivery-pwa.webp",
@@ -97,9 +174,8 @@
         "height": 720,
         "caption": "System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout & UPI Flow, and Inventory & ERP Sync"
       },
-      "wordCount": 822,
       "datePublished": "2026-12-08T09:00:00+05:30",
-      "dateModified": "2026-12-13T00:05:00+05:30",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
       "publisher": {
         "@id": "https://developerbee.online/#organization"
@@ -111,8 +187,9 @@
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "h1",
-          ".blog-tldr-box",
-          "#ai-showcase"
+          ".bz-hero-lead",
+          "#workbench",
+          "#architecture"
         ]
       }
     },
@@ -151,7 +228,7 @@
           "upvoteCount": 11,
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Grocery Delivery PWA eliminates bottlenecks (slow scripts & manual stock updates) by delivering sub-1.5s pages + live erp order sync with scoped security and 100% client source ownership."
+            "text": "Grocery Delivery PWA eliminates bottlenecks from slow scripts and manual stock updates by delivering sub-1.5s 4G pages, Razorpay UPI intent checkout, WhatsApp cart recovery, and live ERP order sync with scoped security and 100% client source ownership."
           }
         },
         {
@@ -168,338 +245,662 @@
       ]
     }
   ]
-}</script><meta content="noindex, follow" name="robots"/><meta content="1280" property="og:image:width"/><meta content="720" property="og:image:height"/><meta content="System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" property="og:image:alt"/><meta content="https://developerbee.online/projects/grocery-delivery-pwa" name="twitter:url"/><meta content="System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" name="twitter:image:alt"/><link href="../static/blog-showcase.css" rel="stylesheet"/></head>
-<body><a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-<div class="island-logo">
-<a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-</a>
-</div>
-<button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
-<nav aria-label="Primary navigation">
-<ul class="island-nav" id="headerNav">
-<li><a href="/">Home</a></li>
-<li tabindex="0">
-<a href="/services/">Services</a>
-<div class="services-dropdown">
-<a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-<a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-<a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-<a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-<a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI + IoT Systems</a>
-<a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-<a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-</div>
-</li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a class="nav-link" href="/blog">Blog</a></li>
-</ul>
-</nav>
-<div class="island-action">
-<a class="nav-contact-btn" href="/contact">Contact Us</a>
-</div>
-</header>
-<main id="main-content">
-<div class="project-hero">
-<div class="container">
-<span class="project-category">E-commerce</span>
-<nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">Grocery Delivery PWA</span></nav><h1 id="grocery-delivery-pwa">Grocery Delivery PWA</h1>
-<p class="project-subtitle">Grocery Delivery PWA eliminates bottlenecks (slow scripts &amp; manual stock updates) by delivering sub-1.5s pages + live erp order sync with scoped security and 100% client source ownership.</p>
-<div style="margin-top:16px;"><a class="btn" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI &amp; Security Audit →</a></div>
-</div>
-</div>
-<div class="project-details-container">
-<figure class="blog-cover-figure" style="margin:1.25rem 0 1.65rem;">
-<img alt="System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" decoding="async" fetchpriority="high" height="720" src="../static/photo/proj-grocery-delivery-pwa.webp" title="Grocery Delivery PWA Architecture Blueprint" width="1280"/>
-<figcaption>Reference Architecture Blueprint: how Grocery Delivery PWA connects core workflows cleanly into measurable operations.</figcaption>
-</figure>
-<section aria-label="Architecture &amp; Outcomes Summary" class="blog-tldr-box">
-<span class="blog-tldr-label">System Outcomes &amp; Scope Summary</span>
-<p>Grocery Delivery PWA eliminates bottlenecks (slow scripts &amp; manual stock updates) by delivering sub-1.5s pages + live erp order sync with scoped security and 100% client source ownership.</p>
-<div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>&lt; 1.5s LCP</strong><span>Fast Indian 4G mobile load</span></div><div class="blog-tldr-kpi"><strong>Live Stock Sync</strong><span>Eliminates oversell cancellations</span></div><div class="blog-tldr-kpi"><strong>WhatsApp Recovery</strong><span>Automated cart &amp; order pings</span></div></div>
-</section>
-<section class="project-section" id="problem-scope-grocery-delivery-pwa">
-<h2 id="challenge-grocery-delivery-pwa">1. Operational Bottleneck Solved by Grocery Delivery PWA</h2>
-<p>Teams operating grocery delivery pwa processes via manual spreadsheets, chat threads, and disconnected SaaS logins face slow handoffs, duplicate data entry, and zero audit visibility. Replacing brittle manual workflows with a purpose-built E-commerce system fixes response speed and unit economics directly at the data layer.</p>
-</section>
-<section class="project-section" id="architecture-grocery-delivery-pwa">
-<h2 id="modules-grocery-delivery-pwa">2. System Modules &amp; Architecture: Grocery Delivery PWA</h2>
-<div aria-label="Grocery Delivery PWA system stages" class="blog-workflow-grid">
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 01</span>
-<h3>Storefront Speed</h3>
-<p>Compressed &lt;90KB WebP media; Fast 4G mobile product pages; Clean schema + rich snippets.</p>
-</div>
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 02</span>
-<h3>Checkout &amp; UPI Flow</h3>
-<p>Frictionless Razorpay / UPI; Automated cart recovery ping; COD verification webhooks.</p>
-</div>
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 03</span>
-<h3>Inventory &amp; ERP Sync</h3>
-<p>Live multi-warehouse stock lock; Auto GST invoicing + Tally push; Repeat WhatsApp refill triggers.</p>
-</div>
-</div>
-<figure class="blog-cover-figure" style="margin:1.35rem 0;">
-<img alt="Benchmark outcome comparison visual for Grocery Delivery PWA: manual bottleneck vs engineered system" decoding="async" height="600" loading="lazy" src="../static/photo/arch-grocery-delivery-pwa.webp" title="Grocery Delivery PWA Benchmark Outcomes" width="1200"/>
-<figcaption>Reference Delivery Benchmark: comparing manual operational bottlenecks against scoped E-commerce architecture.</figcaption>
-</figure>
-</section>
-<section class="project-section" id="outcomes-grocery-delivery-pwa">
-<h2 id="outcomes-table-grocery-delivery-pwa">3. Deliverable &amp; Outcome Table: Grocery Delivery PWA</h2>
-<div class="blog-data-table-wrap">
-<table class="blog-data-table">
-<thead>
-<tr>
-<th scope="col">System Dimension</th>
-<th scope="col">Before (Legacy Workflow)</th>
-<th scope="col">After (Engineered Grocery Delivery PWA)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Core Bottleneck</strong></td>
-<td>Slow scripts &amp; manual stock updates</td>
-<td>Sub-1.5s pages + live ERP order sync</td>
-</tr>
-<tr>
-<td><strong>Security &amp; Access</strong></td>
-<td>Shared credentials &amp; unverified exports</td>
-<td>Least-privilege RBAC, HTTPS/CSP &amp; immutable logs</td>
-</tr>
-<tr>
-<td><strong>Delivery &amp; Ownership</strong></td>
-<td>SaaS per-seat fees or opaque vendor lock-in</td>
-<td>40/30/30 sprint milestones + 100% client GitHub IP</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h3 id="stack-grocery-delivery-pwa">Core Engineering Stack</h3>
-<div class="tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">AWS</span><span class="tech-tag">Docker</span><span class="tech-tag">PostgreSQL</span></div>
-</section>
-<section aria-label="Next steps and related engineering playbooks" class="blog-related-section">
-<h2 id="next-grocery-delivery-pwa">Next Steps &amp; Related Resources: Grocery Delivery PWA</h2>
-<p>Review implementation timelines on our <a href="/services/web-apps-geo">Explore Commerce &amp; Web Launchpad</a> page, compare sprint options on <a href="/pricing">INR &amp; USD Pricing</a>, or see <a href="/blogs/week-1-ai-sprint-deliverables-and-ip">Week-1 Deliverables &amp; IP Ownership</a>.</p>
-</section>
-<div class="project-cta">
-<h3 id="have-a-similar-project-in-mind">Have a similar project in mind?</h3>
-<p>Let's build something amazing together.</p>
-<a class="btn-primary" href="/contact">Start Your Project</a>
-</div>
-</div>
-<section aria-label="Interactive AI Showcase" class="ax-showcase-box" id="ai-showcase">
-<div class="ax-showcase-head">
-<div>
-<span class="ax-showcase-kicker">Interactive AI Demo · Sample Trace</span>
-<h2 id="ai-showcase-heading">Interactive AI Demo: Grocery Delivery PWA</h2>
-<p class="ax-showcase-sub">Test how DeveloperBee automates workflows related to Grocery Delivery PWA with guardrailed MCP access, security checks, and transparent payback math.</p>
-</div>
-</div>
-<div class="ax-showcase-grid">
-<div class="ax-sim-panel">
-<div aria-label="Simulation scenarios" class="ax-sim-tab-row" role="tablist">
-<button aria-selected="true" class="ax-sim-tab" data-mode="intake" role="tab" type="button">01 AI Intake</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="security" role="tab" type="button">02 Prompt Firewall</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="analytics" role="tab" type="button">03 Live Telemetry</button>
-</div>
-<div class="ax-sim-terminal">
-<div class="ax-sim-prompt-line">Event: New inbound lead / ERP sync trigger -&gt; Scoped AI Router</div>
-<ul class="ax-sim-trace">
-<li class="is-active"><span>1. Context Match &amp; Intent Triage</span><span class="ax-sim-badge">42ms</span></li>
-<li><span>2. MCP Read Scope + PII Redaction</span><span class="ax-sim-badge">19ms</span></li>
-<li><span>3. Execution + Immutable Audit Log</span><span class="ax-sim-badge">88ms</span></li>
-</ul>
-</div>
-<div class="ax-sim-controls">
-<button class="ax-sim-run-btn" type="button">Run Live Trace →</button>
-<span class="ax-sim-metric">Sample Run · Latency: 149ms</span>
-</div>
-</div>
-<div class="ax-scope-panel">
-<form class="ax-scope-form" id="subpageAiShowcaseForm" tooldescription="Estimate net monthly savings, payback timeline, and recommended audit track for building a similar AI or software system." toolname="simulate_ai_showcase">
-<div>
-<label for="scTeamSize">Weekly Team Hours Automated</label>
-<select id="scTeamSize" name="teamSize" toolparamdescription="Estimated weekly manual team hours saved: 15, 30, or 60.">
-<option value="15">15 hrs / week (Single Team Workflow)</option>
-<option selected="" value="30">30 hrs / week (Multi-Step Ops)</option>
-<option value="60">60 hrs / week (Department Automation)</option>
-</select>
-</div>
-<div>
-<label for="scDeployMode">Security &amp; Compliance Mode</label>
-<select id="scDeployMode" name="deployMode" toolparamdescription="Deployment privacy mode: standard or nda.">
-<option selected="" value="standard">Standard Sprint · 40/30/30 Milestones</option>
-<option value="nda">Signed Mutual NDA + Private VPC</option>
-</select>
-</div>
-<div aria-live="polite" class="ax-scope-out">
-                    Est. Net Monthly Impact: <strong>₹66,945/mo</strong> · Payback: <strong>~4 weeks</strong>
-</div>
-<div class="ax-scope-cta-row">
-<a class="ax-scope-cta ax-scope-cta--primary" data-role="scope-book" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
-<a class="ax-scope-cta ax-scope-cta--ghost" href="/pricing">View Pricing</a>
-</div>
-</form>
-</div>
-</div>
-</section><section aria-label="Architecture Comparison and FAQ" id="subpage-citability" style="margin:26px 0 18px;">
-<div class="ax-citability-grid">
-<div class="ax-compare-wrap">
-<h2 id="citability-compare-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Manual vs. Scoped Build: Grocery Delivery PWA</h2>
-<table class="ax-compare-table">
-<thead>
-<tr>
-<th scope="col">Criteria</th>
-<th scope="col">Manual Ops</th>
-<th scope="col">DeveloperBee System</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Execution Speed</strong></td>
-<td>Hours of spreadsheet handoffs</td>
-<td>Sub-second webhook &amp; CRM sync</td>
-</tr>
-<tr>
-<td><strong>Data Privacy</strong></td>
-<td>Shared logins &amp; ad-hoc files</td>
-<td>Scoped RBAC &amp; PII redaction rules</td>
-</tr>
-<tr>
-<td><strong>Code &amp; IP Ownership</strong></td>
-<td>Locked in manual processes</td>
-<td>100% client GitHub &amp; cloud control</td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="ax-def-wrap">
-<h2 id="citability-terms-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Engineering Glossary: Grocery Delivery PWA</h2>
-<dl class="ax-def-list">
-<div>
-<dt>Scoped MCP Integration</dt>
-<dd>Scoped MCP integration is a permissioned bridge letting AI workflows read CRMs or Tally without raw database keys.</dd>
-</div>
-<div>
-<dt>40/30/30 Milestone Split</dt>
-<dd>A 40/30/30 milestone split means buyers test a live staging prototype before paying 60% of sprint fees.</dd>
-</div>
-</dl>
-<div class="ax-trust-meta-row">
-<time datetime="2026-12-12">Updated Dec 12, 2026</time>
-<span>By <a href="/sharvil" style="color:#5ff7ff;text-decoration:none;">Sharvil More</a></span>
-</div>
-</div>
-</div>
-<div class="ax-subpage-qa-grid">
-<article class="ax-subpage-qa-card">
-<h3 id="sub-qa-cost">What does building Grocery Delivery PWA cost at DeveloperBee?</h3>
-<p>Fixed-scope implementation starts on predictable sprint tiers: ₹65,000 ($790) for core CRM or AI workflows and ₹55,000 ($650) for security audits, billed under 40/30/30 gates with zero agency API markups.</p>
-</article>
-<article class="ax-subpage-qa-card">
-<h3 id="sub-how-to-launch">How to Launch This Solution in 4 Steps?</h3>
-<ol>
-<li>Book a free 30-minute audit or Confidential NDA briefing.</li>
-<li>Lock deliverables and pricing in a written Week-1 blueprint.</li>
-<li>Validate the live staging sandbox on real sample records.</li>
-<li>Roll out to production with full source repository handover.</li>
-</ol>
-</article>
-</div>
-</section><section class="pseo-enrichment" style="max-width:960px;margin:2rem auto;padding:1.75rem;background:#0c1014;border:1px solid #1e2630;border-radius:14px;text-align:left;">
-<p style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5FF7FF;margin:0 0 0.5rem;">Architecture Specifications &amp; Practice Alignment</p>
-<h2 id="how-grocery-delivery-pwa-case-study-connects-to-" style="color:#ffffff;font-size:1.35rem;margin:0 0 0.75rem;">How Grocery Delivery PWA Case Study Connects to DeveloperBee Pillars</h2>
-<p style="color:#cfd9de;line-height:1.7;margin:0 0 1rem;">
-                Engineered under <strong>High-Speed Web, Apps &amp; GEO</strong> and led by <strong>Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science</strong>. Typical production architecture leverages <strong>Sub-Second Next.js, Entity JSON-LD Schema, Hardened REST/GraphQL APIs</strong> with strict access control, automated monitoring, and full client code ownership.
-            </p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0 1.25rem;">
-<div style="padding:1rem;background:#070a0d;border:1px solid #1e2630;border-radius:10px;">
-<strong style="color:#5FF7FF;display:block;margin-bottom:4px;">What engineering stack powered Grocery Delivery PWA Case Study?</strong>
-<span style="color:#b8c7cc;font-size:0.9rem;line-height:1.55;">Built with Sub-Second Next.js, Entity JSON-LD Schema, Hardened REST/GraphQL APIs, aligned with DeveloperBee's High-Speed Web, Apps &amp; GEO practice for production reliability and security.</span>
-</div>
-<div style="padding:1rem;background:#070a0d;border:1px solid #1e2630;border-radius:10px;">
-<strong style="color:#5FF7FF;display:block;margin-bottom:4px;">Does DeveloperBee hand over full source code and deployment access?</strong>
-<span style="color:#b8c7cc;font-size:0.9rem;line-height:1.55;">Yes. Clients retain 100% ownership of repositories, cloud configurations, model weights, and infrastructure documentation.</span>
-</div>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
-<a href="/services/web-apps-geo" style="color:#5FF7FF;font-weight:600;text-decoration:none;">Explore High-Speed Web, Apps &amp; GEO →</a>
-<a href="/pricing" style="color:#eafffa;text-decoration:underline;font-size:0.92rem;">View Dual-Currency Pricing (INR / USD)</a>
-<a href="https://cal.com/developerbee/30min" rel="noopener" style="color:#5FF7FF;font-weight:600;text-decoration:none;" target="_blank">Book 30-Min Audit →</a>
-</div>
-</section>
-</main>
-<footer class="main-footer">
-<div class="footer-content">
-<div class="footer-top">
-<div class="footer-brand">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-<span class="footer-brand-name">DeveloperBee</span>
-<p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-<span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
-</div>
-<div class="footer-links">
-<h3 id="footer-quick-links">Quick Links</h3>
-<ul>
-<li><a href="/">Home</a></li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a href="/blog">Blog</a></li>
-<li><a href="/privacy-policy">Privacy Policy</a></li>
-<li><a href="/terms">Terms of Service</a></li>
-<li><a href="/developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-our-expertise">Our Expertise</h3>
-<ul>
-<li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-<li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-<li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-<li><a href="/services/iot-edge-ai">Edge AI + IoT Systems</a></li>
-<li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-<li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-<li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-locations">Locations</h3>
-<ul>
-<li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-<li><a href="/geo/andheri">Andheri East</a></li>
-<li><a href="/geo/bandra">Bandra West</a></li>
-</ul>
-</div>
-<div class="footer-contact">
-<h3 id="footer-get-in-touch">Get in Touch</h3>
-<p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-<p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-<p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-<p>US · UK · Singapore · India</p>
-</div>
-</div>
-<div class="footer-bottom">
-<div class="footer-social social-links">
-<a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f"></span> Facebook</a>
-<a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter"></span> Twitter</a>
-<a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in"></span> LinkedIn</a>
-<a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github"></span> GitHub</a>
-<a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram"></span> Instagram</a>
-</div>
-<p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
-</div>
-</div>
-</footer>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Hi%20DeveloperBee,%20I%20saw%20the%20Grocery Delivery PWA%20case%20study%20and%20am%20interested%20in%20similar%20services." rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="#25D366" height="24" viewbox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-<script defer="" src="../static/beebot.js"></script>
-<script defer="" src="../static/ai-showcase.js"></script></body>
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/portfolio">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Grocery Delivery PWA</span>
+        </nav>
+        <h1>Sub-1.5s grocery PWA with UPI checkout and live ERP stock sync</h1>
+        <p class="bz-hero-lead">Built for Indian 4G networks, Grocery Delivery PWA pairs compressed under-90KB storefronts with Razorpay UPI intent flows, WhatsApp cart recovery, and atomic multi-warehouse Tally ERP inventory locks.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#workbench">Inspect storefront &amp; ERP flows</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a 30-min architecture audit</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/photo/proj-grocery-delivery-pwa.webp" alt="System architecture blueprint for Grocery Delivery PWA showing Storefront Speed, Checkout and UPI Flow, and Inventory and ERP Sync" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Grocery Delivery PWA architecture across edge-cached catalog pages, UPI intent checkout, and Tally ERP sync.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">&lt; 1.5s LCP</span>
+        <span class="bz-stat-lbl">Indian 4G mobile load target</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">&lt; 90KB WebP</span>
+        <span class="bz-stat-lbl">Compressed catalog media budget</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">UPI + WhatsApp</span>
+        <span class="bz-stat-lbl">1-tap checkout &amp; cart recovery</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Tally + ERP</span>
+        <span class="bz-stat-lbl">Multi-hub stock lock &amp; GST push</span>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why sub-1.5s PWAs and UPI intent win Indian grocery</h2>
+        <p>Published India quick-commerce, NPCI UPI, and mobile PWA benchmarks, 2025 to 2026</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">India quick-commerce &amp; mobile checkout signals</h3>
+          <p class="bz-chart-sub">Share of digital payments, mobile-web demand, and checkout conversion drivers (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart comparing UPI share of digital payments at 84 percent, India mobile web commerce traffic at 75 to 85 percent, Tier-1 quick commerce prepaid penetration at 70 to 80 percent, and groceries share of quick commerce at 62 percent">
+            <line x1="170" y1="20" x2="520" y2="20" stroke="var(--bz-line)" stroke-width="1"/>
+            <line x1="170" y1="185" x2="520" y2="185" stroke="var(--bz-line-strong)" stroke-width="1"/>
+            <line x1="257" y1="20" x2="257" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="345" y1="20" x2="345" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="432" y1="20" x2="432" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="158" y="48" text-anchor="end" fill="var(--bz-text)" font-family="IBM Plex Sans, sans-serif" font-size="13">UPI payment share</text>
+            <rect x="170" y="34" width="294" height="20" rx="4" fill="var(--bz-accent)"/>
+            <text x="454" y="49" text-anchor="end" fill="var(--bz-bg)" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500">84%</text>
+
+            <text x="158" y="88" text-anchor="end" fill="var(--bz-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Mobile web traffic</text>
+            <rect x="170" y="74" width="280" height="20" rx="4" fill="var(--bz-positive)"/>
+            <text x="458" y="89" fill="var(--bz-text)" font-family="IBM Plex Mono, monospace" font-size="11">75 to 85%</text>
+
+            <text x="158" y="128" text-anchor="end" fill="var(--bz-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Tier-1 UPI prepaid</text>
+            <rect x="170" y="114" width="262" height="20" rx="4" fill="var(--bz-warning)"/>
+            <text x="440" y="129" fill="var(--bz-text)" font-family="IBM Plex Mono, monospace" font-size="11">70 to 80%</text>
+
+            <text x="158" y="168" text-anchor="end" fill="var(--bz-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Grocery order share</text>
+            <rect x="170" y="154" width="217" height="20" rx="4" fill="var(--bz-raised-hover)"/>
+            <text x="395" y="169" fill="var(--bz-text-2)" font-family="IBM Plex Mono, monospace" font-size="11">~62%</text>
+
+            <text x="170" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="257" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="345" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="432" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: NPCI &amp; Ministry of Finance UPI FY2025-26 release (241.6B transactions worth ₹314 lakh Cr), IMARC / Mordor Intelligence India Quick Commerce 2025-2026 reports, and mobile PWA Core Web Vitals studies.</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Sub-1.5s PWA uplift</span>
+              <span class="bz-metric-val">+20 to 40%</span>
+            </div>
+            <span class="bz-metric-desc">Shifting from the ~4s retail mobile average to sub-1.5s cached PWA loads lifts conversion 20 to 40% and cuts bounce rates by 30 to 50%.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">1-tap UPI abandonment</span>
+              <span class="bz-metric-val">&lt; 5%</span>
+            </div>
+            <span class="bz-metric-desc">Deep-linked UPI intent flows keep checkout drop-off under 5%, compared to 15 to 20% abandonment on OTP card gateways.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">India Q-commerce scale</span>
+              <span class="bz-metric-val">$12.5 to 13B</span>
+            </div>
+            <span class="bz-metric-desc">FY2025-26 quick-commerce market value across 4,500+ dark stores, with 86% of retail UPI transactions under ₹500.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Storefront, UPI &amp; ERP sync workbench</h2>
+        <p>Filter illustrative execution logs across edge catalog caching, UPI intent checkout, and Tally inventory sync.</p>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter PWA workflows by module">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all" aria-pressed="true">All flows</button>
+          <button type="button" class="ph-pill-btn" data-filter="storefront" aria-pressed="false">Storefront PWA</button>
+          <button type="button" class="ph-pill-btn" data-filter="checkout" aria-pressed="false">Checkout &amp; UPI</button>
+          <button type="button" class="ph-pill-btn" data-filter="erp" aria-pressed="false">Inventory &amp; ERP</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search pincode, SKU, UPI, or Tally..." aria-label="Search grocery PWA workflows"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th scope="col">Workflow / Route</th>
+                <th scope="col">Budget / Telemetry</th>
+                <th scope="col">State</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody id="wbTableBody">
+              <tr class="is-active" data-id="catalog-400059">
+                <td class="bz-mono">400059-andheri-hub</td>
+                <td class="bz-mono">1.1s LCP · 78KB WebP</td>
+                <td><span class="bz-outcome-good">SW cache hit</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="catalog-400059">Inspect</button></td>
+              </tr>
+              <tr data-id="offline-cart">
+                <td class="bz-mono">offline-cart-queue</td>
+                <td class="bz-mono">0ms shell · IndexedDB</td>
+                <td><span class="bz-outcome-good">4G resilient</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="offline-cart">Inspect</button></td>
+              </tr>
+              <tr data-id="upi-intent-540">
+                <td class="bz-mono">upi-intent-gpay-540</td>
+                <td class="bz-mono">3.2s PIN · ₹540</td>
+                <td><span class="bz-outcome-good">Prepaid OK</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="upi-intent-540">Inspect</button></td>
+              </tr>
+              <tr data-id="wa-cart-ping">
+                <td class="bz-mono">wa-recovery-cod-982</td>
+                <td class="bz-mono">12m idle · ₹685</td>
+                <td><span class="bz-outcome-drop">Cart stalled</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="wa-cart-ping">Inspect</button></td>
+              </tr>
+              <tr data-id="darkstore-lock">
+                <td class="bz-mono">stock-lock-sku418</td>
+                <td class="bz-mono">14ms lock · 3 hubs</td>
+                <td><span class="bz-outcome-accent">Atomic hold</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="darkstore-lock">Inspect</button></td>
+              </tr>
+              <tr data-id="tally-gst-push">
+                <td class="bz-mono">tally-gst-inv-904</td>
+                <td class="bz-mono">HSN 0401 · 5% GST</td>
+                <td><span class="bz-outcome-good">ERP synced</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="tally-gst-push">Inspect</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div id="wbDetailContent">
+            <div class="bz-transcript-head">
+              <strong>400059-andheri-hub · Storefront Speed</strong>
+              <span>Service Worker · SW cache hit</span>
+            </div>
+            <div class="bz-turns">
+              <div class="gd-detail-meta">
+                <div class="gd-meta-cell">
+                  <span class="gd-meta-lbl">4G Mobile LCP</span>
+                  <span class="gd-meta-val">1.12s (target &lt; 1.5s)</span>
+                </div>
+                <div class="gd-meta-cell">
+                  <span class="gd-meta-lbl">Payload Budget</span>
+                  <span class="gd-meta-val">78KB WebP + JSON-LD</span>
+                </div>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">Trace 01 · Pincode-scoped edge render</span>
+                <p>Served Andheri East dairy and produce catalog straight from Service Worker App Shell cache while revalidating live shelf stock in 42ms over HTTP/2.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who">Storefront event payload (illustrative)</span>
+                <pre class="gd-code-block">{"route":"/hub/400059/dairy","lcp_ms":1120,"webp_kb":78,"sw_cache":"stale-while-revalidate","schema_jsonld":"Product+Offer","cls":0.00}</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="optStatus" data-opt-status="idle">Ready · 400059 edge cache warm</span>
+            <button type="button" class="ph-opt-btn" id="optActionBtn">Run Lighthouse budget check</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="architecture" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">How Grocery Delivery PWA is structured</h2>
+        <p>Three production modules deployed with least-privilege RBAC, HTTPS/CSP, and 100% client code ownership</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>Storefront speed &amp; offline shell</h3>
+          <p>Delivers compressed under-90KB WebP catalog assets, Service Worker caching, and Schema.org Product JSON-LD so 4G mobile shoppers hit sub-1.5s LCP with zero layout shift.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>UPI intent &amp; WhatsApp recovery</h3>
+          <p>Connects Razorpay UPI deep-linking for sub-4-second prepaid checkout alongside COD verification webhooks and automated WhatsApp cart and refill reminders.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Multi-warehouse ERP &amp; Tally sync</h3>
+          <p>Enforces atomic dark-store stock locks to eliminate oversell cancellations while pushing GST-compliant invoices directly into Tally and PostgreSQL ledgers.</p>
+        </div>
+      </div>
+      <div class="gd-stack-row" aria-label="Core engineering stack">
+        <span class="gd-stack-pill">React + Next.js PWA</span>
+        <span class="gd-stack-pill">Python</span>
+        <span class="gd-stack-pill">Node.js</span>
+        <span class="gd-stack-pill">PostgreSQL</span>
+        <span class="gd-stack-pill">Docker</span>
+        <span class="gd-stack-pill">AWS</span>
+        <span class="gd-stack-pill">Razorpay UPI</span>
+        <span class="gd-stack-pill">Tally ERP Sync</span>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Replacing slow grocery scripts or manual stock sheets?</h2>
+          <p>Delivered on 40/30/30 milestones starting with a Week-1 staging sandbox and full GitHub repository handover.</p>
+        </div>
+        <div class="bz-hero-actions gd-cta-actions">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a 30-min audit</a>
+          <a class="bz-btn-secondary" href="/pricing">View pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var FLOWS = [
+        {
+          id: 'catalog-400059',
+          category: 'storefront',
+          route: '400059-andheri-hub',
+          telemetry: '1.1s LCP · 78KB WebP',
+          statusText: 'SW cache hit',
+          statusClass: 'bz-outcome-good',
+          title: '400059-andheri-hub · Storefront Speed',
+          metaRight: 'Service Worker · SW cache hit',
+          labelA: '4G Mobile LCP',
+          valA: '1.12s (target < 1.5s)',
+          labelB: 'Payload Budget',
+          valB: '78KB WebP + JSON-LD',
+          traceLabel: 'Trace 01 · Pincode-scoped edge render',
+          summary: 'Served Andheri East dairy and produce catalog straight from Service Worker App Shell cache while revalidating live shelf stock in 42ms over HTTP/2.',
+          payload: '{"route":"/hub/400059/dairy","lcp_ms":1120,"webp_kb":78,"sw_cache":"stale-while-revalidate","schema_jsonld":"Product+Offer","cls":0.00}',
+          actionLabel: 'Run Lighthouse budget check',
+          pendingText: 'Auditing 4G bundle & WebP budget...',
+          confirmedText: 'Passed · 1.12s LCP, 78KB WebP, CLS 0.00',
+          readyText: 'Ready · 400059 edge cache warm'
+        },
+        {
+          id: 'offline-cart',
+          category: 'storefront',
+          route: 'offline-cart-queue',
+          telemetry: '0ms shell · IndexedDB',
+          statusText: '4G resilient',
+          statusClass: 'bz-outcome-good',
+          title: 'offline-cart-queue · Background Sync',
+          metaRight: 'IndexedDB · 4G resilient',
+          labelA: 'App Shell Boot',
+          valA: '0ms network dependency',
+          labelB: 'Offline Queue',
+          valB: '4 SKU mutations flushed',
+          traceLabel: 'Trace 02 · Patchy cellular tunnel recovery',
+          summary: 'Persisted shopper basket changes locally in IndexedDB during a 4G dead zone and automatically replayed the diff once connectivity resumed.',
+          payload: '{"manifest":"grocery-pwa-v2","indexeddb_ops":4,"bg_sync_tag":"cart-reconcile","reconnect_ms":310,"cart_preserved":true}',
+          actionLabel: 'Simulate offline cart sync',
+          pendingText: 'Flushing queued IndexedDB cart ops...',
+          confirmedText: 'Synced · 4 basket updates reconciled cleanly',
+          readyText: 'Ready · Background Sync registered'
+        },
+        {
+          id: 'upi-intent-540',
+          category: 'checkout',
+          route: 'upi-intent-gpay-540',
+          telemetry: '3.2s PIN · ₹540',
+          statusText: 'Prepaid OK',
+          statusClass: 'bz-outcome-good',
+          title: 'upi-intent-gpay-540 · 1-Tap UPI Flow',
+          metaRight: 'Razorpay Intent · Prepaid OK',
+          labelA: 'Intent Handoff',
+          valA: '3.2s to UPI PIN prompt',
+          labelB: 'Basket Settlement',
+          valB: '₹540 prepaid · 0 OTPs',
+          traceLabel: 'Trace 03 · Deep-link UPI webhook capture',
+          summary: 'Triggered GPay UPI deep-link directly from sticky cart drawer without card forms or SMS OTP delays, confirming order capture via signed webhook.',
+          payload: '{"order_id":"ord_gdp_88412","amount_inr":540,"rail":"razorpay_upi_intent","psp":"gpay","handoff_sec":3.2,"webhook_verified":true}',
+          actionLabel: 'Verify UPI webhook signature',
+          pendingText: 'Verifying HMAC-SHA256 payment webhook...',
+          confirmedText: 'Confirmed · ₹540 UPI payment captured & verified',
+          readyText: 'Ready · Razorpay UPI intent active'
+        },
+        {
+          id: 'wa-cart-ping',
+          category: 'checkout',
+          route: 'wa-recovery-cod-982',
+          telemetry: '12m idle · ₹685',
+          statusText: 'Cart stalled',
+          statusClass: 'bz-outcome-drop',
+          title: 'wa-recovery-cod-982 · Cart & COD Ping',
+          metaRight: 'WhatsApp Trigger · Cart stalled',
+          labelA: 'Abandonment Rule',
+          valA: '12m idle + COD check',
+          labelB: 'Recovery Channel',
+          valB: 'Signed WhatsApp deep-link',
+          traceLabel: 'Trace 04 · Automated cart & COD verification',
+          summary: 'Detected unconfirmed ₹685 COD basket idle for 12 minutes; queued a single-tap WhatsApp confirmation with instant UPI switch incentive.',
+          payload: '{"session":"sess_400053_982","cart_inr":685,"idle_min":12,"payment_mode":"cod_pending","whatsapp_template":"cart_upi_nudge_v1"}',
+          actionLabel: 'Dispatch WhatsApp recovery ping',
+          pendingText: 'Sending signed WhatsApp recovery link...',
+          confirmedText: 'Dispatched · Customer converted COD to UPI prepaid',
+          readyText: 'Waiting · 12m idle basket flagged'
+        },
+        {
+          id: 'darkstore-lock',
+          category: 'erp',
+          route: 'stock-lock-sku418',
+          telemetry: '14ms lock · 3 hubs',
+          statusText: 'Atomic hold',
+          statusClass: 'bz-outcome-accent',
+          title: 'stock-lock-sku418 · Multi-Warehouse Lock',
+          metaRight: 'PostgreSQL + Redis · Atomic hold',
+          labelA: 'Lock Latency',
+          valA: '14ms across 3 dark stores',
+          labelB: 'Oversell Guard',
+          valB: '0 duplicate reservations',
+          traceLabel: 'Trace 05 · Concurrent checkout stock reservation',
+          summary: 'Acquired a 5-minute TTL atomic inventory lock on SKU-418 at the Bandra West dark store while preventing concurrent carts from overselling the final 2 units.',
+          payload: '{"sku":"SKU-418-AMUL-1L","hub_primary":"bandra_west_02","qty_locked":2,"ttl_sec":300,"lock_ms":14,"oversell_blocked":true}',
+          actionLabel: 'Verify multi-hub stock lock',
+          pendingText: 'Probing 3 dark-store stock ledgers...',
+          confirmedText: 'Locked · 2 units reserved with zero conflict',
+          readyText: 'Ready · 3 dark-store ledgers synced'
+        },
+        {
+          id: 'tally-gst-push',
+          category: 'erp',
+          route: 'tally-gst-inv-904',
+          telemetry: 'HSN 0401 · 5% GST',
+          statusText: 'ERP synced',
+          statusClass: 'bz-outcome-good',
+          title: 'tally-gst-inv-904 · Auto GST & Tally Push',
+          metaRight: 'Tally Prime · ERP synced',
+          labelA: 'Ledger Bridge',
+          valA: 'Scoped RBAC Tally XML push',
+          labelB: 'Tax Compliance',
+          valB: 'HSN split + immutable log',
+          traceLabel: 'Trace 06 · Post-delivery ERP reconciliation',
+          summary: 'Generated itemized GST voucher on delivery confirmation and pushed the signed XML payload into Tally Prime without manual CSV exports.',
+          payload: '{"invoice":"INV-2026-0904","hsn_codes":["0401","1006"],"gst_inr":25.71,"tally_voucher":"Sales_Hub_01","rbac_scope":"erp:write_invoice"}',
+          actionLabel: 'Re-test Tally XML push',
+          pendingText: 'Validating Tally Prime voucher schema...',
+          confirmedText: 'Synced · Voucher INV-2026-0904 posted to Tally',
+          readyText: 'Ready · Tally ERP bridge connected'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var activeId = FLOWS[0].id;
+
+      var tableBody = document.getElementById('wbTableBody');
+      var detailContent = document.getElementById('wbDetailContent');
+      var searchInput = document.getElementById('wbSearch');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+      var optBtn = document.getElementById('optActionBtn');
+      var optStatus = document.getElementById('optStatus');
+
+      function escapeHTML(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function getFilteredFlows() {
+        var q = searchQuery.trim().toLowerCase();
+        return FLOWS.filter(function (item) {
+          var matchesFilter = activeFilter === 'all' || item.category === activeFilter;
+          if (!matchesFilter) return false;
+          if (!q) return true;
+          var haystack = [
+            item.route,
+            item.telemetry,
+            item.statusText,
+            item.title,
+            item.summary,
+            item.payload
+          ].join(' ').toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function buildDetailHTML(item) {
+        return (
+          '<div class="bz-transcript-head">' +
+            '<strong>' + escapeHTML(item.title) + '</strong>' +
+            '<span>' + escapeHTML(item.metaRight) + '</span>' +
+          '</div>' +
+          '<div class="bz-turns">' +
+            '<div class="gd-detail-meta">' +
+              '<div class="gd-meta-cell">' +
+                '<span class="gd-meta-lbl">' + escapeHTML(item.labelA) + '</span>' +
+                '<span class="gd-meta-val">' + escapeHTML(item.valA) + '</span>' +
+              '</div>' +
+              '<div class="gd-meta-cell">' +
+                '<span class="gd-meta-lbl">' + escapeHTML(item.labelB) + '</span>' +
+                '<span class="gd-meta-val">' + escapeHTML(item.valB) + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="bz-turn">' +
+              '<span class="bz-turn-who bz-turn-who--bot">' + escapeHTML(item.traceLabel) + '</span>' +
+              '<p>' + escapeHTML(item.summary) + '</p>' +
+            '</div>' +
+            '<div class="bz-turn">' +
+              '<span class="bz-turn-who">Workflow event payload (illustrative)</span>' +
+              '<pre class="gd-code-block">' + escapeHTML(item.payload) + '</pre>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+
+      function resetFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        filterBtns.forEach(function (btn) {
+          var isAll = btn.getAttribute('data-filter') === 'all';
+          btn.classList.toggle('is-active', isAll);
+          btn.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        activeId = FLOWS[0].id;
+        renderWorkbench(true);
+      }
+
+      function syncOptimisticBar(item) {
+        if (!optBtn || !optStatus) return;
+        if (!item) {
+          optBtn.disabled = true;
+          optBtn.textContent = 'Run workflow check';
+          optStatus.setAttribute('data-opt-status', 'idle');
+          optStatus.textContent = 'No workflow selected';
+          return;
+        }
+        optBtn.disabled = false;
+        optBtn.textContent = item.actionLabel;
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = item.readyText;
+      }
+
+      function renderWorkbench(useSkeleton) {
+        var filtered = getFilteredFlows();
+
+        if (filtered.length === 0) {
+          tableBody.innerHTML =
+            '<tr class="gd-empty-row">' +
+              '<td colspan="4">No grocery PWA workflows match the current filter or search.</td>' +
+            '</tr>';
+          syncOptimisticBar(null);
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            window.ProjectHome.renderEmptyState(detailContent, {
+              title: 'No matching PWA workflows',
+              message: 'Try clearing your search query or switching back to All flows to inspect storefront, UPI, and ERP logs.',
+              actionLabel: 'Reset filters',
+              onReset: resetFilters
+            });
+          }
+          return;
+        }
+
+        var selected = filtered.find(function (r) { return r.id === activeId; }) || filtered[0];
+        activeId = selected.id;
+
+        tableBody.innerHTML = filtered.map(function (item) {
+          var rowClass = item.id === activeId ? ' class="is-active"' : '';
+          return (
+            '<tr' + rowClass + ' data-id="' + escapeHTML(item.id) + '">' +
+              '<td class="bz-mono">' + escapeHTML(item.route) + '</td>' +
+              '<td class="bz-mono">' + escapeHTML(item.telemetry) + '</td>' +
+              '<td><span class="' + escapeHTML(item.statusClass) + '">' + escapeHTML(item.statusText) + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn" data-select="' + escapeHTML(item.id) + '">Inspect</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        syncOptimisticBar(selected);
+
+        if (useSkeleton && window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(detailContent, function () {
+            return buildDetailHTML(selected);
+          }, 160);
+        } else {
+          detailContent.innerHTML = buildDetailHTML(selected);
+        }
+      }
+
+      tableBody.addEventListener('click', function (e) {
+        var row = e.target.closest('tr[data-id]');
+        if (!row) return;
+        var id = row.getAttribute('data-id');
+        if (!id || id === activeId) return;
+        activeId = id;
+        renderWorkbench(true);
+      });
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle('is-active', active);
+            other.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          renderWorkbench(true);
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          searchQuery = searchInput.value || '';
+          renderWorkbench(true);
+        });
+      }
+
+      if (optBtn && optStatus) {
+        optBtn.addEventListener('click', function () {
+          var selected = FLOWS.find(function (r) { return r.id === activeId; });
+          if (!selected) return;
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              optBtn,
+              optStatus,
+              selected.pendingText,
+              selected.confirmedText
+            );
+          }
+        });
+      }
+    })();
+  </script>
+</body>
 </html>

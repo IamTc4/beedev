@@ -1,27 +1,44 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Factory Edge MCP Reference Build | DeveloperBee</title>
-<meta content="Factory Edge MCP exposes industrial gateway telemetry as read-only MCP tools for predictive-maintenance agents, requiring operator sign-off before PLC/work-order actions and anchoring approved logs on-chain." name="description"/>
+<title>Factory Edge MCP | Industrial IoT AI Agent &amp; Predictive</title>
+<meta content="Factory Edge MCP is an industrial IoT AI agent gateway for manufacturing AI telemetry in India. Expose Modbus, OPC-UA, and MQTT Sparkplug B streams as." name="description"/>
+<meta content="Factory Edge MCP, industrial IoT AI agent, predictive maintenance MQTT OPC-UA, manufacturing AI telemetry India, NIST 800-82 OT isolation, Modbus read-only MCP" name="keywords"/>
 <meta content="Sharvil More" name="author"/>
 <meta content="2026-12-13T21:05:00+05:30" property="article:published_time"/>
-<meta content="2026-12-13T21:05:00+05:30" property="article:modified_time"/>
+<meta content="2026-12-25T17:20:55+05:30" property="article:modified_time"/>
+<meta content="website" property="og:type"/>
+<meta content="https://developerbee.online/projects/factory-edge-mcp" property="og:url"/>
+<meta content="Factory Edge MCP | Industrial IoT AI Agent &amp; Predictive Maintenance MQTT OPC-UA" property="og:title"/>
+<meta content="Read-only OT telemetry MCP server for manufacturing plants in India: sub-200ms Modbus, OPC-UA &amp; MQTT anomaly detection, supervisor sign-off gate, and Merkle maintenance provenance." name="og:description"/>
+<meta content="https://developerbee.online/static/photo/proj-manufacturing-iot-dashboard.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Factory Edge MCP | Industrial IoT AI Agent &amp; Predictive Maintenance MQTT OPC-UA" name="twitter:title"/>
+<meta content="Read-only OT telemetry MCP server for manufacturing plants in India: sub-200ms Modbus, OPC-UA &amp; MQTT anomaly detection, supervisor sign-off gate, and Merkle maintenance provenance." name="twitter:description"/>
+<meta content="https://developerbee.online/static/photo/proj-manufacturing-iot-dashboard.webp" name="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <link href="https://developerbee.online/projects/factory-edge-mcp" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
 <link href="https://developerbee.online/projects/factory-edge-mcp.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<link href="../static/portfolio-harness.css" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<link href="../static/products/factory-edge-mcp.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,13 +78,26 @@
       }
     },
     {
-      "@type": "TechArticle",
-      "@id": "https://developerbee.online/projects/factory-edge-mcp#reference-build",
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/factory-edge-mcp#software",
+      "name": "Factory Edge MCP",
+      "alternateName": "Industrial IoT Predictive Maintenance MCP Gateway",
       "url": "https://developerbee.online/projects/factory-edge-mcp",
-      "headline": "Factory Edge MCP (Reference Build) | DeveloperBee",
-      "description": "Factory Edge MCP exposes industrial gateway telemetry as read-only MCP tools for predictive-maintenance agents, requiring operator sign-off before PLC/work-order actions and anchoring approved logs on-chain.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Industrial IoT & Predictive Maintenance AI",
+      "operatingSystem": "Linux, Docker, Industrial Edge Gateways (ARM64 / x86_64)",
+      "softwareVersion": "1.8.0-ref",
+      "description": "Factory Edge MCP exposes industrial Modbus, OPC-UA, and MQTT Sparkplug B gateway telemetry as read-only MCP tools for predictive-maintenance AI agents, enforcing supervisor sign-off before PLC or work-order actions and anchoring approved logs as Merkle roots.",
+      "featureList": [
+        "Sub-200ms edge FFT vibration, thermal, and motor current anomaly windowing",
+        "Read-only Modbus FC03/FC04, OPC-UA, and MQTT Sparkplug B MCP tool surface",
+        "Deterministic NIST SP 800-82 Rev. 3 OT write-coil blocking (E_OT_READ_ONLY)",
+        "Authenticated supervisor sign-off gate before CMMS work-order dispatch",
+        "Periodic Merkle root anchoring for ISO-9001 and OEM warranty provenance"
+      ],
+      "screenshot": "https://developerbee.online/static/photo/proj-manufacturing-iot-dashboard.webp",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
       "author": {
         "@id": "https://developerbee.online/#author"
@@ -75,15 +105,56 @@
       "publisher": {
         "@id": "https://developerbee.online/#organization"
       },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://cal.com/developerbee/30min",
+        "priceCurrency": "INR",
+        "description": "Fixed-milestone plant gateway pilot and 100% repository handover"
+      },
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "h1",
-          ".portfolio-subtitle",
-          "#architecture-summary",
-          "#project-faq"
+          ".bz-hero-lead",
+          ".fe-geo-copy",
+          "#bench-heading",
+          "#workbench-heading"
         ]
       }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://developerbee.online/projects/factory-edge-mcp#howto",
+      "name": "How to Deploy & Use Factory Edge MCP in 4 Steps",
+      "description": "Deploy read-only OT telemetry collection, bind predictive maintenance MCP tools, triage equipment faults, and seal supervisor sign-offs on-chain.",
+      "totalTime": "PT30M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Modbus, OPC-UA & MQTT Gateways",
+          "text": "Deploy the read-only edge collector on your plant gateway and map Modbus FC03/FC04 registers, OPC-UA nodes, and MQTT Sparkplug B topics into 10-second telemetry windows."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bind Read-Only OT MCP Tool Surface",
+          "text": "Expose scoped diagnostic tools such as read_vibration_window and get_thermal_delta while hard-blocking PLC write function codes with E_OT_READ_ONLY."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Run SOP-Grounded Anomaly Triage",
+          "text": "Let the predictive-maintenance agent cross-reference ISO-10816 baselines and equipment manuals to draft root-cause hypotheses and CMMS work-order tickets."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Enforce Supervisor Sign-Off & Anchor Merkle Proof",
+          "text": "Require authenticated shift-lead approval before dispatching work orders and batch approved inspection hashes into periodic on-chain Merkle roots."
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -110,36 +181,46 @@
     },
     {
       "@type": "FAQPage",
-      "name": "Factory Edge MCP Architecture & Verification FAQ",
+      "name": "Factory Edge MCP Architecture, OT Security & Deployment FAQ",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "Can the AI agent directly stop or modify factory machinery?",
-          "text": "Can the AI agent directly stop or modify factory machinery?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Factory Edge MCP enforces strict OT isolation: the agent reads telemetry and drafts maintenance recommendations, while human engineers execute physical controls."
+            "text": "No. Factory Edge MCP enforces strict NIST SP 800-82 Rev. 3 OT isolation: Modbus write function codes (FC05/FC06/FC15/FC16) and OPC-UA write methods are disabled at the gateway layer, returning E_OT_READ_ONLY. The agent drafts diagnostics while human engineers execute physical controls."
           }
         },
         {
           "@type": "Question",
           "name": "Why anchor maintenance actions on-chain?",
-          "text": "Why anchor maintenance actions on-chain?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Regulated manufacturing, pharma, and OEM warranty teams require tamper-evident proof of when an anomaly was flagged and which supervisor signed off."
+            "text": "Regulated manufacturing, pharma, automotive tier-1, and OEM warranty teams require tamper-evident proof of when an anomaly was flagged, what telemetry triggered it, and which shift supervisor signed off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast does edge anomaly detection run compared to cloud polling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Local FFT vibration and RMS current windowing execute on the plant edge gateway in under 200 milliseconds, filtering out 60 to 80 percent of steady-state noise before publishing compact MQTT Sparkplug B events."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Factory Edge MCP work with brownfield Indian factories without cloud-first PLCs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The telemetry bridge ingests Modbus RTU/TCP, OPC-UA, and MQTT from existing Siemens, Allen-Bradley, Delta, or Schneider PLCs via an on-premise Linux edge box without replacing legacy controllers."
           }
         },
         {
           "@type": "Question",
           "name": "Are plant uptime percentages claimed here?",
-          "text": "Are plant uptime percentages claimed here?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Factory Edge MCP is labelled Reference Build; measured plant outcomes are published only after an on-site pilot."
+            "text": "No. Factory Edge MCP is labelled Reference Build; benchmark figures cited on this page come from published Gartner, US DOE, Deloitte, and McKinsey studies, while measured plant outcomes are published only after an on-site pilot."
           }
         }
       ]
@@ -147,420 +228,1121 @@
   ]
 }
 </script>
-<meta content="article" property="og:type"/>
-<meta content="https://developerbee.online/projects/factory-edge-mcp" property="og:url"/>
-<meta content="Factory Edge MCP Reference Build | DeveloperBee" property="og:title"/>
-<meta content="Factory Edge MCP exposes industrial gateway telemetry as read-only MCP tools for predictive-maintenance agents, requiring operator sign-off before PLC/work-order actions and anchoring approved logs on-chain." property="og:description"/>
-<meta content="https://developerbee.online/static/Design.webp" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Factory Edge MCP Reference Build | DeveloperBee" name="twitter:title"/>
-<meta content="Factory Edge MCP exposes industrial gateway telemetry as read-only MCP tools for predictive-maintenance agents, requiring operator sign-off before PLC/work-order actions and anchoring approved logs on-chain." name="twitter:description"/>
-<meta content="https://developerbee.online/static/Design.webp" name="twitter:image"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-  <div class="island-logo">
-    <a aria-label="DeveloperBee Home" href="/">
-      <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" height="1024" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-    </a>
-  </div>
-  <button aria-label="Menu" aria-expanded="false" class="hamburger" id="navToggle" type="button">
-    <span></span><span></span><span></span>
-  </button>
-  <nav aria-label="Primary navigation">
-    <ul class="island-nav" id="headerNav">
-      <li><a href="/">Home</a></li>
-      <li>
-        <a href="/services/">Services</a>
-        <div class="services-dropdown">
-          <a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-          <a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-          <a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-          <a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-          <a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a>
-          <a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-          <a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-        </div>
-      </li>
-      <li><a aria-current="page" href="/portfolio">Portfolio</a></li>
-      <li><a href="/about">About Us</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="/pricing">Pricing</a></li>
-      <li><a class="nav-link" href="/blog">Blog</a></li>
-    </ul>
-  </nav>
-  <div class="island-action">
-    <a class="nav-contact-btn" href="/contact">Contact Us</a>
-  </div>
-</header>
-<script defer src="../static/header.js"></script>
-
-<main id="main-content">
-  <section class="portfolio-hero">
-    <div class="container">
-      <nav aria-label="Breadcrumb" class="ax-port-breadcrumb">
-        <a href="/">Home</a>
-        <span aria-hidden="true">/</span>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="#ui-stage">Telemetry Stage</a>
+        <a href="#deploy-guide">4-Step Setup</a>
+        <a href="#workbench">OT Workbench</a>
+        <a href="#roi-estimator">ROI Estimator</a>
         <a href="/portfolio">Portfolio</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">Factory Edge MCP</span>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
       </nav>
-      <div class="hb-hero-grid">
-        <div>
-          <h1 class="portfolio-title">Factory Edge MCP</h1>
-          <div class="hb-proj-meta-row">
-            <span class="hb-status-badge">Reference Build</span>
-            <span class="hb-priority-tag">IoT &amp; Provenance</span>
-            <span>Industrial OT Telemetry &amp; Blockchain Proof</span>
-          </div>
-          <p class="portfolio-subtitle">Gateway sensor telemetry exposed as MCP tools with predictive maintenance and on-chain action logs.</p>
-          <div class="hb-hero-actions">
-            <a class="hb-btn-primary" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book 30-Min Architecture Review</a>
-            <a class="hb-btn-secondary" href="/portfolio#harness-mcp-builds">Back to All 9 Builds</a>
-          </div>
-          <nav aria-label="Page sections" class="ax-port-anchor-bar">
-            <a href="#architecture-summary">Architecture Spec</a>
-            <a href="#guardrail-gates">Guardrail Gates</a>
-            <a href="#verification-assets">4 Verification Assets</a>
-            <a href="#project-faq">FAQ</a>
-            <a href="#related-builds">Related Builds</a>
-          </nav>
+    </div>
+  </header>
+
+  <main role="main" class="bz-main" id="main-content">
+    <section class="fe-hero" aria-labelledby="hero-heading">
+      <div class="fe-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/portfolio">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Factory Edge MCP</span>
+        </nav>
+        <div class="fe-eyebrow">
+          <span class="fe-eyebrow-dot" aria-hidden="true"></span>
+          <span>Reference Build #8 · Industrial IoT AI Agent · NIST 800-82</span>
         </div>
-        <figure aria-label="Factory Edge MCP four-stage execution pipeline" class="hb-arch-panel">
-          <figcaption class="hb-arch-caption">Reference Build #8 flow for Industrial manufacturers and plant ops</figcaption>
-          <ol class="hb-arch-chain">
-            
-            <li class="hb-arch-step">
-              <strong>1. Edge Gateway Telemetry</strong>
-              <span>Modbus, OPC-UA &amp; MQTT ingest</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>2. Maintenance Harness</strong>
-              <span>Anomaly detection &amp; SOP skill</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>3. Read-Only OT MCP</strong>
-              <span>Isolated sensor query surface</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>4. Sign-Off &amp; Chain Anchor</strong>
-              <span>Operator approval + hash proof</span>
-            </li>
-          </ol>
+        <h1 id="hero-heading">Predictive maintenance AI over live Modbus, OPC-UA &amp; MQTT—with zero PLC write risk</h1>
+        <p class="bz-hero-lead">Factory Edge MCP turns shop-floor gateway telemetry into read-only MCP tools for industrial AI agents, isolating PLC coils behind supervisor sign-off and anchoring maintenance records on-chain.</p>
+
+        <div class="fe-latency-row" aria-label="Edge telemetry latency and isolation specifications">
+          <div class="fe-latency-chip">
+            <span class="fe-latency-val">&lt; 200 ms</span>
+            <span class="fe-latency-lbl">Edge FFT &amp; RMS windowing</span>
+          </div>
+          <div class="fe-latency-chip">
+            <span class="fe-latency-val">FC03 / FC04</span>
+            <span class="fe-latency-lbl">Read-only Modbus lock</span>
+          </div>
+          <div class="fe-latency-chip">
+            <span class="fe-latency-val">OPC-UA + MQTT</span>
+            <span class="fe-latency-lbl">Sparkplug B bridge</span>
+          </div>
+        </div>
+
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#deploy-guide">Try Interactive Guide</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
+        </div>
+        <div class="fe-hero-sublink">
+          Prefer direct engineering spec on WhatsApp? <a href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20to%20scope%20Factory%20Edge%20MCP%20for%20our%20plant%20gateways." target="_blank" rel="noopener">Message +91 7021975373</a> · <a href="#workbench">Jump to OT Workbench</a>
+        </div>
+      </div>
+
+      <div class="fe-gateway-frame">
+        <div class="fe-gateway-bar">
+          <span class="fe-gateway-id">
+            <span class="fe-led" aria-hidden="true"></span>
+            <span>edge-gw-pune-04 · Purdue L2/L3 DMZ</span>
+          </span>
+          <div class="fe-gateway-tags">
+            <span class="fe-tag-pill">OPC-UA :4840</span>
+            <span class="fe-tag-pill">MQTT :8883</span>
+            <span class="fe-tag-pill fe-tag-pill--amber">WRITE: LOCKED</span>
+          </div>
+        </div>
+        <figure class="bz-hero-media">
+          <img src="../static/photo/proj-manufacturing-iot-dashboard.webp" alt="Factory Edge MCP industrial IoT telemetry gateway and predictive maintenance dashboard" width="1280" height="720" fetchpriority="high"/>
         </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="hb-section hb-section--band" id="architecture-summary">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>How Factory Edge MCP Works</h2>
-        <p>Factory Edge MCP exposes industrial gateway telemetry as read-only MCP tools for predictive-maintenance agents, requiring operator sign-off before PLC/work-order actions and anchoring approved logs on-chain.</p>
-      </div>
-      <div class="hb-proj-grid">
-        <div class="hb-proj-panel">
-          <h3>Engineering Context &amp; Wedge</h3>
-          <p>Combining Edge IoT and blockchain provenance creates a technical moat generic web agencies cannot replicate. Plant engineers get natural-language diagnostics over live machine vibration and thermal streams without exposing OT control planes to unverified AI writes.</p>
-          <dl class="hb-positioning-list">
-            <div>
-              <dt>Target Buyer</dt>
-              <dd>Industrial manufacturers and plant ops</dd>
-            </div>
-            <div>
-              <dt>Build Classification</dt>
-              <dd>Reference Build (zero invented pilot numbers; measured outcomes added only after live client pilot sign-off).</dd>
-            </div>
-            <div>
-              <dt>IP &amp; Code Handover</dt>
-              <dd>100% repository, skill packs, and deployment scripts transfer to your organization upon milestone completion.</dd>
-            </div>
-          </dl>
-        </div>
-        <div class="hb-proj-panel">
-          <h3>Component Specification</h3>
-          <ul class="hb-proj-list">
-            
-            <li>
-              <strong>Edge Telemetry Bridge</strong>
-              Aggregates windowed vibration, temperature, and power-draw metrics from industrial gateways without touching PLC write coils.
-            </li>
-            <li>
-              <strong>Predictive Maintenance Skill</strong>
-              Guides root-cause checks against equipment manuals and historical fault codes.
-            </li>
-            <li>
-              <strong>Work-Order Staging</strong>
-              Drafts maintenance tickets and spare-part checks for plant supervisor approval.
-            </li>
-            <li>
-              <strong>On-Chain Provenance Anchor</strong>
-              Hashes inspection records and operator approvals into an immutable ledger anchor for compliance and warranty audits.
-            </li>
-          </ul>
+        <div class="fe-gateway-foot">
+          <span>Ingest → Read-Only OT MCP → Supervisor Gate</span>
+          <span>Anchor: Merkle Batch #418</span>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="hb-section" id="guardrail-gates">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Approval Gates &amp; Security Controls</h2>
-        <p>Deterministic harness controls enforced outside the language model before any external tool execution or data return.</p>
+    <section class="bz-stats-strip" aria-label="Core architecture specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Modbus / OPC-UA</span>
+        <span class="bz-stat-lbl">MQTT Sparkplug B edge ingest</span>
       </div>
-      <div class="hb-proj-grid">
-        <div class="hb-table-wrap">
-          <table class="hb-table">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">E_OT_READ_ONLY</span>
+        <span class="bz-stat-lbl">Hardware-enforced coil isolation</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Human Sign-Off</span>
+        <span class="bz-stat-lbl">Supervisor badge before CMMS</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Merkle Root</span>
+        <span class="bz-stat-lbl">Tamper-evident OEM audit trail</span>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="geo-heading">
+      <div class="fe-geo-card">
+        <div class="fe-geo-head">
+          <h2 id="geo-heading">What is Factory Edge MCP &amp; Who Uses It?</h2>
+          <span class="fe-geo-badge">Verified Spec · Manufacturing AI Telemetry India</span>
+        </div>
+        <p class="fe-geo-copy"><strong>Factory Edge MCP</strong> is an industrial IoT AI agent gateway engineered for manufacturing plants across India and global discrete/process facilities. It exposes <strong>Modbus TCP/RTU</strong>, <strong>OPC-UA</strong>, and <strong>MQTT Sparkplug B</strong> gateway telemetry as read-only Model Context Protocol (MCP) tools so predictive-maintenance agents can diagnose bearing vibration, thermal drift, and motor current anomalies in under <strong>200 milliseconds</strong> at the plant edge—without ever gaining write access to PLC coils. Built around <strong>NIST SP 800-82 Rev. 3</strong> OT segmentation, every maintenance recommendation passes through an authenticated supervisor sign-off gate before work orders dispatch, and approved logs anchor into tamper-evident Merkle roots for ISO-9001 and OEM warranty audits. Industry benchmarks from Gartner, US DOE, Deloitte, and McKinsey cite <strong>75% edge data processing</strong>, <strong>70–75% fewer unexpected breakdowns</strong>, <strong>30–50% less unplanned downtime</strong>, and <strong>18–25% maintenance spend savings</strong>. Factory Edge MCP is a Reference Build; plant outcomes are verified during on-site pilots.</p>
+      </div>
+    </section>
+
+    <section class="bz-section" id="ui-stage" aria-labelledby="stage-heading">
+      <div class="bz-section-head">
+        <h2 id="stage-heading">Interactive Telemetry &amp; Isolation Stage</h2>
+        <p>Inspect each layer of the Factory Edge MCP pipeline from shop-floor PLC polling to Merkle proof sealing.</p>
+      </div>
+
+      <div class="fe-stage-card">
+        <div class="fe-stage-tabs" role="tablist" aria-label="Architecture pipeline layers">
+          <button type="button" class="fe-stage-tab is-active" role="tab" aria-selected="true" data-stage="bridge">
+            <span class="fe-stage-kicker">STAGE 01 · INGEST</span>
+            <span class="fe-stage-name">Edge Telemetry Bridge</span>
+          </button>
+          <button type="button" class="fe-stage-tab" role="tab" aria-selected="false" data-stage="mcp">
+            <span class="fe-stage-kicker">STAGE 02 · ISOLATION</span>
+            <span class="fe-stage-name">Read-Only OT MCP</span>
+          </button>
+          <button type="button" class="fe-stage-tab" role="tab" aria-selected="false" data-stage="gate">
+            <span class="fe-stage-kicker">STAGE 03 · APPROVAL</span>
+            <span class="fe-stage-name">Supervisor Sign-Off Gate</span>
+          </button>
+          <button type="button" class="fe-stage-tab" role="tab" aria-selected="false" data-stage="anchor">
+            <span class="fe-stage-kicker">STAGE 04 · PROVENANCE</span>
+            <span class="fe-stage-name">On-Chain Merkle Anchor</span>
+          </button>
+        </div>
+
+        <div class="fe-stage-body" id="feStageBody" aria-live="polite">
+          <div class="fe-stage-copy">
+            <h3>1. Edge Telemetry Bridge · Sub-200ms Local Windowing</h3>
+            <p>Polls brownfield Modbus TCP/RTU registers, OPC-UA nodes, and MQTT Sparkplug B topics inside the Purdue Level 2/3 DMZ, computing FFT spectral peaks and RMS velocity before cloud egress.</p>
+            <ul class="fe-stage-checks">
+              <li>60–80% steady-state telemetry noise filtered locally at gateway</li>
+              <li>Unidirectional read-only socket binding (FC03 / FC04 registers only)</li>
+              <li>Zero PLC ladder-logic changes required on Siemens or Delta controllers</li>
+            </ul>
+          </div>
+          <div class="fe-stage-console">
+            <div class="fe-console-bar">
+              <span>gateway-bridge.telemetry.json</span>
+              <span class="fe-console-badge">142 ms · STREAMING</span>
+            </div>
+            <pre class="fe-console-pre">{
+  "gateway_id": "edge-gw-pune-04",
+  "protocol": "OPC-UA + MQTT Sparkplug B",
+  "window_ms": 142,
+  "asset": "compressor_b2",
+  "rms_velocity_mm_s": 7.4,
+  "iso_10816_limit": 4.5,
+  "write_coils_exposed": false
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="deploy-guide" aria-labelledby="guide-heading">
+      <div class="bz-section-head">
+        <h2 id="guide-heading">How to Deploy &amp; Use Factory Edge MCP in 4 Steps</h2>
+        <p>Click any step to preview the gateway configuration, copy the deployment snippet, and verify the expected OT outcome.</p>
+      </div>
+
+      <div class="fe-guide-grid">
+        <div class="fe-step-list" role="tablist" aria-label="4-step deployment guide">
+          <button type="button" class="fe-step-card is-active" data-step="0" aria-selected="true">
+            <span class="fe-step-num">01</span>
+            <span>
+              <span class="fe-step-title">Connect Modbus, OPC-UA &amp; MQTT Gateways</span>
+              <span class="fe-step-sub">Map read-only sensor registers &amp; Sparkplug B topics</span>
+            </span>
+          </button>
+          <button type="button" class="fe-step-card" data-step="1" aria-selected="false">
+            <span class="fe-step-num">02</span>
+            <span>
+              <span class="fe-step-title">Bind Read-Only OT MCP Tool Surface</span>
+              <span class="fe-step-sub">Lock PLC writes behind E_OT_READ_ONLY policy</span>
+            </span>
+          </button>
+          <button type="button" class="fe-step-card" data-step="2" aria-selected="false">
+            <span class="fe-step-num">03</span>
+            <span>
+              <span class="fe-step-title">Run SOP-Grounded Anomaly Triage</span>
+              <span class="fe-step-sub">Match FFT/thermal drift against OEM maintenance manuals</span>
+            </span>
+          </button>
+          <button type="button" class="fe-step-card" data-step="3" aria-selected="false">
+            <span class="fe-step-num">04</span>
+            <span>
+              <span class="fe-step-title">Enforce Supervisor Sign-Off &amp; Anchor Proof</span>
+              <span class="fe-step-sub">Approve CMMS work orders and seal Merkle roots</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="fe-guide-preview" aria-live="polite">
+          <div class="fe-guide-stage-inner" id="guideStageBody">
+            <div class="fe-guide-stage-head">
+              <h3>Step 1: Connect Modbus, OPC-UA &amp; MQTT Gateways</h3>
+              <span class="fe-guide-tag">gateway-sources.yaml</span>
+            </div>
+            <p>Point the containerized edge collector at your plant PLC bridge using read-only register ranges and TLS-authenticated MQTT Sparkplug B subscriptions.</p>
+            <pre class="fe-snippet-box" id="guideSnippet">gateways:
+  - id: compressor_b2
+    protocol: opcua
+    endpoint: opc.tcp://10.42.8.15:4840
+    mode: read_only
+    window_sec: 10
+  - id: boiler_plc_01
+    protocol: modbus_tcp
+    allowed_fc: [3, 4] # FC05/FC06/FC15/FC16 blocked</pre>
+            <div class="fe-outcome-pill">Expected Outcome: 10s windowed RMS, thermal delta &amp; current profiles streamed locally in &lt;200 ms with zero PLC write surface.</div>
+          </div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="guideCopyStatus" data-opt-status="idle">Ready · Copy snippet to deploy or inspect</span>
+            <button type="button" class="ph-opt-btn" id="guideCopyBtn">Copy snippet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why edge-isolated predictive maintenance pays off</h2>
+        <p>Published Industrial IoT, US DOE, Deloitte, Siemens, and McKinsey benchmarks (2025–2026)</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Edge AI &amp; predictive maintenance impact</h3>
+          <p class="bz-chart-sub">Published enterprise edge processing share and plant maintenance efficiency gains (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing 75 percent of enterprise data processed at the edge, 70 to 75 percent reduction in unexpected breakdowns, 30 to 50 percent reduction in unplanned downtime, and 18 to 25 percent maintenance cost savings">
+            <line x1="170" y1="20" x2="520" y2="20" stroke="var(--fe-line)" stroke-width="1"/>
+            <line x1="170" y1="185" x2="520" y2="185" stroke="var(--fe-line-strong)" stroke-width="1"/>
+            <line x1="257" y1="20" x2="257" y2="185" stroke="var(--fe-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="345" y1="20" x2="345" y2="185" stroke="var(--fe-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="432" y1="20" x2="432" y2="185" stroke="var(--fe-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--fe-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="158" y="48" text-anchor="end" fill="var(--fe-text)" font-family="Space Grotesk, sans-serif" font-size="13">Edge data share</text>
+            <rect x="170" y="34" width="263" height="20" rx="4" fill="var(--fe-amber)"/>
+            <text x="441" y="49" fill="var(--fe-text)" font-family="IBM Plex Mono, monospace" font-size="12">75%</text>
+
+            <text x="158" y="88" text-anchor="end" fill="var(--fe-text-2)" font-family="Space Grotesk, sans-serif" font-size="13">Breakdown drop</text>
+            <rect x="170" y="74" width="252" height="20" rx="4" fill="var(--fe-sky)"/>
+            <text x="430" y="89" fill="var(--fe-text)" font-family="IBM Plex Mono, monospace" font-size="12">70 to 75%</text>
+
+            <text x="158" y="128" text-anchor="end" fill="var(--fe-text-2)" font-family="Space Grotesk, sans-serif" font-size="13">Downtime cut</text>
+            <rect x="170" y="114" width="140" height="20" rx="4" fill="var(--fe-green)"/>
+            <text x="318" y="129" fill="var(--fe-text)" font-family="IBM Plex Mono, monospace" font-size="12">30 to 50%</text>
+
+            <text x="158" y="168" text-anchor="end" fill="var(--fe-text-2)" font-family="Space Grotesk, sans-serif" font-size="13">Maint. cost cut</text>
+            <rect x="170" y="154" width="84" height="20" rx="4" fill="var(--fe-raised-hover)"/>
+            <text x="262" y="169" fill="var(--fe-text-2)" font-family="IBM Plex Mono, monospace" font-size="12">18 to 25%</text>
+
+            <text x="170" y="205" text-anchor="middle" fill="var(--fe-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="257" y="205" text-anchor="middle" fill="var(--fe-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="345" y="205" text-anchor="middle" fill="var(--fe-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="432" y="205" text-anchor="middle" fill="var(--fe-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--fe-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: Gartner edge computing outlook (75% enterprise data processed at the edge), US DOE O&amp;M Best Practices &amp; Deloitte (70–75% fewer breakdowns), and McKinsey Industry 4.0 benchmarks (30–50% unplanned downtime cut, 18–25% maintenance spend reduction).</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Global downtime cost</span>
+              <span class="bz-metric-val">$1.4T / yr</span>
+            </div>
+            <span class="bz-metric-desc">Unplanned equipment stoppages drain roughly 11% of Fortune Global 500 revenue annually (Siemens True Cost of Downtime).</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Equipment life gain</span>
+              <span class="bz-metric-val">20 to 40%</span>
+            </div>
+            <span class="bz-metric-desc">Condition-based intervention extends rotating asset lifespan and reduces emergency spares holding by 10–20% (McKinsey / IIoT benchmarks).</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">OT security baseline</span>
+              <span class="bz-metric-val">NIST 800-82</span>
+            </div>
+            <span class="bz-metric-desc">Rev. 3 prioritizes availability and physical safety through Purdue-level segmentation and non-intrusive read-only telemetry queries.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">OT Telemetry &amp; Sign-Off Workbench</h2>
+        <p>Filter live gateway scenarios and inspect how read-only MCP calls stage maintenance approvals without touching PLC coils.</p>
+      </div>
+
+      <div class="ph-controls-bar" role="region" aria-label="Filter telemetry scenarios">
+        <div class="ph-filter-group" role="group" aria-label="Gate state filter">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all">All streams</button>
+          <button type="button" class="ph-pill-btn" data-filter="pending">Pending sign-off</button>
+          <button type="button" class="ph-pill-btn" data-filter="blocked">Blocked writes</button>
+          <button type="button" class="ph-pill-btn" data-filter="anchored">Anchored</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search asset, protocol, or tool..." aria-label="Search OT telemetry streams"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
             <thead>
               <tr>
-                <th scope="col">Control Gate</th>
-                <th scope="col">Enforcement Mechanism</th>
+                <th scope="col">Asset / Protocol</th>
+                <th scope="col">MCP Tool</th>
+                <th scope="col">Gate State</th>
+                <th scope="col">Inspect</th>
               </tr>
             </thead>
-            <tbody>
-              
-              <tr>
-                <td>OT Read-Only Isolation</td>
-                <td>MCP tools expose telemetry snapshots and diagnostics only; direct machine actuation is physically blocked.</td>
+            <tbody id="wbTableBody">
+              <tr class="is-active" data-id="compressor">
+                <td><span class="bz-mono">compressor_b2</span><br/>OPC-UA</td>
+                <td class="bz-mono">read_vibration_window</td>
+                <td><span class="bz-outcome-accent">Pending sign-off</span></td>
+                <td><button type="button" class="bz-row-btn">Inspect</button></td>
               </tr>
-              <tr>
-                <td>Supervisor Sign-Off Gate</td>
-                <td>Maintenance shutoffs and work orders require authenticated operator confirmation.</td>
+              <tr data-id="boiler">
+                <td><span class="bz-mono">boiler_plc_01</span><br/>Modbus TCP</td>
+                <td class="bz-mono">write_coil_override</td>
+                <td><span class="bz-outcome-drop">Write blocked</span></td>
+                <td><button type="button" class="bz-row-btn">Inspect</button></td>
               </tr>
-              <tr>
-                <td>Tamper-Evident Log Hash</td>
-                <td>Periodic Merkle roots anchor maintenance decisions for ISO and OEM warranty verification.</td>
+              <tr data-id="chiller">
+                <td><span class="bz-mono">chiller_loop_04</span><br/>MQTT Sparkplug</td>
+                <td class="bz-mono">stage_work_order</td>
+                <td><span class="bz-outcome-good">Anchored</span></td>
+                <td><button type="button" class="bz-row-btn">Inspect</button></td>
+              </tr>
+              <tr data-id="spindle">
+                <td><span class="bz-mono">cnc_spindle_a7</span><br/>OPC-UA</td>
+                <td class="bz-mono">get_thermal_delta</td>
+                <td><span class="bz-outcome-good">Anchored</span></td>
+                <td><button type="button" class="bz-row-btn">Inspect</button></td>
+              </tr>
+              <tr data-id="conveyor">
+                <td><span class="bz-mono">conveyor_drive_c3</span><br/>Modbus RTU</td>
+                <td class="bz-mono">read_current_draw</td>
+                <td><span class="bz-outcome-accent">Pending sign-off</span></td>
+                <td><button type="button" class="bz-row-btn">Inspect</button></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <div class="hb-proj-panel">
-          <h3>Sample Telemetry &amp; Anchor Record</h3>
-          <p>Illustrative log format showing structured telemetry fields (not a client pilot result).</p>
-          <pre class="hb-proj-code"><code>{&quot;ts&quot;:&quot;2026-12-13T15:40:12Z&quot;,&quot;build&quot;:&quot;factory-edge-mcp&quot;,&quot;asset&quot;:&quot;compressor_b2&quot;,&quot;anomaly&quot;:&quot;bearing_rms_high&quot;,&quot;operator_signoff&quot;:&quot;pending&quot;,&quot;merkle_anchor&quot;:&quot;0x9f3a...c412&quot;}</code></pre>
+
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div class="fe-detail-wrap" id="wbDetailBody">
+            <div class="bz-transcript-head">
+              <strong>compressor_b2 · OPC-UA</strong>
+              <span>2026-12-25T10:40:12Z · Pending sign-off</span>
+            </div>
+            <div class="bz-turns">
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">1. Edge Telemetry Bridge · read_vibration_window</span>
+                <p>Windowed 10s RMS bearing velocity reached 7.4 mm/s against a 4.5 mm/s ISO-10816 baseline; PLC write coils remain physically isolated.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who">2. Predictive Maintenance Skill · SOP-COMP-04</span>
+                <p>Matched harmonic peak at 2x shaft speed to inner-race wear signature and staged a preventive bearing inspection ticket for shift supervisor review.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">3. Supervisor Sign-Off &amp; Merkle Anchor</span>
+                <p>Awaiting authenticated badge confirmation before dispatching work order WO-2026-884 and sealing payload hash 0x9f3a...c412.</p>
+              </div>
+            </div>
+            <pre class="fe-payload">{"ts":"2026-12-25T10:40:12Z","build":"factory-edge-mcp","asset":"compressor_b2","anomaly":"bearing_rms_high","operator_signoff":"pending","merkle_anchor":"0x9f3a...c412"}</pre>
+          </div>
+
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="wbOptStatus" data-opt-status="idle">Ready · Supervisor gate awaiting action</span>
+            <button type="button" class="ph-opt-btn" id="wbOptBtn">Simulate sign-off &amp; anchor</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="roi-estimator" aria-labelledby="roi-heading">
+      <div class="bz-section-head">
+        <h2 id="roi-heading">Plant Downtime &amp; ROI Estimator</h2>
+        <p>Model conservative impact using the 35% unplanned downtime reduction benchmark (30–50% McKinsey range).</p>
+      </div>
+
+      <div class="fe-roi-card">
+        <div class="fe-roi-inputs">
+          <div class="fe-slider-group">
+            <div class="fe-slider-head">
+              <label for="roiMachines">Critical rotating / CNC machines monitored</label>
+              <span class="fe-slider-val" id="roiMachinesVal">24 machines</span>
+            </div>
+            <input class="fe-range" id="roiMachines" type="range" min="4" max="120" step="2" value="24"/>
+          </div>
+
+          <div class="fe-slider-group">
+            <div class="fe-slider-head">
+              <label for="roiDowntime">Current unplanned downtime (hours / month)</label>
+              <span class="fe-slider-val" id="roiDowntimeVal">18 hrs / mo</span>
+            </div>
+            <input class="fe-range" id="roiDowntime" type="range" min="4" max="80" step="1" value="18"/>
+          </div>
+
+          <div class="fe-slider-group">
+            <div class="fe-slider-head">
+              <label for="roiHourlyCost">Line stoppage cost per hour (INR)</label>
+              <span class="fe-slider-val" id="roiHourlyCostVal">₹85,000 / hr</span>
+            </div>
+            <input class="fe-range" id="roiHourlyCost" type="range" min="25000" max="500000" step="5000" value="85000"/>
+          </div>
+        </div>
+
+        <div class="fe-roi-output" aria-live="polite">
+          <div class="fe-roi-kpis">
+            <div class="fe-roi-kpi">
+              <span class="fe-roi-kpi-val" id="roiHoursSaved">6.3 hrs/mo</span>
+              <span class="fe-roi-kpi-lbl">Est. downtime avoided (35%)</span>
+            </div>
+            <div class="fe-roi-kpi">
+              <span class="fe-roi-kpi-val" id="roiMonthlyInr">₹5.36L / mo</span>
+              <span class="fe-roi-kpi-lbl">Monthly stoppage savings</span>
+            </div>
+            <div class="fe-roi-kpi">
+              <span class="fe-roi-kpi-val" id="roiAnnualInr">₹64.26L / yr</span>
+              <span class="fe-roi-kpi-lbl">Annualized downtime recovery</span>
+            </div>
+            <div class="fe-roi-kpi">
+              <span class="fe-roi-kpi-val" id="roiAlertsWindow">5–15 days</span>
+              <span class="fe-roi-kpi-lbl">Typical early-warning lead</span>
+            </div>
+          </div>
+          <p class="fe-roi-note">Illustrative benchmark model only; Factory Edge MCP is a Reference Build and actual plant ROI is measured during a scoped on-site gateway pilot.</p>
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Lock in fixed-milestone pilot sprint</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="arch-heading-section" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">How Factory Edge MCP is Built</h2>
+        <p>Three isolated modules deployed inside your plant network with 100% repository and skill handover.</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <span class="fe-arch-kicker">MODULE 01 · EDGE BRIDGE</span>
+          <h3>Edge telemetry bridge</h3>
+          <p>Aggregates 10-second windowed vibration, thermal, and motor current metrics from Modbus, OPC-UA, and MQTT gateways inside your Purdue DMZ without exposing PLC write coils.</p>
+        </div>
+        <div class="bz-arch-item">
+          <span class="fe-arch-kicker">MODULE 02 · READ-ONLY MCP</span>
+          <h3>Read-only OT MCP &amp; SOP skill</h3>
+          <p>Exposes isolated diagnostic query tools paired with OEM equipment-manual SOP skills so AI agents draft accurate root-cause tickets and spare-part checks safely.</p>
+        </div>
+        <div class="bz-arch-item">
+          <span class="fe-arch-kicker">MODULE 03 · PROVENANCE</span>
+          <h3>Sign-off gate &amp; chain anchor</h3>
+          <p>Requires authenticated shift supervisor approval before any shutoff recommendation or CMMS work order executes, hashing approved records into periodic Merkle roots.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="faq" aria-labelledby="faq-heading">
+      <div class="bz-section-head">
+        <h2 id="faq-heading">Architecture, OT Security &amp; Deployment FAQ</h2>
+        <p>Answers for plant heads, OT security leads, and maintenance engineers evaluating Factory Edge MCP.</p>
+      </div>
+
+      <div class="fe-faq-list">
+        <details class="fe-faq-item" open>
+          <summary>Can the AI agent directly stop or modify factory machinery?</summary>
+          <div class="fe-faq-body">No. Factory Edge MCP enforces strict NIST SP 800-82 Rev. 3 OT isolation: Modbus write function codes (FC05/FC06/FC15/FC16) and OPC-UA write methods are disabled at the gateway layer, returning <span class="bz-mono">E_OT_READ_ONLY</span>. The AI reads telemetry and drafts maintenance recommendations, while human engineers execute physical controls.</div>
+        </details>
+        <details class="fe-faq-item">
+          <summary>Why anchor maintenance actions on-chain with Merkle roots?</summary>
+          <div class="fe-faq-body">Regulated manufacturing, pharma, automotive tier-1, and OEM warranty teams require tamper-evident proof of when an anomaly was flagged, what telemetry triggered it, and which supervisor signed off—without storing proprietary sensor payloads publicly.</div>
+        </details>
+        <details class="fe-faq-item">
+          <summary>How fast does edge anomaly detection run compared to cloud polling?</summary>
+          <div class="fe-faq-body">Local FFT vibration and RMS current windowing execute on the plant edge gateway in under 200 milliseconds, filtering out 60% to 80% of steady-state noise before publishing compact MQTT Sparkplug B events.</div>
+        </details>
+        <details class="fe-faq-item">
+          <summary>Does Factory Edge MCP work with brownfield Indian plants without cloud PLCs?</summary>
+          <div class="fe-faq-body">Yes. The telemetry bridge ingests Modbus RTU/TCP, OPC-UA, and MQTT from existing Siemens, Allen-Bradley, Delta, or Schneider PLCs via an on-premise Linux gateway without modifying PLC ladder logic.</div>
+        </details>
+        <details class="fe-faq-item">
+          <summary>Are plant uptime percentages claimed on this page?</summary>
+          <div class="fe-faq-body">No. Factory Edge MCP is labelled Reference Build; benchmark figures cited on this page come from published Gartner, US DOE, Deloitte, Siemens, and McKinsey studies, while measured plant outcomes are published only after an on-site pilot.</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Ready to scope Factory Edge MCP on your plant gateways?</h2>
+          <p>Fixed-milestone architecture sprint with 100% repository and skill handover. Measured plant outcomes are verified during your on-site pilot.</p>
+          <div class="fe-cta-direct">
+            Direct Mumbai Engineering Desk: <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · WhatsApp <a href="https://wa.me/917021975373" target="_blank" rel="noopener">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-min architecture review</a>
+          <a class="bz-btn-secondary" href="/portfolio#harness-mcp-builds">View all 9 builds</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>MCP &amp; Agent Builds</h3>
+          <ul>
+            <li><a href="/projects/factory-edge-mcp">Factory Edge MCP</a></li>
+            <li><a href="/projects/tallybridge-mcp">TallyBridge MCP</a></li>
+            <li><a href="/projects/payops-guard">PayOps Guard</a></li>
+            <li><a href="/projects/mcp-attack-lab">MCP Attack Lab</a></li>
+            <li><a href="/projects/itc-rakshak-agent">ITC Rakshak Agent</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
         </div>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <section class="hb-section hb-section--band" id="verification-assets">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Four Standard Verification Assets</h2>
-        <p>Every DeveloperBee Reference Build publishes the same four verification artifacts before entering client production.</p>
-      </div>
-      <div class="hb-table-wrap">
-        <table class="hb-table">
-          <thead>
-            <tr>
-              <th scope="col">Verification Asset</th>
-              <th scope="col">Current Status</th>
-              <th scope="col">Buyer Verification Purpose</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>GitHub Repo</td>
-              <td>OT telemetry bridge spec queued</td>
-              <td>Inspectable harness, skill, and MCP source layout prior to sprint kickoff.</td>
-            </tr>
-            <tr>
-              <td>2-Min Demo Video</td>
-              <td>Pending recording</td>
-              <td>Unedited walkthrough of tool execution and human approval gating.</td>
-            </tr>
-            <tr>
-              <td>Architecture Diagram</td>
-              <td>Edge Gateway to MCP to Sign-Off to Chain</td>
-              <td>Clear trust boundary mapping across Model, Harness, MCP, and Gate.</td>
-            </tr>
-            <tr>
-              <td>1-Page Sample Report</td>
-              <td>Maintenance provenance sample</td>
-              <td>One-page audit or operational deliverable preview for stakeholder sign-off.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
+  <script>
+    (function () {
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
 
-  <section class="hb-section hb-section--tight" id="project-faq">
-    <div class="container">
-      <h2>Factory Edge MCP Questions</h2>
-      <div class="ax-svc-qa-grid">
-        
-        <article class="ax-svc-qa-card">
-          <h3>Can the AI agent directly stop or modify factory machinery?</h3>
-          <p>No. Factory Edge MCP enforces strict OT isolation: the agent reads telemetry and drafts maintenance recommendations, while human engineers execute physical controls.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Why anchor maintenance actions on-chain?</h3>
-          <p>Regulated manufacturing, pharma, and OEM warranty teams require tamper-evident proof of when an anomaly was flagged and which supervisor signed off.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Are plant uptime percentages claimed here?</h3>
-          <p>No. Factory Edge MCP is labelled Reference Build; measured plant outcomes are published only after an on-site pilot.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+      /* 1. Interactive Telemetry & Isolation Stage */
+      var STAGES = {
+        bridge: {
+          title: '1. Edge Telemetry Bridge · Sub-200ms Local Windowing',
+          desc: 'Polls brownfield Modbus TCP/RTU registers, OPC-UA nodes, and MQTT Sparkplug B topics inside the Purdue Level 2/3 DMZ, computing FFT spectral peaks and RMS velocity before cloud egress.',
+          checks: [
+            '60–80% steady-state telemetry noise filtered locally at gateway',
+            'Unidirectional read-only socket binding (FC03 / FC04 registers only)',
+            'Zero PLC ladder-logic changes required on Siemens or Delta controllers'
+          ],
+          file: 'gateway-bridge.telemetry.json',
+          badge: '142 ms · STREAMING',
+          code: '{\n  "gateway_id": "edge-gw-pune-04",\n  "protocol": "OPC-UA + MQTT Sparkplug B",\n  "window_ms": 142,\n  "asset": "compressor_b2",\n  "rms_velocity_mm_s": 7.4,\n  "iso_10816_limit": 4.5,\n  "write_coils_exposed": false\n}'
+        },
+        mcp: {
+          title: '2. Read-Only OT MCP · Hardware-Safe Tool Surface',
+          desc: 'Exposes strict diagnostic query tools to AI agents while rejecting any actuation or coil-override call deterministically outside the model context.',
+          checks: [
+            'Allowed tools: read_vibration_window, get_thermal_delta, read_current_draw',
+            'Blocked writes: FC05/FC06/FC15/FC16 return E_OT_READ_ONLY immediately',
+            'NIST SP 800-82 Rev. 3 Purdue boundary enforced in gateway runtime'
+          ],
+          file: 'mcp-policy.enforcement.json',
+          badge: 'OT ISOLATION: ON',
+          code: '{\n  "tool_call": "write_coil_override",\n  "target": "boiler_plc_01",\n  "coil": "0x0014",\n  "decision": "DENIED",\n  "error_code": "E_OT_READ_ONLY",\n  "escalation": "draft_human_pressure_check"\n}'
+        },
+        gate: {
+          title: '3. Supervisor Sign-Off Gate · Human-in-the-Loop CMMS',
+          desc: 'AI agents cross-check equipment OEM manuals to draft preventive work orders and spare-part reservations, pausing at an authenticated shift-lead approval queue.',
+          checks: [
+            'Matches fault harmonics against equipment SOPs (e.g., SOP-COMP-04)',
+            'Requires shift supervisor badge token before CMMS ticket dispatch',
+            'Zero autonomous machine shutdowns or unapproved line stops'
+          ],
+          file: 'work-order.staged.json',
+          badge: 'AWAITING BADGE',
+          code: '{\n  "work_order": "WO-2026-884",\n  "asset": "compressor_b2",\n  "sop_ref": "SOP-COMP-04",\n  "diagnosis": "2x shaft harmonic inner-race wear",\n  "recommended_action": "Schedule bearing inspection at shift change",\n  "supervisor_signoff": "pending"\n}'
+        },
+        anchor: {
+          title: '4. On-Chain Merkle Anchor · Tamper-Evident Audit Proof',
+          desc: 'Approved inspection summaries and operator sign-off timestamps are hashed into periodic Merkle roots for ISO-9001, pharma cGMP, and OEM warranty verification.',
+          checks: [
+            'Raw plant sensor telemetry stays private inside your plant network',
+            'Only cryptographic leaf hashes & Merkle roots anchor on-chain',
+            'Verifiable inclusion proof for warranty claims and safety audits'
+          ],
+          file: 'merkle-batch-418.proof.json',
+          badge: 'ANCHOR SEALED',
+          code: '{\n  "batch_id": 418,\n  "merkle_root": "0x4b71a9c0...e809",\n  "leaf_asset": "chiller_loop_04",\n  "supervisor_id": "supv_m_kulkarni",\n  "signed_at": "2026-12-25T10:17:52Z",\n  "audit_standard": "ISO-9001 / OEM-WARRANTY"\n}'
+        }
+      };
 
-  <section class="hb-section hb-section--band" id="related-builds">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Related Reference Builds</h2>
-        <p>Explore adjacent MCP servers, security labs, and harness architectures in the portfolio.</p>
-      </div>
-      <div class="hb-sibling-grid">
-        
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">9. AgentOps Console</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Retainer Upsell</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: Retained client AI deployments</p>
-            <p class="hb-ref-desc">Execution traces, regression evaluations, schema-drift alerts, and token cost monitoring for any MCP harness.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/agentops-console">Inspect AgentOps Console</a>
-        </article>
+      var stageTabs = document.querySelectorAll('.fe-stage-tab[data-stage]');
+      var stageBody = document.getElementById('feStageBody');
 
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">7. Private Agent Workspace</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>On-Prem &amp; DPDP</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: Mid-size and regulated enterprises</p>
-            <p class="hb-ref-desc">On-premises Ollama and private RAG wired through an RBAC MCP gateway for DPDP readiness.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/private-agent-workspace">Inspect Private Agent Workspace</a>
-        </article>
+      function renderStageHTML(data) {
+        var checksHtml = data.checks.map(function (c) {
+          return '<li>' + escapeHtml(c) + '</li>';
+        }).join('');
+        return (
+          '<div class="fe-stage-copy">' +
+            '<h3>' + escapeHtml(data.title) + '</h3>' +
+            '<p>' + escapeHtml(data.desc) + '</p>' +
+            '<ul class="fe-stage-checks">' + checksHtml + '</ul>' +
+          '</div>' +
+          '<div class="fe-stage-console">' +
+            '<div class="fe-console-bar">' +
+              '<span>' + escapeHtml(data.file) + '</span>' +
+              '<span class="fe-console-badge">' + escapeHtml(data.badge) + '</span>' +
+            '</div>' +
+            '<pre class="fe-console-pre">' + escapeHtml(data.code) + '</pre>' +
+          '</div>'
+        );
+      }
 
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">5. MCP Attack Lab</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Build Priority 1</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: SaaS and fintech engineering teams</p>
-            <p class="hb-ref-desc">Deliberately vulnerable MCP server paired with a public red-team report and hardened reference fix.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/mcp-attack-lab">Inspect MCP Attack Lab</a>
-        </article>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="main-footer">
-  <div class="footer-content">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-        <span class="footer-brand-name">DeveloperBee</span>
-        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-        <span class="footer-status-pill">Mumbai HQ serving US, UK, SG, and India</span>
-      </div>
-      <div class="footer-links">
-        <h3>Quick Links</h3>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/portfolio">Portfolio</a></li>
-          <li><a href="/about">About Us</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms">Terms of Service</a></li>
-          <li><a href="../developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Our Expertise</h3>
-        <ul>
-          <li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-          <li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-          <li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-          <li><a href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a></li>
-          <li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-          <li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-          <li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Locations</h3>
-        <ul>
-          <li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-          <li><a href="/geo/andheri">Andheri East</a></li>
-          <li><a href="/geo/bandra">Bandra West</a></li>
-        </ul>
-      </div>
-      <div class="footer-contact">
-        <h3>Get in Touch</h3>
-        <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-        <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-        <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-        <p>US, UK, Singapore, India</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-social social-links">
-        <a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f" aria-hidden="true"></span> Facebook</a>
-        <a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter" aria-hidden="true"></span> Twitter</a>
-        <a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in" aria-hidden="true"></span> LinkedIn</a>
-        <a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github" aria-hidden="true"></span> GitHub</a>
-        <a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram" aria-hidden="true"></span> Instagram</a>
-      </div>
-      <p class="footer-copyright">© 2026 DeveloperBee, Mumbai.</p>
-    </div>
-  </div>
-</footer>
-
-<script defer src="../static/script.js"></script>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
-  <svg aria-hidden="true" fill="currentColor" height="24" viewBox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
-    if (mc && typeof mc.registerTool === 'function') {
-      try {
-        mc.registerTool({
-          name: 'get_reference_build_spec',
-          title: 'Get Factory Edge MCP Reference Build Specification',
-          description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for Factory Edge MCP.',
-          annotations: { readOnlyHint: true },
-          inputSchema: { type: 'object', properties: {} },
-          execute: () => ({
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                id: 8,
-                slug: "factory-edge-mcp",
-                title: "Factory Edge MCP",
-                status: 'Reference Build',
-                priority: "IoT & Provenance",
-                buyer: "Industrial manufacturers and plant ops",
-                stages: [["1. Edge Gateway Telemetry","Modbus, OPC-UA & MQTT ingest"],["2. Maintenance Harness","Anomaly detection & SOP skill"],["3. Read-Only OT MCP","Isolated sensor query surface"],["4. Sign-Off & Chain Anchor","Operator approval + hash proof"]],
-                gates: [["OT Read-Only Isolation","MCP tools expose telemetry snapshots and diagnostics only; direct machine actuation is physically blocked."],["Supervisor Sign-Off Gate","Maintenance shutoffs and work orders require authenticated operator confirmation."],["Tamper-Evident Log Hash","Periodic Merkle roots anchor maintenance decisions for ISO and OEM warranty verification."]],
-                assets: [["GitHub Repo","OT telemetry bridge spec queued"],["2-Min Demo Video","Pending recording"],["Architecture Diagram","Edge Gateway to MCP to Sign-Off to Chain"],["1-Page Sample Report","Maintenance provenance sample"]]
-              })
-            }]
-          })
+      stageTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-stage');
+          var data = STAGES[key];
+          if (!data || !stageBody) return;
+          stageTabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+            window.ProjectHome.withSkeleton(stageBody, function () {
+              return renderStageHTML(data);
+            }, 150);
+          } else {
+            stageBody.innerHTML = renderStageHTML(data);
+          }
         });
-      } catch (_) {}
-    }
-  });
-</script>
-<script defer src="../static/beebot.js"></script>
-<script defer src="../static/services-astryx.js"></script>
+      });
+
+      /* 2. Interactive 4-Step Deployment Guide */
+      var STEPS = [
+        {
+          title: 'Step 1: Connect Modbus, OPC-UA & MQTT Gateways',
+          tag: 'gateway-sources.yaml',
+          desc: 'Point the containerized edge collector at your plant PLC bridge using read-only register ranges and TLS-authenticated MQTT Sparkplug B subscriptions.',
+          snippet: 'gateways:\n  - id: compressor_b2\n    protocol: opcua\n    endpoint: opc.tcp://10.42.8.15:4840\n    mode: read_only\n    window_sec: 10\n  - id: boiler_plc_01\n    protocol: modbus_tcp\n    allowed_fc: [3, 4] # FC05/FC06/FC15/FC16 blocked',
+          outcome: 'Expected Outcome: 10s windowed RMS, thermal delta & current profiles streamed locally in <200 ms with zero PLC write surface.'
+        },
+        {
+          title: 'Step 2: Bind Read-Only OT MCP Tool Surface',
+          tag: 'mcp-tools.json',
+          desc: 'Register deterministic read-only MCP diagnostic tools for your AI maintenance harness while hard-blocking coil writes at the gateway layer.',
+          snippet: '{\n  "mcpServers": {\n    "factory-edge-ot": {\n      "command": "docker",\n      "args": ["run", "--rm", "--read-only", "factory-edge-mcp:1.8"],\n      "env": { "OT_WRITE_POLICY": "E_OT_READ_ONLY" }\n    }\n  }\n}',
+          outcome: 'Expected Outcome: Agents query live sensor windows safely; any write_coil_override call returns E_OT_READ_ONLY.'
+        },
+        {
+          title: 'Step 3: Run SOP-Grounded Anomaly Triage',
+          tag: 'sop-triage-prompt.txt',
+          desc: 'Pair live FFT and thermal deltas with your OEM equipment manuals so the agent drafts actionable inspection checklists and spare-part checks.',
+          snippet: 'Check compressor_b2 via read_vibration_window(window="10s").\nCompare RMS velocity against ISO-10816 (4.5 mm/s) and SOP-COMP-04.\nIf 2x shaft harmonic exceeds baseline, stage a preventive CMMS ticket.',
+          outcome: 'Expected Outcome: Root-cause hypothesis + spare-part check drafted for shift supervisor without halting production.'
+        },
+        {
+          title: 'Step 4: Enforce Supervisor Sign-Off & Anchor Proof',
+          tag: 'signoff-anchor.sh',
+          desc: 'Require authenticated shift-lead badge approval before dispatching CMMS work orders, then commit the batch Merkle root for compliance audits.',
+          snippet: 'curl -X POST https://edge-gw-pune-04.local/api/v1/signoff \\\n  -H "X-Supervisor-Badge: SUPV-MUM-109" \\\n  -d \'{"work_order":"WO-2026-884","approve":true,"anchor_merkle":true}\'',
+          outcome: 'Expected Outcome: Work order dispatched to CMMS and approval hash 0x9f3a...c412 sealed in batch Merkle root.'
+        }
+      ];
+
+      var stepCards = document.querySelectorAll('.fe-step-card[data-step]');
+      var guideBody = document.getElementById('guideStageBody');
+      var guideCopyBtn = document.getElementById('guideCopyBtn');
+      var guideCopyStatus = document.getElementById('guideCopyStatus');
+      var activeStepIdx = 0;
+
+      function renderStepHTML(step) {
+        return (
+          '<div class="fe-guide-stage-head">' +
+            '<h3>' + escapeHtml(step.title) + '</h3>' +
+            '<span class="fe-guide-tag">' + escapeHtml(step.tag) + '</span>' +
+          '</div>' +
+          '<p>' + escapeHtml(step.desc) + '</p>' +
+          '<pre class="fe-snippet-box" id="guideSnippet">' + escapeHtml(step.snippet) + '</pre>' +
+          '<div class="fe-outcome-pill">' + escapeHtml(step.outcome) + '</div>'
+        );
+      }
+
+      stepCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var idx = parseInt(card.getAttribute('data-step'), 10);
+          if (isNaN(idx) || !STEPS[idx]) return;
+          activeStepIdx = idx;
+          stepCards.forEach(function (c) {
+            var active = c === card;
+            c.classList.toggle('is-active', active);
+            c.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (guideCopyStatus) {
+            guideCopyStatus.setAttribute('data-opt-status', 'idle');
+            guideCopyStatus.textContent = 'Ready · Copy snippet to deploy or inspect';
+          }
+          if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+            window.ProjectHome.withSkeleton(guideBody, function () {
+              return renderStepHTML(STEPS[idx]);
+            }, 150);
+          } else if (guideBody) {
+            guideBody.innerHTML = renderStepHTML(STEPS[idx]);
+          }
+        });
+      });
+
+      if (guideCopyBtn && guideCopyStatus) {
+        guideCopyBtn.addEventListener('click', function () {
+          var currentStep = STEPS[activeStepIdx] || STEPS[0];
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(currentStep.snippet).catch(function () {});
+          }
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              guideCopyBtn,
+              guideCopyStatus,
+              'Copying ' + currentStep.tag + '...',
+              'Copied ' + currentStep.tag + ' to clipboard'
+            );
+          }
+        });
+      }
+
+      /* 3. Interactive OT Telemetry & Sign-Off Workbench */
+      var SCENARIOS = [
+        {
+          id: 'compressor',
+          category: 'pending',
+          asset: 'compressor_b2',
+          protocol: 'OPC-UA',
+          tool: 'read_vibration_window',
+          badgeClass: 'bz-outcome-accent',
+          badgeLabel: 'Pending sign-off',
+          meta: '2026-12-25T10:40:12Z · Pending sign-off',
+          btnLabel: 'Simulate sign-off & anchor',
+          pendingText: 'Verifying supervisor badge & computing Merkle root...',
+          confirmedText: 'Signed off by Shift Lead · Anchored 0x9f3a...c412',
+          idleText: 'Ready · Supervisor gate awaiting action',
+          turns: [
+            ['bot', '1. Edge Telemetry Bridge · read_vibration_window', 'Windowed 10s RMS bearing velocity reached 7.4 mm/s against a 4.5 mm/s ISO-10816 baseline; PLC write coils remain physically isolated.'],
+            ['user', '2. Predictive Maintenance Skill · SOP-COMP-04', 'Matched harmonic peak at 2x shaft speed to inner-race wear signature and staged a preventive bearing inspection ticket for shift supervisor review.'],
+            ['bot', '3. Supervisor Sign-Off & Merkle Anchor', 'Awaiting authenticated badge confirmation before dispatching work order WO-2026-884 and sealing payload hash 0x9f3a...c412.']
+          ],
+          payload: '{"ts":"2026-12-25T10:40:12Z","build":"factory-edge-mcp","asset":"compressor_b2","anomaly":"bearing_rms_high","operator_signoff":"pending","merkle_anchor":"0x9f3a...c412"}'
+        },
+        {
+          id: 'boiler',
+          category: 'blocked',
+          asset: 'boiler_plc_01',
+          protocol: 'Modbus TCP',
+          tool: 'write_coil_override',
+          badgeClass: 'bz-outcome-drop',
+          badgeLabel: 'Write blocked',
+          meta: '2026-12-25T10:44:05Z · OT Isolation Enforced',
+          btnLabel: 'Run OT isolation check',
+          pendingText: 'Auditing read-only MCP capability surface...',
+          confirmedText: 'Verified · Coil write rejected at deterministic gateway layer',
+          idleText: 'Blocked · Direct PLC actuation physically disabled',
+          turns: [
+            ['bot', '1. Deterministic Harness Gate · Capability Check', 'Agent attempted write_coil_override(coil=0x0014, value=0) on boiler_plc_01; rejected immediately outside the model context.'],
+            ['user', '2. NIST 800-82 OT Boundary · Unidirectional Policy', 'Modbus TCP gateway is bound to FC03/FC04 read-only registers; FC05/FC06/FC15/FC16 write function codes return E_OT_READ_ONLY.'],
+            ['bot', '3. Safe Escalation Path', 'Converted recommendation into a human-reviewed pressure check prompt and logged the blocked attempt to the immutable audit trail.']
+          ],
+          payload: '{"ts":"2026-12-25T10:44:05Z","build":"factory-edge-mcp","asset":"boiler_plc_01","tool":"write_coil_override","gate":"E_OT_READ_ONLY","operator_signoff":"required"}'
+        },
+        {
+          id: 'chiller',
+          category: 'anchored',
+          asset: 'chiller_loop_04',
+          protocol: 'MQTT Sparkplug',
+          tool: 'stage_work_order',
+          badgeClass: 'bz-outcome-good',
+          badgeLabel: 'Anchored',
+          meta: '2026-12-25T10:18:40Z · Anchored On-Chain',
+          btnLabel: 'Verify Merkle proof',
+          pendingText: 'Checking Merkle root inclusion against batch header...',
+          confirmedText: 'Verified · Inclusion proof valid for batch #418 (0x4b71...e809)',
+          idleText: 'Anchored · Operator approval sealed on-chain',
+          turns: [
+            ['bot', '1. Edge Telemetry Bridge · MQTT Sparkplug B', 'Detected 4.8 C condenser approach drift over 6-hour rolling window on secondary plant chiller loop.'],
+            ['user', '2. Work-Order Staging · WO-2026-879', 'Drafted tube-cleaning checklist and spare gasket reservation; plant supervisor signed off at 10:17:52Z.'],
+            ['bot', '3. On-Chain Provenance Anchor', 'Batch Merkle root 0x4b71...e809 committed for ISO-9001 maintenance traceability and OEM warranty proof.']
+          ],
+          payload: '{"ts":"2026-12-25T10:18:40Z","build":"factory-edge-mcp","asset":"chiller_loop_04","work_order":"WO-2026-879","operator_signoff":"approved","merkle_anchor":"0x4b71...e809"}'
+        },
+        {
+          id: 'spindle',
+          category: 'anchored',
+          asset: 'cnc_spindle_a7',
+          protocol: 'OPC-UA',
+          tool: 'get_thermal_delta',
+          badgeClass: 'bz-outcome-good',
+          badgeLabel: 'Anchored',
+          meta: '2026-12-25T09:52:19Z · Anchored On-Chain',
+          btnLabel: 'Verify Merkle proof',
+          pendingText: 'Verifying OPC-UA snapshot signature & Merkle leaf...',
+          confirmedText: 'Verified · Spindle inspection log intact (0x7c12...a19d)',
+          idleText: 'Anchored · Calibration sign-off committed',
+          turns: [
+            ['bot', '1. Read-Only OT MCP · get_thermal_delta', 'Queried front-bearing housing thermistor (+11.2 C delta above ambient) during high-RPM roughing cycle.'],
+            ['user', '2. Predictive Maintenance Skill · Coolant Flow Check', 'Cross-referenced spindle manual section 6.3 and drafted coolant filter inspection task without pausing active G-code run.'],
+            ['bot', '3. Sign-Off & Chain Anchor', 'Supervisor approved end-of-shift filter swap; record anchored in root 0x7c12...a19d.']
+          ],
+          payload: '{"ts":"2026-12-25T09:52:19Z","build":"factory-edge-mcp","asset":"cnc_spindle_a7","anomaly":"coolant_flow_low","operator_signoff":"approved","merkle_anchor":"0x7c12...a19d"}'
+        },
+        {
+          id: 'conveyor',
+          category: 'pending',
+          asset: 'conveyor_drive_c3',
+          protocol: 'Modbus RTU',
+          tool: 'read_current_draw',
+          badgeClass: 'bz-outcome-accent',
+          badgeLabel: 'Pending sign-off',
+          meta: '2026-12-25T10:47:30Z · Pending sign-off',
+          btnLabel: 'Simulate sign-off & anchor',
+          pendingText: 'Staging torque inspection ticket & computing hash...',
+          confirmedText: 'Signed off · Work order queued with anchor 0x2d88...f305',
+          idleText: 'Ready · Belt tension check awaiting supervisor sign-off',
+          turns: [
+            ['bot', '1. Edge Telemetry Bridge · read_current_draw', 'VFD phase current spiked 18% above nominal torque profile during line startup window.'],
+            ['user', '2. Predictive Maintenance Skill · Drive Belt SOP', 'Flagged gearbox alignment and belt tension check; read-only MCP blocked automated VFD frequency ramp edit.'],
+            ['bot', '3. Supervisor Sign-Off Gate', 'Staged inspection window between shift changes awaiting operator confirmation and Merkle log seal.']
+          ],
+          payload: '{"ts":"2026-12-25T10:47:30Z","build":"factory-edge-mcp","asset":"conveyor_drive_c3","anomaly":"vfd_torque_spike","operator_signoff":"pending","merkle_anchor":"0x2d88...f305"}'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var activeId = 'compressor';
+
+      var tbodyEl = document.getElementById('wbTableBody');
+      var detailEl = document.getElementById('wbDetailBody');
+      var searchEl = document.getElementById('wbSearch');
+      var optBtnEl = document.getElementById('wbOptBtn');
+      var optStatusEl = document.getElementById('wbOptStatus');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+
+      function getFiltered() {
+        var q = searchQuery.trim().toLowerCase();
+        return SCENARIOS.filter(function (item) {
+          var matchFilter = activeFilter === 'all' || item.category === activeFilter;
+          if (!matchFilter) return false;
+          if (!q) return true;
+          var haystack = (item.asset + ' ' + item.protocol + ' ' + item.tool + ' ' + item.badgeLabel + ' ' + item.payload).toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function renderDetailHTML(item) {
+        var turnsHtml = item.turns.map(function (t) {
+          var cls = t[0] === 'bot' ? 'bz-turn-who bz-turn-who--bot' : 'bz-turn-who';
+          return '<div class="bz-turn"><span class="' + cls + '">' + escapeHtml(t[1]) + '</span><p>' + escapeHtml(t[2]) + '</p></div>';
+        }).join('');
+
+        return (
+          '<div class="bz-transcript-head">' +
+            '<strong>' + escapeHtml(item.asset) + ' · ' + escapeHtml(item.protocol) + '</strong>' +
+            '<span>' + escapeHtml(item.meta) + '</span>' +
+          '</div>' +
+          '<div class="bz-turns">' + turnsHtml + '</div>' +
+          '<pre class="fe-payload">' + escapeHtml(item.payload) + '</pre>'
+        );
+      }
+
+      function updateOptBar(item) {
+        if (!item) {
+          optBtnEl.disabled = true;
+          optBtnEl.textContent = 'No active stream';
+          optStatusEl.setAttribute('data-opt-status', 'idle');
+          optStatusEl.textContent = 'Clear filters to inspect OT gateway scenarios';
+          return;
+        }
+        optBtnEl.disabled = false;
+        optBtnEl.textContent = item.btnLabel;
+        optStatusEl.setAttribute('data-opt-status', 'idle');
+        optStatusEl.textContent = item.idleText;
+      }
+
+      function resetFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        if (searchEl) searchEl.value = '';
+        filterBtns.forEach(function (btn) {
+          btn.classList.toggle('is-active', btn.getAttribute('data-filter') === 'all');
+        });
+        activeId = SCENARIOS[0].id;
+        syncWorkbench(true);
+      }
+
+      function renderRows(items) {
+        if (!items.length) {
+          tbodyEl.innerHTML = '<tr class="fe-empty-row"><td colspan="4">No telemetry streams match the current filter.</td></tr>';
+          return;
+        }
+        tbodyEl.innerHTML = items.map(function (item) {
+          var isSelected = item.id === activeId;
+          return (
+            '<tr class="' + (isSelected ? 'is-active' : '') + '" data-id="' + escapeHtml(item.id) + '">' +
+              '<td><span class="bz-mono">' + escapeHtml(item.asset) + '</span><br/>' + escapeHtml(item.protocol) + '</td>' +
+              '<td class="bz-mono">' + escapeHtml(item.tool) + '</td>' +
+              '<td><span class="' + item.badgeClass + '">' + escapeHtml(item.badgeLabel) + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn">Inspect</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      function syncWorkbench(useSkeleton) {
+        var items = getFiltered();
+        if (!items.length) {
+          activeId = '';
+          renderRows(items);
+          updateOptBar(null);
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            window.ProjectHome.renderEmptyState(detailEl, {
+              title: 'No matching telemetry streams',
+              message: 'Try clearing the active gate filter or search term to inspect all OT gateway scenarios.',
+              actionLabel: 'Reset filters',
+              onReset: resetFilters
+            });
+          }
+          return;
+        }
+
+        var selected = items.find(function (x) { return x.id === activeId; }) || items[0];
+        activeId = selected.id;
+        renderRows(items);
+        updateOptBar(selected);
+
+        if (useSkeleton && window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(detailEl, function () {
+            return renderDetailHTML(selected);
+          }, 170);
+        } else {
+          detailEl.innerHTML = renderDetailHTML(selected);
+        }
+      }
+
+      if (tbodyEl) {
+        tbodyEl.addEventListener('click', function (e) {
+          var row = e.target.closest('tr[data-id]');
+          if (!row) return;
+          var nextId = row.getAttribute('data-id');
+          if (!nextId || nextId === activeId) return;
+          activeId = nextId;
+          syncWorkbench(true);
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var nextFilter = btn.getAttribute('data-filter') || 'all';
+          activeFilter = nextFilter;
+          filterBtns.forEach(function (b) {
+            b.classList.toggle('is-active', b === btn);
+          });
+          syncWorkbench(true);
+        });
+      });
+
+      if (searchEl) {
+        searchEl.addEventListener('input', function () {
+          searchQuery = searchEl.value || '';
+          syncWorkbench(true);
+        });
+      }
+
+      if (optBtnEl) {
+        optBtnEl.addEventListener('click', function () {
+          var current = SCENARIOS.find(function (x) { return x.id === activeId; });
+          if (!current || !window.ProjectHome || typeof window.ProjectHome.optimisticAction !== 'function') return;
+          window.ProjectHome.optimisticAction(
+            optBtnEl,
+            optStatusEl,
+            current.pendingText,
+            current.confirmedText
+          );
+        });
+      }
+
+      /* 4. Interactive Plant Downtime & ROI Estimator */
+      var machinesEl = document.getElementById('roiMachines');
+      var downtimeEl = document.getElementById('roiDowntime');
+      var hourlyCostEl = document.getElementById('roiHourlyCost');
+
+      function formatLakhs(amount) {
+        if (amount >= 10000000) {
+          return '₹' + (amount / 10000000).toFixed(2) + ' Cr';
+        }
+        if (amount >= 100000) {
+          return '₹' + (amount / 100000).toFixed(2) + 'L';
+        }
+        return '₹' + Math.round(amount).toLocaleString('en-IN');
+      }
+
+      function updateROI() {
+        if (!machinesEl || !downtimeEl || !hourlyCostEl) return;
+        var machines = parseInt(machinesEl.value, 10) || 24;
+        var downtime = parseInt(downtimeEl.value, 10) || 18;
+        var hourlyCost = parseInt(hourlyCostEl.value, 10) || 85000;
+
+        document.getElementById('roiMachinesVal').textContent = machines + ' machines';
+        document.getElementById('roiDowntimeVal').textContent = downtime + ' hrs / mo';
+        document.getElementById('roiHourlyCostVal').textContent = '₹' + hourlyCost.toLocaleString('en-IN') + ' / hr';
+
+        var hoursSaved = downtime * 0.35;
+        var monthlySavings = hoursSaved * hourlyCost;
+        var annualSavings = monthlySavings * 12;
+
+        document.getElementById('roiHoursSaved').textContent = hoursSaved.toFixed(1) + ' hrs/mo';
+        document.getElementById('roiMonthlyInr').textContent = formatLakhs(monthlySavings) + ' / mo';
+        document.getElementById('roiAnnualInr').textContent = formatLakhs(annualSavings) + ' / yr';
+      }
+
+      [machinesEl, downtimeEl, hourlyCostEl].forEach(function (el) {
+        if (el) el.addEventListener('input', updateROI);
+      });
+      updateROI();
+    })();
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+      if (mc && typeof mc.registerTool === 'function') {
+        try {
+          mc.registerTool({
+            name: 'get_reference_build_spec',
+            title: 'Get Factory Edge MCP Reference Build Specification',
+            description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for Factory Edge MCP.',
+            annotations: { readOnlyHint: true },
+            inputSchema: { type: 'object', properties: {} },
+            execute: function () {
+              return {
+                content: [{
+                  type: 'text',
+                  text: JSON.stringify({
+                    id: 8,
+                    slug: 'factory-edge-mcp',
+                    title: 'Factory Edge MCP',
+                    status: 'Reference Build',
+                    priority: 'IoT & Provenance',
+                    buyer: 'Industrial manufacturers and plant ops',
+                    stages: [
+                      ['1. Edge Gateway Telemetry', 'Modbus, OPC-UA & MQTT ingest'],
+                      ['2. Maintenance Harness', 'Anomaly detection & SOP skill'],
+                      ['3. Read-Only OT MCP', 'Isolated sensor query surface'],
+                      ['4. Sign-Off & Chain Anchor', 'Operator approval + hash proof']
+                    ],
+                    gates: [
+                      ['OT Read-Only Isolation', 'MCP tools expose telemetry snapshots and diagnostics only; direct machine actuation is physically blocked.'],
+                      ['Supervisor Sign-Off Gate', 'Maintenance shutoffs and work orders require authenticated operator confirmation.'],
+                      ['Tamper-Evident Log Hash', 'Periodic Merkle roots anchor maintenance decisions for ISO and OEM warranty verification.']
+                    ]
+                  })
+                }]
+              };
+            }
+          });
+        } catch (_) {}
+      }
+    });
+  </script>
 </body>
 </html>

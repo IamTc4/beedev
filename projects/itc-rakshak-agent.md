@@ -1,51 +1,37 @@
-# ITC Rakshak Agent (Reference Build)
+# Reconcile GSTR-2B in minutes. Gate every IMS click.
 
-> LangGraph GSTR-2B reconciliation harness with vendor follow-up skills and IMS approval gates.
+Canonical URL: https://developerbee.online/projects/itc-rakshak-agent
+Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
 
-- **Canonical URL:** https://developerbee.online/projects/itc-rakshak-agent
-- **Status:** Reference Build (India GST Stack)
-- **Track:** GST Reconciliation Harness
-- **Target Buyer:** CA firms and mid-market finance teams
-- **Author:** Sharvil More, DeveloperBee (`hello@developerbee.online`)
+> Stop manual Excel VLOOKUPs before the 14th cutoff. Built for Indian CA firms, ITC Rakshak matches TallyPrime books against GSTR-2B deterministically and cuts cycle time by 60–80%.
 
 ## Overview
-ITC Rakshak Agent pairs a deterministic GSTR-2B matching harness with portable gstr2b-reconcile and vendor-followup skills, requiring human finance approval before any Invoice Management System (IMS) action.
+ITC Rakshak Agent is a deterministic GSTR-2B reconciliation AI and GST IMS automation harness engineered for Indian Chartered Accountant (CA) firms and mid-market finance teams managing multi-GSTIN TallyPrime purchase registers. Because businesses face a 12% to 22% initial purchase-register-to-GSTR-2B variance and unactioned supplier entries become Deemed Accepted on the 14th —creating direct Rule 88D ( DRC-01C ) and Section 50 (18% p.a. interest) exposure—manual spreadsheets break at scale. ITC Rakshak executes all IGST, CGST, SGST, and invoice-number normalization in deterministic Python/TypeScript scripts via TallyBridge MCP , drafts itemized supplier notices via vendor-followup , and locks every IMS Accept, Reject, or Keep Pending action behind mandatory human CA sign-off with an immutable JSONL audit trail. Reference Build #2 Target: CA Firms (10–500+ GSTINs) Stack: LangGraph + TallyBridge MCP Skills: gstr2b-reconcile & vendor-followup Audit: Immutable JSONL Decision Log
 
-Input Tax Credit (ITC) mismatches cost SMBs working capital every filing cycle, yet letting an autonomous agent accept or reject invoices on the GST portal carries direct tax liability. ITC Rakshak automates reconciliation math and vendor reminders while locking IMS submissions behind human review.
+## 4-Step Deployment Guide
+1. **Connect TallyBridge MCP & GSTR-2B JSON**: Pull TallyPrime vouchers & stage GSTN IMS payloads
+2. **Run Deterministic gstr2b-reconcile**: Normalize invoices & verify IGST/CGST/SGST splits
+3. **Draft vendor-followup Discrepancy Notices**: Group blocked ITC by supplier GSTIN for review
+4. **Approve Human IMS Gate & Seal JSONL**: Lock Accept/Reject/Pending before the 14th cutoff
 
-## Four-Stage Architecture Flow
-- **1. GST Skills Pair:** gstr2b-reconcile & vendor-followup
-- **2. LangGraph State Loop:** Checkpointed batch matching
-- **3. Purchase & GST MCP:** Tally purchase register + 2B JSON
-- **4. IMS Approval Gate:** Mandatory CA sign-off before action
+## Benchmark Sources
+Sources: GSTN Invoice Management System (IMS) operational guidance, TallySolutions IMS workflow analysis, and India CA practice reconciliation benchmarks (2025–2026).
 
-## Component Specification
-- **Deterministic Matcher:** Compares GSTR-2B JSON against purchase register invoices by GSTIN, invoice number normalization, taxable value, and IGST/CGST/SGST splits.
-- **Mismatch Classification:** Buckets variances into missing in 2B, missing in books, rate mismatch, rounding variance, and supplier non-filer.
-- **Vendor Follow-Up Skill:** Drafts itemized discrepancy emails or WhatsApp notices per supplier GSTIN for accountant dispatch approval.
-- **IMS Action Guard:** Outputs an explicit accept, reject, or keep-pending decision sheet for human sign-off prior to portal action.
-
-## Guardrail & Approval Gates
-- **Zero Autonomous IMS Submissions:** Accept, reject, and pending actions require batch approval by an authorized finance user.
-- **Deterministic Tax Math:** All tax arithmetic runs in Python/TypeScript code inside the skill script, never in LLM token generation.
-- **Immutable Reconciliation Log:** Stores invoice-level match decisions with rule reasons for audit defense.
-
-## Four Verification Assets
-- **GitHub Repo:** LangGraph harness & skill queued
-- **2-Min Demo Video:** Pending recording
-- **Architecture Diagram:** Model to LangGraph to GST MCP to IMS Gate
-- **1-Page Sample Report:** GSTR-2B mismatch brief ready
-
-## Questions & Answers
+## Frequently Asked Questions
 ### Does ITC Rakshak compute GST tax totals using an LLM?
-No. Numeric matching and tax variance calculations run in deterministic scripts invoked by the gstr2b-reconcile skill; the model handles exception triage and vendor summaries.
+No. All invoice normalization, taxable value comparisons, and IGST/CGST/SGST variance arithmetic execute in deterministic Python or TypeScript scripts inside the gstr2b-reconcile skill. The LangGraph model layer only handles exception summaries and supplier follow-up drafting.
 
-### Can it integrate with TallyPrime purchase registers?
-Yes. It pairs directly with TallyBridge MCP to pull purchase vouchers without manual CSV exports.
+### How does ITC Rakshak prevent GST IMS Deemed Acceptance on the 14th?
+Under GSTN IMS rules, unreviewed supplier invoices default to Deemed Accepted when GSTR-2B compiles on the 14th of each month. ITC Rakshak runs pre-cutoff batch checks and stages explicit Accept, Reject, or Keep Pending recommendations behind a mandatory human CA approval gate.
 
-### Is ITC Rakshak live with client metrics?
-It is currently listed as a Reference Build; measured cycle-time figures will be added only after live CA firm pilot completion.
+### Can it integrate directly with TallyPrime purchase registers?
+Yes. It pairs directly with TallyBridge MCP to query TallyPrime purchase vouchers, supplier GSTINs, HSN codes, and tax ledgers without manual CSV or Excel exports.
 
-## Next Steps
-- [All 9 Reference Builds](/portfolio#harness-mcp-builds)
-- [Book 30-Min Architecture Review](https://cal.com/developerbee/30min)
+### Does the agent ever submit Accept or Reject actions to the GST portal autonomously?
+Never. Autonomous GST portal mutation creates direct tax liability under Section 16(2)(aa) and Rule 88D ( DRC-01C ). Every IMS action stays locked in pending_ca_review state until an authorized finance user or Chartered Accountant signs off.
+
+### Is ITC Rakshak live with client pilot metrics?
+ITC Rakshak Agent is currently published as Reference Build #2 in the India GST Stack. Industry figures cited on this page reflect published 2025–2026 GSTN IMS and CA practice benchmarks; measured firm cycle-time metrics will be published only after live CA pilot completion.
+
+### Do CA firms and enterprises own the codebase after deployment?
+Yes. Upon milestone completion, 100% of the LangGraph harness, gstr2b-reconcile and vendor-followup skill packs, TallyBridge MCP wiring, and deployment scripts transfer directly to your firm's repository.

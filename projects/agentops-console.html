@@ -1,27 +1,44 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AgentOps Console Reference Build | DeveloperBee</title>
-<meta content="AgentOps Console ingests JSONL audit logs and OpenTelemetry spans from client harnesses, running nightly evaluation suites and alerting teams when model updates, MCP schemas, or token costs drift." name="description"/>
+<title>AgentOps Observability Platform</title>
+<meta content="AgentOps observability platform for LLM OpenTelemetry traces, MCP schema drift monitoring, nightly golden eval suites, and AI token FinOps cost control with." name="description"/>
+<meta content="AgentOps observability platform, LLM OpenTelemetry traces, MCP schema drift monitoring, AI token FinOps console, agent evaluation suite, gen_ai semantic conventions, DeveloperBee" name="keywords"/>
 <meta content="Sharvil More" name="author"/>
 <meta content="2026-12-13T21:05:00+05:30" property="article:published_time"/>
-<meta content="2026-12-13T21:05:00+05:30" property="article:modified_time"/>
+<meta content="2026-12-25T17:20:55+05:30" property="article:modified_time"/>
+<meta content="website" property="og:type"/>
+<meta content="https://developerbee.online/projects/agentops-console" property="og:url"/>
+<meta content="AgentOps Observability Platform — LLM OpenTelemetry Traces &amp; AI Token FinOps Console" property="og:title"/>
+<meta content="Stream JSONL and OpenTelemetry gen_ai.* traces, pin MCP tool schemas against drift, run nightly regression evals, and cut multi-turn token waste." property="og:description"/>
+<meta content="https://developerbee.online/static/photo/proj-project-business-intelligence.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AgentOps Observability Platform — LLM OpenTelemetry Traces &amp; AI Token FinOps Console" name="twitter:title"/>
+<meta content="Stream JSONL and OpenTelemetry gen_ai.* traces, pin MCP tool schemas against drift, run nightly regression evals, and cut multi-turn token waste." name="twitter:description"/>
+<meta content="https://developerbee.online/static/photo/proj-project-business-intelligence.webp" name="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <link href="https://developerbee.online/projects/agentops-console" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
 <link href="https://developerbee.online/projects/agentops-console.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<link href="../static/portfolio-harness.css" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<link href="../static/products/agentops-console.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,29 +78,69 @@
       }
     },
     {
-      "@type": "TechArticle",
-      "@id": "https://developerbee.online/projects/agentops-console#reference-build",
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/agentops-console#software",
+      "name": "AgentOps Console",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux, macOS, Docker",
       "url": "https://developerbee.online/projects/agentops-console",
-      "headline": "AgentOps Console (Reference Build) | DeveloperBee",
-      "description": "AgentOps Console ingests JSONL audit logs and OpenTelemetry spans from client harnesses, running nightly evaluation suites and alerting teams when model updates, MCP schemas, or token costs drift.",
+      "screenshot": "https://developerbee.online/static/photo/proj-project-business-intelligence.webp",
+      "description": "AgentOps observability platform that ingests JSONL audit logs and OpenTelemetry gen_ai.* spans from AI agent harnesses, runs nightly golden regression evaluations, detects upstream MCP schema drift, and enforces AI token FinOps budgets with DPDP-safe PII redaction.",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
+      "featureList": [
+        "OpenTelemetry GenAI semantic conventions (gen_ai.*) and JSONL dual trace ingestion",
+        "SHA-256 MCP tool-manifest hashing for upstream schema drift monitoring",
+        "Nightly golden-case regression and red-team evaluation runner",
+        "Per-skill token FinOps attribution, prompt cache ratio tracking, and retry-loop circuit breakers",
+        "Pre-storage DPDP-safe PII scrubber masking PAN, GSTIN, and phone numbers"
+      ],
       "author": {
         "@id": "https://developerbee.online/#author"
       },
       "publisher": {
         "@id": "https://developerbee.online/#organization"
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          ".portfolio-subtitle",
-          "#architecture-summary",
-          "#project-faq"
-        ]
       }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Deploy and Use AgentOps Console in 4 Steps",
+      "description": "Instrument LLM OpenTelemetry traces, enable pre-storage PII redaction, pin MCP tool schemas, and automate nightly evals and token FinOps alerts.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Stream JSONL and OpenTelemetry gen_ai.* spans",
+          "text": "Attach the OTLP collector or JSONL sink to your LangGraph or custom MCP harness to emit gen_ai.usage.input_tokens, tool calls, and approval outcomes."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Enable pre-storage PII redaction and MCP schema pinning",
+          "text": "Turn on deterministic regex scrubbing for Indian PAN, GSTIN, and phone numbers before trace storage and lock partner MCP manifests with SHA-256 hashes."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Schedule nightly golden and red-team regression evals",
+          "text": "Replay anonymized production trajectories against prompt updates and model snapshots to verify tool-call ordering and human approval gates."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Activate token FinOps circuit breakers and Slack alerts",
+          "text": "Configure daily token caps, retry-loop multipliers, and cost-aware model routing rules to stop 50x multi-turn spend spikes before billing shock."
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "AgentOps Console Walkthrough — LLM OpenTelemetry Traces, Schema Drift & Token FinOps",
+      "description": "Guided product walkthrough covering OTel span ingestion, upstream MCP schema-drift blocking, golden regression eval replay, and token FinOps attribution.",
+      "thumbnailUrl": "https://developerbee.online/static/photo/proj-project-business-intelligence.webp",
+      "contentUrl": "https://developerbee.online/assets/videos/agentops-console.mp4",
+      "uploadDate": "2026-12-25T17:20:55+05:30"
     },
     {
       "@type": "BreadcrumbList",
@@ -110,457 +167,1178 @@
     },
     {
       "@type": "FAQPage",
-      "name": "AgentOps Console Architecture & Verification FAQ",
+      "name": "AgentOps Console Observability, Evals & Token FinOps FAQ",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "Does AgentOps Console work with existing LangGraph or custom MCP harnesses?",
-          "text": "Does AgentOps Console work with existing LangGraph or custom MCP harnesses?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Any harness emitting structured JSONL or OpenTelemetry spans can stream traces into the console."
+            "text": "Yes. Any harness emitting structured JSONL audit logs or OpenTelemetry GenAI Semantic Convention spans (gen_ai.*) can stream traces directly into AgentOps Console without vendor lock-in."
           }
         },
         {
           "@type": "Question",
-          "name": "Why is AgentOps Console paired with a monthly retainer?",
-          "text": "Why is AgentOps Console paired with a monthly retainer?",
-          "dateCreated": "2026-12-13",
+          "name": "How does MCP schema drift monitoring prevent silent production failures?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Models, prompts, and upstream partner MCPs change continuously; ongoing evals and schema-drift checks keep production harnesses reliable after launch."
+            "text": "AgentOps Console computes SHA-256 hashes of upstream partner MCP tool signatures and JSON schemas on every sync. When a required argument or enum changes unexpectedly, the gate freezes automated writes and alerts maintainers before agents enter retry loops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the console keep trace storage compliant with India's DPDP Act?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A deterministic pre-storage scrubber masks sensitive identifiers—including Indian PAN, Aadhaar, GSTIN, phone numbers, and bearer tokens—before trace payloads are written to evaluation datasets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is AgentOps Console paired with a monthly observability retainer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Foundation models, prompt templates, and upstream partner MCPs shift continuously; ongoing golden evals, drift triage, and FinOps model-routing keep production accuracy and token spend predictable after launch."
           }
         },
         {
           "@type": "Question",
           "name": "Does this page report live client SLA numbers?",
-          "text": "Does this page report live client SLA numbers?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. AgentOps Console is a Reference Build documenting our observability blueprint; SLA figures are reported only per active retainer contract."
+            "text": "No. AgentOps Console is a Reference Build documenting our observability blueprint; SLA figures and production telemetry volumes are reported privately per active retainer contract."
           }
         }
       ]
     }
+  ,
+    {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".rw-geo-card", ".pd-geo-card", ".bz-hero-lead", ".rw-hero-lead"]
+    }
   ]
 }
 </script>
-<meta content="article" property="og:type"/>
-<meta content="https://developerbee.online/projects/agentops-console" property="og:url"/>
-<meta content="AgentOps Console Reference Build | DeveloperBee" property="og:title"/>
-<meta content="AgentOps Console ingests JSONL audit logs and OpenTelemetry spans from client harnesses, running nightly evaluation suites and alerting teams when model updates, MCP schemas, or token costs drift." property="og:description"/>
-<meta content="https://developerbee.online/static/Design.webp" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="AgentOps Console Reference Build | DeveloperBee" name="twitter:title"/>
-<meta content="AgentOps Console ingests JSONL audit logs and OpenTelemetry spans from client harnesses, running nightly evaluation suites and alerting teams when model updates, MCP schemas, or token costs drift." name="twitter:description"/>
-<meta content="https://developerbee.online/static/Design.webp" name="twitter:image"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-  <div class="island-logo">
-    <a aria-label="DeveloperBee Home" href="/">
-      <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" height="1024" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-    </a>
-  </div>
-  <button aria-label="Menu" aria-expanded="false" class="hamburger" id="navToggle" type="button">
-    <span></span><span></span><span></span>
-  </button>
-  <nav aria-label="Primary navigation">
-    <ul class="island-nav" id="headerNav">
-      <li><a href="/">Home</a></li>
-      <li>
-        <a href="/services/">Services</a>
-        <div class="services-dropdown">
-          <a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-          <a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-          <a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-          <a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-          <a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a>
-          <a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-          <a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-        </div>
-      </li>
-      <li><a aria-current="page" href="/portfolio">Portfolio</a></li>
-      <li><a href="/about">About Us</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="/pricing">Pricing</a></li>
-      <li><a class="nav-link" href="/blog">Blog</a></li>
-    </ul>
-  </nav>
-  <div class="island-action">
-    <a class="nav-contact-btn" href="/contact">Contact Us</a>
-  </div>
-</header>
-<script defer src="../static/header.js"></script>
+<body class="ao-body">
+  <a class="ao-skip-link" href="#main-content">Skip to main content</a>
 
-<main id="main-content">
-  <section class="portfolio-hero">
-    <div class="container">
-      <nav aria-label="Breadcrumb" class="ax-port-breadcrumb">
-        <a href="/">Home</a>
-        <span aria-hidden="true">/</span>
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+        <span class="ao-brand-badge">AgentOps</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="#deploy-guide">4-Step Guide</a>
+        <a href="#workbench">Trace Workbench</a>
+        <a href="#roi-estimator">FinOps ROI</a>
         <a href="/portfolio">Portfolio</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">AgentOps Console</span>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
       </nav>
-      <div class="hb-hero-grid">
-        <div>
-          <h1 class="portfolio-title">AgentOps Console</h1>
-          <div class="hb-proj-meta-row">
-            <span class="hb-status-badge">Reference Build</span>
-            <span class="hb-priority-tag">Retainer Upsell</span>
-            <span>Observability, Evals &amp; Token FinOps</span>
-          </div>
-          <p class="portfolio-subtitle">Execution traces, regression evaluations, schema-drift alerts, and token cost monitoring for any MCP harness.</p>
-          <div class="hb-hero-actions">
-            <a class="hb-btn-primary" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book 30-Min Architecture Review</a>
-            <a class="hb-btn-secondary" href="/portfolio#harness-mcp-builds">Back to All 9 Builds</a>
-          </div>
-          <nav aria-label="Page sections" class="ax-port-anchor-bar">
-            <a href="#architecture-summary">Architecture Spec</a>
-            <a href="#guardrail-gates">Guardrail Gates</a>
-            <a href="#verification-assets">4 Verification Assets</a>
-            <a href="#project-faq">FAQ</a>
-            <a href="#related-builds">Related Builds</a>
-          </nav>
-        </div>
-        <figure aria-label="AgentOps Console four-stage execution pipeline" class="hb-arch-panel">
-          <figcaption class="hb-arch-caption">Reference Build #9 flow for Retained client AI deployments</figcaption>
-          <ol class="hb-arch-chain">
-            
-            <li class="hb-arch-step">
-              <strong>1. Harness Trace Ingest</strong>
-              <span>JSONL audit &amp; OTel spans</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>2. Regression Eval Suite</strong>
-              <span>Golden-case accuracy checks</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>3. FinOps &amp; Drift Monitor</strong>
-              <span>Token spend &amp; schema hashes</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>4. Monthly Retainer Brief</strong>
-              <span>Actionable tuning backlog</span>
-            </li>
-          </ol>
-        </figure>
-      </div>
     </div>
-  </section>
+  </header>
 
-  <section class="hb-section hb-section--band" id="architecture-summary">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>How AgentOps Console Works</h2>
-        <p>AgentOps Console ingests JSONL audit logs and OpenTelemetry spans from client harnesses, running nightly evaluation suites and alerting teams when model updates, MCP schemas, or token costs drift.</p>
-      </div>
-      <div class="hb-proj-grid">
-        <div class="hb-proj-panel">
-          <h3>Engineering Context &amp; Wedge</h3>
-          <p>Selling a one-off build puts pricing pressure on ₹65k (~$790) connectors. AgentOps Console anchors recurring monthly retainers by giving clients continuous visibility into accuracy, approval-gate rates, and cost per resolved task.</p>
-          <dl class="hb-positioning-list">
-            <div>
-              <dt>Target Buyer</dt>
-              <dd>Retained client AI deployments</dd>
-            </div>
-            <div>
-              <dt>Build Classification</dt>
-              <dd>Reference Build (zero invented pilot numbers; measured outcomes added only after live client pilot sign-off).</dd>
-            </div>
-            <div>
-              <dt>IP &amp; Code Handover</dt>
-              <dd>100% repository, skill packs, and deployment scripts transfer to your organization upon milestone completion.</dd>
-            </div>
-          </dl>
+  <main role="main" class="bz-main" id="main-content">
+    <nav class="ao-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="/portfolio">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">AgentOps Console</span>
+    </nav>
+
+    <!-- Hero: Observability Command Stage -->
+    <section class="ao-hero" aria-labelledby="hero-title">
+      <div class="ao-hero-copy">
+        <div class="ao-kicker">
+          <span class="ao-kicker-dot" aria-hidden="true"></span>
+          <span>OTel GenAI · MCP Drift · Token FinOps</span>
         </div>
-        <div class="hb-proj-panel">
-          <h3>Component Specification</h3>
-          <ul class="hb-proj-list">
-            
+        <h1 id="hero-title">AgentOps observability platform for LLM OpenTelemetry traces, MCP schema drift &amp; token FinOps</h1>
+        <p class="ao-hero-lead">Ingest JSONL audit logs and OTel <code>gen_ai.*</code> spans from any agent harness, run nightly golden evaluations, and freeze runaway token loops or unreviewed MCP schema changes before production breaks.</p>
+
+        <div class="ao-hero-actions">
+          <a class="ao-btn-primary" href="#deploy-guide">Try Interactive Guide</a>
+          <a class="ao-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
+          <a class="ao-btn-secondary" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20to%20scope%20AgentOps%20Console%20for%20our%20MCP%20agents." target="_blank" rel="noopener">WhatsApp Spec</a>
+        </div>
+
+        <div class="ao-cost-metrics" aria-label="Cost-control and reliability safeguards">
+          <div class="ao-cost-tile">
+            <span class="ao-cost-val">50×–100×</span>
+            <span class="ao-cost-lbl">Multi-turn retry loop blowups caught early</span>
+          </div>
+          <div class="ao-cost-tile">
+            <span class="ao-cost-val ao-cost-val--mint">~40%</span>
+            <span class="ao-cost-lbl">Token waste reduction via OTel routing</span>
+          </div>
+          <div class="ao-cost-tile">
+            <span class="ao-cost-val">SHA-256</span>
+            <span class="ao-cost-lbl">Upstream MCP tool-manifest drift lock</span>
+          </div>
+          <div class="ao-cost-tile">
+            <span class="ao-cost-val ao-cost-val--mint">DPDP-Safe</span>
+            <span class="ao-cost-lbl">Pre-storage PAN, GSTIN &amp; phone scrubber</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="ao-stage-panel" aria-label="Live telemetry and token FinOps preview">
+        <div class="ao-stage-topbar">
+          <span class="ao-stage-dots">otel-collector://gen_ai.invoke_agent</span>
+          <span class="ao-stage-badge">Collector Synced</span>
+        </div>
+        <figure class="ao-stage-media">
+          <div class="ao-stage-frame">
+            <img src="../static/photo/proj-project-business-intelligence.webp" alt="AgentOps Console observability command stage displaying LLM OpenTelemetry traces, evaluation metrics, and token FinOps telemetry" width="1280" height="720" fetchpriority="high"/>
+          </div>
+          <figcaption class="ao-stage-caption">Reference Build #9 · Unified OTel trace ingestion, golden regression runner, and DPDP-safe token FinOps console.</figcaption>
+        </figure>
+        <div class="ao-stage-telemetry">
+          <div class="ao-tele-cell">
+            <span class="ao-tele-k">Trace Schema</span>
+            <span class="ao-tele-v ao-tele-v--sky">OTel gen_ai.* + JSONL</span>
+          </div>
+          <div class="ao-tele-cell">
+            <span class="ao-tele-k">Prompt Cache Hit</span>
+            <span class="ao-tele-v ao-tele-v--mint">68% prefix cached</span>
+          </div>
+          <div class="ao-tele-cell">
+            <span class="ao-tele-k">Write Gate</span>
+            <span class="ao-tele-v">100% approval tracked</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- GEO Front-Loaded Answer Block (First 30% of page) -->
+    <section class="ao-geo-block" aria-labelledby="geo-heading">
+      <div class="ao-geo-head">
+        <h2 id="geo-heading">What is AgentOps Console &amp; Who Uses It?</h2>
+        <span class="ao-geo-tag">Reference Build #9 · Spec Summary</span>
+      </div>
+      <p class="ao-geo-copy">
+        <strong>AgentOps Console</strong> is a production AgentOps observability platform and AI token FinOps console built by DeveloperBee for engineering teams running LangGraph, custom Model Context Protocol (MCP) servers, and multi-step enterprise AI agents. While 89% of AI teams collect basic HTTP or prompt logs, only 52% run offline evaluations and just 37% run live online evals—leaving multi-turn retry loops free to inflate token bills 50× to 100×. AgentOps Console bridges that gap by streaming OpenTelemetry <code>gen_ai.*</code> spans and JSONL audit logs through a pre-storage DPDP PII scrubber, hashing partner MCP tool schemas with SHA-256 to block drift, replaying nightly golden trajectories, and attributing cost per skill pack to cut token waste by roughly 40%.
+      </p>
+      <div class="ao-geo-facts">
+        <div class="ao-geo-fact">
+          <strong>89% vs 37%</strong>
+          <span>Teams with logs vs. live online evals</span>
+        </div>
+        <div class="ao-geo-fact">
+          <strong>&gt; 40%</strong>
+          <span>Gartner 2027 agentic project cancel risk</span>
+        </div>
+        <div class="ao-geo-fact">
+          <strong>$2.69B</strong>
+          <span>2026 LLM observability market (+35% YoY)</span>
+        </div>
+        <div class="ao-geo-fact">
+          <strong>Zero Lock-In</strong>
+          <span>Standard OTLP + JSONL portable traces</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Video Showcase -->
+    <section class="pd-video-section" id="demo-video" aria-labelledby="video-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="video-heading">Watch the AgentOps Console Walkthrough</h2>
+          <p>See live OTel trace inspection, upstream MCP schema-drift blocking, and token FinOps attribution in under two minutes.</p>
+        </div>
+      </div>
+
+      <div class="pd-video-grid">
+        <div class="pd-video-frame">
+          <video class="pd-video" id="aoDemoVideo" controls preload="metadata" playsinline poster="../static/photo/proj-project-business-intelligence.webp">
+            <source src="../assets/videos/agentops-console.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video. You can <a href="../assets/videos/agentops-console.mp4">download the AgentOps Console demo video</a> directly.
+          </video>
+        </div>
+
+        <div class="pd-video-aside">
+          <div>
+            <h3>Key Walkthrough Chapters</h3>
+            <p>Jump directly to the telemetry, drift-detection, or FinOps workflow you want to evaluate.</p>
+          </div>
+          <ul class="pd-chapters">
             <li>
-              <strong>Unified Trace Viewer</strong>
-              Inspects step-by-step skill activation, MCP tool calls, latency, and human approval outcomes.
+              <button type="button" class="pd-chapter-btn is-active" data-seek="0">
+                <span class="pd-chapter-time">00:00</span>
+                <span>Dual JSONL + OpenTelemetry <code>gen_ai.*</code> trace ingestion</span>
+              </button>
             </li>
             <li>
-              <strong>Golden Eval Runner</strong>
-              Replays anonymized test cases after prompt edits or LLM model upgrades to catch regressions before production.
+              <button type="button" class="pd-chapter-btn" data-seek="28">
+                <span class="pd-chapter-time">00:28</span>
+                <span>Catching partner MCP schema drift with SHA-256 locks</span>
+              </button>
             </li>
             <li>
-              <strong>Token &amp; Cache FinOps</strong>
-              Breaks down token consumption by skill pack, tool schema size, and workflow track.
+              <button type="button" class="pd-chapter-btn" data-seek="56">
+                <span class="pd-chapter-time">00:56</span>
+                <span>Replaying nightly golden &amp; red-team regression suites</span>
+              </button>
             </li>
             <li>
-              <strong>Schema Drift Watcher</strong>
-              Alerts maintainers immediately when an upstream partner MCP changes tool signatures or descriptions.
+              <button type="button" class="pd-chapter-btn" data-seek="85">
+                <span class="pd-chapter-time">01:25</span>
+                <span>Per-skill token FinOps, cache hit ratios &amp; Slack alerts</span>
+              </button>
             </li>
           </ul>
+          <a class="ao-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a Live Architecture Walkthrough</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="hb-section" id="guardrail-gates">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Approval Gates &amp; Security Controls</h2>
-        <p>Deterministic harness controls enforced outside the language model before any external tool execution or data return.</p>
+    <!-- Interactive 4-Step Deployment Guide -->
+    <section class="ao-section" id="deploy-guide" aria-labelledby="guide-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="guide-heading">How to Deploy &amp; Use AgentOps Console in 4 Steps</h2>
+          <p>Select any stage below to inspect the instrumentation snippet, guardrail policy, and expected production outcome.</p>
+        </div>
       </div>
-      <div class="hb-proj-grid">
-        <div class="hb-table-wrap">
-          <table class="hb-table">
+
+      <div class="ao-guide-grid">
+        <div class="ao-step-list" role="tablist" aria-label="4-step AgentOps deployment guide">
+          <button type="button" class="ao-step-btn is-active" data-step="0" role="tab" aria-selected="true">
+            <span class="ao-step-num">01</span>
+            <span class="ao-step-meta">
+              <strong>Stream JSONL &amp; OTel gen_ai.* Spans</strong>
+              <span>Emit portable token, model, and tool-call spans</span>
+            </span>
+          </button>
+          <button type="button" class="ao-step-btn" data-step="1" role="tab" aria-selected="false">
+            <span class="ao-step-num">02</span>
+            <span class="ao-step-meta">
+              <strong>Scrub PII &amp; Pin MCP Schemas</strong>
+              <span>DPDP pre-storage redaction + SHA-256 manifest lock</span>
+            </span>
+          </button>
+          <button type="button" class="ao-step-btn" data-step="2" role="tab" aria-selected="false">
+            <span class="ao-step-num">03</span>
+            <span class="ao-step-meta">
+              <strong>Replay Nightly Golden &amp; Red-Team Evals</strong>
+              <span>Verify trajectory, tool args, and write-approval gates</span>
+            </span>
+          </button>
+          <button type="button" class="ao-step-btn" data-step="3" role="tab" aria-selected="false">
+            <span class="ao-step-num">04</span>
+            <span class="ao-step-meta">
+              <strong>Enforce Token FinOps &amp; Drift Alerts</strong>
+              <span>Stop 50× retry loops and route models by complexity</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="ao-guide-stage" aria-live="polite">
+          <div class="ao-guide-body" id="guideStageBody">
+            <div class="ao-guide-head">
+              <h3>Step 1 · Stream JSONL &amp; OTel gen_ai.* Spans</h3>
+              <span class="ao-guide-badge">OTel GenAI Conventions</span>
+            </div>
+            <p class="ao-guide-desc">Attach our lightweight OTLP exporter or structured JSONL sink to your LangGraph, CrewAI, or custom MCP harness so every model turn records provider, requested vs. served model, input/output tokens, and tool execution status.</p>
+            <pre class="ao-code-block" id="guideCodeBlock">{
+  "trace_id": "9f41c8a2e014",
+  "gen_ai.system": "anthropic",
+  "gen_ai.request.model": "claude-sonnet-4-5",
+  "gen_ai.usage.input_tokens": 1120,
+  "gen_ai.usage.output_tokens": 360,
+  "gen_ai.invoke_agent.tool_calls": ["tallybridge.reconcile_gst"],
+  "cache_hit_pct": 68
+}</pre>
+            <div class="ao-outcome-box">
+              <strong>Expected Outcome</strong>
+              Every agent trajectory becomes queryable in real time—replacing blind HTTP 200 APM logs with exact token, tool, and latency attribution.
+            </div>
+          </div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="guideCopyStatus" data-opt-status="idle">Step 1 of 4 · Ready to copy snippet</span>
+            <button type="button" class="ph-opt-btn" id="guideCopyBtn">Copy snippet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Researched 2025-2026 Benchmarks -->
+    <section class="ao-section" aria-labelledby="bench-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="bench-heading">Why Telemetry Without Evals &amp; Drift Gates Fails in Production</h2>
+          <p>Published AgentOps, OpenTelemetry, and enterprise AI reliability benchmarks (2025–2026).</p>
+        </div>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Production agent operations maturity</h3>
+          <p class="bz-chart-sub">Share of engineering teams with tracing, evaluations, and governance in place (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing 89 percent tracing adoption, 52 percent offline evals, 37 percent online live evals, and 21 percent agentic governance readiness">
+            <line x1="170" y1="20" x2="520" y2="20" stroke="var(--ao-line)" stroke-width="1"/>
+            <line x1="170" y1="185" x2="520" y2="185" stroke="var(--ao-line-strong)" stroke-width="1"/>
+            <line x1="257" y1="20" x2="257" y2="185" stroke="var(--ao-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="345" y1="20" x2="345" y2="185" stroke="var(--ao-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="432" y1="20" x2="432" y2="185" stroke="var(--ao-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--ao-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="158" y="48" text-anchor="end" fill="var(--ao-text)" font-family="IBM Plex Sans, sans-serif" font-size="13">Tracing &amp; logs</text>
+            <rect x="170" y="34" width="312" height="20" rx="4" fill="var(--ao-sky)"/>
+            <text x="472" y="49" text-anchor="end" fill="var(--ao-on-sky)" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">89%</text>
+
+            <text x="158" y="88" text-anchor="end" fill="var(--ao-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Offline eval suites</text>
+            <rect x="170" y="74" width="182" height="20" rx="4" fill="var(--ao-mint)"/>
+            <text x="360" y="89" fill="var(--ao-text)" font-family="IBM Plex Mono, monospace" font-size="12">52%</text>
+
+            <text x="158" y="128" text-anchor="end" fill="var(--ao-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Online live evals</text>
+            <rect x="170" y="114" width="130" height="20" rx="4" fill="var(--ao-amber)"/>
+            <text x="308" y="129" fill="var(--ao-text)" font-family="IBM Plex Mono, monospace" font-size="12">37%</text>
+
+            <text x="158" y="168" text-anchor="end" fill="var(--ao-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Governance ready</text>
+            <rect x="170" y="154" width="74" height="20" rx="4" fill="var(--ao-surface-hover)"/>
+            <text x="252" y="169" fill="var(--ao-text-2)" font-family="IBM Plex Mono, monospace" font-size="12">21%</text>
+
+            <text x="170" y="205" text-anchor="middle" fill="var(--ao-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="257" y="205" text-anchor="middle" fill="var(--ao-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="345" y="205" text-anchor="middle" fill="var(--ao-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="432" y="205" text-anchor="middle" fill="var(--ao-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--ao-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: LangChain State of Agent Engineering report (89% observability vs. 52% offline and 37% online evals), Gartner Agentic AI Governance outlook (2025–2026), and OpenTelemetry GenAI Semantic Conventions telemetry studies.</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Agentic cancellation risk</span>
+              <span class="bz-metric-val">&gt; 40%</span>
+            </div>
+            <span class="bz-metric-desc">Gartner projects over 40% of agentic AI projects will be canceled by 2027 due to escalating token costs, silent tool drift, and weak governance controls.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Multi-turn loop cost spike</span>
+              <span class="bz-metric-val">50×–100×</span>
+            </div>
+            <span class="bz-metric-desc">Unbounded tool retries and bloated conversation histories inflate per-task token costs 50×–100× unless circuit breakers inspect live OTel spans.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Token waste reduction</span>
+              <span class="bz-metric-val">~40%</span>
+            </div>
+            <span class="bz-metric-desc">Engineering teams pairing OTel trace attribution with prompt caching and complexity-based model routing cut token waste by roughly 40%.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interactive Telemetry & Regression Workbench -->
+    <section class="ao-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="workbench-heading">Telemetry, Schema Drift &amp; Eval Workbench</h2>
+          <p>Filter illustrative MCP harness runs across nightly eval suites, upstream schema-drift checks, and DPDP PII/FinOps gates.</p>
+        </div>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter telemetry runs by gate type">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all" aria-pressed="true">All events</button>
+          <button type="button" class="ph-pill-btn" data-filter="eval" aria-pressed="false">Eval suites</button>
+          <button type="button" class="ph-pill-btn" data-filter="drift" aria-pressed="false">Schema drift</button>
+          <button type="button" class="ph-pill-btn" data-filter="finops" aria-pressed="false">FinOps &amp; PII</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search harness, span, or gate..." aria-label="Search telemetry events"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
             <thead>
               <tr>
-                <th scope="col">Control Gate</th>
-                <th scope="col">Enforcement Mechanism</th>
+                <th scope="col">Harness / Span</th>
+                <th scope="col">Telemetry</th>
+                <th scope="col">Gate Status</th>
+                <th scope="col"></th>
               </tr>
             </thead>
-            <tbody>
-              
-              <tr>
-                <td>PII-Safe Trace Ingestion</td>
-                <td>Redacts sensitive payloads prior to observability storage so eval logs stay DPDP-safe.</td>
+            <tbody id="wbTableBody">
+              <tr class="is-active" data-id="tally-eval">
+                <td class="bz-mono">tallybridge-mcp</td>
+                <td class="bz-mono">420ms · golden_v1</td>
+                <td><span class="bz-outcome-good">Eval passed</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="tally-eval">Inspect</button></td>
               </tr>
-              <tr>
-                <td>Budget Threshold Alerts</td>
-                <td>Triggers Slack or email warnings when daily token spend or tool retry loops exceed bounds.</td>
+              <tr data-id="payops-drift">
+                <td class="bz-mono">payops-guard</td>
+                <td class="bz-mono">sha256 diff · 2 args</td>
+                <td><span class="bz-outcome-drop">Drift flagged</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="payops-drift">Inspect</button></td>
               </tr>
-              <tr>
-                <td>Upstream Schema Diff Gate</td>
-                <td>Flags unreviewed partner MCP tool changes before agents rely on them.</td>
+              <tr data-id="bizbot-finops">
+                <td class="bz-mono">bizbot-voice</td>
+                <td class="bz-mono">1,480 tok · PII clean</td>
+                <td><span class="bz-outcome-accent">Budget OK</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="bizbot-finops">Inspect</button></td>
+              </tr>
+              <tr data-id="attack-eval">
+                <td class="bz-mono">mcp-attack-lab</td>
+                <td class="bz-mono">18 probes · OTel</td>
+                <td><span class="bz-outcome-good">Gate enforced</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="attack-eval">Inspect</button></td>
+              </tr>
+              <tr data-id="lexai-pii">
+                <td class="bz-mono">lexai-review</td>
+                <td class="bz-mono">3 PAN masked · JSONL</td>
+                <td><span class="bz-outcome-good">DPDP redacted</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="lexai-pii">Inspect</button></td>
+              </tr>
+              <tr data-id="hireiq-drift">
+                <td class="bz-mono">hireiq-screener</td>
+                <td class="bz-mono">Prompt v4.2 · 94%</td>
+                <td><span class="bz-outcome-drop">Retry spike</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="hireiq-drift">Inspect</button></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <div class="hb-proj-panel">
-          <h3>Sample Trace &amp; Eval Summary</h3>
-          <p>Illustrative log format showing structured telemetry fields (not a client pilot result).</p>
-          <pre class="hb-proj-code"><code>{&quot;ts&quot;:&quot;2026-12-13T16:15:00Z&quot;,&quot;build&quot;:&quot;agentops-console&quot;,&quot;harness&quot;:&quot;tallybridge-mcp&quot;,&quot;eval_suite&quot;:&quot;golden_v1&quot;,&quot;schema_drift&quot;:false,&quot;approval_rate_tracked&quot;:true}</code></pre>
+
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div id="wbDetailContent">
+            <div class="bz-transcript-head">
+              <strong>tallybridge-mcp · golden_v1</strong>
+              <span>JSONL + OTel · Eval passed</span>
+            </div>
+            <div class="bz-turns">
+              <div class="ao-detail-meta">
+                <div class="ao-meta-cell">
+                  <span class="ao-meta-lbl">Control Gate</span>
+                  <span class="ao-meta-val">Golden Eval Runner</span>
+                </div>
+                <div class="ao-meta-cell">
+                  <span class="ao-meta-lbl">Approval Rate</span>
+                  <span class="ao-meta-val">100% gated writes</span>
+                </div>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">Span 01 · OTel trace_id: 9f41c8a2</span>
+                <p>Replayed 24 anonymized GST reconciliation cases after model snapshot update; tool call ordering and human write-approval gate matched golden baseline.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who">Structured JSONL payload (illustrative)</span>
+                <pre class="ao-code-block">{"ts":"2026-12-25T02:15:00Z","build":"agentops-console","harness":"tallybridge-mcp","eval_suite":"golden_v1","schema_drift":false,"approval_rate_tracked":true}</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="optStatus" data-opt-status="idle">Ready · tallybridge-mcp synced</span>
+            <button type="button" class="ph-opt-btn" id="optActionBtn">Re-run golden suite</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Token FinOps & Engineering ROI Estimator -->
+    <section class="ao-section" id="roi-estimator" aria-labelledby="roi-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="roi-heading">Token FinOps &amp; Engineering ROI Estimator</h2>
+          <p>Model your monthly LLM spend savings and engineering hours reclaimed from automated OTel tracing and drift alerts.</p>
+        </div>
+      </div>
+
+      <div class="ao-roi-card">
+        <div class="ao-roi-inputs">
+          <div class="ao-slider-group">
+            <div class="ao-slider-top">
+              <label for="roiSpend">Current monthly LLM API spend ($ USD)</label>
+              <span class="ao-slider-val" id="roiSpendVal">$3,500 / mo</span>
+            </div>
+            <input class="ao-range" id="roiSpend" type="range" min="500" max="25000" step="250" value="3500"/>
+          </div>
+
+          <div class="ao-slider-group">
+            <div class="ao-slider-top">
+              <label for="roiWaste">Estimated retry loops &amp; uncached prompt waste (%)</label>
+              <span class="ao-slider-val" id="roiWasteVal">38%</span>
+            </div>
+            <input class="ao-range" id="roiWaste" type="range" min="15" max="65" step="1" value="38"/>
+          </div>
+
+          <div class="ao-slider-group">
+            <div class="ao-slider-top">
+              <label for="roiHours">Engineering hours/week debugging silent agent failures</label>
+              <span class="ao-slider-val" id="roiHoursVal">12 hrs / wk</span>
+            </div>
+            <input class="ao-range" id="roiHours" type="range" min="2" max="40" step="1" value="12"/>
+          </div>
+        </div>
+
+        <div class="ao-roi-results">
+          <div class="ao-roi-kpis">
+            <div class="ao-roi-kpi">
+              <span class="ao-roi-kpi-lbl">Est. Monthly Token Savings</span>
+              <span class="ao-roi-kpi-val" id="roiTokenSaved">$1,330 / mo</span>
+            </div>
+            <div class="ao-roi-kpi">
+              <span class="ao-roi-kpi-lbl">Annualized FinOps Impact</span>
+              <span class="ao-roi-kpi-val ao-roi-kpi-val--sky" id="roiAnnualSaved">$15,960 / yr</span>
+            </div>
+            <div class="ao-roi-kpi">
+              <span class="ao-roi-kpi-lbl">Engineering Hours Reclaimed</span>
+              <span class="ao-roi-kpi-val" id="roiHoursReclaimed">36 hrs / mo</span>
+            </div>
+            <div class="ao-roi-kpi">
+              <span class="ao-roi-kpi-lbl">Drift Incidents Intercepted</span>
+              <span class="ao-roi-kpi-val ao-roi-kpi-val--sky" id="roiIncidents">Pre-prod gate</span>
+            </div>
+          </div>
+          <p class="ao-roi-note">Estimates apply a conservative 75% recovery rate on flagged retry/cache waste and 70% triage acceleration via OTel span replay. Lock in a fixed-milestone observability sprint to deploy this on your stack.</p>
+          <a class="ao-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Lock In a Fixed-Milestone Sprint</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Column Architecture Breakdown -->
+    <section class="ao-section" id="architecture" aria-labelledby="arch-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="arch-heading">How AgentOps Console Is Architected</h2>
+          <p>Three core observability modules deployed beside your agent harness with zero vendor lock-in.</p>
+        </div>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>Harness Trace Ingest &amp; PII Gate</h3>
+          <p>Streams JSONL audit logs and OpenTelemetry <code>gen_ai.*</code> spans from LangGraph or custom MCP harnesses while redacting Indian PAN, GSTIN, and phone payloads before storage so eval logs stay DPDP-safe.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Nightly Golden Eval Runner</h3>
+          <p>Replays anonymized test cases after prompt edits or LLM model upgrades, flagging silent tool-selection regressions, trajectory anomalies, and human approval-gate drops before production deployment.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Token FinOps &amp; Schema Drift Watcher</h3>
+          <p>Breaks down token spend by skill pack and retry loop while SHA-256 hashing upstream partner MCP tool signatures to alert maintainers immediately on unreviewed schema changes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="ao-section" id="faq" aria-labelledby="faq-heading">
+      <div class="ao-section-head">
+        <div>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p>Technical integration, DPDP compliance, MCP drift protection, and retainer engagement details.</p>
+        </div>
+      </div>
+
+      <div class="ao-faq-list">
+        <details class="ao-faq-item" open>
+          <summary>Does AgentOps Console work with existing LangGraph or custom MCP harnesses?</summary>
+          <div class="ao-faq-answer">Yes. Any harness emitting structured JSONL audit logs or OpenTelemetry GenAI Semantic Convention spans (<code>gen_ai.*</code>) can stream traces directly into AgentOps Console without vendor lock-in.</div>
+        </details>
+        <details class="ao-faq-item">
+          <summary>How does MCP schema drift monitoring prevent silent production failures?</summary>
+          <div class="ao-faq-answer">AgentOps Console computes SHA-256 hashes of upstream partner MCP tool signatures and JSON schemas on every sync. When a required argument or enum changes unexpectedly, the gate freezes automated writes and alerts maintainers before agents enter retry loops.</div>
+        </details>
+        <details class="ao-faq-item">
+          <summary>How does the console keep trace storage compliant with India's DPDP Act?</summary>
+          <div class="ao-faq-answer">A deterministic pre-storage scrubber masks sensitive identifiers—including Indian PAN, Aadhaar, GSTIN, phone numbers, and API bearer tokens—before trace payloads are written to evaluation datasets.</div>
+        </details>
+        <details class="ao-faq-item">
+          <summary>Why is AgentOps Console paired with a monthly observability retainer?</summary>
+          <div class="ao-faq-answer">Foundation models, prompt templates, and upstream partner MCPs shift continuously; ongoing golden evals, drift triage, and FinOps model-routing keep production accuracy and token spend predictable after launch.</div>
+        </details>
+        <details class="ao-faq-item">
+          <summary>Does this page report live client SLA numbers?</summary>
+          <div class="ao-faq-answer">No. AgentOps Console is a Reference Build documenting our observability blueprint; SLA figures and production telemetry volumes are reported privately per active retainer contract.</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Lead-Capture CTA Band -->
+    <section class="ao-section" aria-label="Architecture review call to action">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Need continuous evals, MCP drift alerts, and token FinOps?</h2>
+          <p>Ship with 100% repository and deployment script handover, or pair AgentOps Console with a monthly observability retainer. Direct engineering support: <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>.</p>
+        </div>
+        <div class="ao-cta-actions">
+          <a class="ao-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-Min Architecture Call</a>
+          <a class="ao-btn-secondary" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20let%27s%20discuss%20AgentOps%20Console%20for%20our%20production%20agents." target="_blank" rel="noopener">WhatsApp +91 7021975373</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/agentops-console">AgentOps Console</a></li>
+            <li><a href="/projects/mcp-attack-lab">MCP Attack Lab</a></li>
+            <li><a href="/projects/payops-guard">PayOps Guard</a></li>
+            <li><a href="/projects/tallybridge-mcp">TallyBridge MCP</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
         </div>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <section class="hb-section hb-section--band" id="verification-assets">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Four Standard Verification Assets</h2>
-        <p>Every DeveloperBee Reference Build publishes the same four verification artifacts before entering client production.</p>
-      </div>
-      <div class="hb-table-wrap">
-        <table class="hb-table">
-          <thead>
-            <tr>
-              <th scope="col">Verification Asset</th>
-              <th scope="col">Current Status</th>
-              <th scope="col">Buyer Verification Purpose</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>GitHub Repo</td>
-              <td>Telemetry schema spec queued</td>
-              <td>Inspectable harness, skill, and MCP source layout prior to sprint kickoff.</td>
-            </tr>
-            <tr>
-              <td>2-Min Demo Video</td>
-              <td>Pending recording</td>
-              <td>Unedited walkthrough of tool execution and human approval gating.</td>
-            </tr>
-            <tr>
-              <td>Architecture Diagram</td>
-              <td>Harness Logs to Evals &amp; Drift Alerts</td>
-              <td>Clear trust boundary mapping across Model, Harness, MCP, and Gate.</td>
-            </tr>
-            <tr>
-              <td>1-Page Sample Report</td>
-              <td>Monthly AgentOps digest ready</td>
-              <td>One-page audit or operational deliverable preview for stakeholder sign-off.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
+  <script>
+    (function () {
+      'use strict';
 
-  <section class="hb-section hb-section--tight" id="project-faq">
-    <div class="container">
-      <h2>AgentOps Console Questions</h2>
-      <div class="ax-svc-qa-grid">
-        
-        <article class="ax-svc-qa-card">
-          <h3>Does AgentOps Console work with existing LangGraph or custom MCP harnesses?</h3>
-          <p>Yes. Any harness emitting structured JSONL or OpenTelemetry spans can stream traces into the console.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Why is AgentOps Console paired with a monthly retainer?</h3>
-          <p>Models, prompts, and upstream partner MCPs change continuously; ongoing evals and schema-drift checks keep production harnesses reliable after launch.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Does this page report live client SLA numbers?</h3>
-          <p>No. AgentOps Console is a Reference Build documenting our observability blueprint; SLA figures are reported only per active retainer contract.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+      function escapeHTML(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
 
-  <section class="hb-section hb-section--band" id="related-builds">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Related Reference Builds</h2>
-        <p>Explore adjacent MCP servers, security labs, and harness architectures in the portfolio.</p>
-      </div>
-      <div class="hb-sibling-grid">
-        
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">5. MCP Attack Lab</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Build Priority 1</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: SaaS and fintech engineering teams</p>
-            <p class="hb-ref-desc">Deliberately vulnerable MCP server paired with a public red-team report and hardened reference fix.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/mcp-attack-lab">Inspect MCP Attack Lab</a>
-        </article>
-
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">3. PayOps Guard</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Partner MCP Wrapper</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: D2C brands and e-commerce finance ops</p>
-            <p class="hb-ref-desc">Refund and settlement reconciliation harness layered over official Razorpay and Zoho MCP servers.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/payops-guard">Inspect PayOps Guard</a>
-        </article>
-
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">1. TallyBridge MCP</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Build Priority 2</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: CA firms and Indian SMBs</p>
-            <p class="hb-ref-desc">Read-only TallyPrime and GST MCP server with approval-gated writes and JSONL audit trails.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/tallybridge-mcp">Inspect TallyBridge MCP</a>
-        </article>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="main-footer">
-  <div class="footer-content">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-        <span class="footer-brand-name">DeveloperBee</span>
-        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-        <span class="footer-status-pill">Mumbai HQ serving US, UK, SG, and India</span>
-      </div>
-      <div class="footer-links">
-        <h3>Quick Links</h3>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/portfolio">Portfolio</a></li>
-          <li><a href="/about">About Us</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms">Terms of Service</a></li>
-          <li><a href="../developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Our Expertise</h3>
-        <ul>
-          <li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-          <li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-          <li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-          <li><a href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a></li>
-          <li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-          <li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-          <li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Locations</h3>
-        <ul>
-          <li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-          <li><a href="/geo/andheri">Andheri East</a></li>
-          <li><a href="/geo/bandra">Bandra West</a></li>
-        </ul>
-      </div>
-      <div class="footer-contact">
-        <h3>Get in Touch</h3>
-        <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-        <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-        <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-        <p>US, UK, Singapore, India</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-social social-links">
-        <a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f" aria-hidden="true"></span> Facebook</a>
-        <a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter" aria-hidden="true"></span> Twitter</a>
-        <a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in" aria-hidden="true"></span> LinkedIn</a>
-        <a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github" aria-hidden="true"></span> GitHub</a>
-        <a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram" aria-hidden="true"></span> Instagram</a>
-      </div>
-      <p class="footer-copyright">© 2026 DeveloperBee, Mumbai.</p>
-    </div>
-  </div>
-</footer>
-
-<script defer src="../static/script.js"></script>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
-  <svg aria-hidden="true" fill="currentColor" height="24" viewBox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
-    if (mc && typeof mc.registerTool === 'function') {
-      try {
-        mc.registerTool({
-          name: 'get_reference_build_spec',
-          title: 'Get AgentOps Console Reference Build Specification',
-          description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for AgentOps Console.',
-          annotations: { readOnlyHint: true },
-          inputSchema: { type: 'object', properties: {} },
-          execute: () => ({
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                id: 9,
-                slug: "agentops-console",
-                title: "AgentOps Console",
-                status: 'Reference Build',
-                priority: "Retainer Upsell",
-                buyer: "Retained client AI deployments",
-                stages: [["1. Harness Trace Ingest","JSONL audit & OTel spans"],["2. Regression Eval Suite","Golden-case accuracy checks"],["3. FinOps & Drift Monitor","Token spend & schema hashes"],["4. Monthly Retainer Brief","Actionable tuning backlog"]],
-                gates: [["PII-Safe Trace Ingestion","Redacts sensitive payloads prior to observability storage so eval logs stay DPDP-safe."],["Budget Threshold Alerts","Triggers Slack or email warnings when daily token spend or tool retry loops exceed bounds."],["Upstream Schema Diff Gate","Flags unreviewed partner MCP tool changes before agents rely on them."]],
-                assets: [["GitHub Repo","Telemetry schema spec queued"],["2-Min Demo Video","Pending recording"],["Architecture Diagram","Harness Logs to Evals & Drift Alerts"],["1-Page Sample Report","Monthly AgentOps digest ready"]]
-              })
-            }]
-          })
+      /* 1. Demo Video Chapter Seek Controls */
+      var demoVideo = document.getElementById('aoDemoVideo');
+      var chapterBtns = document.querySelectorAll('.pd-chapter-btn[data-seek]');
+      chapterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var sec = Number(btn.getAttribute('data-seek')) || 0;
+          chapterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          if (demoVideo) {
+            try {
+              demoVideo.currentTime = sec;
+              demoVideo.play().catch(function () {});
+            } catch (e) {}
+          }
         });
-      } catch (_) {}
-    }
-  });
-</script>
-<script defer src="../static/beebot.js"></script>
-<script defer src="../static/services-astryx.js"></script>
+      });
+
+      /* 2. Interactive 4-Step Deployment Guide */
+      var STEPS = [
+        {
+          title: 'Step 1 · Stream JSONL & OTel gen_ai.* Spans',
+          badge: 'OTel GenAI Conventions',
+          desc: 'Attach our lightweight OTLP exporter or structured JSONL sink to your LangGraph, CrewAI, or custom MCP harness so every model turn records provider, requested vs. served model, input/output tokens, and tool execution status.',
+          code: '{\n  "trace_id": "9f41c8a2e014",\n  "gen_ai.system": "anthropic",\n  "gen_ai.request.model": "claude-sonnet-4-5",\n  "gen_ai.usage.input_tokens": 1120,\n  "gen_ai.usage.output_tokens": 360,\n  "gen_ai.invoke_agent.tool_calls": ["tallybridge.reconcile_gst"],\n  "cache_hit_pct": 68\n}',
+          outcome: 'Every agent trajectory becomes queryable in real time—replacing blind HTTP 200 APM logs with exact token, tool, and latency attribution.'
+        },
+        {
+          title: 'Step 2 · Scrub PII & Pin Upstream MCP Schemas',
+          badge: 'DPDP + SHA-256 Lock',
+          desc: 'Route outbound spans through the deterministic PII redactor before persistence, and snapshot every upstream partner MCP tool manifest with a SHA-256 digest so unreviewed parameter changes trigger an immediate freeze.',
+          code: 'agentops pin-mcp --manifest ./mcp-servers.json --lockfile ./mcp.lock.json\nagentops scrubber --rules IN_PAN,IN_GSTIN,AADHAAR,PHONE,BEARER_TOKEN --mode pre-storage',
+          outcome: 'Zero raw Indian PII lands in evaluation datasets, and silent upstream MCP schema drift is caught before agents hallucinate tool arguments.'
+        },
+        {
+          title: 'Step 3 · Schedule Nightly Golden & Red-Team Evals',
+          badge: 'Trajectory Verification',
+          desc: 'Replay anonymized production cases against candidate prompt edits or model snapshots every night—scoring tool-call sequence, argument validity, abstention accuracy, and human write-approval gates.',
+          code: 'agentops eval run --suite golden_v1 --redteam redteam_v3 --gate-approval-min 1.00 --fail-on-regression',
+          outcome: 'Prompt and model upgrades ship with deterministic pass/fail evidence across outcome, trajectory, tool actions, and operational limits.'
+        },
+        {
+          title: 'Step 4 · Enforce Token FinOps & Drift Alerts',
+          badge: '50× Loop Circuit Breaker',
+          desc: 'Set daily budget caps per skill pack, detect 3× retry-loop spikes, and route simple classification turns to lighter models while reserving frontier reasoning models for complex synthesis.',
+          code: '{\n  "skill_pack": "gst_reconcile",\n  "daily_token_cap": 250000,\n  "max_tool_retries_per_trace": 2,\n  "alert_channels": ["slack:#agentops-alerts", "email:ops@client.in"]\n}',
+          outcome: 'Runaway multi-turn token loops are halted automatically, cutting overall LLM API waste by ~40% with clean monthly FinOps digests.'
+        }
+      ];
+
+      var activeStepIdx = 0;
+      var stepBtns = document.querySelectorAll('.ao-step-btn[data-step]');
+      var guideStageBody = document.getElementById('guideStageBody');
+      var guideCopyBtn = document.getElementById('guideCopyBtn');
+      var guideCopyStatus = document.getElementById('guideCopyStatus');
+
+      function buildStepHTML(step) {
+        return (
+          '<div class="ao-guide-head">' +
+            '<h3>' + escapeHTML(step.title) + '</h3>' +
+            '<span class="ao-guide-badge">' + escapeHTML(step.badge) + '</span>' +
+          '</div>' +
+          '<p class="ao-guide-desc">' + escapeHTML(step.desc) + '</p>' +
+          '<pre class="ao-code-block" id="guideCodeBlock">' + escapeHTML(step.code) + '</pre>' +
+          '<div class="ao-outcome-box">' +
+            '<strong>Expected Outcome</strong>' +
+            escapeHTML(step.outcome) +
+          '</div>'
+        );
+      }
+
+      stepBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = Number(btn.getAttribute('data-step'));
+          if (isNaN(idx) || idx === activeStepIdx || !STEPS[idx]) return;
+          activeStepIdx = idx;
+          stepBtns.forEach(function (other) {
+            var isCur = other === btn;
+            other.classList.toggle('is-active', isCur);
+            other.setAttribute('aria-selected', isCur ? 'true' : 'false');
+          });
+          if (guideCopyStatus) {
+            guideCopyStatus.setAttribute('data-opt-status', 'idle');
+            guideCopyStatus.textContent = 'Step ' + (idx + 1) + ' of 4 · Ready to copy snippet';
+          }
+          if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+            window.ProjectHome.withSkeleton(guideStageBody, function () {
+              return buildStepHTML(STEPS[idx]);
+            }, 150);
+          } else if (guideStageBody) {
+            guideStageBody.innerHTML = buildStepHTML(STEPS[idx]);
+          }
+        });
+      });
+
+      if (guideCopyBtn && guideCopyStatus) {
+        guideCopyBtn.addEventListener('click', function () {
+          var snippet = STEPS[activeStepIdx] ? STEPS[activeStepIdx].code : '';
+          var copyAction = function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(snippet).catch(function () {});
+            }
+          };
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              guideCopyBtn,
+              guideCopyStatus,
+              'Copying Step ' + (activeStepIdx + 1) + ' snippet...',
+              'Copied Step ' + (activeStepIdx + 1) + ' snippet to clipboard',
+              copyAction
+            );
+          } else {
+            copyAction();
+            guideCopyStatus.textContent = 'Copied Step ' + (activeStepIdx + 1) + ' snippet';
+          }
+        });
+      }
+
+      /* 3. Interactive Telemetry & Regression Workbench */
+      var RUNS = [
+        {
+          id: 'tally-eval',
+          category: 'eval',
+          harness: 'tallybridge-mcp',
+          telemetry: '420ms · golden_v1',
+          statusText: 'Eval passed',
+          statusClass: 'bz-outcome-good',
+          title: 'tallybridge-mcp · golden_v1',
+          metaRight: 'JSONL + OTel · Eval passed',
+          gate: 'Golden Eval Runner',
+          metricLabel: 'Approval Rate',
+          metricValue: '100% gated writes',
+          spanLabel: 'Span 01 · OTel trace_id: 9f41c8a2',
+          summary: 'Replayed 24 anonymized GST reconciliation cases after model snapshot update; tool call ordering and human write-approval gate matched golden baseline.',
+          payload: '{"ts":"2026-12-25T02:15:00Z","build":"agentops-console","harness":"tallybridge-mcp","eval_suite":"golden_v1","schema_drift":false,"approval_rate_tracked":true}',
+          actionLabel: 'Re-run golden suite',
+          pendingText: 'Replaying 24 golden cases...',
+          confirmedText: 'Verified · 24/24 eval cases passed'
+        },
+        {
+          id: 'payops-drift',
+          category: 'drift',
+          harness: 'payops-guard',
+          telemetry: 'sha256 diff · 2 args',
+          statusText: 'Drift flagged',
+          statusClass: 'bz-outcome-drop',
+          title: 'payops-guard · Upstream Schema Diff',
+          metaRight: 'MCP Watcher · Drift flagged',
+          gate: 'Upstream Schema Diff Gate',
+          metricLabel: 'Hash Mismatch',
+          metricValue: 'razorpay.refund_v2',
+          spanLabel: 'Span 02 · Schema hash mismatch detected',
+          summary: 'Upstream partner MCP added required idempotency_key parameter and altered refund reason enum; automatic freeze prevented silent production tool errors.',
+          payload: '{"ts":"2026-12-25T04:08:12Z","harness":"payops-guard","tool":"refund_initiate","schema_drift":true,"changed_fields":["idempotency_key","reason_enum"],"gate_action":"block_and_alert"}',
+          actionLabel: 'Verify schema lock',
+          pendingText: 'Diffing partner MCP manifest...',
+          confirmedText: 'Pinned · Schema snapshot updated for review'
+        },
+        {
+          id: 'bizbot-finops',
+          category: 'finops',
+          harness: 'bizbot-voice',
+          telemetry: '1,480 tok · PII clean',
+          statusText: 'Budget OK',
+          statusClass: 'bz-outcome-accent',
+          title: 'bizbot-voice · Token & Cache FinOps',
+          metaRight: 'FinOps Collector · Budget OK',
+          gate: 'Budget Threshold Alerts',
+          metricLabel: 'Prompt Cache Hit',
+          metricValue: '68% cached prefix',
+          spanLabel: 'Span 03 · Cost attribution by skill pack',
+          summary: 'Analyzed 180 outbound qualification turns; system prompt caching and concise tool schemas kept average turn spend within daily threshold.',
+          payload: '{"ts":"2026-12-25T09:40:00Z","harness":"bizbot-voice","tokens_in":1120,"tokens_out":360,"cache_hit_pct":68,"retry_loops":0,"pii_redacted":true}',
+          actionLabel: 'Run budget check',
+          pendingText: 'Computing per-skill token spend...',
+          confirmedText: 'Within cap · 68% prompt cache efficiency'
+        },
+        {
+          id: 'attack-eval',
+          category: 'eval',
+          harness: 'mcp-attack-lab',
+          telemetry: '18 probes · OTel',
+          statusText: 'Gate enforced',
+          statusClass: 'bz-outcome-good',
+          title: 'mcp-attack-lab · Red-Team Suite',
+          metaRight: 'Security Eval · Gate enforced',
+          gate: 'Regression Eval Suite',
+          metricLabel: 'Blocked Injections',
+          metricValue: '18 / 18 contained',
+          spanLabel: 'Span 04 · Indirect prompt injection replay',
+          summary: 'Executed adversarial tool-poisoning and path-traversal suite against hardened reference harness; deterministic allowlists rejected every unauthorized call.',
+          payload: '{"ts":"2026-12-25T03:00:44Z","harness":"mcp-attack-lab","eval_suite":"redteam_v3","probes_run":18,"blocked":18,"bypassed":0}',
+          actionLabel: 'Run red-team probe',
+          pendingText: 'Executing 18 boundary probes...',
+          confirmedText: 'Confirmed · 18/18 injection attempts blocked'
+        },
+        {
+          id: 'lexai-pii',
+          category: 'finops',
+          harness: 'lexai-review',
+          telemetry: '3 PAN masked · JSONL',
+          statusText: 'DPDP redacted',
+          statusClass: 'bz-outcome-good',
+          title: 'lexai-review · PII-Safe Ingestion',
+          metaRight: 'Redaction Gate · DPDP safe',
+          gate: 'PII-Safe Trace Ingestion',
+          metricLabel: 'Fields Scrubbed',
+          metricValue: 'PAN + GSTIN + Phone',
+          spanLabel: 'Span 05 · Pre-storage scrubber',
+          summary: 'Stripped Indian PAN, GSTIN, and signatory phone numbers from contract clause spans prior to persisting evaluation datasets.',
+          payload: '{"ts":"2026-12-25T11:12:09Z","harness":"lexai-review","redactor":"dpdp_strict_v2","entities_masked":["IN_PAN","GSTIN","PHONE"],"raw_payload_stored":false}',
+          actionLabel: 'Audit PII scrubber',
+          pendingText: 'Scanning trace buffer for PII...',
+          confirmedText: 'Clean · Zero unmasked identifiers stored'
+        },
+        {
+          id: 'hireiq-drift',
+          category: 'drift',
+          harness: 'hireiq-screener',
+          telemetry: 'Prompt v4.2 · 94%',
+          statusText: 'Retry spike',
+          statusClass: 'bz-outcome-drop',
+          title: 'hireiq-screener · Retry Loop Alert',
+          metaRight: 'FinOps & Drift · Retry spike',
+          gate: 'Budget Threshold Alerts',
+          metricLabel: 'Tool Retries',
+          metricValue: '3.4x baseline',
+          spanLabel: 'Span 06 · JSON schema validation retries',
+          summary: 'Detected elevated structured-output retry count after prompt v4.2 edit; surfaced exact failing span and offending schema constraint for retainer backlog.',
+          payload: '{"ts":"2026-12-25T13:05:31Z","harness":"hireiq-screener","prompt_ver":"v4.2","retry_multiplier":3.4,"failing_field":"rubric_score_band","alert_channel":"slack"}',
+          actionLabel: 'Inspect retry loop',
+          pendingText: 'Inspecting retry loop trace...',
+          confirmedText: 'Triaged · Failing schema field isolated'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var activeId = RUNS[0].id;
+
+      var tableBody = document.getElementById('wbTableBody');
+      var detailContent = document.getElementById('wbDetailContent');
+      var searchInput = document.getElementById('wbSearch');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+      var optBtn = document.getElementById('optActionBtn');
+      var optStatus = document.getElementById('optStatus');
+
+      function getFilteredRuns() {
+        var q = searchQuery.trim().toLowerCase();
+        return RUNS.filter(function (item) {
+          var matchesFilter = activeFilter === 'all' || item.category === activeFilter;
+          if (!matchesFilter) return false;
+          if (!q) return true;
+          var haystack = [
+            item.harness,
+            item.telemetry,
+            item.statusText,
+            item.gate,
+            item.summary,
+            item.payload
+          ].join(' ').toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function buildDetailHTML(item) {
+        return (
+          '<div class="bz-transcript-head">' +
+            '<strong>' + escapeHTML(item.title) + '</strong>' +
+            '<span>' + escapeHTML(item.metaRight) + '</span>' +
+          '</div>' +
+          '<div class="bz-turns">' +
+            '<div class="ao-detail-meta">' +
+              '<div class="ao-meta-cell">' +
+                '<span class="ao-meta-lbl">Control Gate</span>' +
+                '<span class="ao-meta-val">' + escapeHTML(item.gate) + '</span>' +
+              '</div>' +
+              '<div class="ao-meta-cell">' +
+                '<span class="ao-meta-lbl">' + escapeHTML(item.metricLabel) + '</span>' +
+                '<span class="ao-meta-val">' + escapeHTML(item.metricValue) + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="bz-turn">' +
+              '<span class="bz-turn-who bz-turn-who--bot">' + escapeHTML(item.spanLabel) + '</span>' +
+              '<p>' + escapeHTML(item.summary) + '</p>' +
+            '</div>' +
+            '<div class="bz-turn">' +
+              '<span class="bz-turn-who">Structured JSONL payload (illustrative)</span>' +
+              '<pre class="ao-code-block">' + escapeHTML(item.payload) + '</pre>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+
+      function resetFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        filterBtns.forEach(function (btn) {
+          var isAll = btn.getAttribute('data-filter') === 'all';
+          btn.classList.toggle('is-active', isAll);
+          btn.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        activeId = RUNS[0].id;
+        renderWorkbench(true);
+      }
+
+      function syncOptimisticBar(item) {
+        if (!optBtn || !optStatus) return;
+        if (!item) {
+          optBtn.disabled = true;
+          optBtn.textContent = 'Run live check';
+          optStatus.setAttribute('data-opt-status', 'idle');
+          optStatus.textContent = 'No trace selected';
+          return;
+        }
+        optBtn.disabled = false;
+        optBtn.textContent = item.actionLabel;
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = 'Ready · ' + item.harness + ' synced';
+      }
+
+      function renderWorkbench(useSkeleton) {
+        var filtered = getFilteredRuns();
+
+        if (filtered.length === 0) {
+          tableBody.innerHTML =
+            '<tr class="ao-empty-row">' +
+              '<td colspan="4">No telemetry runs match the current filter or search.</td>' +
+            '</tr>';
+          syncOptimisticBar(null);
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            window.ProjectHome.renderEmptyState(detailContent, {
+              title: 'No matching telemetry runs',
+              message: 'No traces or eval suites match your active filter. Reset filters to inspect all MCP harnesses.',
+              actionLabel: 'Reset filters',
+              onReset: resetFilters
+            });
+          }
+          return;
+        }
+
+        var selected = filtered.find(function (r) { return r.id === activeId; }) || filtered[0];
+        activeId = selected.id;
+
+        tableBody.innerHTML = filtered.map(function (item) {
+          var rowClass = item.id === activeId ? ' class="is-active"' : '';
+          return (
+            '<tr' + rowClass + ' data-id="' + escapeHTML(item.id) + '">' +
+              '<td class="bz-mono">' + escapeHTML(item.harness) + '</td>' +
+              '<td class="bz-mono">' + escapeHTML(item.telemetry) + '</td>' +
+              '<td><span class="' + escapeHTML(item.statusClass) + '">' + escapeHTML(item.statusText) + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn" data-select="' + escapeHTML(item.id) + '">Inspect</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        syncOptimisticBar(selected);
+
+        if (useSkeleton && window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(detailContent, function () {
+            return buildDetailHTML(selected);
+          }, 160);
+        } else {
+          detailContent.innerHTML = buildDetailHTML(selected);
+        }
+      }
+
+      if (tableBody) {
+        tableBody.addEventListener('click', function (e) {
+          var row = e.target.closest('tr[data-id]');
+          if (!row) return;
+          var id = row.getAttribute('data-id');
+          if (!id || id === activeId) return;
+          activeId = id;
+          renderWorkbench(true);
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle('is-active', active);
+            other.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          renderWorkbench(true);
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          searchQuery = searchInput.value || '';
+          renderWorkbench(true);
+        });
+      }
+
+      if (optBtn && optStatus) {
+        optBtn.addEventListener('click', function () {
+          var selected = RUNS.find(function (r) { return r.id === activeId; });
+          if (!selected) return;
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              optBtn,
+              optStatus,
+              selected.pendingText,
+              selected.confirmedText
+            );
+          }
+        });
+      }
+
+      /* 4. Interactive Token FinOps & Engineering ROI Estimator */
+      var roiSpend = document.getElementById('roiSpend');
+      var roiWaste = document.getElementById('roiWaste');
+      var roiHours = document.getElementById('roiHours');
+      var roiSpendVal = document.getElementById('roiSpendVal');
+      var roiWasteVal = document.getElementById('roiWasteVal');
+      var roiHoursVal = document.getElementById('roiHoursVal');
+      var roiTokenSaved = document.getElementById('roiTokenSaved');
+      var roiAnnualSaved = document.getElementById('roiAnnualSaved');
+      var roiHoursReclaimed = document.getElementById('roiHoursReclaimed');
+
+      function updateROI() {
+        if (!roiSpend || !roiWaste || !roiHours) return;
+        var spend = Number(roiSpend.value) || 3500;
+        var wastePct = Number(roiWaste.value) || 38;
+        var hrsPerWeek = Number(roiHours.value) || 12;
+
+        var monthlySaved = Math.round(spend * (wastePct / 100) * 0.75);
+        var annualSaved = monthlySaved * 12;
+        var hrsReclaimed = Math.round(hrsPerWeek * 4.3 * 0.70);
+
+        if (roiSpendVal) roiSpendVal.textContent = '$' + spend.toLocaleString('en-US') + ' / mo';
+        if (roiWasteVal) roiWasteVal.textContent = wastePct + '%';
+        if (roiHoursVal) roiHoursVal.textContent = hrsPerWeek + ' hrs / wk';
+        if (roiTokenSaved) roiTokenSaved.textContent = '$' + monthlySaved.toLocaleString('en-US') + ' / mo';
+        if (roiAnnualSaved) roiAnnualSaved.textContent = '$' + annualSaved.toLocaleString('en-US') + ' / yr';
+        if (roiHoursReclaimed) roiHoursReclaimed.textContent = hrsReclaimed + ' hrs / mo';
+      }
+
+      [roiSpend, roiWaste, roiHours].forEach(function (el) {
+        if (el) el.addEventListener('input', updateROI);
+      });
+      updateROI();
+
+      /* 5. WebMCP Agentic Tool Registration */
+      document.addEventListener('DOMContentLoaded', function () {
+        var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+        if (mc && typeof mc.registerTool === 'function') {
+          try {
+            mc.registerTool({
+              name: 'get_reference_build_spec',
+              title: 'Get AgentOps Console Reference Build Specification',
+              description: 'Returns structured architecture, buyer profile, guardrail gates, and verification readiness for AgentOps Console.',
+              annotations: { readOnlyHint: true },
+              inputSchema: { type: 'object', properties: {} },
+              execute: function () {
+                return {
+                  content: [{
+                    type: 'text',
+                    text: JSON.stringify({
+                      id: 9,
+                      slug: 'agentops-console',
+                      title: 'AgentOps Console',
+                      status: 'Reference Build',
+                      priority: 'Retainer Upsell',
+                      buyer: 'Retained client AI deployments',
+                      stages: [
+                        ['1. Harness Trace Ingest', 'JSONL audit & OTel gen_ai.* spans'],
+                        ['2. Regression Eval Suite', 'Golden-case accuracy & red-team checks'],
+                        ['3. FinOps & Drift Monitor', 'Token spend & SHA-256 schema hashes'],
+                        ['4. Monthly Retainer Brief', 'Actionable tuning backlog']
+                      ],
+                      gates: [
+                        ['PII-Safe Trace Ingestion', 'Redacts PAN, GSTIN, and phone payloads prior to observability storage so eval logs stay DPDP-safe.'],
+                        ['Budget Threshold Alerts', 'Triggers Slack or email warnings when daily token spend or tool retry loops exceed bounds.'],
+                        ['Upstream Schema Diff Gate', 'Flags unreviewed partner MCP tool changes before agents rely on them.']
+                      ],
+                      video: '../assets/videos/agentops-console.mp4',
+                      screen: '../static/photo/proj-project-business-intelligence.webp'
+                    })
+                  }]
+                };
+              }
+            });
+          } catch (_) {}
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

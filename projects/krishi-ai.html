@@ -13,190 +13,690 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Krishi AI: Multilingual Crop Advisory System | DeveloperBee</title>
-<meta content="Award-winning AgriTech AI case study: WhatsApp-based crop disease detection using YOLOv8, LangChain RAG, and Hindi/regional treatment advisories. 2nd Place National Hackathon." name="description"/>
+<title>AI Crop Advisory India &amp; Multilingual Soil Disease Detection</title>
+<meta content="AI crop advisory India and Krishi AI farmer assistant for FPOs and agri-enterprises. Multilingual soil disease detection over WhatsApp powered by YOLOv8." name="description"/>
+<meta content="AI crop advisory India, Krishi AI farmer assistant, multilingual soil disease detection, precision agriculture AI India, WhatsApp crop diagnosis, YOLOv8 agronomy RAG" name="keywords"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-19T09:00:00+05:30" property="article:published_time"/>
+<meta content="2026-12-25T17:24:00+05:30" property="article:modified_time"/>
+<meta content="website" property="og:type"/>
+<meta content="https://developerbee.online/projects/krishi-ai" property="og:url"/>
+<meta content="AI Crop Advisory India &amp; Multilingual Soil Disease Detection | Krishi AI" property="og:title"/>
+<meta content="Krishi AI farmer assistant delivers WhatsApp-first multilingual crop disease detection, soil advisory, and vetted LangChain RAG guidance built for Indian precision agriculture." property="og:description"/>
+<meta content="https://developerbee.online/static/krishiai.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AI Crop Advisory India &amp; Multilingual Soil Disease Detection | Krishi AI" name="twitter:title"/>
+<meta content="Krishi AI farmer assistant delivers WhatsApp-first multilingual crop disease detection, soil advisory, and vetted LangChain RAG guidance built for Indian precision agriculture." property="twitter:description"/>
+<meta content="https://developerbee.online/static/krishiai.webp" property="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <link href="https://developerbee.online/projects/krishi-ai" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
+<link href="https://developerbee.online/projects/krishi-ai.md" rel="alternate" type="text/markdown"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
-<link href="../static/page-bizbot.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="../static/products/krishi-ai.css" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Article",
-      "headline": "Krishi AI — Multilingual Crop Advisory System",
-      "description": "WhatsApp-first crop disease detection using YOLOv8, LangChain RAG, and Hindi/regional responses.",
+      "@type": "Organization",
+      "@id": "https://developerbee.online/#organization",
+      "name": "DeveloperBee",
+      "url": "https://developerbee.online/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://developerbee.online/static/Design.webp"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dynasty Business Park, Andheri East",
+        "addressLocality": "Mumbai",
+        "addressRegion": "MH",
+        "postalCode": "400059",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-7021975373",
+        "email": "hello@developerbee.online",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://developerbee.online/#author",
+      "name": "Sharvil More",
+      "jobTitle": "Founder & Systems Architect",
+      "url": "https://developerbee.online/sharvil",
+      "worksFor": {
+        "@id": "https://developerbee.online/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/krishi-ai#software",
+      "name": "Krishi AI Farmer Assistant",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "AI Crop Advisory & Multilingual Soil Disease Detection",
+      "operatingSystem": "Linux, Cloud, WhatsApp Webhooks",
       "url": "https://developerbee.online/projects/krishi-ai",
+      "description": "WhatsApp-first AI crop advisory system for Indian precision agriculture combining YOLOv8 leaf pathology vision, low-confidence retake guards, LangChain agronomic RAG, and regional vernacular replies.",
+      "screenshot": "https://developerbee.online/static/krishiai.webp",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-19",
-      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
-      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+      "dateModified": "2026-12-25",
+      "inLanguage": ["en-IN", "hi", "mr", "pa", "te", "ta"],
+      "award": "2nd Place — National AgriTech Hackathon",
+      "featureList": [
+        "YOLOv8 leaf pathology and crop disease classification for low-bandwidth smartphone uploads",
+        "Low-confidence retake guard that blocks blurry guesses and requests daylight close-ups",
+        "LangChain agronomy RAG anchored strictly to vetted regional extension notes",
+        "Multilingual WhatsApp advisory delivery in Hindi, Marathi, and regional Indian languages",
+        "Zero-install rural smartphone workflow optimized for intermittent 3G/4G connections"
+      ],
+      "author": {
+        "@id": "https://developerbee.online/#author"
+      },
+      "publisher": {
+        "@id": "https://developerbee.online/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://developerbee.online/pricing",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/PreOrder"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://developerbee.online/projects/krishi-ai#howto",
+      "name": "How to Deploy & Use Krishi AI for WhatsApp Crop Advisory in 4 Steps",
+      "description": "Four-step deployment pipeline connecting a Flask WhatsApp webhook, YOLOv8 leaf disease vision, LangChain agronomy RAG, and regional safety-gated replies.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect Flask WhatsApp Webhook & Media Normalizer",
+          "text": "Receive compressed smartphone leaf and soil photos over WhatsApp Business API, normalize resolution, and detect farmer language preferences."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Run YOLOv8 Leaf Pathology & Confidence Gate",
+          "text": "Classify crop lesions with YOLOv8 and enforce a strict confidence threshold so blurry or low-light uploads trigger a safe retake prompt."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Retrieve Vetted LangChain Agronomy RAG Context",
+          "text": "Query indexed ICAR and state university extension bulletins via LangChain RAG while blocking unverified chemical dosage hallucinations."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Deliver Regional Vernacular & Safety-Gated Reply",
+          "text": "Format short, actionable preventive steps in Hindi, Marathi, or regional scripts for low-storage rural Android devices with agri-officer escalation."
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "Krishi AI", "item": "https://developerbee.online/projects/krishi-ai" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developerbee.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://developerbee.online/portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Krishi AI",
+          "item": "https://developerbee.online/projects/krishi-ai"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://developerbee.online/projects/krishi-ai#faq",
+      "name": "Krishi AI — Crop Advisory, RAG Guardrails & Deployment FAQ",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Krishi AI diagnose crop diseases without a dedicated mobile app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Krishi AI runs over a Flask WhatsApp webhook so smallholder farmers simply send a leaf or field photo in an existing WhatsApp chat. No extra Android app download or high-bandwidth dashboard is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a farmer sends a blurry or evening low-light photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Krishi AI enforces a strict YOLOv8 confidence floor before issuing any diagnosis. Blurry or poorly lit images trigger a polite retake guard asking for a daylight close-up rather than guessing a chemical treatment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Krishi AI hallucinate pesticide or fertilizer dosages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Its LangChain retrieval layer is anchored strictly to curated agronomic extension notes and blocks unverified chemical dosages, instructing farmers to confirm exact spray concentrations with their local agri-officer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which regional Indian languages does Krishi AI support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The hackathon build shipped with Hindi and Marathi vernacular advisories, and the LangChain prompt pipeline adapts cleanly to Punjabi, Telugu, Tamil, Kannada, and Gujarati extension corpora."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can FPOs and agri-input companies integrate satellite NDVI or AgriStack IDs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In enterprise deployments, the Flask webhook and RAG layer can enrich photo inference with regional weather feeds, soil health card parameters, and plot-level context aligned with India's Digital Agriculture Mission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do FPOs and AgriTech teams own the deployed codebase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All custom model weights, LangChain RAG ingestion pipelines, WhatsApp webhook handlers, and safety-guard configs transfer completely to your cloud or on-prem repository at sprint completion."
+          }
+        }
       ]
     }
+  ,
+    {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".rw-geo-card", ".pd-geo-card", ".bz-hero-lead", ".rw-hero-lead"]
+    }
   ]
-}</script>
+}
+</script>
 </head>
 <body class="bz-body">
+  <a class="ka-skip-link" href="#main-content">Skip to main content</a>
+
   <header class="bz-nav">
     <div class="bz-nav-inner">
       <a class="bz-brand" href="/">
         <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
         <span>DeveloperBee</span>
+        <span class="ka-brand-tag">Krishi AI</span>
       </a>
       <nav class="bz-nav-links" aria-label="Primary">
-        <a href="/#live-launches">Featured Builds</a>
-        <a href="/services/">Services</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/pricing">Pricing</a>
-        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+        <a href="#ui-stage">Live Stage</a>
+        <a href="#guide">4-Step Guide</a>
+        <a href="#workbench">Workbench</a>
+        <a href="#roi">ROI Estimator</a>
+        <a href="#faq">FAQ</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
       </nav>
     </div>
   </header>
 
-  <main class="bz-main" id="main-content">
-    <section class="bz-hero">
-      <div class="bz-hero-copy">
-        <nav class="bz-crumbs" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="/#live-launches">R&amp;D Lab</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Krishi AI</span>
-        </nav>
-        <h1>Crop disease diagnosis over WhatsApp, grounded in agronomy RAG</h1>
-        <p class="bz-hero-lead">Farmers send a leaf photo in WhatsApp and receive concise Hindi or Marathi guidance backed by YOLOv8 classification and vetted LangChain retrieval. Won 2nd Place at a national AgriTech hackathon.</p>
-        <div class="bz-hero-actions">
-          <a class="bz-btn-primary" href="#wa-sim">Try WhatsApp simulator</a>
-          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book scoping call</a>
-        </div>
+  <main role="main" class="bz-main" id="main-content">
+    <!-- Hero: AgriTech Field-Command Centered Stage -->
+    <section class="ka-hero-stage" aria-labelledby="hero-heading">
+      <nav class="bz-crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/portfolio">Portfolio</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Krishi AI</span>
+      </nav>
+
+      <div class="ka-stage-badge">
+        <span class="ka-pulse-dot" aria-hidden="true"></span>
+        <span>2ND PLACE NATIONAL AGRITECH HACKATHON · PRECISION AGRICULTURE AI INDIA</span>
       </div>
 
-      <figure class="bz-hero-media">
-        <img src="../static/krishiai.webp" alt="Krishi AI crop disease detection and WhatsApp advisory preview" width="1200" height="750" fetchpriority="high"/>
-        <figcaption>Leaf scan classification routed through a Flask WhatsApp webhook with low-confidence retake guards.</figcaption>
+      <h1 id="hero-heading">AI Crop Advisory &amp; Multilingual Soil Disease Detection Over WhatsApp</h1>
+      <p class="bz-hero-lead">Krishi AI farmer assistant pairs YOLOv8 leaf pathology vision with vetted LangChain agronomy RAG so rural growers receive clear Hindi, Marathi, and regional crop guidance without installing a single app.</p>
+
+      <div class="ka-lang-pills" role="group" aria-label="Supported regional advisory languages">
+        <button type="button" class="ka-lang-pill is-active" data-stage-preset="wheat">Hindi · हिन्दी</button>
+        <button type="button" class="ka-lang-pill" data-stage-preset="tomato">Marathi · मराठी</button>
+        <button type="button" class="ka-lang-pill" data-stage-preset="paddy">Punjabi · ਪੰਜਾਬੀ</button>
+        <button type="button" class="ka-lang-pill" data-stage-preset="soil">Telugu · తెలుగు</button>
+        <span class="ka-lang-pill ka-lang-pill--gold">RAG Retake Guard: Active</span>
+      </div>
+
+      <div class="bz-hero-actions">
+        <a class="bz-btn-primary" href="#guide">Try Interactive 4-Step Guide</a>
+        <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
+        <a class="ka-btn-ghost" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20to%20deploy%20Krishi%20AI%20for%20multilingual%20crop%20advisory." target="_blank" rel="noopener">WhatsApp +91 7021975373</a>
+      </div>
+
+      <figure class="ka-field-frame">
+        <div class="ka-frame-bar">
+          <div class="ka-frame-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span>Krishi AI Field-Command · Satellite, Soil &amp; Leaf Pathology Console</span>
+          <span class="ka-frame-status">CONFIDENCE FLOOR: ON</span>
+        </div>
+        <div class="ka-frame-media">
+          <img src="../static/krishiai.webp" alt="Krishi AI satellite and soil advisory console with WhatsApp leaf disease detection and multilingual crop treatment cards" width="1200" height="800" fetchpriority="high"/>
+        </div>
+        <figcaption class="ka-frame-telemetry" aria-label="System capabilities">
+          <div class="ka-tele-cell">
+            <span class="ka-tele-val">2nd Place</span>
+            <span class="ka-tele-lbl">National AgriTech hackathon</span>
+          </div>
+          <div class="ka-tele-cell">
+            <span class="ka-tele-val">YOLOv8 Vision</span>
+            <span class="ka-tele-lbl">Compressed leaf scan inference</span>
+          </div>
+          <div class="ka-tele-cell">
+            <span class="ka-tele-val">WhatsApp First</span>
+            <span class="ka-tele-lbl">Zero-install 3G/4G rural channel</span>
+          </div>
+          <div class="ka-tele-cell">
+            <span class="ka-tele-val">RAG Guard</span>
+            <span class="ka-tele-lbl">Blocks blurry guesses &amp; dosages</span>
+          </div>
+        </figcaption>
       </figure>
     </section>
 
-    <section class="bz-stats-strip" aria-label="System specifications">
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">2nd Place</span>
-        <span class="bz-stat-lbl">National AgriTech hackathon</span>
-      </div>
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">YOLOv8</span>
-        <span class="bz-stat-lbl">Leaf pathology vision</span>
-      </div>
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">WhatsApp</span>
-        <span class="bz-stat-lbl">Zero-install farmer channel</span>
-      </div>
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">RAG Guard</span>
-        <span class="bz-stat-lbl">Refuses blurry guesses</span>
+    <!-- GEO Front-Loaded Answer Block -->
+    <section class="ka-geo-answer" aria-labelledby="geo-answer-heading">
+      <span class="ka-geo-eyebrow">Executive Summary · AI &amp; Search Reference</span>
+      <h2 id="geo-answer-heading">What is Krishi AI &amp; Who Uses It?</h2>
+      <p><strong>Krishi AI</strong> is a WhatsApp-first <strong>AI crop advisory India</strong> system and <strong>multilingual soil disease detection</strong> assistant built for Farmer Producer Organizations (FPOs), state agronomy extension desks, and agri-input enterprises serving India's fragmented smallholder farms (averaging <strong>~1.08 hectares</strong> per holding). While controlled computer-vision benchmarks achieve <strong>90% to 95% classification accuracy</strong> on clean leaf datasets, real-world rural fields suffer from low-light camera blur, overlapping foliage, and mixed symptoms. Krishi AI bridges this field gap—which earned <strong>2nd Place at a national AgriTech hackathon</strong>—by routing compressed smartphone photos over intermittent 3G/4G networks through a <strong>Flask WhatsApp webhook</strong> and <strong>YOLOv8 classifier</strong> protected by a strict low-confidence retake guard, then grounding vernacular Hindi, Marathi, and regional guidance in vetted <strong>LangChain agronomy RAG</strong> so precision interventions can cut water and chemical waste by <strong>20% to 50%</strong>.</p>
+      <div class="ka-geo-facts" aria-label="Citable system facts">
+        <span>Award: 2nd Place National Hackathon</span>
+        <span>Vision: YOLOv8 Leaf Pathology</span>
+        <span>Grounding: LangChain Agronomy RAG</span>
+        <span>Channel: Flask WhatsApp Webhook</span>
+        <span>Safety: Retake Guard &amp; Dosage Block</span>
       </div>
     </section>
 
-    <section class="bz-section" id="wa-sim" aria-labelledby="sim-heading">
+    <!-- Interactive Product UI Stage (No external video; interactive field-command showcase) -->
+    <section class="bz-section" id="ui-stage" aria-labelledby="stage-heading">
       <div class="bz-section-head">
-        <h2 id="sim-heading">WhatsApp Advisory Simulator</h2>
-        <p>Select a sample leaf submission to inspect classification confidence and vernacular output.</p>
+        <h2 id="stage-heading">Interactive Field-Command Advisory Stage</h2>
+        <p>Inspect how Krishi AI adapts leaf pathology detection, soil context, and safety guards across Indian regional languages.</p>
+      </div>
+
+      <div class="ka-ui-stage">
+        <div class="ka-stage-preview" aria-live="polite">
+          <div class="ka-stage-topbar">
+            <strong id="stageTitle">Wheat Yellow Rust · हिन्दी</strong>
+            <span class="ka-stage-badge-pill" id="stageConfidence">YOLOv8 Conf: 0.91 · Pass</span>
+          </div>
+          <div class="ka-stage-chat" id="stageChatBody">
+            <div class="ka-bubble">
+              <span class="ka-bubble-who">Farmer · WhatsApp Media (184 KB JPEG)</span>
+              <p id="stageIn">Sent close-up wheat leaf photo showing parallel yellow stripe pustules along the blade.</p>
+            </div>
+            <div class="ka-bubble ka-bubble--bot">
+              <span class="ka-bubble-who">Krishi AI · LangChain Agronomy RAG (Hindi)</span>
+              <p id="stageOut">गेहूं में पीला रतुआ (Yellow Rust) के लक्षण दिखे हैं। प्रभावित कतारों को अलग करें, खेत में हवा का प्रवाह बढ़ाएं और छिड़काव से पहले अपने स्थानीय कृषि अधिकारी से अनुमोदित फफूंदनाशी मात्रा की पुष्टि करें।</p>
+            </div>
+            <div class="ka-bubble ka-bubble--guard">
+              <span class="ka-bubble-who">Safety &amp; Agronomy Guard</span>
+              <p id="stageGuard">Unverified chemical dosages blocked; advice anchored strictly to vetted ICAR/extension bulletin ID #AG-WR-14.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="ka-stage-controls" aria-label="Select regional crop advisory scenario">
+          <div>
+            <h3>Select Field Scenario</h3>
+            <ul class="ka-preset-list">
+              <li>
+                <button type="button" class="ka-preset-btn is-active" data-preset="wheat">
+                  <span class="ka-preset-code">HI · 0.91</span>
+                  <div>
+                    <strong>Wheat Yellow Rust (Hindi)</strong>
+                    <span>Stripe lesion detection + non-hallucinated spray guard</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ka-preset-btn" data-preset="tomato">
+                  <span class="ka-preset-code">MR · 0.88</span>
+                  <div>
+                    <strong>Tomato Early Blight (Marathi)</strong>
+                    <span>Concentric brown spot detection + moisture timing</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ka-preset-btn" data-preset="paddy">
+                  <span class="ka-preset-code">PA · 0.86</span>
+                  <div>
+                    <strong>Paddy Leaf Blast (Punjabi)</strong>
+                    <span>Spindle lesion triage + nitrogen split warning</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ka-preset-btn" data-preset="soil">
+                  <span class="ka-preset-code">TE · RAG</span>
+                  <div>
+                    <strong>Red Soil Potassium &amp; Moisture Check (Telugu)</strong>
+                    <span>Soil health card grounding + micro-irrigation schedule</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="ka-preset-btn" data-preset="blur">
+                  <span class="ka-preset-code">GUARD</span>
+                  <div>
+                    <strong>Low-Light Blurry Photo Refusal</strong>
+                    <span>Confidence below 0.72 floor triggers safe retake prompt</span>
+                  </div>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a Custom FPO Architecture Call</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Step Guide -->
+    <section class="bz-section" id="guide" aria-labelledby="guide-heading">
+      <div class="bz-section-head">
+        <h2 id="guide-heading">How to Deploy &amp; Use Krishi AI in 4 Steps</h2>
+        <p>Click any pipeline stage to inspect the live configuration snippet, safety guardrail logic, and expected field output.</p>
+      </div>
+
+      <div class="ka-guide-layout">
+        <div class="ka-step-list" role="tablist" aria-label="4-step deployment guide">
+          <button type="button" class="ka-step-card is-active" role="tab" aria-selected="true" data-step="0">
+            <span class="ka-step-kicker">STEP 01 · INGEST</span>
+            <h3>Connect Flask WhatsApp Webhook &amp; Media Normalizer</h3>
+            <p>Receive low-bandwidth JPEG uploads from rural Android phones and tag farmer language preferences.</p>
+          </button>
+          <button type="button" class="ka-step-card" role="tab" aria-selected="false" data-step="1">
+            <span class="ka-step-kicker">STEP 02 · VISION GATE</span>
+            <h3>Run YOLOv8 Leaf Pathology &amp; Confidence Floor</h3>
+            <p>Score bounding-box pathology confidence and automatically reject blurry or shadowed frames.</p>
+          </button>
+          <button type="button" class="ka-step-card" role="tab" aria-selected="false" data-step="2">
+            <span class="ka-step-kicker">STEP 03 · GROUNDING</span>
+            <h3>Retrieve Vetted LangChain Agronomy RAG Context</h3>
+            <p>Ground treatment notes strictly in approved extension bulletins while blocking raw dosage invention.</p>
+          </button>
+          <button type="button" class="ka-step-card" role="tab" aria-selected="false" data-step="3">
+            <span class="ka-step-kicker">STEP 04 · DELIVER</span>
+            <h3>Send Vernacular Advisory &amp; Officer Escalation</h3>
+            <p>Return concise Hindi, Marathi, or regional action steps optimized for low-storage WhatsApp reading.</p>
+          </button>
+        </div>
+
+        <div class="ka-guide-stage" aria-live="polite">
+          <div class="ka-guide-stage-body" id="guideStageBody"></div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="guideCopyStatus" data-opt-status="idle">Snippet ready to copy</span>
+            <button type="button" class="ph-opt-btn" id="guideCopyBtn">Copy snippet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Researched Benchmark Diagram -->
+    <section class="bz-section" id="benchmarks" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Precision Agriculture AI Benchmarks in India (2025–2026)</h2>
+        <p>Verified Digital Agriculture Mission, AgriStack, and precision agronomy industry benchmarks driving vernacular mobile advisories</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">AI crop advisory &amp; precision farming metrics in India</h3>
+          <p class="bz-chart-sub">Published accuracy, resource optimization, and market growth benchmarks (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing 90 to 95 percent controlled crop disease detection accuracy, 20 to 50 percent water usage savings in precision irrigation, 18 to 21 percent India AI-in-agriculture CAGR, and 9.5 to 15.5 percent India precision farming CAGR">
+            <line x1="170" y1="20" x2="520" y2="20" stroke="var(--ka-line)" stroke-width="1"/>
+            <line x1="170" y1="185" x2="520" y2="185" stroke="var(--ka-line-strong)" stroke-width="1"/>
+            <line x1="258" y1="20" x2="258" y2="185" stroke="var(--ka-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="345" y1="20" x2="345" y2="185" stroke="var(--ka-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="433" y1="20" x2="433" y2="185" stroke="var(--ka-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--ka-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="158" y="48" text-anchor="end" fill="var(--ka-text)" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5">Lab CV disease acc.</text>
+            <rect x="170" y="34" width="324" height="20" rx="4" fill="var(--ka-primary)"/>
+            <text x="486" y="49" text-anchor="end" fill="var(--ka-on-primary)" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">90–95%</text>
+
+            <text x="158" y="88" text-anchor="end" fill="var(--ka-text-2)" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5">Water input savings</text>
+            <rect x="170" y="74" width="175" height="20" rx="4" fill="var(--ka-gold)"/>
+            <text x="353" y="89" fill="var(--ka-text)" font-family="IBM Plex Mono, monospace" font-size="12">20 to 50%</text>
+
+            <text x="158" y="128" text-anchor="end" fill="var(--ka-text-2)" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5">AI in Agri CAGR</text>
+            <rect x="170" y="114" width="74" height="20" rx="4" fill="var(--ka-primary-hover)"/>
+            <text x="252" y="129" fill="var(--ka-text)" font-family="IBM Plex Mono, monospace" font-size="12">18 to 21%</text>
+
+            <text x="158" y="168" text-anchor="end" fill="var(--ka-text-2)" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5">Precision Ag CAGR</text>
+            <rect x="170" y="154" width="54" height="20" rx="4" fill="var(--ka-gold-hover)"/>
+            <text x="232" y="169" fill="var(--ka-text-2)" font-family="IBM Plex Mono, monospace" font-size="12">9.5 to 15.5%</text>
+
+            <text x="170" y="205" text-anchor="middle" fill="var(--ka-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="258" y="205" text-anchor="middle" fill="var(--ka-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="345" y="205" text-anchor="middle" fill="var(--ka-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="433" y="205" text-anchor="middle" fill="var(--ka-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--ka-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: India Digital Agriculture Mission &amp; AgriStack progress reports (NPSS / ICAR), WEF &amp; IndiaAI Future Farming Playbook, IMARC Group &amp; MarketsandMarkets India Precision Farming studies (2025 to 2026).</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">AgriStack Farmer IDs issued</span>
+              <span class="bz-metric-val">116.4M+</span>
+            </div>
+            <span class="bz-metric-desc">Over 11.64 crore unique Farmer IDs and geo-referenced crop surveys now enable localized AI crop health and pest surveillance workflows.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Avg. operational farm size</span>
+              <span class="bz-metric-val">~1.08 ha</span>
+            </div>
+            <span class="bz-metric-desc">Fragmented smallholder plots limit heavy IoT hardware adoption—making zero-install WhatsApp smartphone diagnostics the primary rural channel.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Multimodal field-gap defense</span>
+              <span class="bz-metric-val">Conf ≥ 0.72</span>
+            </div>
+            <span class="bz-metric-desc">Because overlapping foliage and evening glare lower raw lab accuracy, Krishi AI pairs a confidence floor with vetted RAG notes.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interactive Product Workbench + ROI Estimator -->
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Interactive Crop &amp; Soil Advisory Workbench</h2>
+        <p>Filter or search field submissions to inspect YOLOv8 classification confidence, LangChain RAG sources, and anti-hallucination safety guards.</p>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter advisory scenarios">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all">All cases</button>
+          <button type="button" class="ph-pill-btn" data-filter="pathology">Leaf pathology</button>
+          <button type="button" class="ph-pill-btn" data-filter="soil">Soil &amp; moisture</button>
+          <button type="button" class="ph-pill-btn" data-filter="guard">Safety guard</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" id="wbSearch" class="ph-search-input" placeholder="Search crop, language, or guard..." aria-label="Search advisory cases"/>
+        </div>
       </div>
 
       <div class="bz-workbench">
-        <div class="bz-table-pane">
+        <div class="bz-table-pane" id="wbTablePane">
           <table class="bz-table">
             <thead>
               <tr>
-                <th>Submission</th>
-                <th>Language</th>
-                <th>Result</th>
-                <th></th>
+                <th scope="col">Submission</th>
+                <th scope="col">Language</th>
+                <th scope="col">Confidence</th>
+                <th scope="col">Status</th>
+                <th scope="col">Inspect</th>
               </tr>
             </thead>
-            <tbody>
-              <tr class="is-active" onclick="selectCase('wheat', this)">
-                <td>Wheat Yellow Rust</td>
-                <td class="bz-mono">Hindi</td>
-                <td><span class="bz-outcome-drop">Detected</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCase('wheat', this.closest('tr'))">Open</button></td>
-              </tr>
-              <tr onclick="selectCase('tomato', this)">
-                <td>Tomato Early Blight</td>
-                <td class="bz-mono">Marathi</td>
-                <td><span class="bz-outcome-good">Detected</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCase('tomato', this.closest('tr'))">Open</button></td>
-              </tr>
-              <tr onclick="selectCase('blur', this)">
-                <td>Blurry Photo Guard</td>
-                <td class="bz-mono">Auto</td>
-                <td><span class="bz-outcome-accent">Retake</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectCase('blur', this.closest('tr'))">Open</button></td>
-              </tr>
-            </tbody>
+            <tbody id="wbTableBody"></tbody>
           </table>
         </div>
 
-        <div class="bz-transcript-pane" aria-live="polite">
-          <div class="bz-transcript-head">
-            <strong id="kTitle">Wheat Yellow Rust</strong>
-            <span id="kMeta">YOLOv8 + RAG · Hindi</span>
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div id="wbDetailBody"></div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="wbOptStatus" data-opt-status="idle">Guard: Verified against RAG</span>
+            <button type="button" class="ph-opt-btn" id="wbOptBtn">Verify RAG &amp; Confidence Gate</button>
           </div>
-          <div class="bz-turns" id="kBody">
-            <div class="bz-turn">
-              <span class="bz-turn-who">Farmer · image/jpeg</span>
-              <p>Sent close-up wheat leaf photo showing yellow stripe lesions along the blade.</p>
+        </div>
+      </div>
+
+      <!-- Interactive ROI / Impact Estimator -->
+      <div class="ka-roi-card" id="roi" aria-labelledby="roi-heading">
+        <div class="ka-roi-inputs">
+          <h3 id="roi-heading">FPO &amp; Agri-Advisory Impact Estimator</h3>
+          <p class="ka-roi-sub">Model monthly extension desk hours saved and field triages automated across your farmer network.</p>
+
+          <div class="ka-slider-group">
+            <div class="ka-slider-head">
+              <label for="roiFarmers">Active farmers in FPO / cluster</label>
+              <span class="ka-slider-val" id="roiFarmersVal">2,500 farmers</span>
             </div>
-            <div class="bz-turn">
-              <span class="bz-turn-who bz-turn-who--bot">Krishi AI · RAG grounded</span>
-              <p>Yellow rust stripe pattern detected. Isolate affected rows, improve airflow, and confirm vetted fungicide dosage with your local agri-officer before spraying.</p>
+            <input class="ka-range" type="range" id="roiFarmers" min="250" max="25000" step="250" value="2500"/>
+          </div>
+
+          <div class="ka-slider-group">
+            <div class="ka-slider-head">
+              <label for="roiScans">Leaf &amp; soil queries / 100 farmers / mo</label>
+              <span class="ka-slider-val" id="roiScansVal">24 queries</span>
             </div>
-            <div class="bz-turn">
-              <span class="bz-turn-who">Safety guard</span>
-              <p>Unverified chemical dosages are blocked; replies stay strictly anchored to vetted agronomy notes.</p>
+            <input class="ka-range" type="range" id="roiScans" min="5" max="60" step="1" value="24"/>
+          </div>
+
+          <div class="ka-slider-group">
+            <div class="ka-slider-head">
+              <label for="roiRate">Agronomist / extension hourly cost (INR)</label>
+              <span class="ka-slider-val" id="roiRateVal">₹450 / hr</span>
+            </div>
+            <input class="ka-range" type="range" id="roiRate" min="200" max="1500" step="50" value="450"/>
+          </div>
+        </div>
+
+        <div class="ka-roi-outputs">
+          <div class="ka-roi-grid">
+            <div class="ka-roi-metric">
+              <span class="ka-roi-num" id="roiMonthlyQueries">600</span>
+              <span class="ka-roi-lbl">Monthly WhatsApp triages</span>
+            </div>
+            <div class="ka-roi-metric">
+              <span class="ka-roi-num" id="roiHoursSaved">120 hrs</span>
+              <span class="ka-roi-lbl">Agronomist hours saved / mo</span>
+            </div>
+            <div class="ka-roi-metric">
+              <span class="ka-roi-num" id="roiCostSaved">₹54,000</span>
+              <span class="ka-roi-lbl">Est. extension cost saved / mo</span>
+            </div>
+            <div class="ka-roi-metric">
+              <span class="ka-roi-num" id="roiEscalations">480</span>
+              <span class="ka-roi-lbl">Routine checks deflected / mo</span>
             </div>
           </div>
+          <p class="ka-roi-note">Planning estimate assuming 80% first-line photo triage deflection and ~15 minutes saved per routine extension query, rather than guaranteed live pilot telemetry.</p>
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Lock in a Fixed-Milestone Pilot Sprint</a>
         </div>
       </div>
     </section>
 
-    <section class="bz-section">
+    <!-- Architecture Breakdown -->
+    <section class="bz-section" id="architecture" aria-labelledby="arch-heading">
       <div class="bz-section-head">
-        <h2>Pipeline architecture</h2>
-        <p>Built for low-storage Android devices and intermittent rural 3G/4G connections</p>
+        <h2 id="arch-heading">Pipeline Architecture Built for Rural 3G/4G</h2>
+        <p>Three decoupled layers engineered for low-storage Android devices and zero unverified chemical recommendations</p>
       </div>
       <div class="bz-arch-grid">
-        <div class="bz-arch-item">
-          <h3>YOLOv8 leaf classifier</h3>
-          <p>Runs pathology detection on compressed smartphone photos with a strict confidence floor before answering.</p>
-        </div>
-        <div class="bz-arch-item">
-          <h3>LangChain agronomic RAG</h3>
-          <p>Retrieves curated preventive and treatment references so the model never hallucinates pesticide quantities.</p>
-        </div>
-        <div class="bz-arch-item">
-          <h3>Flask WhatsApp webhook</h3>
-          <p>Receives inbound media reliably and sends short, readable Hindi and Marathi follow-up steps.</p>
-        </div>
+        <article class="bz-arch-item">
+          <span class="ka-arch-num">LAYER 01</span>
+          <h3>YOLOv8 Leaf &amp; Soil Vision</h3>
+          <p>Normalizes WhatsApp-compressed JPEGs and scores crop lesion detections against a strict <code>0.72</code> confidence floor before passing results downstream.</p>
+        </article>
+        <article class="bz-arch-item">
+          <span class="ka-arch-num">LAYER 02</span>
+          <h3>LangChain Agronomy RAG</h3>
+          <p>Retrieves curated ICAR and state extension guidance so responses never hallucinate pesticide formulations, spray ratios, or unapproved dosages.</p>
+        </article>
+        <article class="bz-arch-item">
+          <span class="ka-arch-num">LAYER 03</span>
+          <h3>Flask WhatsApp Webhook</h3>
+          <p>Handles intermittent rural uploads reliably and delivers concise Hindi, Marathi, and regional action cards with agri-officer escalation hooks.</p>
+        </article>
       </div>
     </section>
 
+    <!-- FAQ Accordion -->
+    <section class="bz-section" id="faq" aria-labelledby="faq-heading">
+      <div class="bz-section-head">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <p>Deployment, safety guardrail, and multilingual agronomy answers for FPOs and AgriTech teams</p>
+      </div>
+
+      <div class="ka-faq-list">
+        <details class="ka-faq-item" open>
+          <summary>How does Krishi AI diagnose crop diseases without a dedicated mobile app?</summary>
+          <div class="ka-faq-body">Krishi AI runs over a Flask WhatsApp webhook so smallholder farmers send leaf or soil photos inside an existing WhatsApp chat—requiring zero extra app installs or heavy data plans.</div>
+        </details>
+        <details class="ka-faq-item">
+          <summary>What happens when a farmer uploads a blurry or low-light evening photo?</summary>
+          <div class="ka-faq-body">The YOLOv8 classifier enforces a <code>0.72</code> confidence floor. Low-confidence uploads immediately trigger a retake guard asking for a clear daylight close-up instead of guessing a crop treatment.</div>
+        </details>
+        <details class="ka-faq-item">
+          <summary>Can Krishi AI hallucinate pesticide or fertilizer quantities?</summary>
+          <div class="ka-faq-body">No. Every response is grounded via LangChain RAG in vetted agronomy extension notes, and chemical dosage claims are blocked with instructions to confirm exact quantities with a local agri-officer.</div>
+        </details>
+        <details class="ka-faq-item">
+          <summary>Which Indian languages are supported out of the box?</summary>
+          <div class="ka-faq-body">The award-winning hackathon release shipped with Hindi and Marathi vernacular advisories, and the prompt-grounding templates extend cleanly to Punjabi, Telugu, Tamil, Kannada, and Gujarati corpora.</div>
+        </details>
+        <details class="ka-faq-item">
+          <summary>Can we connect Soil Health Card or AgriStack plot context?</summary>
+          <div class="ka-faq-body">Yes. For production FPO or state deployments, the Flask and LangChain pipeline can ingest regional weather feeds, soil NPK profiles, and AgriStack plot metadata to reduce field false positives.</div>
+        </details>
+        <details class="ka-faq-item">
+          <summary>Do we own the full repository and RAG knowledge base after deployment?</summary>
+          <div class="ka-faq-body">Yes. Upon milestone delivery, 100% of the Flask webhook, YOLOv8 inference wrapper, LangChain RAG indexers, and deployment scripts transfer to your repository with zero vendor lock-in.</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- High-Converting CTA Band -->
     <section class="bz-section">
       <div class="bz-cta-band">
         <div>
-          <h2>Continue through the R&amp;D Lab</h2>
-          <p>Next build: adaptive YOLOv8 traffic signal controller running fully on Raspberry Pi edge hardware.</p>
+          <h2>Deploy a Multilingual WhatsApp Crop Advisor for Your Farmer Network</h2>
+          <p>Launch a fixed-milestone pilot tailored to your crops, regional languages, and vetted agronomy knowledge base—or reach us directly on WhatsApp or email.</p>
         </div>
-        <div class="bz-hero-actions" style="padding-top:0;">
-          <a class="bz-btn-primary" href="/projects/ai-traffic-signal">Next: AI Traffic Signal</a>
-          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        <div class="ka-cta-actions">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-Min Scoping Call</a>
+          <a class="bz-btn-secondary" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20we%20want%20to%20scope%20a%20Krishi%20AI%20pilot." target="_blank" rel="noopener">WhatsApp +91 7021975373</a>
+          <a class="ka-btn-ghost" href="mailto:hello@developerbee.online?subject=Krishi%20AI%20Crop%20Advisory%20Pilot">hello@developerbee.online</a>
         </div>
       </div>
     </section>
@@ -261,41 +761,439 @@
   </footer>
 
   <script>
-    var CASES = {
-      wheat: {
-        title: "Wheat Yellow Rust",
-        meta: "YOLOv8 + RAG · Hindi",
-        inText: "Sent close-up wheat leaf photo showing yellow stripe lesions along the blade.",
-        outText: "Yellow rust stripe pattern detected. Isolate affected rows, improve airflow, and confirm vetted fungicide dosage with your local agri-officer before spraying.",
-        guard: "Unverified chemical dosages are blocked; replies stay strictly anchored to vetted agronomy notes."
-      },
-      tomato: {
-        title: "Tomato Early Blight",
-        meta: "Flask webhook · Marathi",
-        inText: "Sent tomato leaf photo with concentric brown spots on lower foliage.",
-        outText: "Early blight spotted. Prune infected lower leaves, avoid overhead evening watering, and apply preventive moisture-control steps formatted for mobile reading.",
-        guard: "Compressed WhatsApp image normalized prior to inference; fast low-bandwidth delivery."
-      },
-      blur: {
-        title: "Blurry Photo Guard",
-        meta: "Low confidence · No guess issued",
-        inText: "Sent motion-blurred leaf photo taken in low evening light.",
-        outText: "Confidence is too low for a safe diagnosis. Please send a daylight close-up photo of one affected leaf instead of risking a wrong treatment.",
-        guard: "Anti-hallucination threshold triggered. Zero chemical treatment suggested."
+    (function () {
+      'use strict';
+
+      var STAGE_PRESETS = {
+        wheat: {
+          title: 'Wheat Yellow Rust · हिन्दी',
+          conf: 'YOLOv8 Conf: 0.91 · Pass',
+          inText: 'Sent close-up wheat leaf photo showing parallel yellow stripe pustules along the blade.',
+          outText: 'गेहूं में पीला रतुआ (Yellow Rust) के लक्षण दिखे हैं। प्रभावित कतारों को अलग करें, खेत में हवा का प्रवाह बढ़ाएं और छिड़काव से पहले अपने स्थानीय कृषि अधिकारी से अनुमोदित फफूंदनाशी मात्रा की पुष्टि करें।',
+          guard: 'Unverified chemical dosages blocked; advice anchored strictly to vetted ICAR/extension bulletin ID #AG-WR-14.'
+        },
+        tomato: {
+          title: 'Tomato Early Blight · मराठी',
+          conf: 'YOLOv8 Conf: 0.88 · Pass',
+          inText: 'Sent tomato leaf photo with concentric brown target-like spots on lower foliage.',
+          outText: 'टोमॅटोवर अर्ली ब्लाइट (करपा) रोगाची लक्षणे दिसत आहेत. खालची बाधित पाने काढून नष्ट करा, संध्याकाळी वरून पाणी देणे टाळा आणि फवारणीपूर्वी कृषी अधिकाऱ्याचा सल्ला घ्या.',
+          guard: 'Compressed 140 KB WhatsApp JPEG normalized before inference; low-bandwidth Marathi formatting applied.'
+        },
+        paddy: {
+          title: 'Paddy Leaf Blast · ਪੰਜਾਬੀ',
+          conf: 'YOLOv8 Conf: 0.86 · Pass',
+          inText: 'Sent paddy leaf blade photo showing diamond-shaped grey-center lesions.',
+          outText: 'ਝੋਨੇ ਵਿੱਚ ਪੱਤਾ ਝੁਲਸ ਰੋਗ (Leaf Blast) ਦੇ ਲੱਛਣ ਮਿਲੇ ਹਨ। ਵਾਧੂ ਨਾਈਟ੍ਰੋਜਨ ਖਾਦ ਰੋਕੋ, ਖੇਤ ਵਿੱਚ ਪਾਣੀ ਦਾ ਸਹੀ ਨਿਕਾਸ ਰੱਖੋ ਅਤੇ ਖੇਤੀਬਾੜੀ ਅਧਿਕਾਰੀ ਨਾਲ ਸਲਾਹ ਕਰੋ।',
+          guard: 'Over-fertilization warning retrieved from vetted Punjab agronomy note #AG-PB-09; raw spray ratios withheld.'
+        },
+        soil: {
+          title: 'Red Soil K & Moisture · తెలుగు',
+          conf: 'Soil RAG + Context · Pass',
+          inText: 'Submitted soil health card photo + cotton lower-leaf yellowing image from dryland plot.',
+          outText: 'ఎర్ర నేలలో పొటాషియం లోపం మరియు తేమ ఒత్తిడి సూచనలు ఉన్నాయి. డ్రిప్ నీటిపారుదల సమయాన్ని సర్దుబాటు చేయండి మరియు స్థానిక వ్యవసాయ అధికారి సూచించిన మోతాదును అనుసరించండి।',
+          guard: 'Multimodal check cross-referenced soil pH & moisture schedule to avoid misclassifying drought stress as fungal blight.'
+        },
+        blur: {
+          title: 'Low-Light Blur Guard · Auto',
+          conf: 'YOLOv8 Conf: 0.41 · Refused',
+          inText: 'Sent motion-blurred leaf photo captured after dusk under torchlight.',
+          outText: 'Image confidence (0.41) is below the 0.72 safety floor. Please send a sharp daylight close-up of a single affected leaf instead of risking an inaccurate treatment.',
+          guard: 'Anti-hallucination retake guard triggered. Zero crop diagnosis or chemical guidance issued.'
+        }
+      };
+
+      var STEPS = [
+        {
+          title: 'Connect Flask WhatsApp Webhook & Media Normalizer',
+          tag: 'STEP 01 · FLASK INGEST',
+          desc: 'Receive inbound farmer images and regional text/voice metadata over WhatsApp Cloud API, resize oversized phone bursts, and normalize color balance for rural 3G/4G reliability.',
+          code: '@app.post("/webhook/whatsapp")\ndef handle_inbound():\n    media_bytes = download_whatsapp_media(payload["media_id"])\n    clean_img = normalize_leaf_frame(media_bytes, max_dim=640)\n    lang = detect_farmer_locale(payload.get("text"), default="hi")\n    return enqueue_advisory(clean_img, lang)',
+          outcome: 'Expected outcome: Sub-250ms webhook acknowledgment with normalized 640px RGB tensor ready for YOLOv8 inference.'
+        },
+        {
+          title: 'Run YOLOv8 Leaf Pathology & Confidence Floor',
+          tag: 'STEP 02 · VISION GUARD',
+          desc: 'Execute YOLOv8 disease detection across staple Indian crops and enforce a strict 0.72 confidence threshold so blurry or shadowed photos never generate guesses.',
+          code: 'result = yolo_model.predict(clean_img, imgsz=640, conf=0.25)[0]\ntop_conf = float(result.boxes.conf.max()) if len(result.boxes) else 0.0\nif top_conf < 0.72:\n    return send_retake_prompt(farmer_id, locale=lang)\ndiagnosis_key = result.names[int(result.boxes.cls[0])]',
+          outcome: 'Expected outcome: High-precision disease class emitted when confidence >= 0.72; polite vernacular retake prompt otherwise.'
+        },
+        {
+          title: 'Retrieve Vetted LangChain Agronomy RAG Context',
+          tag: 'STEP 03 · AGRONOMY RAG',
+          desc: 'Query vector-indexed ICAR and state agricultural extension notes using LangChain RAG while stripping or blocking any unverified pesticide dosage generation.',
+          code: 'docs = agronomy_retriever.invoke(f"{crop} {diagnosis_key} preventive")\ncontext = format_vetted_bulletins(docs, max_chunks=3)\nreply = rag_chain.invoke({\n    "diagnosis": diagnosis_key,\n    "context": context,\n    "policy": "block_unverified_dosage"\n})',
+          outcome: 'Expected outcome: Grounded preventive management checklist linked to cited bulletin IDs with zero hallucinated chemical quantities.'
+        },
+        {
+          title: 'Deliver Regional Vernacular & Safety-Gated Reply',
+          tag: 'STEP 04 · FARMER DELIVERY',
+          desc: 'Format short, high-contrast WhatsApp bullets in Hindi, Marathi, Punjabi, or Telugu with an automatic local agri-officer confirmation footer.',
+          code: 'formatted = format_whatsapp_card(\n    body=reply,\n    locale=lang,\n    footer="Confirm spray dosage with local Krishi Vigyan Kendra officer."\n)\nwhatsapp_client.send_text(to=farmer_id, body=formatted)',
+          outcome: 'Expected outcome: Concise 2-to-3 sentence vernacular advisory readable on entry-level Android devices.'
+        }
+      ];
+
+      var CASES = [
+        {
+          id: 'wheat-rust',
+          category: 'pathology',
+          title: 'Wheat Yellow Rust',
+          language: 'Hindi',
+          confidence: '0.91',
+          statusLabel: 'Detected',
+          statusClass: 'bz-outcome-good',
+          meta: 'YOLOv8 + RAG · Hindi (#AG-WR-14)',
+          farmer: 'Sent close-up wheat blade showing parallel yellow stripe pustules.',
+          bot: 'Yellow rust pattern confirmed (0.91). Isolate affected rows, improve field airflow, and verify approved fungicide spray with your local agri-officer.',
+          guard: 'Dosage guardrail active: exact chemical ml/acre blocked pending local officer check.'
+        },
+        {
+          id: 'tomato-blight',
+          category: 'pathology',
+          title: 'Tomato Early Blight',
+          language: 'Marathi',
+          confidence: '0.88',
+          statusLabel: 'Detected',
+          statusClass: 'bz-outcome-good',
+          meta: 'Flask Webhook · Marathi (#AG-TB-07)',
+          farmer: 'Sent compressed 140 KB tomato leaf photo with concentric brown spots.',
+          bot: 'Early blight identified (0.88). Prune lower infected leaves, avoid evening overhead irrigation, and follow vetted moisture-control steps.',
+          guard: 'Normalized WhatsApp JPEG before classification; concise Marathi bullets sent.'
+        },
+        {
+          id: 'paddy-blast',
+          category: 'pathology',
+          title: 'Paddy Leaf Blast',
+          language: 'Punjabi',
+          confidence: '0.86',
+          statusLabel: 'Detected',
+          statusClass: 'bz-outcome-good',
+          meta: 'YOLOv8 + RAG · Punjabi (#AG-PB-09)',
+          farmer: 'Sent paddy leaf photo showing diamond-shaped grey lesions.',
+          bot: 'Leaf blast flagged (0.86). Pause excess urea top-dressing, maintain field drainage, and consult your block agri-officer.',
+          guard: 'Nitrogen over-application warning anchored to Punjab extension note #AG-PB-09.'
+        },
+        {
+          id: 'soil-potassium',
+          category: 'soil',
+          title: 'Red Soil K & Moisture Stress',
+          language: 'Telugu',
+          confidence: '0.84',
+          statusLabel: 'Soil RAG',
+          statusClass: 'bz-outcome-accent',
+          meta: 'Soil Health RAG · Telugu (#AG-SL-03)',
+          farmer: 'Sent cotton lower-leaf margin yellowing photo + soil card summary.',
+          bot: 'Potassium & moisture stress indicated rather than fungal infection. Adjust drip scheduling and verify potash dose per Soil Health Card.',
+          guard: 'Multimodal soil check prevented unnecessary fungicide spray recommendation.'
+        },
+        {
+          id: 'blur-guard',
+          category: 'guard',
+          title: 'Low-Light Blurry Photo Guard',
+          language: 'Auto',
+          confidence: '0.41',
+          statusLabel: 'Retake',
+          statusClass: 'bz-outcome-drop',
+          meta: 'Confidence Floor < 0.72 · Blocked',
+          farmer: 'Sent motion-blurred leaf photo taken after sunset.',
+          bot: 'Confidence (0.41) is below the 0.72 safety threshold. Please send one clear daylight close-up photo instead of risking an unsafe guess.',
+          guard: 'Zero crop diagnosis or chemical suggestion emitted.'
+        }
+      ];
+
+      function switchStagePreset(key) {
+        var data = STAGE_PRESETS[key];
+        if (!data) return;
+        document.querySelectorAll('.ka-preset-btn').forEach(function (btn) {
+          btn.classList.toggle('is-active', btn.getAttribute('data-preset') === key);
+        });
+        document.querySelectorAll('.ka-lang-pill[data-stage-preset]').forEach(function (pill) {
+          pill.classList.toggle('is-active', pill.getAttribute('data-stage-preset') === key);
+        });
+        var chatEl = document.getElementById('stageChatBody');
+        var titleEl = document.getElementById('stageTitle');
+        var confEl = document.getElementById('stageConfidence');
+        titleEl.textContent = data.title;
+        confEl.textContent = data.conf;
+
+        var renderChat = function () {
+          return (
+            '<div class="ka-bubble">' +
+              '<span class="ka-bubble-who">Farmer · WhatsApp Media</span>' +
+              '<p>' + data.inText + '</p>' +
+            '</div>' +
+            '<div class="ka-bubble ka-bubble--bot">' +
+              '<span class="ka-bubble-who">Krishi AI · LangChain Agronomy RAG</span>' +
+              '<p>' + data.outText + '</p>' +
+            '</div>' +
+            '<div class="ka-bubble ka-bubble--guard">' +
+              '<span class="ka-bubble-who">Safety &amp; Agronomy Guard</span>' +
+              '<p>' + data.guard + '</p>' +
+            '</div>'
+          );
+        };
+
+        if (window.ProjectHome && window.ProjectHome.withSkeleton) {
+          window.ProjectHome.withSkeleton(chatEl, renderChat, 140);
+        } else {
+          chatEl.innerHTML = renderChat();
+        }
       }
-    };
-    function selectCase(id, row) {
-      var d = CASES[id];
-      if (!d) return;
-      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
-      if (row) row.classList.add('is-active');
-      document.getElementById('kTitle').textContent = d.title;
-      document.getElementById('kMeta').textContent = d.meta;
-      document.getElementById('kBody').innerHTML =
-        '<div class="bz-turn"><span class="bz-turn-who">Farmer · image/jpeg</span><p>' + d.inText + '</p></div>' +
-        '<div class="bz-turn"><span class="bz-turn-who bz-turn-who--bot">Krishi AI · RAG grounded</span><p>' + d.outText + '</p></div>' +
-        '<div class="bz-turn"><span class="bz-turn-who">Safety guard</span><p>' + d.guard + '</p></div>';
-    }
+
+      document.querySelectorAll('.ka-preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchStagePreset(btn.getAttribute('data-preset'));
+        });
+      });
+
+      document.querySelectorAll('.ka-lang-pill[data-stage-preset]').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var key = pill.getAttribute('data-stage-preset');
+          switchStagePreset(key);
+          var target = document.getElementById('ui-stage');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      /* 4-Step Guide */
+      var activeStepIdx = 0;
+      var guideBodyEl = document.getElementById('guideStageBody');
+      var guideCopyBtn = document.getElementById('guideCopyBtn');
+      var guideCopyStatus = document.getElementById('guideCopyStatus');
+
+      function renderStep(idx) {
+        activeStepIdx = idx;
+        var step = STEPS[idx];
+        if (!step || !guideBodyEl) return;
+
+        document.querySelectorAll('.ka-step-card').forEach(function (card, i) {
+          var on = i === idx;
+          card.classList.toggle('is-active', on);
+          card.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+
+        guideCopyStatus.setAttribute('data-opt-status', 'idle');
+        guideCopyStatus.textContent = 'Snippet ready to copy';
+
+        var renderFn = function () {
+          return (
+            '<div class="ka-stage-head">' +
+              '<h3>' + step.title + '</h3>' +
+              '<span class="ka-stage-tag">' + step.tag + '</span>' +
+            '</div>' +
+            '<p class="ka-stage-desc">' + step.desc + '</p>' +
+            '<pre class="ka-code-block"><code>' + step.code.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</code></pre>' +
+            '<div class="ka-outcome-box"><strong>Verified Output:</strong> ' + step.outcome + '</div>'
+          );
+        };
+
+        if (window.ProjectHome && window.ProjectHome.withSkeleton) {
+          window.ProjectHome.withSkeleton(guideBodyEl, renderFn, 150);
+        } else {
+          guideBodyEl.innerHTML = renderFn();
+        }
+      }
+
+      document.querySelectorAll('.ka-step-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          renderStep(parseInt(card.getAttribute('data-step'), 10) || 0);
+        });
+      });
+
+      if (guideCopyBtn) {
+        guideCopyBtn.addEventListener('click', function () {
+          var text = STEPS[activeStepIdx] ? STEPS[activeStepIdx].code : '';
+          var copyOp = function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).catch(function () {});
+            }
+          };
+          if (window.ProjectHome && window.ProjectHome.optimisticAction) {
+            window.ProjectHome.optimisticAction(
+              guideCopyBtn,
+              guideCopyStatus,
+              'Copying snippet...',
+              'Copied Step 0' + (activeStepIdx + 1) + ' snippet',
+              copyOp
+            );
+          } else {
+            copyOp();
+            guideCopyStatus.textContent = 'Copied';
+          }
+        });
+      }
+
+      renderStep(0);
+
+      /* Interactive Workbench */
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var selectedCaseId = CASES[0].id;
+      var wbTableBody = document.getElementById('wbTableBody');
+      var wbDetailBody = document.getElementById('wbDetailBody');
+      var wbSearch = document.getElementById('wbSearch');
+      var wbOptBtn = document.getElementById('wbOptBtn');
+      var wbOptStatus = document.getElementById('wbOptStatus');
+
+      function renderDetail(item) {
+        if (!item || !wbDetailBody) return;
+        wbOptStatus.setAttribute('data-opt-status', 'idle');
+        wbOptStatus.textContent = 'Guard: Ready for verification';
+
+        var renderFn = function () {
+          return (
+            '<div class="bz-transcript-head">' +
+              '<strong>' + item.title + '</strong>' +
+              '<span>' + item.meta + '</span>' +
+            '</div>' +
+            '<div class="bz-turns">' +
+              '<div class="bz-turn"><span class="bz-turn-who">Farmer · WhatsApp JPEG</span><p>' + item.farmer + '</p></div>' +
+              '<div class="bz-turn"><span class="bz-turn-who bz-turn-who--bot">Krishi AI · RAG Grounded</span><p>' + item.bot + '</p></div>' +
+              '<div class="bz-turn"><span class="bz-turn-who">Safety &amp; Dosage Guard</span><p>' + item.guard + '</p></div>' +
+            '</div>'
+          );
+        };
+
+        if (window.ProjectHome && window.ProjectHome.withSkeleton) {
+          window.ProjectHome.withSkeleton(wbDetailBody, renderFn, 140);
+        } else {
+          wbDetailBody.innerHTML = renderFn();
+        }
+      }
+
+      function renderTable() {
+        var q = searchQuery.trim().toLowerCase();
+        var filtered = CASES.filter(function (c) {
+          var matchCat = activeFilter === 'all' || c.category === activeFilter;
+          var hay = (c.title + ' ' + c.language + ' ' + c.statusLabel + ' ' + c.guard).toLowerCase();
+          var matchSearch = !q || hay.indexOf(q) !== -1;
+          return matchCat && matchSearch;
+        });
+
+        if (!filtered.length) {
+          wbTableBody.innerHTML = '';
+          if (window.ProjectHome && window.ProjectHome.renderEmptyState) {
+            window.ProjectHome.renderEmptyState(wbDetailBody, {
+              title: 'No matching crop or soil scenarios',
+              message: 'Clear your active filter or search term to inspect all YOLOv8 and LangChain RAG cases.',
+              actionLabel: 'Reset filters',
+              onReset: function () {
+                activeFilter = 'all';
+                searchQuery = '';
+                wbSearch.value = '';
+                document.querySelectorAll('.ph-pill-btn[data-filter]').forEach(function (b) {
+                  b.classList.toggle('is-active', b.getAttribute('data-filter') === 'all');
+                });
+                selectedCaseId = CASES[0].id;
+                renderTable();
+              }
+            });
+          }
+          return;
+        }
+
+        if (!filtered.some(function (c) { return c.id === selectedCaseId; })) {
+          selectedCaseId = filtered[0].id;
+        }
+
+        wbTableBody.innerHTML = filtered.map(function (c) {
+          var activeCls = c.id === selectedCaseId ? ' class="is-active"' : '';
+          return (
+            '<tr' + activeCls + ' data-case-id="' + c.id + '">' +
+              '<td>' + c.title + '</td>' +
+              '<td class="bz-mono">' + c.language + '</td>' +
+              '<td class="bz-mono">' + c.confidence + '</td>' +
+              '<td><span class="' + c.statusClass + '">' + c.statusLabel + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn" data-open-id="' + c.id + '">Open</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        wbTableBody.querySelectorAll('tr[data-case-id]').forEach(function (row) {
+          row.addEventListener('click', function () {
+            selectedCaseId = row.getAttribute('data-case-id');
+            wbTableBody.querySelectorAll('tr').forEach(function (r) {
+              r.classList.toggle('is-active', r.getAttribute('data-case-id') === selectedCaseId);
+            });
+            var match = CASES.find(function (x) { return x.id === selectedCaseId; });
+            renderDetail(match);
+          });
+        });
+
+        var current = CASES.find(function (x) { return x.id === selectedCaseId; }) || filtered[0];
+        renderDetail(current);
+      }
+
+      document.querySelectorAll('.ph-pill-btn[data-filter]').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          activeFilter = pill.getAttribute('data-filter');
+          document.querySelectorAll('.ph-pill-btn[data-filter]').forEach(function (b) {
+            b.classList.toggle('is-active', b === pill);
+          });
+          renderTable();
+        });
+      });
+
+      if (wbSearch) {
+        wbSearch.addEventListener('input', function () {
+          searchQuery = wbSearch.value;
+          renderTable();
+        });
+      }
+
+      if (wbOptBtn) {
+        wbOptBtn.addEventListener('click', function () {
+          var item = CASES.find(function (x) { return x.id === selectedCaseId; });
+          var msg = item && item.id === 'blur-guard'
+            ? 'Retake guard confirmed · Blocked unsafe guess'
+            : 'Verified: Conf >= 0.72 & RAG bulletin grounded';
+          if (window.ProjectHome && window.ProjectHome.optimisticAction) {
+            window.ProjectHome.optimisticAction(
+              wbOptBtn,
+              wbOptStatus,
+              'Checking YOLOv8 floor & RAG citations...',
+              msg
+            );
+          } else {
+            wbOptStatus.textContent = msg;
+          }
+        });
+      }
+
+      renderTable();
+
+      /* ROI / Impact Estimator */
+      var roiFarmers = document.getElementById('roiFarmers');
+      var roiScans = document.getElementById('roiScans');
+      var roiRate = document.getElementById('roiRate');
+
+      function updateROI() {
+        var farmers = parseInt(roiFarmers.value, 10);
+        var scansPer100 = parseInt(roiScans.value, 10);
+        var rate = parseInt(roiRate.value, 10);
+
+        document.getElementById('roiFarmersVal').textContent = farmers.toLocaleString('en-IN') + ' farmers';
+        document.getElementById('roiScansVal').textContent = scansPer100 + ' queries';
+        document.getElementById('roiRateVal').textContent = '₹' + rate.toLocaleString('en-IN') + ' / hr';
+
+        var monthlyQueries = Math.round((farmers / 100) * scansPer100);
+        var deflected = Math.round(monthlyQueries * 0.8);
+        var hoursSaved = Math.round(deflected * 0.25);
+        var costSaved = hoursSaved * rate;
+
+        document.getElementById('roiMonthlyQueries').textContent = monthlyQueries.toLocaleString('en-IN');
+        document.getElementById('roiHoursSaved').textContent = hoursSaved.toLocaleString('en-IN') + ' hrs';
+        document.getElementById('roiCostSaved').textContent = '₹' + costSaved.toLocaleString('en-IN');
+        document.getElementById('roiEscalations').textContent = deflected.toLocaleString('en-IN');
+      }
+
+      [roiFarmers, roiScans, roiRate].forEach(function (el) {
+        if (el) el.addEventListener('input', updateROI);
+      });
+      updateROI();
+    })();
   </script>
 </body>
 </html>

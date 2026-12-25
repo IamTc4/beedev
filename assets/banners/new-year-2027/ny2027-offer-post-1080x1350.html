@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>DeveloperBee — New Year 2027 Offer Post (1080x1350)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: #05060B;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .canvas {
+      position: relative;
+      width: 1080px;
+      height: 1350px;
+      padding: 66px 72px 62px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        radial-gradient(circle at 78% 16%, rgba(245, 158, 11, 0.30) 0%, rgba(245, 158, 11, 0.08) 36%, transparent 64%),
+        radial-gradient(circle at 18% 58%, rgba(37, 99, 235, 0.24) 0%, rgba(37, 99, 235, 0.05) 40%, transparent 66%),
+        radial-gradient(circle at 82% 90%, rgba(251, 191, 36, 0.16) 0%, transparent 52%),
+        #05060B;
+    }
+
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(circle at 50% 42%, black 32%, transparent 90%);
+      pointer-events: none;
+    }
+
+    /* Architectural giant 2027 backdrop */
+    .bg-year {
+      position: absolute;
+      right: 44px;
+      top: 138px;
+      font-size: 250px;
+      font-weight: 800;
+      letter-spacing: -0.06em;
+      line-height: 0.85;
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(251, 191, 36, 0.13);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    /* Fine subtle winter snow dots echoing website snowfall */
+    .snow {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    /* TOP BAR */
+    .top-bar {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 22px 10px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .brand-pill img {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+    }
+
+    .brand-name {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .brand-name span { color: #FBBF24; }
+
+    .festive-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.20), rgba(245, 158, 11, 0.10));
+      border: 1.5px solid rgba(251, 191, 36, 0.50);
+      color: #FDE68A;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* HERO OFFER */
+    .hero {
+      position: relative;
+      z-index: 2;
+      margin-top: 18px;
+    }
+
+    .offer-kicker {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 18px;
+    }
+
+    .big-discount {
+      font-size: 132px;
+      font-weight: 800;
+      line-height: 0.92;
+      letter-spacing: -0.05em;
+      background: linear-gradient(135deg, #FEF08A 0%, #FBBF24 48%, #F59E0B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 20px 44px rgba(245, 158, 11, 0.28));
+    }
+
+    .year-chip {
+      padding: 10px 20px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.20);
+      font-size: 22px;
+      font-weight: 800;
+      color: #E2E8F0;
+      letter-spacing: 0.04em;
+      transform: translateY(-16px);
+    }
+
+    .headline {
+      margin-top: 18px;
+      font-size: 66px;
+      font-weight: 800;
+      line-height: 1.07;
+      letter-spacing: -0.035em;
+      color: #FFFFFF;
+    }
+
+    .headline .serif-italic {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 80px;
+      color: #FDE68A;
+      letter-spacing: -0.01em;
+      margin-left: 8px;
+    }
+
+    .subcopy {
+      margin-top: 16px;
+      font-size: 25px;
+      line-height: 1.42;
+      color: #CBD5E1;
+      font-weight: 500;
+      max-width: 820px;
+    }
+
+    /* OFFER CARDS GRID */
+    .offer-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 26px;
+    }
+
+    .offer-card {
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.11) 0%, rgba(15, 23, 42, 0.64) 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      border-radius: 34px;
+      padding: 32px 32px 30px;
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .offer-card.featured {
+      background: linear-gradient(155deg, rgba(251, 191, 36, 0.16) 0%, rgba(15, 23, 42, 0.72) 100%);
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+    }
+
+    .save-badge {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #6EE7B7;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .card-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .card-desc {
+      margin-top: 8px;
+      font-size: 19px;
+      font-weight: 500;
+      color: #CBD5E1;
+      line-height: 1.4;
+    }
+
+    .price-row {
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .price-now {
+      font-size: 38px;
+      font-weight: 800;
+      color: #FBBF24;
+      letter-spacing: -0.03em;
+    }
+
+    .price-old {
+      font-size: 22px;
+      font-weight: 600;
+      color: #94A3B8;
+      text-decoration: line-through;
+    }
+
+    .price-note {
+      font-size: 16px;
+      font-weight: 600;
+      color: #94A3B8;
+    }
+
+    /* TRUST PILLS ROW */
+    .trust-row {
+      position: relative;
+      z-index: 2;
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      padding: 18px 26px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 19px;
+      font-weight: 700;
+      color: #E2E8F0;
+    }
+
+    .trust-check {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(251, 191, 36, 0.22);
+      color: #FBBF24;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    /* BOTTOM CTA */
+    .bottom-bar {
+      position: relative;
+      z-index: 2;
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .contact-url {
+      font-size: 24px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .contact-sub {
+      font-size: 18px;
+      font-weight: 600;
+      color: #94A3B8;
+      margin-top: 3px;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #FEF08A 0%, #FBBF24 45%, #F59E0B 100%);
+      color: #09090B;
+      padding: 20px 34px;
+      border-radius: 22px;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      box-shadow: 0 20px 48px rgba(245, 158, 11, 0.38);
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="grid-bg"></div>
+    <div class="bg-year">2027</div>
+
+    <!-- Subtle Minimal Snowfall SVG -->
+    <svg class="snow" viewBox="0 0 1080 1350">
+      <circle cx="140" cy="180" r="3" fill="#FFFFFF" opacity="0.35" />
+      <circle cx="310" cy="95" r="2.2" fill="#FDE68A" opacity="0.45" />
+      <circle cx="540" cy="150" r="2.5" fill="#FFFFFF" opacity="0.28" />
+      <circle cx="760" cy="88" r="3.2" fill="#FDE68A" opacity="0.40" />
+      <circle cx="940" cy="220" r="2.4" fill="#FFFFFF" opacity="0.35" />
+      <circle cx="990" cy="430" r="3" fill="#FDE68A" opacity="0.32" />
+      <circle cx="88" cy="520" r="2.5" fill="#FFFFFF" opacity="0.25" />
+      <circle cx="890" cy="640" r="2.2" fill="#FFFFFF" opacity="0.25" />
+      <circle cx="210" cy="1120" r="2.4" fill="#FDE68A" opacity="0.30" />
+      <circle cx="970" cy="1080" r="3" fill="#FFFFFF" opacity="0.28" />
+    </svg>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <div class="brand-pill">
+        <img src="../../../reels-studio/public/assets/ad04_own/brand_mascot.png" alt="DeveloperBee" />
+        <div class="brand-name">DEVELOPER<span>BEE</span></div>
+      </div>
+      <div class="festive-pill">✦ NEW YEAR 2027 SPECIAL</div>
+    </div>
+
+    <!-- HERO OFFER -->
+    <div class="hero">
+      <div class="offer-kicker">
+        <div class="big-discount">20% OFF</div>
+        <div class="year-chip">LIMITED SLOTS</div>
+      </div>
+      <div class="headline">
+        Start 2027 With Smart<br />
+        AI &amp; Fast <span class="serif-italic">Websites.</span>
+      </div>
+      <div class="subcopy">
+        Automate daily work, never miss a customer lead, and launch a high-speed website — built done-for-you by DeveloperBee.
+      </div>
+    </div>
+
+    <!-- 2 CLEAR BUSINESS OFFER CARDS -->
+    <div class="offer-grid">
+      <div class="offer-card">
+        <div>
+          <div class="card-top">
+            <div class="card-icon">🚀</div>
+            <div class="save-badge">SAVE 20%</div>
+          </div>
+          <div style="margin-top: 20px;">
+            <div class="card-title">Fast Website &amp; AI SEO</div>
+            <div class="card-desc">Modern business site designed to bring leads from Google &amp; ChatGPT.</div>
+          </div>
+        </div>
+        <div>
+          <div class="price-note">Starting from</div>
+          <div class="price-row" style="border-top: none; padding-top: 4px;">
+            <div class="price-now">₹12,000</div>
+            <div class="price-old">₹15,000</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="offer-card featured">
+        <div>
+          <div class="card-top">
+            <div class="card-icon">🤖</div>
+            <div class="save-badge">SAVE 20%</div>
+          </div>
+          <div style="margin-top: 20px;">
+            <div class="card-title">AI &amp; WhatsApp Agents</div>
+            <div class="card-desc">24/7 customer replies, automatic follow-ups &amp; office workflow automation.</div>
+          </div>
+        </div>
+        <div>
+          <div class="price-note">Starting from</div>
+          <div class="price-row" style="border-top: none; padding-top: 4px;">
+            <div class="price-now">₹52,000</div>
+            <div class="price-old">₹65,000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ZERO-RISK GUARANTEE STRIP -->
+    <div class="trust-row">
+      <div class="trust-item"><span class="trust-check">✓</span> Free 30-Min Audit</div>
+      <div class="trust-item"><span class="trust-check">✓</span> 100% Your Code</div>
+      <div class="trust-item"><span class="trust-check">✓</span> 40/30/30 Milestones</div>
+    </div>
+
+    <!-- BOTTOM CTA -->
+    <div class="bottom-bar">
+      <div>
+        <div class="contact-url">developerbee.online</div>
+        <div class="contact-sub">WhatsApp: +91 7021975373 · Mumbai</div>
+      </div>
+      <div class="cta-btn">DM "2027" TO CLAIM →</div>
+    </div>
+  </div>
+</body>
+</html>

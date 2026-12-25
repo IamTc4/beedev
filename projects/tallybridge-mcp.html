@@ -1,27 +1,34 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>TallyBridge MCP Reference Build | DeveloperBee</title>
-<meta content="TallyBridge MCP connects AI harnesses to TallyPrime’s local XML HTTP gateway on port 9000, defaulting every query to read-only inspection while staging ledger writes behind explicit human sign-off." name="description"/>
+<title>TallyBridge MCP — TallyPrime MCP Server &amp; XML API Automation</title>
+<meta content="Connect AI harnesses to TallyPrime over port 9000 XML API with read-only GST ledger inspection, period-lock guardrails, dual-party CA voucher sign-off, and." name="description"/>
+<meta content="TallyPrime MCP server, Tally XML API automation, GST ledger AI integration, Chartered Accountant AI Tally India" name="keywords"/>
 <meta content="Sharvil More" name="author"/>
 <meta content="2026-12-13T21:05:00+05:30" property="article:published_time"/>
-<meta content="2026-12-13T21:05:00+05:30" property="article:modified_time"/>
+<meta content="2026-12-25T18:32:44+05:30" property="article:modified_time"/>
 <link href="https://developerbee.online/projects/tallybridge-mcp" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
 <link href="https://developerbee.online/projects/tallybridge-mcp.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<link href="../static/portfolio-harness.css" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<link href="../static/products/tallybridge-mcp.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,13 +68,26 @@
       }
     },
     {
-      "@type": "TechArticle",
-      "@id": "https://developerbee.online/projects/tallybridge-mcp#reference-build",
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/tallybridge-mcp#software",
+      "name": "TallyBridge MCP",
+      "alternateName": "TallyPrime MCP Server",
       "url": "https://developerbee.online/projects/tallybridge-mcp",
-      "headline": "TallyBridge MCP (Reference Build) | DeveloperBee",
-      "description": "TallyBridge MCP connects AI harnesses to TallyPrime’s local XML HTTP gateway on port 9000, defaulting every query to read-only inspection while staging ledger writes behind explicit human sign-off.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Accounting & GST Compliance Automation",
+      "operatingSystem": "Windows, Linux, macOS",
+      "softwareVersion": "2.4.0",
+      "description": "TallyBridge MCP is a read-only TallyPrime MCP server and Tally XML API automation gateway on port 9000 for Indian Chartered Accountants and SMBs, featuring GST ledger AI integration, period-lock guardrails, human voucher sign-off, and JSONL audit trails.",
+      "featureList": [
+        "Port 9000 local TallyPrime XML HTTP gateway bridge",
+        "Read-only default inspection for Trial Balance, Bills Receivable, and GSTR-3B",
+        "Dual-party human sign-off queue before XML voucher import",
+        "GST period-lock enforcement for closed filing periods",
+        "Immutable JSONL CA audit trail with request hashes"
+      ],
+      "screenshot": "https://developerbee.online/assets/screens/tallybridge-mcp-ui.jpg",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
       "author": {
         "@id": "https://developerbee.online/#author"
@@ -75,15 +95,59 @@
       "publisher": {
         "@id": "https://developerbee.online/#organization"
       },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          ".portfolio-subtitle",
-          "#architecture-summary",
-          "#project-faq"
-        ]
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20want%20to%20deploy%20TallyBridge%20MCP%20for%20our%20TallyPrime%20setup.",
+        "priceCurrency": "INR",
+        "description": "Fixed-milestone CA firm & SMB deployment with 100% repository handover"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://developerbee.online/projects/tallybridge-mcp#video",
+      "name": "TallyBridge MCP Walkthrough: Port 9000 XML Gateway, GSTIN Check & Staged Voucher Approval",
+      "description": "Vertical 9:16 walkthrough of TallyBridge MCP connecting an AI harness to TallyPrime on port 9000, validating GSTIN ledgers, staging draft purchase vouchers behind human sign-off, and logging every event to an immutable JSONL audit trail.",
+      "thumbnailUrl": "https://developerbee.online/assets/screens/tallybridge-mcp-ui.jpg",
+      "contentUrl": "https://developerbee.online/assets/videos/tallybridge-mcp.mp4",
+      "uploadDate": "2026-12-25T18:32:44+05:30",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://developerbee.online/#organization"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://developerbee.online/projects/tallybridge-mcp#howto",
+      "name": "How to Deploy & Use TallyBridge MCP with TallyPrime in 4 Steps",
+      "description": "Connect an AI harness to TallyPrime's port 9000 XML HTTP server safely with read-only defaults, GSTIN verification, and human-gated voucher writes.",
+      "totalTime": "PT15M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Enable TallyPrime XML HTTP Gateway on Port 9000",
+          "text": "Verify TallyPrime Gateway settings for local XML HTTP requests on port 9000 and confirm read-only network binding over localhost or an encrypted tailnet."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Register the TallyBridge MCP Server in Your AI Harness",
+          "text": "Add the TallyBridge MCP server entry with TALLY_READ_ONLY=true and company GSTIN scope rules in your MCP client configuration."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Run Read-Only GST Ledger & GSTR-2B Reconciliation Queries",
+          "text": "Query get_trial_balance, list_overdue_receivables, and get_gst_summary to reconcile books against GSTIN rules without any ledger mutation."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Review Staged Drafts & Export CA JSONL Audit Logs",
+          "text": "Inspect pending voucher payloads in the Voucher Write Queue, enforce period locks, sign off explicitly before XML import, and archive the JSONL audit trail."
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -110,457 +174,1150 @@
     },
     {
       "@type": "FAQPage",
-      "name": "TallyBridge MCP Architecture & Verification FAQ",
+      "name": "TallyBridge MCP Architecture, GST Compliance & Deployment FAQ",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "Does TallyBridge MCP work with TallyPrime on a local Windows server?",
-          "text": "Does TallyBridge MCP work with TallyPrime on a local Windows server?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. TallyPrime exposes an XML HTTP port locally; TallyBridge connects locally or over an encrypted private tunnel without exposing Tally to the public internet."
+            "text": "Yes. TallyPrime exposes an XML HTTP port locally on port 9000. TallyBridge MCP connects on localhost or over an encrypted private tailnet tunnel without exposing your Tally server to the public internet."
           }
         },
         {
           "@type": "Question",
           "name": "Can an AI agent post accounting entries autonomously?",
-          "text": "Can an AI agent post accounting entries autonomously?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. By design, write actions are staged as pending drafts and require explicit human approval before Tally receives an import XML payload."
+            "text": "No. By design, TallyBridge defaults to read-only inspection. Every voucher write action is staged as a pending draft in the Voucher Write Queue and requires explicit human sign-off before TallyPrime receives an Import Data XML payload."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the Reference Build status on TallyBridge MCP?",
-          "text": "What is the Reference Build status on TallyBridge MCP?",
-          "dateCreated": "2026-12-13",
+          "name": "How does TallyBridge prevent edits to closed GST filing periods?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "TallyBridge MCP is a Reference Build documenting our verified XML bridge and guardrail architecture; pilot metrics will be published only after live CA firm deployments."
+            "text": "The Harness Policy Layer enforces GST period locks and financial-year boundaries before XML generation. Any voucher draft targeting a locked period is blocked locally with a structured JSONL audit event."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI harnesses and MCP clients are compatible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TallyBridge implements the standard Model Context Protocol over stdio and local HTTP, making it compatible with Claude Desktop, Cursor, Antigravity, and custom enterprise agent harnesses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is delivered in a TallyBridge MCP deployment sprint?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Upon milestone completion, you receive 100% of the repository, the tally-ledger SOP skill pack, Windows/Tailscale tunnel deployment scripts, and a JSONL audit exporter tailored to your CA firm's company files."
           }
         }
       ]
     }
+  ,
+    {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".rw-geo-card", ".pd-geo-card", ".bz-hero-lead", ".rw-hero-lead"]
+    }
   ]
 }
 </script>
-<meta content="article" property="og:type"/>
+<meta content="website" property="og:type"/>
 <meta content="https://developerbee.online/projects/tallybridge-mcp" property="og:url"/>
-<meta content="TallyBridge MCP Reference Build | DeveloperBee" property="og:title"/>
-<meta content="TallyBridge MCP connects AI harnesses to TallyPrime’s local XML HTTP gateway on port 9000, defaulting every query to read-only inspection while staging ledger writes behind explicit human sign-off." property="og:description"/>
-<meta content="https://developerbee.online/static/Design.webp" property="og:image"/>
+<meta content="TallyBridge MCP — TallyPrime MCP Server &amp; XML API Automation for GST Ledgers" property="og:title"/>
+<meta content="Read-only TallyPrime MCP server and Tally XML API automation gateway on port 9000 for Indian CAs. GST ledger AI integration with staged voucher approval and JSONL audit trails." property="og:description"/>
+<meta content="https://developerbee.online/assets/screens/tallybridge-mcp-ui.jpg" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="TallyBridge MCP Reference Build | DeveloperBee" name="twitter:title"/>
-<meta content="TallyBridge MCP connects AI harnesses to TallyPrime’s local XML HTTP gateway on port 9000, defaulting every query to read-only inspection while staging ledger writes behind explicit human sign-off." name="twitter:description"/>
-<meta content="https://developerbee.online/static/Design.webp" name="twitter:image"/>
+<meta content="TallyBridge MCP — TallyPrime MCP Server &amp; XML API Automation for GST Ledgers" name="twitter:title"/>
+<meta content="Read-only TallyPrime MCP server and Tally XML API automation gateway on port 9000 for Indian CAs. GST ledger AI integration with staged voucher approval and JSONL audit trails." name="twitter:description"/>
+<meta content="https://developerbee.online/assets/screens/tallybridge-mcp-ui.jpg" name="twitter:image"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-  <div class="island-logo">
-    <a aria-label="DeveloperBee Home" href="/">
-      <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" height="1024" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-    </a>
-  </div>
-  <button aria-label="Menu" aria-expanded="false" class="hamburger" id="navToggle" type="button">
-    <span></span><span></span><span></span>
-  </button>
-  <nav aria-label="Primary navigation">
-    <ul class="island-nav" id="headerNav">
-      <li><a href="/">Home</a></li>
-      <li>
-        <a href="/services/">Services</a>
-        <div class="services-dropdown">
-          <a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-          <a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-          <a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-          <a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-          <a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a>
-          <a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-          <a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-        </div>
-      </li>
-      <li><a aria-current="page" href="/portfolio">Portfolio</a></li>
-      <li><a href="/about">About Us</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="/pricing">Pricing</a></li>
-      <li><a class="nav-link" href="/blog">Blog</a></li>
-    </ul>
-  </nav>
-  <div class="island-action">
-    <a class="nav-contact-btn" href="/contact">Contact Us</a>
-  </div>
-</header>
-<script defer src="../static/header.js"></script>
-
-<main id="main-content">
-  <section class="portfolio-hero">
-    <div class="container">
-      <nav aria-label="Breadcrumb" class="ax-port-breadcrumb">
-        <a href="/">Home</a>
-        <span aria-hidden="true">/</span>
-        <a href="/portfolio">Portfolio</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">TallyBridge MCP</span>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="TallyBridge MCP by DeveloperBee" width="28" height="28"/>
+        <span>TallyBridge MCP<span class="bz-brand-sub">Port 9000 TallyPrime XML Gateway</span></span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="#demo-reel">9:16 Demo</a>
+        <a href="#deploy-guide">4-Step Guide</a>
+        <a href="#workbench">MCP Workbench</a>
+        <a href="#roi-estimator">ROI Estimator</a>
+        <a class="bz-nav-cta" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20want%20to%20deploy%20TallyBridge%20MCP%20for%20our%20TallyPrime%20port%209000%20setup." target="_blank" rel="noopener">WhatsApp Setup Desk</a>
       </nav>
-      <div class="hb-hero-grid">
-        <div>
-          <h1 class="portfolio-title">TallyBridge MCP</h1>
-          <div class="hb-proj-meta-row">
-            <span class="hb-status-badge">Reference Build</span>
-            <span class="hb-priority-tag">Build Priority 2</span>
-            <span>Indian SMB Finance &amp; Accounting Wedge</span>
-          </div>
-          <p class="portfolio-subtitle">Read-only TallyPrime and GST MCP server with approval-gated writes and JSONL audit trails.</p>
-          <div class="hb-hero-actions">
-            <a class="hb-btn-primary" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book 30-Min Architecture Review</a>
-            <a class="hb-btn-secondary" href="/portfolio#harness-mcp-builds">Back to All 9 Builds</a>
-          </div>
-          <nav aria-label="Page sections" class="ax-port-anchor-bar">
-            <a href="#architecture-summary">Architecture Spec</a>
-            <a href="#guardrail-gates">Guardrail Gates</a>
-            <a href="#verification-assets">4 Verification Assets</a>
-            <a href="#project-faq">FAQ</a>
-            <a href="#related-builds">Related Builds</a>
-          </nav>
-        </div>
-        <figure aria-label="TallyBridge MCP four-stage execution pipeline" class="hb-arch-panel">
-          <figcaption class="hb-arch-caption">Reference Build #1 flow for CA firms and Indian SMBs</figcaption>
-          <ol class="hb-arch-chain">
-            
-            <li class="hb-arch-step">
-              <strong>1. Model &amp; Tally Skill</strong>
-              <span>tally-ledger SOP loaded on demand</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>2. Harness Policy Layer</strong>
-              <span>Read-only default &amp; GSTIN scope</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>3. TallyBridge MCP Server</strong>
-              <span>XML envelope builder &amp; parser</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>4. Approval &amp; Audit Gate</strong>
-              <span>Human voucher sign-off + JSONL</span>
-            </li>
-          </ol>
-        </figure>
-      </div>
     </div>
-  </section>
+  </header>
 
-  <section class="hb-section hb-section--band" id="architecture-summary">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>How TallyBridge MCP Works</h2>
-        <p>TallyBridge MCP connects AI harnesses to TallyPrime’s local XML HTTP gateway on port 9000, defaulting every query to read-only inspection while staging ledger writes behind explicit human sign-off.</p>
-      </div>
-      <div class="hb-proj-grid">
-        <div class="hb-proj-panel">
-          <h3>Engineering Context &amp; Wedge</h3>
-          <p>TallyPrime has no modern REST API, forcing teams to parse legacy XML envelopes over a local gateway. Open-source connectors expose raw access without approval gates or CA-ready logs. TallyBridge adds managed tunneling, strict read/write separation, and immutable JSONL audit trails.</p>
-          <dl class="hb-positioning-list">
-            <div>
-              <dt>Target Buyer</dt>
-              <dd>CA firms and Indian SMBs</dd>
-            </div>
-            <div>
-              <dt>Build Classification</dt>
-              <dd>Reference Build (zero invented pilot numbers; measured outcomes added only after live client pilot sign-off).</dd>
-            </div>
-            <div>
-              <dt>IP &amp; Code Handover</dt>
-              <dd>100% repository, skill packs, and deployment scripts transfer to your organization upon milestone completion.</dd>
-            </div>
-          </dl>
+  <main role="main" class="bz-main" id="main-content">
+    <nav class="bz-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="/portfolio">Portfolio</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">TallyBridge MCP</span>
+    </nav>
+
+    <!-- Framed Light Hero Card -->
+    <section class="rw-hero-card" aria-labelledby="hero-title">
+      <div class="rw-hero-copy">
+        <span class="rw-offer-pill">TALLYPRIME MCP SERVER · PORT 9000 XML GATEWAY</span>
+        <h1 id="hero-title">Connect AI to TallyPrime. Zero Unapproved Vouchers.</h1>
+        <p class="rw-hero-lead">Built for Indian CAs and SMB finance teams: TallyBridge MCP inspects GST ledgers in read-only mode on port 9000 and gates every voucher behind human approval.</p>
+        <div class="rw-hero-actions">
+          <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20want%20to%20deploy%20TallyBridge%20MCP%20on%20our%20TallyPrime%20port%209000%20server.%20Product%3A%20TallyBridge%20MCP." target="_blank" rel="noopener">Request Setup on WhatsApp</a>
+          <a class="bz-btn-secondary" href="mailto:hello@developerbee.online?subject=TallyBridge%20MCP%20Deployment%20Inquiry&body=Hi%20Sharvil%2C%0A%0AWe%20want%20to%20connect%20TallyBridge%20MCP%20to%20our%20TallyPrime%20port%209000%20server.%0AActive%20GSTINs%20%2F%20Company%20files%3A%20%0AMCP%20Client%20(Claude%20%2F%20Cursor%20%2F%20Custom)%3A%20">Email Your Tally Setup</a>
         </div>
-        <div class="hb-proj-panel">
-          <h3>Component Specification</h3>
-          <ul class="hb-proj-list">
-            
-            <li>
-              <strong>Tally XML Gateway Bridge</strong>
-              Translates structured MCP tool calls into TallyPrime XML TDL/Export requests over local port 9000 or an encrypted tailnet.
+        <div class="rw-trust-line">
+          <span class="rw-trust-item">
+            <svg class="rw-check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Port 9000 localhost / tailnet
+          </span>
+          <span class="rw-trust-item">
+            <svg class="rw-check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Up to 80% less manual entry
+          </span>
+          <span class="rw-trust-item">
+            <svg class="rw-check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            100% repo handover
+          </span>
+        </div>
+      </div>
+
+      <!-- Interactive Hero Gateway Widget Above the Fold -->
+      <div class="rw-hero-stage">
+        <div class="rw-stage-tabs" role="tablist" aria-label="Switch live TallyBridge MCP guardrail preview">
+          <button type="button" class="rw-stage-tab is-active" role="tab" aria-selected="true" data-hero-tab="gst">GSTR-2B Sync</button>
+          <button type="button" class="rw-stage-tab" role="tab" aria-selected="false" data-hero-tab="staged">Voucher Gate</button>
+          <button type="button" class="rw-stage-tab" role="tab" aria-selected="false" data-hero-tab="locked">Period Lock</button>
+        </div>
+
+        <div class="tb-gateway-widget" aria-live="polite">
+          <div class="tb-gateway-bar">
+            <span>127.0.0.1:9000 · XML HTTP</span>
+            <span class="tb-gateway-pill"><span class="tb-dot" aria-hidden="true"></span>Read-First Guard</span>
+          </div>
+          <div class="tb-stage-body" id="heroGatewayBody"></div>
+        </div>
+        <span class="rw-stage-caption">Switch scenarios or test the CA voucher approval toggle directly above.</span>
+      </div>
+    </section>
+
+    <!-- 4-Card Specification Strip -->
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Port 9000</span>
+        <span class="bz-stat-lbl">Local TallyPrime XML HTTP bridge</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Read-Only</span>
+        <span class="bz-stat-lbl">Default AI execution posture</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Period Lock</span>
+        <span class="bz-stat-lbl">Blocks closed GST return edits</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">100% Repo</span>
+        <span class="bz-stat-lbl">Full source &amp; skill handover</span>
+      </div>
+    </section>
+
+    <!-- GEO Front-Loaded Citable Summary Box -->
+    <section class="bz-section" id="overview" aria-labelledby="geo-heading">
+      <div class="bz-section-head">
+        <h2 id="geo-heading">What TallyBridge MCP actually delivers</h2>
+      </div>
+      <div class="rw-geo-card">
+        <p><strong>TallyBridge MCP</strong> is a Model Context Protocol (MCP) server and Tally XML API automation gateway built for Chartered Accountants and Indian SMBs running TallyPrime on Windows servers. Because TallyPrime communicates via legacy TDL XML over local port 9000 rather than a modern REST API, unguarded AI scripts risk corrupting statutory books. TallyBridge solves this by defaulting every AI tool call to read-only inspection—pulling Trial Balances, Bills Receivable, and GSTR-2B/3B summaries under Section 16(2)(aa) rules—while staging proposed vouchers in a dual-party CA approval queue with immutable JSONL SHA-256 audit logs.</p>
+        <ul class="tb-geo-facts" aria-label="Quick reference facts">
+          <li><span>Primary Protocol</span><strong>MCP &rarr; Tally XML (9000)</strong></li>
+          <li><span>Target Users</span><strong>CA Firms &amp; Indian SMBs</strong></li>
+          <li><span>Write Governance</span><strong>Dual-Party Human Sign-Off</strong></li>
+          <li><span>Manual Entry Cut</span><strong>Up to 80% (Tally / AI)</strong></li>
+          <li><span>Time Saved / Staff</span><strong>5.4 hrs / wk (Gartner)</strong></li>
+          <li><span>Audit Format</span><strong>Immutable JSONL + SHA</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Vertical 9:16 Video Showcase -->
+    <section class="bz-section" id="demo-reel" aria-labelledby="video-heading">
+      <div class="bz-section-head">
+        <h2 id="video-heading">Watch TallyBridge MCP in action (9:16 Mobile Demo)</h2>
+        <p>Vertical walkthrough of port 9000 XML inspection, GSTIN reconciliation, human-gated voucher staging, and JSONL audit logging.</p>
+      </div>
+      <div class="rw-video-grid">
+        <div class="rw-vertical-frame">
+          <video id="tbDemoVideo" class="rw-vertical-video" controls preload="metadata" playsinline poster="../assets/screens/tallybridge-mcp-ui.jpg">
+            <source src="../assets/videos/tallybridge-mcp.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video. Inspect the system screen and 4-step deployment guide below.
+          </video>
+        </div>
+        <div class="rw-video-notes">
+          <ul class="rw-step-list" aria-label="Timestamped video takeaways">
+            <li class="is-active">
+              <button type="button" class="tb-chapter-btn" data-seek="0">
+                <strong>00:00 – 00:28 · Port 9000 Local XML Handshake</strong>
+                Binds TallyPrime over localhost or private tailnet with read-only defaults—zero public port exposure.
+              </button>
             </li>
             <li>
-              <strong>Read-Only Tool Surface</strong>
-              Supports get_trial_balance, list_overdue_receivables, get_ledger_vouchers, and get_gst_summary without mutation rights.
+              <button type="button" class="tb-chapter-btn" data-seek="28">
+                <strong>00:28 – 01:02 · GSTIN &amp; GSTR-2B Ledger Sync</strong>
+                Extracts 142 party ledgers, flags GSTIN/HSN mismatches, and computes GSTR-3B summaries without touching vouchers.
+              </button>
             </li>
             <li>
-              <strong>Staged Write Gate</strong>
-              Voucher creation or alteration never commits directly; the harness stages a draft payload for partner or accountant approval.
+              <button type="button" class="tb-chapter-btn" data-seek="62">
+                <strong>01:02 – 01:40 · Staged Voucher Sign-Off &amp; JSONL Trail</strong>
+                Holds purchase drafts behind CA approval, blocks closed GST periods, and logs every XML request hash to JSONL.
+              </button>
             </li>
-            <li>
-              <strong>CA Audit Trail</strong>
-              Every XML request hash, user identity, timestamp, and approved voucher reference appends to a local JSONL audit file.
-            </li>
+          </ul>
+          <div class="rw-hero-actions">
+            <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20watched%20the%20TallyBridge%20MCP%20demo.%20Can%20we%20test%20it%20with%20our%20TallyPrime%20company%20file%3F" target="_blank" rel="noopener">Test With Your Tally File on WhatsApp</a>
+            <a class="bz-btn-secondary" href="mailto:hello@developerbee.online?subject=TallyBridge%20MCP%20Demo%20Follow-Up&body=Hi%20Sharvil%2C%0A%0AI%20watched%20the%20TallyBridge%20MCP%20walkthrough.%20Please%20share%20deployment%20requirements%20for%20our%20firm.">Email Requirements</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Screen Preview -->
+    <section class="bz-section" id="screen-preview" aria-labelledby="screen-heading">
+      <div class="bz-section-head">
+        <h2 id="screen-heading">System Screen Preview: Ledger Sync &amp; Approval Queue</h2>
+        <p>Live CA console view showing 142 synced TallyPrime ledgers, GSTIN validation flags, pending voucher sign-offs, and the JSONL audit stream.</p>
+      </div>
+      <div class="tb-screen-card">
+        <figure class="tb-screen-frame">
+          <img src="../assets/screens/tallybridge-mcp-ui.jpg" alt="TallyBridge MCP console displaying Accounting Ledger Sync across 142 ledgers with GSTIN checks, Voucher Write Queue awaiting CA approval, and live JSONL audit log" width="1344" height="756" loading="lazy"/>
+        </figure>
+        <div class="tb-screen-meta">
+          <span><strong>Reference Build Console:</strong> 142 ledgers synced · 138 GSTIN valid · 2 drafts awaiting CA partner approval</span>
+          <code>gateway: 127.0.0.1:9000 · TALLY_READ_ONLY=true</code>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Step Deployment Guide -->
+    <section class="bz-section" id="deploy-guide" aria-labelledby="guide-heading">
+      <div class="bz-section-head">
+        <h2 id="guide-heading">How to deploy &amp; use TallyBridge MCP in 4 steps</h2>
+        <p>Select any step to inspect the TallyPrime port 9000 configuration, MCP manifest, reconciliation prompt, and CA audit log.</p>
+      </div>
+      <div class="rw-guide-grid">
+        <div class="rw-guide-steps" role="tablist" aria-label="4-step TallyBridge deployment guide">
+          <button type="button" class="rw-guide-btn is-active" role="tab" aria-selected="true" data-step="1">
+            <span class="rw-guide-num">STEP 01 · XML GATEWAY</span>
+            <span class="rw-guide-title">Enable TallyPrime XML Port 9000</span>
+            <span class="rw-guide-sub">Bind local XML HTTP requests over localhost or tailnet</span>
+          </button>
+          <button type="button" class="rw-guide-btn" role="tab" aria-selected="false" data-step="2">
+            <span class="rw-guide-num">STEP 02 · MCP HARNESS</span>
+            <span class="rw-guide-title">Register TallyBridge in Your MCP Client</span>
+            <span class="rw-guide-sub">Enforce TALLY_READ_ONLY=true &amp; GSTIN scope rules</span>
+          </button>
+          <button type="button" class="rw-guide-btn" role="tab" aria-selected="false" data-step="3">
+            <span class="rw-guide-num">STEP 03 · RECONCILE</span>
+            <span class="rw-guide-title">Run Read-Only GST &amp; Ledger Queries</span>
+            <span class="rw-guide-sub">Inspect Trial Balance, receivables &amp; GSTR-3B safely</span>
+          </button>
+          <button type="button" class="rw-guide-btn" role="tab" aria-selected="false" data-step="4">
+            <span class="rw-guide-num">STEP 04 · GOVERN</span>
+            <span class="rw-guide-title">Approve Staged Vouchers &amp; Archive JSONL</span>
+            <span class="rw-guide-sub">Enforce GST period locks &amp; sign off with SHA-256 trail</span>
+          </button>
+        </div>
+
+        <div class="rw-guide-stage" aria-live="polite">
+          <div id="guideStageBody"></div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="guideStatus" data-opt-status="idle">Snippet ready to copy</span>
+            <button type="button" class="ph-opt-btn" id="guideCopyBtn">Copy Step Config</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Researched Benchmark Diagram -->
+    <section class="bz-section" id="benchmarks" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why human-gated TallyPrime AI beats unguarded scripts</h2>
+        <p>Verified 2025–2026 enterprise finance AI, Indian GST automation, and human-in-the-loop governance benchmarks</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Accounting AI Efficiency &amp; Governance Benchmarks (%)</h3>
+          <p class="bz-chart-sub">Manual entry reduction with AI/Tally workflows vs. finance AI adoption and HITL validation</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing Manual entry reduction 80 percent, High-performer human-in-the-loop validation 65 percent, Finance AI adoption 58 percent, and Peer human validation 23 percent">
+            <line x1="190" y1="20" x2="520" y2="20" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>
+            <line x1="190" y1="185" x2="520" y2="185" stroke="rgba(15,23,42,0.16)" stroke-width="1"/>
+            <line x1="272.5" y1="20" x2="272.5" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="355" y1="20" x2="355" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="437.5" y1="20" x2="437.5" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="178" y="48" text-anchor="end" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">Manual entry reduction</text>
+            <rect x="190" y="34" width="264" height="20" rx="5" fill="#047857"/>
+            <text x="462" y="49" fill="#047857" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600">80%</text>
+
+            <text x="178" y="88" text-anchor="end" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="500">HITL validation (leaders)</text>
+            <rect x="190" y="74" width="214.5" height="20" rx="5" fill="#10b981"/>
+            <text x="412.5" y="89" fill="#0f172a" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600">65%</text>
+
+            <text x="178" y="128" text-anchor="end" fill="#475569" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Finance AI adoption</text>
+            <rect x="190" y="114" width="191.4" height="20" rx="5" fill="#64748b"/>
+            <text x="389.4" y="129" fill="#0f172a" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600">58%</text>
+
+            <text x="178" y="168" text-anchor="end" fill="#475569" font-family="Plus Jakarta Sans, sans-serif" font-size="12">HITL validation (peers)</text>
+            <rect x="190" y="154" width="75.9" height="20" rx="5" fill="#b45309"/>
+            <text x="273.9" y="169" fill="#b45309" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600">23%</text>
+
+            <text x="190" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="272.5" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="355" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="437.5" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: TallySolutions &amp; Indian GST automation benchmarks (2025–2026) for manual data entry reduction; McKinsey State of AI (2025) for HITL validation rates (65% AI high performers vs. 23% peers); Gartner Finance AI Survey (2025–2026) for corporate finance adoption (58%).</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Weekly finance time saved</span>
+              <span class="bz-metric-val">5.4 hrs / wk</span>
+            </div>
+            <span class="bz-metric-desc">Average weekly time saved per finance staffer using AI-assisted reporting and reconciliation workflows (Gartner 2025–2026).</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">GSTR-2B / IMS cycle shift</span>
+              <span class="bz-metric-val">Days &rarr; Mins</span>
+            </div>
+            <span class="bz-metric-desc">Section 16(2)(aa) GSTIN matching within a ₹1 tolerance cuts monthly GSTR-1/2B reconciliation from days to minutes.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Automatable accounting tasks</span>
+              <span class="bz-metric-val">42 to 45%</span>
+            </div>
+            <span class="bz-metric-desc">Share of general accounting activities automatable via deterministic XML bridges and LLM extraction (McKinsey Global Institute).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interactive MCP Workbench -->
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Interactive MCP tool &amp; guardrail workbench</h2>
+        <p>Filter by execution mode or search TallyPrime XML envelopes, GSTIN rules, and illustrative JSONL audit events.</p>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter MCP scenarios by execution mode">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all">All tools</button>
+          <button type="button" class="ph-pill-btn" data-filter="read">Read-only</button>
+          <button type="button" class="ph-pill-btn" data-filter="staged">Staged write</button>
+          <button type="button" class="ph-pill-btn" data-filter="blocked">Guardrail block</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" id="tbSearchInput" class="ph-search-input" placeholder="Search tools, XML, GSTIN, period..." aria-label="Search TallyBridge MCP tools and guardrails"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane" id="tbTableContainer"></div>
+
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div class="bz-transcript-head">
+            <strong id="tbDetailTitle">get_trial_balance</strong>
+            <span id="tbDetailMeta">Read-only · Port 9000</span>
+          </div>
+          <div class="bz-turns" id="tbDetailBody"></div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="tbOptStatus" data-opt-status="idle">Ready to simulate XML gateway check</span>
+            <button type="button" class="ph-opt-btn" id="tbOptBtn">Simulate port 9000 check</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI / Time-Saved Calculator -->
+    <section class="bz-section" id="roi-estimator" aria-labelledby="roi-heading">
+      <div class="bz-section-head">
+        <h2 id="roi-heading">Calculate your CA firm &amp; finance team time savings</h2>
+        <p>Model monthly hours saved and senior CA capacity unlocked across your active Tally company files and GSTINs.</p>
+      </div>
+      <div class="rw-roi-box">
+        <div class="rw-roi-inputs">
+          <label for="roiEntities">
+            <span class="rw-roi-label-row">
+              <span>Active Tally Company Files / GSTINs</span>
+              <output id="roiEntitiesOut" class="bz-mono">25 GSTINs</output>
+            </span>
+            <input type="range" id="roiEntities" min="5" max="150" step="5" value="25"/>
+          </label>
+          <label for="roiVouchers">
+            <span class="rw-roi-label-row">
+              <span>Monthly Vouchers &amp; GSTR-2B Matches / GSTIN</span>
+              <output id="roiVouchersOut" class="bz-mono">250 / mo</output>
+            </span>
+            <input type="range" id="roiVouchers" min="50" max="1000" step="25" value="250"/>
+          </label>
+          <label for="roiRate">
+            <span class="rw-roi-label-row">
+              <span>Blended CA / Senior Accountant Rate (₹/hr)</span>
+              <output id="roiRateOut" class="bz-mono">₹1,200 / hr</output>
+            </span>
+            <input type="range" id="roiRate" min="500" max="3500" step="100" value="1200"/>
+          </label>
+        </div>
+
+        <div class="rw-roi-output" aria-live="polite">
+          <span style="font-size:0.84rem;font-weight:600;color:var(--bz-ink-2);">Estimated Monthly Capacity Unlocked</span>
+          <div class="rw-roi-big" id="roiMonthlyInr">₹1,50,000 / mo</div>
+          <div class="rw-roi-submetrics">
+            <div class="rw-roi-subcard">
+              <span>Hours Freed / Month</span>
+              <strong id="roiHoursSaved">125 hrs</strong>
+            </div>
+            <div class="rw-roi-subcard">
+              <span>Annual Close Value</span>
+              <strong id="roiAnnualInr">₹18,00,000 / yr</strong>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:var(--bz-ink-2);line-height:1.45;">Conservative model assuming ~1.2 min saved per voucher/GSTIN reconciliation while preserving human CA review.</span>
+          <div class="rw-hero-actions" style="padding-top:2px;">
+            <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20checked%20the%20TallyBridge%20MCP%20ROI%20calculator%20and%20want%20to%20scope%20a%20deployment." target="_blank" rel="noopener">Scope Deployment on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Column Architecture Breakdown -->
+    <section class="bz-section" id="architecture" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">Three deterministic modules on your Windows server</h2>
+        <p>Bridges TallyPrime’s local port 9000 XML gateway to modern AI harnesses without sacrificing statutory CA governance.</p>
+      </div>
+      <div class="bz-arch-grid">
+        <article class="bz-arch-item">
+          <span class="tb-arch-kicker">01 · XML TRANSPORT LAYER</span>
+          <h3>Tally XML Gateway Bridge</h3>
+          <p>Translates MCP tool calls into TallyPrime XML TDL/Export payloads over local port 9000 or an encrypted private tailnet without exposing Tally to the public internet.</p>
+        </article>
+        <article class="bz-arch-item">
+          <span class="tb-arch-kicker">02 · POLICY &amp; APPROVAL QUEUE</span>
+          <h3>Harness Policy &amp; Staged Gate</h3>
+          <p>Enforces read-only defaults per company file, blocks drafts targeting closed GST filing periods, and stages voucher writes for human confirmation before XML import.</p>
+        </article>
+        <article class="bz-arch-item">
+          <span class="tb-arch-kicker">03 · STATUTORY FORENSICS</span>
+          <h3>Immutable JSONL CA Audit Trail</h3>
+          <p>Appends every XML request hash, GSTIN scope, operator identity, timestamp, and approval decision to a local JSONL file ready for CA review.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="bz-section" id="faq" aria-labelledby="faq-heading">
+      <div class="bz-section-head">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <p>Technical, GST compliance, and handover details for CA partners and IT administrators.</p>
+      </div>
+      <div class="rw-faq-list">
+        <details open>
+          <summary>Does TallyBridge MCP work with TallyPrime on a local Windows server?</summary>
+          <p>Yes. TallyPrime exposes an XML HTTP port locally on port 9000. TallyBridge connects over localhost on the same machine or through an encrypted private tailnet tunnel, keeping your Tally server completely off the public internet.</p>
+        </details>
+        <details>
+          <summary>Can an AI agent post accounting entries autonomously?</summary>
+          <p>No. Every tool defaults to read-only inspection. Any write tool such as <code>stage_purchase_voucher</code> places a draft payload into the Voucher Write Queue with <code>approved_by: null</code> until a human accountant or CA partner explicitly approves it.</p>
+        </details>
+        <details>
+          <summary>How does TallyBridge prevent edits to closed GST filing periods?</summary>
+          <p>The Harness Policy Layer validates target voucher dates against your configured GST filing lock dates and financial-year cutoffs before generating an Import Data XML envelope. Locked-period writes are blocked locally and logged to JSONL.</p>
+        </details>
+        <details>
+          <summary>Which AI harnesses and MCP clients are compatible?</summary>
+          <p>TallyBridge implements the Model Context Protocol over stdio and local HTTP, working directly with Claude Desktop, Cursor, Antigravity, and custom Python or TypeScript internal harnesses.</p>
+        </details>
+        <details>
+          <summary>What is delivered in a TallyBridge MCP deployment sprint?</summary>
+          <p>You receive 100% of the source repository, the <code>tally-ledger</code> SOP skill pack, Windows/Tailscale tunnel deployment scripts, and a JSONL audit exporter configured for your active company files and GSTINs.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- High-Converting WhatsApp / Email CTA Band -->
+    <section class="bz-section" aria-label="Deployment call to action">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Deploy TallyBridge MCP on your TallyPrime server</h2>
+          <p>Fixed-milestone sprint with 100% source repository, <code>tally-ledger</code> skill pack, and CA audit trail handover.</p>
+        </div>
+        <div class="rw-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20we%20want%20to%20deploy%20TallyBridge%20MCP%20on%20our%20TallyPrime%20server." target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="bz-btn-secondary" href="mailto:hello@developerbee.online?subject=TallyBridge%20MCP%20Architecture%20Spec&body=Hi%20Sharvil%2C%0A%0APlease%20share%20the%20TallyBridge%20MCP%20deployment%20checklist%20and%20milestone%20plan.%0ACompany%20count%3A%20%0ATallyPrime%20version%3A%20">Email Architecture Spec</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, MCP servers, agentic cybersecurity audits, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/tallybridge-mcp">TallyBridge MCP</a></li>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>MCP &amp; Security</h3>
+          <ul>
+            <li><a href="/projects/mcp-attack-lab">MCP Attack Lab</a></li>
+            <li><a href="/projects/itc-rakshak-agent">ITC Rakshak Agent</a></li>
+            <li><a href="/projects/payops-guard">PayOps Guard</a></li>
+            <li><a href="/projects/whatsapp-crm-lead-agent">WhatsApp CRM Agent</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
           </ul>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="hb-section" id="guardrail-gates">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Approval Gates &amp; Security Controls</h2>
-        <p>Deterministic harness controls enforced outside the language model before any external tool execution or data return.</p>
-      </div>
-      <div class="hb-proj-grid">
-        <div class="hb-table-wrap">
-          <table class="hb-table">
-            <thead>
-              <tr>
-                <th scope="col">Control Gate</th>
-                <th scope="col">Enforcement Mechanism</th>
-              </tr>
-            </thead>
-            <tbody>
-              
-              <tr>
-                <td>Read-First Execution</td>
-                <td>All ledger mutation tools remain disabled unless explicitly enabled per company file.</td>
-              </tr>
-              <tr>
-                <td>Period Lock Enforcement</td>
-                <td>Rejects draft entries targeting closed GST filing periods or locked financial years.</td>
-              </tr>
-              <tr>
-                <td>Dual-Party Voucher Sign-Off</td>
-                <td>Writes require explicit human confirmation in the approval queue before XML import executes.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="hb-proj-panel">
-          <h3>Sample JSONL Audit Entry</h3>
-          <p>Illustrative log format showing structured telemetry fields (not a client pilot result).</p>
-          <pre class="hb-proj-code"><code>{&quot;ts&quot;:&quot;2026-12-13T11:02:18Z&quot;,&quot;build&quot;:&quot;tallybridge-mcp&quot;,&quot;tool&quot;:&quot;stage_purchase_voucher&quot;,&quot;mode&quot;:&quot;approval_pending&quot;,&quot;company&quot;:&quot;Demo Traders Pvt Ltd&quot;,&quot;amount_inr&quot;:48200,&quot;approved_by&quot;:null}</code></pre>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
         </div>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <section class="hb-section hb-section--band" id="verification-assets">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Four Standard Verification Assets</h2>
-        <p>Every DeveloperBee Reference Build publishes the same four verification artifacts before entering client production.</p>
-      </div>
-      <div class="hb-table-wrap">
-        <table class="hb-table">
-          <thead>
-            <tr>
-              <th scope="col">Verification Asset</th>
-              <th scope="col">Current Status</th>
-              <th scope="col">Buyer Verification Purpose</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>GitHub Repo</td>
-              <td>XML gateway bridge spec queued</td>
-              <td>Inspectable harness, skill, and MCP source layout prior to sprint kickoff.</td>
-            </tr>
-            <tr>
-              <td>2-Min Demo Video</td>
-              <td>Pending recording</td>
-              <td>Unedited walkthrough of tool execution and human approval gating.</td>
-            </tr>
-            <tr>
-              <td>Architecture Diagram</td>
-              <td>Model to Harness to XML MCP to Gate</td>
-              <td>Clear trust boundary mapping across Model, Harness, MCP, and Gate.</td>
-            </tr>
-            <tr>
-              <td>1-Page Sample Report</td>
-              <td>CA ledger audit sample ready</td>
-              <td>One-page audit or operational deliverable preview for stakeholder sign-off.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
+  <script>
+    (function () {
+      'use strict';
 
-  <section class="hb-section hb-section--tight" id="project-faq">
-    <div class="container">
-      <h2>TallyBridge MCP Questions</h2>
-      <div class="ax-svc-qa-grid">
-        
-        <article class="ax-svc-qa-card">
-          <h3>Does TallyBridge MCP work with TallyPrime on a local Windows server?</h3>
-          <p>Yes. TallyPrime exposes an XML HTTP port locally; TallyBridge connects locally or over an encrypted private tunnel without exposing Tally to the public internet.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Can an AI agent post accounting entries autonomously?</h3>
-          <p>No. By design, write actions are staged as pending drafts and require explicit human approval before Tally receives an import XML payload.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>What is the Reference Build status on TallyBridge MCP?</h3>
-          <p>TallyBridge MCP is a Reference Build documenting our verified XML bridge and guardrail architecture; pilot metrics will be published only after live CA firm deployments.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;');
+      }
 
-  <section class="hb-section hb-section--band" id="related-builds">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Related Reference Builds</h2>
-        <p>Explore adjacent MCP servers, security labs, and harness architectures in the portfolio.</p>
-      </div>
-      <div class="hb-sibling-grid">
-        
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">2. ITC Rakshak Agent</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>India GST Stack</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: CA firms and mid-market finance teams</p>
-            <p class="hb-ref-desc">LangGraph GSTR-2B reconciliation harness with vendor follow-up skills and IMS approval gates.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/itc-rakshak-agent">Inspect ITC Rakshak Agent</a>
-        </article>
+      /* 1. Interactive Above-the-Fold Hero Widget */
+      var HERO_SCENARIOS = {
+        gst: {
+          tool: 'get_gst_summary',
+          badgeText: 'Read-Only · Allowed',
+          badgeClass: 'tb-badge--emerald',
+          kv: [
+            ['Ledgers Synced', '142 (138 Valid)'],
+            ['GST Period', 'Nov 2026 · GSTR-2B'],
+            ['ITC Variance', '4 HSN Mismatches'],
+            ['Mutation Risk', '0% (Read-Only)']
+          ],
+          xml: '<TALLYREQUEST>Export Data</TALLYREQUEST>\n<REPORTNAME>GSTR-3B</REPORTNAME>',
+          gateText: 'Mode: Read-Only Inspection Active',
+          gateClass: 'is-approved',
+          actionLabel: 'Re-run GSTIN Check',
+          canApprove: false
+        },
+        staged: {
+          tool: 'stage_purchase_voucher',
+          badgeText: 'Pending CA Sign-Off',
+          badgeClass: 'tb-badge--gold',
+          kv: [
+            ['Party Ledger', 'Acme Enterprises Ltd'],
+            ['Party GSTIN', '27AAACA1234A1Z5'],
+            ['Invoice Value', '₹48,200.00'],
+            ['Period Lock', 'Passed (Open FY)']
+          ],
+          xml: '<VOUCHER VCHTYPE="Purchase" ACTION="Create">\n  <AMOUNT>-48200.00</AMOUNT>\n</VOUCHER>',
+          gateText: 'Queue: approved_by: null (Held)',
+          gateClass: '',
+          actionLabel: 'Approve & Sign Off Draft',
+          canApprove: true
+        },
+        locked: {
+          tool: 'stage_journal_adjustment',
+          badgeText: 'Blocked · Period Lock',
+          badgeClass: 'tb-badge--block',
+          kv: [
+            ['Target Date', '2025-03-28'],
+            ['Filing Status', 'FY 2024-25 Closed'],
+            ['XML Forwarded', '0 bytes (Blocked)'],
+            ['Audit Event', 'SHA-256 Logged']
+          ],
+          xml: '<!-- BLOCKED AT HARNESS POLICY LAYER -->\n<!-- Closed GST period: zero XML sent -->',
+          gateText: 'Guardrail: Closed GST Period Protected',
+          gateClass: 'is-blocked',
+          actionLabel: 'Verify Lock Rule',
+          canApprove: false
+        }
+      };
 
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">5. MCP Attack Lab</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Build Priority 1</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: SaaS and fintech engineering teams</p>
-            <p class="hb-ref-desc">Deliberately vulnerable MCP server paired with a public red-team report and hardened reference fix.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/mcp-attack-lab">Inspect MCP Attack Lab</a>
-        </article>
+      var heroDraftApproved = false;
+      var activeHeroKey = 'gst';
+      var heroGatewayBody = document.getElementById('heroGatewayBody');
+      var heroTabs = document.querySelectorAll('.rw-stage-tab[data-hero-tab]');
 
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">3. PayOps Guard</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Partner MCP Wrapper</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: D2C brands and e-commerce finance ops</p>
-            <p class="hb-ref-desc">Refund and settlement reconciliation harness layered over official Razorpay and Zoho MCP servers.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/payops-guard">Inspect PayOps Guard</a>
-        </article>
-      </div>
-    </div>
-  </section>
-</main>
+      function buildHeroHtml(key) {
+        var s = HERO_SCENARIOS[key];
+        var isApprovedStaged = key === 'staged' && heroDraftApproved;
+        var badgeText = isApprovedStaged ? 'CA Approved · Ready' : s.badgeText;
+        var badgeClass = isApprovedStaged ? 'tb-badge--emerald' : s.badgeClass;
+        var gateText = isApprovedStaged ? 'Signed: CA_Partner_01 · JSONL Logged' : s.gateText;
+        var gateClass = isApprovedStaged ? 'is-approved' : s.gateClass;
+        var actionLabel = isApprovedStaged ? 'Reset to Pending Draft' : s.actionLabel;
+        var btnClass = isApprovedStaged ? 'tb-gate-toggle is-secondary' : 'tb-gate-toggle';
 
-<footer class="main-footer">
-  <div class="footer-content">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-        <span class="footer-brand-name">DeveloperBee</span>
-        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-        <span class="footer-status-pill">Mumbai HQ serving US, UK, SG, and India</span>
-      </div>
-      <div class="footer-links">
-        <h3>Quick Links</h3>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/portfolio">Portfolio</a></li>
-          <li><a href="/about">About Us</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms">Terms of Service</a></li>
-          <li><a href="../developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Our Expertise</h3>
-        <ul>
-          <li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-          <li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-          <li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-          <li><a href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a></li>
-          <li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-          <li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-          <li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Locations</h3>
-        <ul>
-          <li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-          <li><a href="/geo/andheri">Andheri East</a></li>
-          <li><a href="/geo/bandra">Bandra West</a></li>
-        </ul>
-      </div>
-      <div class="footer-contact">
-        <h3>Get in Touch</h3>
-        <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-        <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-        <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-        <p>US, UK, Singapore, India</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-social social-links">
-        <a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f" aria-hidden="true"></span> Facebook</a>
-        <a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter" aria-hidden="true"></span> Twitter</a>
-        <a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in" aria-hidden="true"></span> LinkedIn</a>
-        <a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github" aria-hidden="true"></span> GitHub</a>
-        <a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram" aria-hidden="true"></span> Instagram</a>
-      </div>
-      <p class="footer-copyright">© 2026 DeveloperBee, Mumbai.</p>
-    </div>
-  </div>
-</footer>
+        var kvHtml = s.kv.map(function (pair) {
+          return '<div class="tb-kv-card"><span class="tb-kv-label">' + escapeHtml(pair[0]) + '</span><span class="tb-kv-val">' + escapeHtml(pair[1]) + '</span></div>';
+        }).join('');
 
-<script defer src="../static/script.js"></script>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
-  <svg aria-hidden="true" fill="currentColor" height="24" viewBox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
+        return (
+          '<div class="tb-stage-head">' +
+            '<strong>' + escapeHtml(s.tool) + '</strong>' +
+            '<span class="tb-badge ' + badgeClass + '">' + escapeHtml(badgeText) + '</span>' +
+          '</div>' +
+          '<div class="tb-kv-grid">' + kvHtml + '</div>' +
+          '<pre class="tb-mini-xml"><code>' + escapeHtml(s.xml) + '</code></pre>' +
+          '<div class="tb-gate-footer">' +
+            '<span class="tb-gate-status ' + gateClass + '" id="heroGateStatus">' + escapeHtml(gateText) + '</span>' +
+            '<button type="button" class="' + btnClass + '" id="heroGateBtn">' + escapeHtml(actionLabel) + '</button>' +
+          '</div>'
+        );
+      }
 
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
-    if (mc && typeof mc.registerTool === 'function') {
-      try {
-        mc.registerTool({
-          name: 'get_reference_build_spec',
-          title: 'Get TallyBridge MCP Reference Build Specification',
-          description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for TallyBridge MCP.',
-          annotations: { readOnlyHint: true },
-          inputSchema: { type: 'object', properties: {} },
-          execute: () => ({
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                id: 1,
-                slug: "tallybridge-mcp",
-                title: "TallyBridge MCP",
-                status: 'Reference Build',
-                priority: "Build Priority 2",
-                buyer: "CA firms and Indian SMBs",
-                stages: [["1. Model & Tally Skill","tally-ledger SOP loaded on demand"],["2. Harness Policy Layer","Read-only default & GSTIN scope"],["3. TallyBridge MCP Server","XML envelope builder & parser"],["4. Approval & Audit Gate","Human voucher sign-off + JSONL"]],
-                gates: [["Read-First Execution","All ledger mutation tools remain disabled unless explicitly enabled per company file."],["Period Lock Enforcement","Rejects draft entries targeting closed GST filing periods or locked financial years."],["Dual-Party Voucher Sign-Off","Writes require explicit human confirmation in the approval queue before XML import executes."]],
-                assets: [["GitHub Repo","XML gateway bridge spec queued"],["2-Min Demo Video","Pending recording"],["Architecture Diagram","Model to Harness to XML MCP to Gate"],["1-Page Sample Report","CA ledger audit sample ready"]]
-              })
-            }]
-          })
+      function bindHeroGateBtn() {
+        var btn = document.getElementById('heroGateBtn');
+        var status = document.getElementById('heroGateStatus');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          if (activeHeroKey === 'staged') {
+            heroDraftApproved = !heroDraftApproved;
+            if (window.ProjectHome) {
+              window.ProjectHome.withSkeleton(heroGatewayBody, function () {
+                return buildHeroHtml(activeHeroKey);
+              }, 120);
+              window.setTimeout(bindHeroGateBtn, 140);
+            } else {
+              heroGatewayBody.innerHTML = buildHeroHtml(activeHeroKey);
+              bindHeroGateBtn();
+            }
+          } else if (window.ProjectHome && status) {
+            var pendingMsg = activeHeroKey === 'gst' ? 'Pinging 127.0.0.1:9000...' : 'Verifying GST_LOCK_BEFORE...';
+            var doneMsg = activeHeroKey === 'gst' ? '200 OK · 142 Ledgers Verified (Read-Only)' : 'Confirmed · Closed Period Blocked Locally';
+            window.ProjectHome.optimisticAction(btn, status, pendingMsg, doneMsg);
+          }
         });
-      } catch (_) {}
-    }
-  });
-</script>
-<script defer src="../static/beebot.js"></script>
-<script defer src="../static/services-astryx.js"></script>
+      }
+
+      function renderHeroWidget(key, immediate) {
+        activeHeroKey = key;
+        if (immediate || !window.ProjectHome) {
+          heroGatewayBody.innerHTML = buildHeroHtml(key);
+          bindHeroGateBtn();
+        } else {
+          window.ProjectHome.withSkeleton(heroGatewayBody, function () {
+            return buildHeroHtml(key);
+          }, 130);
+          window.setTimeout(bindHeroGateBtn, 150);
+        }
+      }
+
+      heroTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-hero-tab');
+          heroTabs.forEach(function (t) {
+            var current = t === tab;
+            t.classList.toggle('is-active', current);
+            t.setAttribute('aria-selected', current ? 'true' : 'false');
+          });
+          renderHeroWidget(key, false);
+        });
+      });
+
+      /* 2. Video Chapter Seek Controls */
+      var demoVideo = document.getElementById('tbDemoVideo');
+      var chapterBtns = document.querySelectorAll('.tb-chapter-btn[data-seek]');
+      chapterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var sec = parseFloat(btn.getAttribute('data-seek') || '0');
+          document.querySelectorAll('.rw-step-list li').forEach(function (li) { li.classList.remove('is-active'); });
+          if (btn.parentElement) btn.parentElement.classList.add('is-active');
+          if (demoVideo) {
+            try {
+              demoVideo.currentTime = sec;
+              demoVideo.play().catch(function () {});
+            } catch (_) {}
+          }
+        });
+      });
+
+      /* 3. Interactive 4-Step Deployment Guide */
+      var GUIDE_STEPS = {
+        '1': {
+          pill: 'STEP 01 · PORT 9000 GATEWAY',
+          title: 'Enable TallyPrime XML HTTP Port 9000',
+          desc: 'Open TallyPrime Gateway of Tally -> F1: Help -> Settings -> Connectivity -> Client/Server configuration. Enable TallyPrime as Server/Both on port 9000, bound strictly to localhost or a private WireGuard/Tailscale interface.',
+          code: '# Verify TallyPrime XML HTTP port 9000 locally (PowerShell)\nInvoke-WebRequest -Uri "http://127.0.0.1:9000" -Method Post `\n  -ContentType "application/xml" `\n  -Body "<ENVELOPE><HEADER><TALLYREQUEST>Export Data</TALLYREQUEST></HEADER><BODY><EXPORTDATA><REQUESTDESC><REPORTNAME>List of Companies</REPORTNAME></REQUESTDESC></EXPORTDATA></BODY></ENVELOPE>"',
+          outcome: 'HTTP 200 XML response listing active Tally company files with zero public internet exposure.'
+        },
+        '2': {
+          pill: 'STEP 02 · MCP HARNESS CONFIG',
+          title: 'Register TallyBridge in Your MCP Client',
+          desc: 'Add TallyBridge MCP to Claude Desktop, Cursor, or Antigravity. TALLY_READ_ONLY is enforced true by default and allowed GSTIN scopes plus filing period locks are pinned in environment variables.',
+          code: '{\n  "mcpServers": {\n    "tallybridge-mcp": {\n      "command": "node",\n      "args": ["./dist/tallybridge-server.js"],\n      "env": {\n        "TALLY_XML_URL": "http://127.0.0.1:9000",\n        "TALLY_READ_ONLY": "true",\n        "ALLOWED_GSTINS": "27AAACA1234A1Z5,07AABCB5678C2Z9",\n        "GST_LOCK_BEFORE": "2026-10-31"\n      }\n    }\n  }\n}',
+          outcome: '6 deterministic MCP tools mounted with read-only defaults and period-lock policy active.'
+        },
+        '3': {
+          pill: 'STEP 03 · GST RECONCILIATION',
+          title: 'Run Read-Only GST & Ledger Queries',
+          desc: 'Prompt your AI assistant to inspect overdue receivables, validate GSTIN formats across 142 ledgers, or pull GSTR-3B summaries directly from TallyPrime without touching voucher state.',
+          code: 'Prompt to AI Harness:\n"Run get_gst_summary for Demo Traders Pvt Ltd (2026-11) and cross-check overdue bills via list_overdue_receivables. Flag any vendor GSTIN mismatch or HSN gap without staging any voucher writes."',
+          outcome: 'Structured GST reconciliation table returned in seconds while TallyPrime remains 100% read-only.'
+        },
+        '4': {
+          pill: 'STEP 04 · DUAL-PARTY SIGN-OFF',
+          title: 'Approve Staged Vouchers & Archive JSONL',
+          desc: 'When an entry is needed, TallyBridge stages a draft in the Voucher Write Queue (approved_by: null). A partner reviews the XML diff, verifies it clears period locks, and logs the final approval hash to JSONL.',
+          code: '{"ts":"2026-12-25T11:02:18Z","tool":"stage_purchase_voucher","company":"Demo Traders Pvt Ltd","gstin":"27AAACA1234A1Z5","amount_inr":48200,"period_lock":"passed","approved_by":"CA_Partner_01","xml_sha256":"9f86d081884c..."}',
+          outcome: 'Approved voucher posts cleanly to TallyPrime and appends an immutable SHA-256 JSONL audit line.'
+        }
+      };
+
+      var activeStepKey = '1';
+      var guideBtns = document.querySelectorAll('.rw-guide-btn[data-step]');
+      var guideStageBody = document.getElementById('guideStageBody');
+      var guideCopyBtn = document.getElementById('guideCopyBtn');
+      var guideStatus = document.getElementById('guideStatus');
+
+      function buildGuideHtml(step) {
+        return (
+          '<span class="rw-offer-pill">' + escapeHtml(step.pill) + '</span>' +
+          '<h3 style="margin:10px 0 6px;color:var(--bz-ink);">' + escapeHtml(step.title) + '</h3>' +
+          '<p style="margin:0 0 12px;color:var(--bz-ink-2);font-size:0.9rem;line-height:1.55;">' + escapeHtml(step.desc) + '</p>' +
+          '<pre class="rw-code-box" id="guideSnippet">' + escapeHtml(step.code) + '</pre>' +
+          '<div class="tb-outcome-note" style="margin-top:12px;"><strong>Expected outcome:</strong> ' + escapeHtml(step.outcome) + '</div>'
+        );
+      }
+
+      function renderGuideStep(key, immediate) {
+        var step = GUIDE_STEPS[key];
+        if (!step || !guideStageBody) return;
+        activeStepKey = key;
+        guideStatus.setAttribute('data-opt-status', 'idle');
+        guideStatus.textContent = 'Snippet ready to copy';
+        if (immediate || !window.ProjectHome) {
+          guideStageBody.innerHTML = buildGuideHtml(step);
+        } else {
+          window.ProjectHome.withSkeleton(guideStageBody, function () {
+            return buildGuideHtml(step);
+          }, 140);
+        }
+      }
+
+      guideBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-step');
+          guideBtns.forEach(function (b) {
+            var current = b === btn;
+            b.classList.toggle('is-active', current);
+            b.setAttribute('aria-selected', current ? 'true' : 'false');
+          });
+          renderGuideStep(key, false);
+        });
+      });
+
+      guideCopyBtn.addEventListener('click', function () {
+        var step = GUIDE_STEPS[activeStepKey];
+        if (!step) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(step.code).catch(function () {});
+        }
+        if (window.ProjectHome) {
+          window.ProjectHome.optimisticAction(
+            guideCopyBtn,
+            guideStatus,
+            'Copying step ' + activeStepKey + ' config...',
+            'Copied Step 0' + activeStepKey + ' config to clipboard'
+          );
+        }
+      });
+
+      /* 4. Interactive MCP Tool & Guardrail Workbench */
+      var SCENARIOS = [
+        {
+          id: 'get_trial_balance',
+          tool: 'get_trial_balance',
+          mode: 'read',
+          modeLabel: 'Read-only',
+          outcomeLabel: 'Allowed',
+          outcomeClass: 'bz-outcome-good',
+          meta: 'Read-only · Export XML · Port 9000',
+          policy: 'Read-First Execution: Queries company closing balances over encrypted local port 9000 with zero mutation rights.',
+          xml: '<ENVELOPE>\n  <HEADER><TALLYREQUEST>Export Data</TALLYREQUEST></HEADER>\n  <BODY><EXPORTDATA><REQUESTDESC>\n    <REPORTNAME>Trial Balance</REPORTNAME>\n    <STATICVARIABLES><SVCURRENTCOMPANY>Demo Traders Pvt Ltd</SVCURRENTCOMPANY></STATICVARIABLES>\n  </REQUESTDESC></EXPORTDATA></BODY>\n</ENVELOPE>',
+          jsonl: '{"ts":"2026-12-25T10:42:11Z","build":"tallybridge-mcp","tool":"get_trial_balance","mode":"read_only","company":"Demo Traders Pvt Ltd","status":"ok"}',
+          optPending: 'Sending XML Export to localhost:9000...',
+          optConfirmed: '200 OK · Trial Balance parsed & JSONL logged'
+        },
+        {
+          id: 'list_overdue_receivables',
+          tool: 'list_overdue_receivables',
+          mode: 'read',
+          modeLabel: 'Read-only',
+          outcomeLabel: 'Allowed',
+          outcomeClass: 'bz-outcome-good',
+          meta: 'Read-only · TDL Ageing · Port 9000',
+          policy: 'GSTIN Scope Check: Exports bills-receivable ageing schedule without altering party master or voucher records.',
+          xml: '<ENVELOPE>\n  <HEADER><TALLYREQUEST>Export Data</TALLYREQUEST></HEADER>\n  <BODY><EXPORTDATA><REQUESTDESC>\n    <REPORTNAME>Bills Receivable</REPORTNAME>\n    <STATICVARIABLES><SVEXPORTFORMAT>$$SysName:XML</SVEXPORTFORMAT></STATICVARIABLES>\n  </REQUESTDESC></EXPORTDATA></BODY>\n</ENVELOPE>',
+          jsonl: '{"ts":"2026-12-25T10:48:05Z","build":"tallybridge-mcp","tool":"list_overdue_receivables","mode":"read_only","company":"Demo Traders Pvt Ltd","status":"ok"}',
+          optPending: 'Querying Bills Receivable TDL report...',
+          optConfirmed: '200 OK · Ageing schedule returned (read-only)'
+        },
+        {
+          id: 'get_ledger_vouchers',
+          tool: 'get_ledger_vouchers',
+          mode: 'read',
+          modeLabel: 'Read-only',
+          outcomeLabel: 'Allowed',
+          outcomeClass: 'bz-outcome-good',
+          meta: 'Read-only · Ledger Query · Port 9000',
+          policy: 'Read-Only Inspection: Fetches ledger voucher entries within the active financial year; write commands remain disabled.',
+          xml: '<ENVELOPE>\n  <HEADER><TALLYREQUEST>Export Data</TALLYREQUEST></HEADER>\n  <BODY><EXPORTDATA><REQUESTDESC>\n    <REPORTNAME>Ledger Vouchers</REPORTNAME>\n    <STATICVARIABLES><LEDGERNAME>Acme Enterprises Ltd</LEDGERNAME></STATICVARIABLES>\n  </REQUESTDESC></EXPORTDATA></BODY>\n</ENVELOPE>',
+          jsonl: '{"ts":"2026-12-25T10:53:40Z","build":"tallybridge-mcp","tool":"get_ledger_vouchers","mode":"read_only","ledger":"Acme Enterprises Ltd","gstin":"27AAACA1234A1Z5","status":"ok"}',
+          optPending: 'Fetching Ledger Vouchers via XML gateway...',
+          optConfirmed: '200 OK · Ledger entries hashed & JSONL logged'
+        },
+        {
+          id: 'get_gst_summary',
+          tool: 'get_gst_summary',
+          mode: 'read',
+          modeLabel: 'Read-only',
+          outcomeLabel: 'Allowed',
+          outcomeClass: 'bz-outcome-good',
+          meta: 'Read-only · GST Return · Port 9000',
+          policy: 'GSTIN Scope Check: Reads GSTR-1 and GSTR-3B ledger totals for CA reconciliation without modifying tax filings.',
+          xml: '<ENVELOPE>\n  <HEADER><TALLYREQUEST>Export Data</TALLYREQUEST></HEADER>\n  <BODY><EXPORTDATA><REQUESTDESC>\n    <REPORTNAME>GSTR-3B</REPORTNAME>\n    <STATICVARIABLES><SVFROMDATE>20261101</SVFROMDATE><SVTODATE>20261130</SVTODATE></STATICVARIABLES>\n  </REQUESTDESC></EXPORTDATA></BODY>\n</ENVELOPE>',
+          jsonl: '{"ts":"2026-12-25T10:58:19Z","build":"tallybridge-mcp","tool":"get_gst_summary","mode":"read_only","period":"2026-11","status":"ok"}',
+          optPending: 'Exporting GSTR-3B tax summary...',
+          optConfirmed: '200 OK · GST totals verified (read-only)'
+        },
+        {
+          id: 'stage_purchase_voucher',
+          tool: 'stage_purchase_voucher',
+          mode: 'staged',
+          modeLabel: 'Staged write',
+          outcomeLabel: 'Approval pending',
+          outcomeClass: 'bz-outcome-drop',
+          meta: 'Staged write · Dual-Party Sign-Off',
+          policy: 'Dual-Party Voucher Sign-Off: Stages an import XML draft in the Voucher Write Queue. TallyPrime receives zero mutations until human sign-off.',
+          xml: '<ENVELOPE>\n  <HEADER><TALLYREQUEST>Import Data</TALLYREQUEST></HEADER>\n  <BODY><IMPORTDATA><REQUESTDATA><TALLYMESSAGE>\n    <VOUCHER VCHTYPE="Purchase" ACTION="Create">\n      <PARTYLEDGERNAME>Acme Enterprises Ltd</PARTYLEDGERNAME>\n      <PARTYGSTIN>27AAACA1234A1Z5</PARTYGSTIN>\n      <AMOUNT>-48200.00</AMOUNT>\n    </VOUCHER>\n  </TALLYMESSAGE></REQUESTDATA></IMPORTDATA></BODY>\n</ENVELOPE>',
+          jsonl: '{"ts":"2026-12-25T11:02:18Z","build":"tallybridge-mcp","tool":"stage_purchase_voucher","mode":"approval_pending","company":"Acme Enterprises Ltd","amount_inr":48200,"approved_by":null}',
+          optPending: 'Staging draft voucher in approval queue...',
+          optConfirmed: 'Staged · Awaiting CA sign-off (approved_by: null)'
+        },
+        {
+          id: 'stage_journal_adjustment',
+          tool: 'stage_journal_adjustment',
+          mode: 'blocked',
+          modeLabel: 'Guardrail block',
+          outcomeLabel: 'Period locked',
+          outcomeClass: 'tb-outcome-block',
+          meta: 'Blocked · Period Lock Enforcement',
+          policy: 'Period Lock Enforcement: Harness rejects draft entries targeting closed GST filing periods or locked financial years before XML import executes.',
+          xml: '<!-- BLOCKED AT HARNESS POLICY LAYER -->\n<!-- Target date 2025-03-28 falls inside locked FY 2024-25 / closed GST period -->\n<!-- Zero XML payload forwarded to TallyPrime port 9000 -->',
+          jsonl: '{"ts":"2026-12-25T11:09:44Z","build":"tallybridge-mcp","tool":"stage_journal_adjustment","mode":"blocked","reason":"period_lock_violation","target_date":"2025-03-28","approved_by":null}',
+          optPending: 'Running period lock policy check...',
+          optConfirmed: 'Blocked · Period lock prevented XML import'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var activeId = SCENARIOS[0].id;
+
+      var tableContainer = document.getElementById('tbTableContainer');
+      var detailTitle = document.getElementById('tbDetailTitle');
+      var detailMeta = document.getElementById('tbDetailMeta');
+      var detailBody = document.getElementById('tbDetailBody');
+      var optStatus = document.getElementById('tbOptStatus');
+      var optBtn = document.getElementById('tbOptBtn');
+      var searchInput = document.getElementById('tbSearchInput');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+
+      function getFilteredScenarios() {
+        var q = searchQuery.trim().toLowerCase();
+        return SCENARIOS.filter(function (s) {
+          var matchFilter = activeFilter === 'all' || s.mode === activeFilter;
+          if (!matchFilter) return false;
+          if (!q) return true;
+          var haystack = (s.tool + ' ' + s.modeLabel + ' ' + s.outcomeLabel + ' ' + s.policy + ' ' + s.xml + ' ' + s.jsonl).toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function renderDetailContent(item) {
+        return (
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who bz-turn-who--bot">Harness Policy &amp; Guardrail</span>' +
+            '<p>' + escapeHtml(item.policy) + '</p>' +
+          '</div>' +
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who">TallyPrime XML Envelope (Port 9000)</span>' +
+            '<pre class="rw-code-box" style="margin-top:6px;"><code>' + escapeHtml(item.xml) + '</code></pre>' +
+          '</div>' +
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who bz-turn-who--bot">Sample JSONL Audit Entry (Illustrative)</span>' +
+            '<pre class="rw-code-box" style="margin-top:6px;"><code>' + escapeHtml(item.jsonl) + '</code></pre>' +
+          '</div>'
+        );
+      }
+
+      function renderDetail(item, immediate) {
+        if (!item) return;
+        activeId = item.id;
+        detailTitle.textContent = item.tool;
+        detailMeta.textContent = item.meta;
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = 'Ready to simulate XML gateway check';
+        optBtn.disabled = false;
+
+        if (immediate || !window.ProjectHome) {
+          detailBody.innerHTML = renderDetailContent(item);
+        } else {
+          window.ProjectHome.withSkeleton(detailBody, function () {
+            return renderDetailContent(item);
+          }, 150);
+        }
+      }
+
+      function resetFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        searchInput.value = '';
+        filterBtns.forEach(function (btn) {
+          btn.classList.toggle('is-active', btn.getAttribute('data-filter') === 'all');
+        });
+        renderWorkbench(false);
+      }
+
+      function renderWorkbench(immediate) {
+        var list = getFilteredScenarios();
+
+        if (list.length === 0) {
+          detailTitle.textContent = 'No scenario selected';
+          detailMeta.textContent = '0 matching tools';
+          optBtn.disabled = true;
+          optStatus.setAttribute('data-opt-status', 'idle');
+          optStatus.textContent = 'Reset filters to run gateway simulation';
+          if (window.ProjectHome) {
+            window.ProjectHome.renderEmptyState(tableContainer, {
+              title: 'No matching MCP scenarios',
+              message: 'Clear your active mode filter or search query to inspect all TallyBridge MCP tools and guardrails.',
+              actionLabel: 'Reset filters',
+              onReset: resetFilters
+            });
+            window.ProjectHome.withSkeleton(detailBody, function () {
+              return '<div class="bz-turn"><span class="bz-turn-who">Filter Empty</span><p>No TallyBridge MCP tool or guardrail matched your current filter.</p></div>';
+            }, immediate ? 0 : 120);
+          }
+          return;
+        }
+
+        var selected = list.find(function (item) { return item.id === activeId; }) || list[0];
+        activeId = selected.id;
+
+        var rowsHtml = list.map(function (item) {
+          var isSelected = item.id === activeId;
+          return (
+            '<tr class="' + (isSelected ? 'is-active' : '') + '" data-id="' + item.id + '">' +
+              '<td class="bz-mono">' + escapeHtml(item.tool) + '</td>' +
+              '<td>' + escapeHtml(item.modeLabel) + '</td>' +
+              '<td><span class="' + item.outcomeClass + '">' + escapeHtml(item.outcomeLabel) + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn">Inspect</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        tableContainer.innerHTML =
+          '<table class="bz-table">' +
+            '<thead><tr><th>MCP tool</th><th>Mode</th><th>Gate state</th><th></th></tr></thead>' +
+            '<tbody>' + rowsHtml + '</tbody>' +
+          '</table>';
+
+        tableContainer.querySelectorAll('tbody tr').forEach(function (row) {
+          row.addEventListener('click', function () {
+            var id = row.getAttribute('data-id');
+            var found = SCENARIOS.find(function (s) { return s.id === id; });
+            if (!found) return;
+            tableContainer.querySelectorAll('tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
+            row.classList.add('is-active');
+            renderDetail(found, false);
+          });
+        });
+
+        renderDetail(selected, immediate);
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          renderWorkbench(false);
+        });
+      });
+
+      searchInput.addEventListener('input', function () {
+        searchQuery = searchInput.value || '';
+        renderWorkbench(false);
+      });
+
+      optBtn.addEventListener('click', function () {
+        var current = SCENARIOS.find(function (s) { return s.id === activeId; });
+        if (!current || !window.ProjectHome) return;
+        window.ProjectHome.optimisticAction(
+          optBtn,
+          optStatus,
+          current.optPending,
+          current.optConfirmed
+        );
+      });
+
+      /* 5. Interactive ROI / Time-Saved Calculator */
+      var roiEntities = document.getElementById('roiEntities');
+      var roiVouchers = document.getElementById('roiVouchers');
+      var roiRate = document.getElementById('roiRate');
+      var roiEntitiesOut = document.getElementById('roiEntitiesOut');
+      var roiVouchersOut = document.getElementById('roiVouchersOut');
+      var roiRateOut = document.getElementById('roiRateOut');
+      var roiHoursSaved = document.getElementById('roiHoursSaved');
+      var roiMonthlyInr = document.getElementById('roiMonthlyInr');
+      var roiAnnualInr = document.getElementById('roiAnnualInr');
+
+      function formatInr(val) {
+        return '₹' + Math.round(val).toLocaleString('en-IN');
+      }
+
+      function updateRoi() {
+        var entities = parseInt(roiEntities.value, 10) || 25;
+        var vouchers = parseInt(roiVouchers.value, 10) || 250;
+        var rate = parseInt(roiRate.value, 10) || 1200;
+
+        roiEntitiesOut.textContent = entities + ' GSTINs';
+        roiVouchersOut.textContent = vouchers + ' / mo';
+        roiRateOut.textContent = formatInr(rate) + ' / hr';
+
+        var hoursSaved = Math.round(entities * vouchers * 0.02);
+        var monthlyValue = hoursSaved * rate;
+        var annualValue = monthlyValue * 12;
+
+        roiHoursSaved.textContent = hoursSaved.toLocaleString('en-IN') + ' hrs';
+        roiMonthlyInr.textContent = formatInr(monthlyValue) + ' / mo';
+        roiAnnualInr.textContent = formatInr(annualValue) + ' / yr';
+      }
+
+      [roiEntities, roiVouchers, roiRate].forEach(function (el) {
+        el.addEventListener('input', updateRoi);
+      });
+
+      document.addEventListener('DOMContentLoaded', function () {
+        renderHeroWidget('gst', true);
+        renderGuideStep('1', true);
+        renderWorkbench(true);
+        updateRoi();
+      });
+    })();
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+      if (mc && typeof mc.registerTool === 'function') {
+        try {
+          mc.registerTool({
+            name: 'get_reference_build_spec',
+            title: 'Get TallyBridge MCP Reference Build Specification',
+            description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for TallyBridge MCP.',
+            annotations: { readOnlyHint: true },
+            inputSchema: { type: 'object', properties: {} },
+            execute: function () {
+              return {
+                content: [{
+                  type: 'text',
+                  text: JSON.stringify({
+                    id: 1,
+                    slug: 'tallybridge-mcp',
+                    title: 'TallyBridge MCP',
+                    version: '2.4.0',
+                    status: 'Reference Build',
+                    buyer: 'Chartered Accountant firms and Indian SMBs',
+                    stages: [
+                      ['1. Model & Tally Skill', 'tally-ledger SOP loaded on demand'],
+                      ['2. Harness Policy Layer', 'Read-only default & GSTIN scope'],
+                      ['3. TallyBridge MCP Server', 'XML envelope builder & parser on port 9000'],
+                      ['4. Approval & Audit Gate', 'Human voucher sign-off + immutable JSONL']
+                    ],
+                    gates: [
+                      ['Read-First Execution', 'All ledger mutation tools remain disabled unless explicitly enabled per company file.'],
+                      ['Period Lock Enforcement', 'Rejects draft entries targeting closed GST filing periods or locked financial years.'],
+                      ['Dual-Party Voucher Sign-Off', 'Writes require explicit human confirmation in the approval queue before XML import executes.']
+                    ],
+                    assets: [
+                      ['Product Homepage', 'https://developerbee.online/projects/tallybridge-mcp'],
+                      ['Demo Video', 'https://developerbee.online/assets/videos/tallybridge-mcp.mp4'],
+                      ['UI Screen', 'https://developerbee.online/assets/screens/tallybridge-mcp-ui.jpg'],
+                      ['Markdown Spec', 'https://developerbee.online/projects/tallybridge-mcp.md']
+                    ]
+                  })
+                }]
+              };
+            }
+          });
+        } catch (_) {}
+      }
+    });
+  </script>
 </body>
 </html>

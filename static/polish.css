@@ -81,12 +81,17 @@ img, video, iframe {
 
 /* Desktop container centering fix (eliminates triple 3rem padding & unbounded width) */
 @media (min-width: 1024px) {
+  body .island-header {
+    width: min(1640px, 95vw) !important;
+    max-width: min(1640px, 95vw) !important;
+  }
+
   body .content-wrapper {
     width: 100%;
-    max-width: 1260px;
+    max-width: min(1640px, 95vw) !important;
     margin: 0 auto;
-    padding-left: 28px;
-    padding-right: 28px;
+    padding-left: 24px;
+    padding-right: 24px;
   }
 
   body .content-wrapper section:not(.reviews-section):not(.hero) {
@@ -95,12 +100,22 @@ img, video, iframe {
   }
 
   body .content-wrapper .container,
-  body .content-wrapper .page-section {
-    max-width: 1200px;
+  body .content-wrapper .page-section,
+  body .content-wrapper .shell,
+  body .hero .hero-inner {
+    max-width: min(1600px, 94vw) !important;
+    width: 100% !important;
     margin-left: auto;
     margin-right: auto;
     padding-left: 0;
     padding-right: 0;
+  }
+
+  body .hero .hero-inner {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr) !important;
+    gap: 48px !important;
+    align-items: center !important;
   }
 }
 
@@ -259,7 +274,7 @@ body footer.main-footer {
 }
 
 body footer.main-footer .footer-content {
-  max-width: 1200px !important;
+  max-width: min(1600px, 94vw) !important;
   margin: 0 auto !important;
   padding: 0 !important;
 }

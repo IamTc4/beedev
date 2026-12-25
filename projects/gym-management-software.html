@@ -1,37 +1,115 @@
 <!DOCTYPE html>
-
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Gym Management Software | DeveloperBee</title>
-<meta content="Case study: How DeveloperBee built the Gym Management Software using modern SaaS technologies to solve complex business problems." name="description"/>
-<link href="../static/style.css" rel="stylesheet"/>
-<link href="../static/project-details-universal.css" rel="stylesheet"/>
-<link href="../static/mobile-optimization.css" rel="stylesheet"/>
-<script defer="" src="../static/header.js"></script>
-<link href="../static/beebot.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<meta content="Custom Gym Management Software built with Python, React, Node.js, PostgreSQL, Docker, and AWS to automate recurring billing, QR access control, and member retention with 100% client source ownership." name="description"/>
+<meta content="Gym Management Software, fitness club SaaS, automated gym billing, member retention analytics, QR check-in access control, AI automation India, DeveloperBee" name="keywords"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/>
+<meta content="2026-12-25T16:55:00+05:30" property="article:modified_time"/>
 <meta content="article" property="og:type"/>
 <meta content="https://developerbee.online/projects/gym-management-software" property="og:url"/>
 <meta content="Gym Management Software | DeveloperBee" property="og:title"/>
-<meta content="Case study: How DeveloperBee built the Gym Management Software using modern SaaS technologies to solve complex business problems." property="og:description"/>
+<meta content="Custom Gym Management Software for automated billing, QR turnstile check-ins, and 14-day churn alerts with 100% client source ownership." property="og:description"/>
 <meta content="https://developerbee.online/static/photo/proj-gym-management-software.webp" property="og:image"/>
+<meta content="1280" property="og:image:width"/>
+<meta content="720" property="og:image:height"/>
+<meta content="System architecture blueprint for Gym Management Software showing Architecture Blueprint, Resilient Build, and Staging &amp; Handover" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://developerbee.online/projects/gym-management-software" name="twitter:url"/>
 <meta content="Gym Management Software | DeveloperBee" name="twitter:title"/>
-<meta content="Case study: How DeveloperBee built the Gym Management Software using modern SaaS technologies to solve complex business problems." name="twitter:description"/>
+<meta content="Custom Gym Management Software for automated billing, QR turnstile check-ins, and 14-day churn alerts with 100% client source ownership." name="twitter:description"/>
 <meta content="https://developerbee.online/static/photo/proj-gym-management-software.webp" name="twitter:image"/>
+<meta content="System architecture blueprint for Gym Management Software showing Architecture Blueprint, Resilient Build, and Staging &amp; Handover" name="twitter:image:alt"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-<link href="../static/polish.css" rel="stylesheet"/>
-<meta content="Gym Management Software, AI automation India, DeveloperBee" name="keywords"/><meta content="Sharvil More" name="author"/><meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/><meta content="2026-12-12T18:30:00+05:30" property="article:modified_time"/><link href="https://developerbee.online/projects/gym-management-software" rel="canonical"/><link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/><link href="../static/interactive-tools.css" rel="stylesheet"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
+<meta content="noindex, follow" name="robots"/>
+<link href="https://developerbee.online/projects/gym-management-software" rel="canonical"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<style>
+  :root {
+    --bz-accent: #2dd4bf;
+  }
+  .gm-detail-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--bz-deep);
+    border: 1px solid var(--bz-line);
+  }
+  .gm-meta-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .gm-meta-lbl {
+    font-family: var(--bz-font-mono);
+    font-size: 0.7rem;
+    color: var(--bz-text-3);
+  }
+  .gm-meta-val {
+    font-family: var(--bz-font-mono);
+    font-size: 0.8rem;
+    color: var(--bz-text);
+  }
+  .gm-payload {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--bz-deep);
+    border: 1px solid var(--bz-line);
+    font-family: var(--bz-font-mono);
+    font-size: 0.75rem;
+    line-height: 1.55;
+    color: var(--bz-text-2);
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .gm-stack-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .gm-stack-pill {
+    font-family: var(--bz-font-mono);
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: var(--bz-surface);
+    border: 1px solid var(--bz-line);
+    color: var(--bz-text-2);
+  }
+  .gm-cta-actions {
+    padding-top: 0;
+  }
+  .gm-empty-row td {
+    text-align: center;
+    padding: 36px 16px;
+    color: var(--bz-text-3);
+  }
+</style>
+<script defer src="../static/project-home.js"></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -89,7 +167,7 @@
       },
       "name": "Gym Management Software",
       "headline": "Gym Management Software",
-      "description": "Case study: How DeveloperBee built the Gym Management Software using modern SaaS technologies to solve complex business problems.",
+      "description": "Custom Gym Management Software built with Python, React, Node.js, PostgreSQL, Docker, and AWS to automate recurring billing, QR access control, and member retention.",
       "image": {
         "@type": "ImageObject",
         "url": "https://developerbee.online/static/photo/proj-gym-management-software.webp",
@@ -97,9 +175,8 @@
         "height": 720,
         "caption": "System architecture blueprint for Gym Management Software showing Architecture Blueprint, Resilient Build, and Staging & Handover"
       },
-      "wordCount": 818,
       "datePublished": "2026-12-08T09:00:00+05:30",
-      "dateModified": "2026-12-13T00:05:00+05:30",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
       "publisher": {
         "@id": "https://developerbee.online/#organization"
@@ -111,8 +188,9 @@
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "h1",
-          ".blog-tldr-box",
-          "#ai-showcase"
+          ".bz-hero-lead",
+          "#workbench",
+          "#architecture"
         ]
       }
     },
@@ -148,10 +226,9 @@
           "name": "What operational outcomes does Gym Management Software target?",
           "text": "What operational outcomes does Gym Management Software target?",
           "dateCreated": "2026-12-13",
-          "upvoteCount": 11,
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Gym Management Software eliminates bottlenecks (fragmented freelancers & brittle code) by delivering fixed-milestone repo delivery with zero lock-in with scoped security and 100% client source ownership."
+            "text": "Gym Management Software eliminates bottlenecks (fragmented freelancers & brittle code) by delivering fixed-milestone repo delivery with zero lock-in, scoped RBAC security, and 100% client source ownership."
           }
         },
         {
@@ -159,7 +236,6 @@
           "name": "How is Gym Management Software delivered and transferred to client teams?",
           "text": "How is Gym Management Software delivered and transferred to client teams?",
           "dateCreated": "2026-12-13",
-          "upvoteCount": 10,
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Delivered via gated 40/30/30 milestones starting with a Week-1 architecture sandbox and 100% source code transfer into your company GitHub repository."
@@ -168,338 +244,648 @@
       ]
     }
   ]
-}</script><meta content="noindex, follow" name="robots"/><meta content="1280" property="og:image:width"/><meta content="720" property="og:image:height"/><meta content="System architecture blueprint for Gym Management Software showing Architecture Blueprint, Resilient Build, and Staging &amp; Handover" property="og:image:alt"/><meta content="https://developerbee.online/projects/gym-management-software" name="twitter:url"/><meta content="System architecture blueprint for Gym Management Software showing Architecture Blueprint, Resilient Build, and Staging &amp; Handover" name="twitter:image:alt"/><link href="../static/blog-showcase.css" rel="stylesheet"/></head>
-<body><a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-<div class="island-logo">
-<a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-</a>
-</div>
-<button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
-<nav aria-label="Primary navigation">
-<ul class="island-nav" id="headerNav">
-<li><a href="/">Home</a></li>
-<li tabindex="0">
-<a href="/services/">Services</a>
-<div class="services-dropdown">
-<a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-<a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-<a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-<a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-<a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI + IoT Systems</a>
-<a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-<a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-</div>
-</li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a class="nav-link" href="/blog">Blog</a></li>
-</ul>
-</nav>
-<div class="island-action">
-<a class="nav-contact-btn" href="/contact">Contact Us</a>
-</div>
-</header>
-<main id="main-content">
-<div class="project-hero">
-<div class="container">
-<span class="project-category">SaaS</span>
-<nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">Gym Management Software</span></nav><h1 id="gym-management-software">Gym Management Software</h1>
-<p class="project-subtitle">Gym Management Software eliminates bottlenecks (fragmented freelancers &amp; brittle code) by delivering fixed-milestone repo delivery with zero lock-in with scoped security and 100% client source ownership.</p>
-<div style="margin-top:16px;"><a class="btn" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI &amp; Security Audit →</a></div>
-</div>
-</div>
-<div class="project-details-container">
-<figure class="blog-cover-figure" style="margin:1.25rem 0 1.65rem;">
-<img alt="System architecture blueprint for Gym Management Software showing Architecture Blueprint, Resilient Build, and Staging &amp; Handover" decoding="async" fetchpriority="high" height="720" src="../static/photo/proj-gym-management-software.webp" title="Gym Management Software Architecture Blueprint" width="1280"/>
-<figcaption>Reference Architecture Blueprint: how Gym Management Software connects core workflows cleanly into measurable operations.</figcaption>
-</figure>
-<section aria-label="Architecture &amp; Outcomes Summary" class="blog-tldr-box">
-<span class="blog-tldr-label">System Outcomes &amp; Scope Summary</span>
-<p>Gym Management Software eliminates bottlenecks (fragmented freelancers &amp; brittle code) by delivering fixed-milestone repo delivery with zero lock-in with scoped security and 100% client source ownership.</p>
-<div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>Day-7 Sandbox</strong><span>Early staging verification</span></div><div class="blog-tldr-kpi"><strong>40 / 30 / 30</strong><span>Risk-gated delivery splits</span></div><div class="blog-tldr-kpi"><strong>100% Code IP</strong><span>Direct client repo custody</span></div></div>
-</section>
-<section class="project-section" id="problem-scope-gym-management-software">
-<h2 id="challenge-gym-management-software">1. Operational Bottleneck Solved by Gym Management Software</h2>
-<p>Teams operating gym management software processes via manual spreadsheets, chat threads, and disconnected SaaS logins face slow handoffs, duplicate data entry, and zero audit visibility. Replacing brittle manual workflows with a purpose-built SaaS system fixes response speed and unit economics directly at the data layer.</p>
-</section>
-<section class="project-section" id="architecture-gym-management-software">
-<h2 id="modules-gym-management-software">2. System Modules &amp; Architecture: Gym Management Software</h2>
-<div aria-label="Gym Management Software system stages" class="blog-workflow-grid">
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 01</span>
-<h3>Architecture Blueprint</h3>
-<p>Week-1 sequence &amp; DB schema; Private company GitHub setup; Clear 40/30/30 milestone spec.</p>
-</div>
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 02</span>
-<h3>Resilient Build</h3>
-<p>Clean responsive web/API code; Compressed &lt;95KB WebP pipeline; Security headers + input checks.</p>
-</div>
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 03</span>
-<h3>Staging &amp; Handover</h3>
-<p>Live staging verification sprint; Automated backups &amp; CI/CD; Full source &amp; ops runbook.</p>
-</div>
-</div>
-<figure class="blog-cover-figure" style="margin:1.35rem 0;">
-<img alt="Benchmark outcome comparison visual for Gym Management Software: manual bottleneck vs engineered system" decoding="async" height="600" loading="lazy" src="../static/photo/arch-gym-management-software.webp" title="Gym Management Software Benchmark Outcomes" width="1200"/>
-<figcaption>Reference Delivery Benchmark: comparing manual operational bottlenecks against scoped SaaS architecture.</figcaption>
-</figure>
-</section>
-<section class="project-section" id="outcomes-gym-management-software">
-<h2 id="outcomes-table-gym-management-software">3. Deliverable &amp; Outcome Table: Gym Management Software</h2>
-<div class="blog-data-table-wrap">
-<table class="blog-data-table">
-<thead>
-<tr>
-<th scope="col">System Dimension</th>
-<th scope="col">Before (Legacy Workflow)</th>
-<th scope="col">After (Engineered Gym Management Software)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Core Bottleneck</strong></td>
-<td>Fragmented freelancers &amp; brittle code</td>
-<td>Fixed-milestone repo delivery with zero lock-in</td>
-</tr>
-<tr>
-<td><strong>Security &amp; Access</strong></td>
-<td>Shared credentials &amp; unverified exports</td>
-<td>Least-privilege RBAC, HTTPS/CSP &amp; immutable logs</td>
-</tr>
-<tr>
-<td><strong>Delivery &amp; Ownership</strong></td>
-<td>SaaS per-seat fees or opaque vendor lock-in</td>
-<td>40/30/30 sprint milestones + 100% client GitHub IP</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h3 id="stack-gym-management-software">Core Engineering Stack</h3>
-<div class="tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">AWS</span><span class="tech-tag">Docker</span><span class="tech-tag">PostgreSQL</span></div>
-</section>
-<section aria-label="Next steps and related engineering playbooks" class="blog-related-section">
-<h2 id="next-gym-management-software">Next Steps &amp; Related Resources: Gym Management Software</h2>
-<p>Review implementation timelines on our <a href="/services/ai-operating-systems">Explore Custom Software &amp; Systems Studio</a> page, compare sprint options on <a href="/pricing">INR &amp; USD Pricing</a>, or see <a href="/blogs/week-1-ai-sprint-deliverables-and-ip">Week-1 Deliverables &amp; IP Ownership</a>.</p>
-</section>
-<div class="project-cta">
-<h3 id="have-a-similar-project-in-mind">Have a similar project in mind?</h3>
-<p>Let's build something amazing together.</p>
-<a class="btn-primary" href="/contact">Start Your Project</a>
-</div>
-</div>
-<section aria-label="Interactive AI Showcase" class="ax-showcase-box" id="ai-showcase">
-<div class="ax-showcase-head">
-<div>
-<span class="ax-showcase-kicker">Interactive AI Demo · Sample Trace</span>
-<h2 id="ai-showcase-heading">Interactive AI Demo: Gym Management Software</h2>
-<p class="ax-showcase-sub">Test how DeveloperBee automates workflows related to Gym Management Software with guardrailed MCP access, security checks, and transparent payback math.</p>
-</div>
-</div>
-<div class="ax-showcase-grid">
-<div class="ax-sim-panel">
-<div aria-label="Simulation scenarios" class="ax-sim-tab-row" role="tablist">
-<button aria-selected="true" class="ax-sim-tab" data-mode="intake" role="tab" type="button">01 AI Intake</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="security" role="tab" type="button">02 Prompt Firewall</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="analytics" role="tab" type="button">03 Live Telemetry</button>
-</div>
-<div class="ax-sim-terminal">
-<div class="ax-sim-prompt-line">Event: New inbound lead / ERP sync trigger -&gt; Scoped AI Router</div>
-<ul class="ax-sim-trace">
-<li class="is-active"><span>1. Context Match &amp; Intent Triage</span><span class="ax-sim-badge">42ms</span></li>
-<li><span>2. MCP Read Scope + PII Redaction</span><span class="ax-sim-badge">19ms</span></li>
-<li><span>3. Execution + Immutable Audit Log</span><span class="ax-sim-badge">88ms</span></li>
-</ul>
-</div>
-<div class="ax-sim-controls">
-<button class="ax-sim-run-btn" type="button">Run Live Trace →</button>
-<span class="ax-sim-metric">Sample Run · Latency: 149ms</span>
-</div>
-</div>
-<div class="ax-scope-panel">
-<form class="ax-scope-form" id="subpageAiShowcaseForm" tooldescription="Estimate net monthly savings, payback timeline, and recommended audit track for building a similar AI or software system." toolname="simulate_ai_showcase">
-<div>
-<label for="scTeamSize">Weekly Team Hours Automated</label>
-<select id="scTeamSize" name="teamSize" toolparamdescription="Estimated weekly manual team hours saved: 15, 30, or 60.">
-<option value="15">15 hrs / week (Single Team Workflow)</option>
-<option selected="" value="30">30 hrs / week (Multi-Step Ops)</option>
-<option value="60">60 hrs / week (Department Automation)</option>
-</select>
-</div>
-<div>
-<label for="scDeployMode">Security &amp; Compliance Mode</label>
-<select id="scDeployMode" name="deployMode" toolparamdescription="Deployment privacy mode: standard or nda.">
-<option selected="" value="standard">Standard Sprint · 40/30/30 Milestones</option>
-<option value="nda">Signed Mutual NDA + Private VPC</option>
-</select>
-</div>
-<div aria-live="polite" class="ax-scope-out">
-                    Est. Net Monthly Impact: <strong>₹66,945/mo</strong> · Payback: <strong>~4 weeks</strong>
-</div>
-<div class="ax-scope-cta-row">
-<a class="ax-scope-cta ax-scope-cta--primary" data-role="scope-book" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
-<a class="ax-scope-cta ax-scope-cta--ghost" href="/pricing">View Pricing</a>
-</div>
-</form>
-</div>
-</div>
-</section><section aria-label="Architecture Comparison and FAQ" id="subpage-citability" style="margin:26px 0 18px;">
-<div class="ax-citability-grid">
-<div class="ax-compare-wrap">
-<h2 id="citability-compare-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Manual vs. Scoped Build: Gym Management Software</h2>
-<table class="ax-compare-table">
-<thead>
-<tr>
-<th scope="col">Criteria</th>
-<th scope="col">Manual Ops</th>
-<th scope="col">DeveloperBee System</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Execution Speed</strong></td>
-<td>Hours of spreadsheet handoffs</td>
-<td>Sub-second webhook &amp; CRM sync</td>
-</tr>
-<tr>
-<td><strong>Data Privacy</strong></td>
-<td>Shared logins &amp; ad-hoc files</td>
-<td>Scoped RBAC &amp; PII redaction rules</td>
-</tr>
-<tr>
-<td><strong>Code &amp; IP Ownership</strong></td>
-<td>Locked in manual processes</td>
-<td>100% client GitHub &amp; cloud control</td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="ax-def-wrap">
-<h2 id="citability-terms-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Engineering Glossary: Gym Management Software</h2>
-<dl class="ax-def-list">
-<div>
-<dt>Scoped MCP Integration</dt>
-<dd>Scoped MCP integration is a permissioned bridge letting AI workflows read CRMs or Tally without raw database keys.</dd>
-</div>
-<div>
-<dt>40/30/30 Milestone Split</dt>
-<dd>A 40/30/30 milestone split means buyers test a live staging prototype before paying 60% of sprint fees.</dd>
-</div>
-</dl>
-<div class="ax-trust-meta-row">
-<time datetime="2026-12-12">Updated Dec 12, 2026</time>
-<span>By <a href="/sharvil" style="color:#5ff7ff;text-decoration:none;">Sharvil More</a></span>
-</div>
-</div>
-</div>
-<div class="ax-subpage-qa-grid">
-<article class="ax-subpage-qa-card">
-<h3 id="sub-qa-cost">What does building Gym Management Software cost at DeveloperBee?</h3>
-<p>Fixed-scope implementation starts on predictable sprint tiers: ₹65,000 ($790) for core CRM or AI workflows and ₹55,000 ($650) for security audits, billed under 40/30/30 gates with zero agency API markups.</p>
-</article>
-<article class="ax-subpage-qa-card">
-<h3 id="sub-how-to-launch">How to Launch This Solution in 4 Steps?</h3>
-<ol>
-<li>Book a free 30-minute audit or Confidential NDA briefing.</li>
-<li>Lock deliverables and pricing in a written Week-1 blueprint.</li>
-<li>Validate the live staging sandbox on real sample records.</li>
-<li>Roll out to production with full source repository handover.</li>
-</ol>
-</article>
-</div>
-</section><section class="pseo-enrichment" style="max-width:960px;margin:2rem auto;padding:1.75rem;background:#0c1014;border:1px solid #1e2630;border-radius:14px;text-align:left;">
-<p style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5FF7FF;margin:0 0 0.5rem;">Architecture Specifications &amp; Practice Alignment</p>
-<h2 id="how-gym-management-software-case-study-connects-" style="color:#ffffff;font-size:1.35rem;margin:0 0 0.75rem;">How Gym Management Software Case Study Connects to DeveloperBee Pillars</h2>
-<p style="color:#cfd9de;line-height:1.7;margin:0 0 1rem;">
-                Engineered under <strong>High-Speed Web, Apps &amp; GEO</strong> and led by <strong>Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science</strong>. Typical production architecture leverages <strong>Sub-Second Next.js, Entity JSON-LD Schema, Hardened REST/GraphQL APIs</strong> with strict access control, automated monitoring, and full client code ownership.
-            </p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0 1.25rem;">
-<div style="padding:1rem;background:#070a0d;border:1px solid #1e2630;border-radius:10px;">
-<strong style="color:#5FF7FF;display:block;margin-bottom:4px;">What engineering stack powered Gym Management Software Case Study?</strong>
-<span style="color:#b8c7cc;font-size:0.9rem;line-height:1.55;">Built with Sub-Second Next.js, Entity JSON-LD Schema, Hardened REST/GraphQL APIs, aligned with DeveloperBee's High-Speed Web, Apps &amp; GEO practice for production reliability and security.</span>
-</div>
-<div style="padding:1rem;background:#070a0d;border:1px solid #1e2630;border-radius:10px;">
-<strong style="color:#5FF7FF;display:block;margin-bottom:4px;">Does DeveloperBee hand over full source code and deployment access?</strong>
-<span style="color:#b8c7cc;font-size:0.9rem;line-height:1.55;">Yes. Clients retain 100% ownership of repositories, cloud configurations, model weights, and infrastructure documentation.</span>
-</div>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
-<a href="/services/web-apps-geo" style="color:#5FF7FF;font-weight:600;text-decoration:none;">Explore High-Speed Web, Apps &amp; GEO →</a>
-<a href="/pricing" style="color:#eafffa;text-decoration:underline;font-size:0.92rem;">View Dual-Currency Pricing (INR / USD)</a>
-<a href="https://cal.com/developerbee/30min" rel="noopener" style="color:#5FF7FF;font-weight:600;text-decoration:none;" target="_blank">Book 30-Min Audit →</a>
-</div>
-</section>
-</main>
-<footer class="main-footer">
-<div class="footer-content">
-<div class="footer-top">
-<div class="footer-brand">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-<span class="footer-brand-name">DeveloperBee</span>
-<p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-<span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
-</div>
-<div class="footer-links">
-<h3 id="footer-quick-links">Quick Links</h3>
-<ul>
-<li><a href="/">Home</a></li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a href="/blog">Blog</a></li>
-<li><a href="/privacy-policy">Privacy Policy</a></li>
-<li><a href="/terms">Terms of Service</a></li>
-<li><a href="/developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-our-expertise">Our Expertise</h3>
-<ul>
-<li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-<li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-<li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-<li><a href="/services/iot-edge-ai">Edge AI + IoT Systems</a></li>
-<li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-<li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-<li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-locations">Locations</h3>
-<ul>
-<li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-<li><a href="/geo/andheri">Andheri East</a></li>
-<li><a href="/geo/bandra">Bandra West</a></li>
-</ul>
-</div>
-<div class="footer-contact">
-<h3 id="footer-get-in-touch">Get in Touch</h3>
-<p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-<p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-<p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-<p>US · UK · Singapore · India</p>
-</div>
-</div>
-<div class="footer-bottom">
-<div class="footer-social social-links">
-<a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f"></span> Facebook</a>
-<a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter"></span> Twitter</a>
-<a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in"></span> LinkedIn</a>
-<a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github"></span> GitHub</a>
-<a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram"></span> Instagram</a>
-</div>
-<p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
-</div>
-</div>
-</footer>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Hi%20DeveloperBee,%20I%20saw%20the%20Gym Management Software%20case%20study%20and%20am%20interested%20in%20similar%20services." rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="#25D366" height="24" viewbox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-<script defer="" src="../static/beebot.js"></script>
-<script defer="" src="../static/ai-showcase.js"></script></body>
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/portfolio">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Gym Management Software</span>
+        </nav>
+        <h1>Zero-lock-in gym operations built for automated billing and retention</h1>
+        <p class="bz-hero-lead">Gym Management Software replaces manual spreadsheets and per-seat SaaS lock-in with automated UPI and card renewals, QR turnstile access control, and 14-day churn alerts deployed directly into your company GitHub and cloud stack.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#workbench">Inspect operations workbench</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a 30-minute walkthrough</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/photo/proj-gym-management-software.webp" alt="System architecture blueprint for Gym Management Software showing member lifecycle, billing, and access workflows" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Reference Architecture Blueprint: connecting member check-ins, recurring renewals, and retention alerts on your own cloud.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Day-7 Sandbox</span>
+        <span class="bz-stat-lbl">Early staging verification</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">40 / 30 / 30</span>
+        <span class="bz-stat-lbl">Risk-gated sprint splits</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">100% Code IP</span>
+        <span class="bz-stat-lbl">Zero per-seat SaaS lock-in</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">RBAC + Audit</span>
+        <span class="bz-stat-lbl">Least-privilege access logs</span>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why automated billing and check-ins protect gym MRR</h2>
+        <p>Published global and India fitness club benchmarks, 2025 to 2026</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Fitness club retention and recovery benchmarks</h3>
+          <p class="bz-chart-sub">Share of members retained or failed monthly recurring revenue recovered (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Bar chart comparing 5 plus early visits retention at 90 percent, boutique and automated workflow retention at 78 percent, HFA industry average annual retention at 66 percent, and automated dunning recovery of failed MRR at 38 percent">
+            <line x1="170" y1="20" x2="520" y2="20" stroke="var(--bz-line)" stroke-width="1"/>
+            <line x1="170" y1="185" x2="520" y2="185" stroke="var(--bz-line-strong)" stroke-width="1"/>
+            <line x1="257" y1="20" x2="257" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="345" y1="20" x2="345" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="432" y1="20" x2="432" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="158" y="48" text-anchor="end" fill="var(--bz-text)" font-family="IBM Plex Sans, sans-serif" font-size="13">5+ early visits</text>
+            <rect x="170" y="34" width="315" height="20" rx="4" fill="var(--bz-accent)"/>
+            <text x="475" y="49" text-anchor="end" fill="var(--bz-bg)" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500">&gt;90%</text>
+
+            <text x="158" y="88" text-anchor="end" fill="var(--bz-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Automated clubs</text>
+            <rect x="170" y="74" width="273" height="20" rx="4" fill="var(--bz-positive)"/>
+            <text x="451" y="89" fill="var(--bz-text)" font-family="IBM Plex Mono, monospace" font-size="12">75 to 80%</text>
+
+            <text x="158" y="128" text-anchor="end" fill="var(--bz-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Industry avg</text>
+            <rect x="170" y="114" width="232" height="20" rx="4" fill="var(--bz-warning)"/>
+            <text x="410" y="129" fill="var(--bz-text)" font-family="IBM Plex Mono, monospace" font-size="12">66.4%</text>
+
+            <text x="158" y="168" text-anchor="end" fill="var(--bz-text-2)" font-family="IBM Plex Sans, sans-serif" font-size="13">Dunning recovery</text>
+            <rect x="170" y="154" width="133" height="20" rx="4" fill="var(--bz-raised-hover)"/>
+            <text x="311" y="169" fill="var(--bz-text-2)" font-family="IBM Plex Mono, monospace" font-size="12">30 to 45%</text>
+
+            <text x="170" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="257" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="345" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="432" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: Health &amp; Fitness Association (HFA) Benchmarking Reports, Deloitte India Fitness Market Report, Xplor Mariana Tek, and Fitness SaaS Dunning Benchmarks (2025 to 2026).</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">First-90-day drop-off risk</span>
+              <span class="bz-metric-val">~50%</span>
+            </div>
+            <span class="bz-metric-desc">Up to half of new sign-ups drop off within 3 to 6 months when onboarding lacks automated check-in tracking and habit nudges.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Front-desk bottleneck cut</span>
+              <span class="bz-metric-val">Up to 30%</span>
+            </div>
+            <span class="bz-metric-desc">QR, RFID, and biometric gate sync removes manual spreadsheet lookups during peak morning and evening club hours.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Retention &amp; visit uplift</span>
+              <span class="bz-metric-val">12 to 19%</span>
+            </div>
+            <span class="bz-metric-desc">Automated 14-day drop-off alerts and WhatsApp renewal prompts increase class visits and annual retention over manual ops.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Club operations &amp; member lifecycle workbench</h2>
+        <p>Filter sample member events across automated billing, QR gate control, and retention triggers.</p>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter gym workflows by domain">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all" aria-pressed="true">All workflows</button>
+          <button type="button" class="ph-pill-btn" data-filter="billing" aria-pressed="false">Billing &amp; UPI</button>
+          <button type="button" class="ph-pill-btn" data-filter="access" aria-pressed="false">Access &amp; QR</button>
+          <button type="button" class="ph-pill-btn" data-filter="retention" aria-pressed="false">Retention &amp; PT</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search member, gate, or event..." aria-label="Search gym workflows"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th scope="col">Member / Node</th>
+                <th scope="col">Trigger</th>
+                <th scope="col">Status</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody id="wbTableBody">
+              <tr class="is-active" data-id="upi-renewal">
+                <td class="bz-mono">MEM-4082 · Annual</td>
+                <td class="bz-mono">UPI AutoPay · ₹14,999</td>
+                <td><span class="bz-outcome-good">Renewed</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="upi-renewal">Inspect</button></td>
+              </tr>
+              <tr data-id="dunning-retry">
+                <td class="bz-mono">MEM-3194 · Quarterly</td>
+                <td class="bz-mono">Dunning T+2 · Retry #2</td>
+                <td><span class="bz-outcome-drop">Payment due</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="dunning-retry">Inspect</button></td>
+              </tr>
+              <tr data-id="qr-checkin">
+                <td class="bz-mono">GATE-01 · Andheri</td>
+                <td class="bz-mono">QR Scan · 118ms</td>
+                <td><span class="bz-outcome-good">Access granted</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="qr-checkin">Inspect</button></td>
+              </tr>
+              <tr data-id="freeze-hold">
+                <td class="bz-mono">MEM-5510 · Monthly</td>
+                <td class="bz-mono">Freeze Plan · Gate Lock</td>
+                <td><span class="bz-outcome-accent">Held at gate</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="freeze-hold">Inspect</button></td>
+              </tr>
+              <tr data-id="churn-alert">
+                <td class="bz-mono">COHORT-90D · Trial</td>
+                <td class="bz-mono">14d Drop · 2 Visits</td>
+                <td><span class="bz-outcome-drop">Churn alert</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="churn-alert">Inspect</button></td>
+              </tr>
+              <tr data-id="pt-roster">
+                <td class="bz-mono">PT-ROSTER · Floor B</td>
+                <td class="bz-mono">12 Slots · Trainer Sync</td>
+                <td><span class="bz-outcome-good">Synced</span></td>
+                <td><button type="button" class="bz-row-btn" data-select="pt-roster">Inspect</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div id="wbDetailContent">
+            <div class="bz-transcript-head">
+              <strong>MEM-4082 · Annual Pro Renewal</strong>
+              <span>Billing Engine · Renewed</span>
+            </div>
+            <div class="bz-turns">
+              <div class="gm-detail-meta">
+                <div class="gm-meta-cell">
+                  <span class="gm-meta-lbl">Module</span>
+                  <span class="gm-meta-val">Recurring Billing &amp; GST</span>
+                </div>
+                <div class="gm-meta-cell">
+                  <span class="gm-meta-lbl">Settlement</span>
+                  <span class="gm-meta-val">₹14,999 · Mandate #8841</span>
+                </div>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">Event 01 · Automated UPI AutoPay capture</span>
+                <p>Triggered T-3 pre-debit notification, captured recurring UPI mandate without front-desk intervention, generated GST invoice PDF, and extended QR access token by 365 days.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who">PostgreSQL audit event (illustrative)</span>
+                <pre class="gm-payload">{"ts":"2026-12-25T06:45:12Z","member_id":"MEM-4082","plan":"annual_pro","rail":"upi_autopay","amount_inr":14999,"gst_invoice":"INV-2026-4082","gate_extended_days":365}</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="optStatus" data-opt-status="idle">Ready · MEM-4082 synced</span>
+            <button type="button" class="ph-opt-btn" id="optActionBtn">Verify renewal ledger</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="architecture" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">How Gym Management Software is built</h2>
+        <p>Three core modules deployed in Docker on your AWS account with full source custody</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>Membership &amp; access ledger</h3>
+          <p>PostgreSQL-backed lifecycle state machine tracking leads, trials, freezes, and active plans alongside sub-second QR and biometric turnstile verification with immutable audit logs.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Automated billing &amp; dunning</h3>
+          <p>Runs recurring UPI AutoPay and card mandates with GST invoicing and T+1/T+3/T+7 payment recovery alerts synced directly to front-desk check-in status to eliminate silent churn.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Retention telemetry &amp; RBAC</h3>
+          <p>Surfaces first-90-day attendance drops, trainer slot utilization, and multi-branch revenue inside a least-privilege React console backed by Python and Node.js APIs.</p>
+        </div>
+      </div>
+      <div class="gm-stack-row" aria-label="Engineering stack">
+        <span class="gm-stack-pill">Python</span>
+        <span class="gm-stack-pill">React</span>
+        <span class="gm-stack-pill">Node.js</span>
+        <span class="gm-stack-pill">PostgreSQL</span>
+        <span class="gm-stack-pill">Docker</span>
+        <span class="gm-stack-pill">AWS</span>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Want your own zero-lock-in gym platform?</h2>
+          <p>40/30/30 milestone billing starting with a Day-7 staging sandbox and 100% client GitHub repository handover.</p>
+        </div>
+        <div class="bz-hero-actions gm-cta-actions">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a 30-minute walkthrough</a>
+          <a class="bz-btn-secondary" href="/pricing">View pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var WORKFLOWS = [
+        {
+          id: 'upi-renewal',
+          category: 'billing',
+          node: 'MEM-4082 · Annual',
+          trigger: 'UPI AutoPay · ₹14,999',
+          statusText: 'Renewed',
+          statusClass: 'bz-outcome-good',
+          title: 'MEM-4082 · Annual Pro Renewal',
+          metaRight: 'Billing Engine · Renewed',
+          module: 'Recurring Billing & GST',
+          metricLabel: 'Settlement',
+          metricValue: '₹14,999 · Mandate #8841',
+          eventLabel: 'Event 01 · Automated UPI AutoPay capture',
+          summary: 'Triggered T-3 pre-debit notification, captured recurring UPI mandate without front-desk intervention, generated GST invoice PDF, and extended QR access token by 365 days.',
+          payload: '{"ts":"2026-12-25T06:45:12Z","member_id":"MEM-4082","plan":"annual_pro","rail":"upi_autopay","amount_inr":14999,"gst_invoice":"INV-2026-4082","gate_extended_days":365}',
+          actionLabel: 'Verify renewal ledger',
+          pendingText: 'Reconciling UPI mandate & GST ledger...',
+          confirmedText: 'Verified · Mandate #8841 settled and gate extended'
+        },
+        {
+          id: 'dunning-retry',
+          category: 'billing',
+          node: 'MEM-3194 · Quarterly',
+          trigger: 'Dunning T+2 · Retry #2',
+          statusText: 'Payment due',
+          statusClass: 'bz-outcome-drop',
+          title: 'MEM-3194 · Smart Dunning Recovery',
+          metaRight: 'Dunning Pipeline · Payment due',
+          module: 'Failed MRR Recovery',
+          metricLabel: 'Grace Window',
+          metricValue: '48 hrs before soft-lock',
+          eventLabel: 'Event 02 · Expired card fallback to WhatsApp link',
+          summary: 'Detected bank soft-decline on quarterly debit; queued automated Retry #2 and dispatched one-tap UPI payment link via WhatsApp so front-desk staff avoid awkward gate confrontations.',
+          payload: '{"ts":"2026-12-25T08:10:04Z","member_id":"MEM-3194","attempt":2,"decline_reason":"card_expired","fallback_channel":"whatsapp_upi_link","gate_state":"grace_period"}',
+          actionLabel: 'Trigger UPI retry',
+          pendingText: 'Dispatching retry & payment link...',
+          confirmedText: 'Sent · Recovery link active on member WhatsApp'
+        },
+        {
+          id: 'qr-checkin',
+          category: 'access',
+          node: 'GATE-01 · Andheri',
+          trigger: 'QR Scan · 118ms',
+          statusText: 'Access granted',
+          statusClass: 'bz-outcome-good',
+          title: 'GATE-01 · Turnstile QR Verification',
+          metaRight: 'Access Control · Access granted',
+          module: 'Edge Gate Controller',
+          metricLabel: 'Verification Time',
+          metricValue: '118ms local cache hit',
+          eventLabel: 'Event 03 · Rotating TOTP QR check-in',
+          summary: 'Validated rotating member QR token against local branch allowlist in 118ms, opened turnstile relay, and logged attendance timestamp for trainer and cohort analytics.',
+          payload: '{"ts":"2026-12-25T07:02:49Z","gate_id":"GATE-01","branch":"andheri_east","auth_mode":"totp_qr","latency_ms":118,"billing_status":"active","relay":"open"}',
+          actionLabel: 'Ping turnstile gate',
+          pendingText: 'Checking branch gate heartbeat...',
+          confirmedText: 'Online · GATE-01 synced (118ms latency)'
+        },
+        {
+          id: 'freeze-hold',
+          category: 'access',
+          node: 'MEM-5510 · Monthly',
+          trigger: 'Freeze Plan · Gate Lock',
+          statusText: 'Held at gate',
+          statusClass: 'bz-outcome-accent',
+          title: 'MEM-5510 · Membership Freeze Policy',
+          metaRight: 'Access Guard · Held at gate',
+          module: 'RBAC & Plan Rules',
+          metricLabel: 'Freeze Window',
+          metricValue: 'Dec 20 to Jan 03',
+          eventLabel: 'Event 04 · Silent billing/freeze mismatch prevented',
+          summary: 'Member requested a 14-day travel freeze; billing schedule shifted automatically and turnstile token was paused with a clear front-desk prompt if early unfreeze is requested.',
+          payload: '{"ts":"2026-12-25T09:18:33Z","member_id":"MEM-5510","state":"frozen","freeze_until":"2027-01-03","billing_paused":true,"gate_allow":false}',
+          actionLabel: 'Simulate unfreeze check',
+          pendingText: 'Validating freeze policy & prorate delta...',
+          confirmedText: 'Ready · Prorated resume rule verified'
+        },
+        {
+          id: 'churn-alert',
+          category: 'retention',
+          node: 'COHORT-90D · Trial',
+          trigger: '14d Drop · 2 Visits',
+          statusText: 'Churn alert',
+          statusClass: 'bz-outcome-drop',
+          title: 'COHORT-90D · Early Habit Drop Alert',
+          metaRight: 'Retention Engine · Churn alert',
+          module: 'First-90-Day Watcher',
+          metricLabel: 'Risk Signal',
+          metricValue: '2 visits in 21 days',
+          eventLabel: 'Event 05 · Rolling 14-day attendance drop trigger',
+          summary: 'Flagged new member below the 5-visit early habit threshold; assigned coach check-in task and queued complimentary mobility assessment invite to prevent month-three cancellation.',
+          payload: '{"ts":"2026-12-25T10:00:00Z","cohort":"first_90d","member_id":"MEM-6021","visits_21d":2,"target_visits":5,"assigned_coach":"coach_rohan","action":"assessment_invite"}',
+          actionLabel: 'Dispatch retention nudge',
+          pendingText: 'Queuing coach task & member invite...',
+          confirmedText: 'Queued · Coach follow-up & slot invite logged'
+        },
+        {
+          id: 'pt-roster',
+          category: 'retention',
+          node: 'PT-ROSTER · Floor B',
+          trigger: '12 Slots · Trainer Sync',
+          statusText: 'Synced',
+          statusClass: 'bz-outcome-good',
+          title: 'PT-ROSTER · Trainer Capacity & Payouts',
+          metaRight: 'Scheduling API · Synced',
+          module: 'Trainer Roster & Payroll',
+          metricLabel: 'Utilization',
+          metricValue: '12 / 14 peak slots booked',
+          eventLabel: 'Event 06 · Session check-off & commission ledger',
+          summary: 'Matched biometric floor check-ins against booked personal training packages, prevented double-booked squat racks, and updated monthly trainer payout ledger automatically.',
+          payload: '{"ts":"2026-12-25T11:30:00Z","roster":"floor_b_morning","booked_slots":12,"capacity":14,"verified_sessions":12,"payout_ledger_synced":true}',
+          actionLabel: 'Audit trainer roster',
+          pendingText: 'Cross-checking session QR stamps...',
+          confirmedText: 'Balanced · 12/12 PT sessions matched'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var activeId = WORKFLOWS[0].id;
+
+      var tableBody = document.getElementById('wbTableBody');
+      var detailContent = document.getElementById('wbDetailContent');
+      var searchInput = document.getElementById('wbSearch');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+      var optBtn = document.getElementById('optActionBtn');
+      var optStatus = document.getElementById('optStatus');
+
+      function escapeHTML(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function getFilteredWorkflows() {
+        var q = searchQuery.trim().toLowerCase();
+        return WORKFLOWS.filter(function (item) {
+          var matchesFilter = activeFilter === 'all' || item.category === activeFilter;
+          if (!matchesFilter) return false;
+          if (!q) return true;
+          var haystack = [
+            item.node,
+            item.trigger,
+            item.statusText,
+            item.module,
+            item.summary,
+            item.payload
+          ].join(' ').toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function buildDetailHTML(item) {
+        return (
+          '<div class="bz-transcript-head">' +
+            '<strong>' + escapeHTML(item.title) + '</strong>' +
+            '<span>' + escapeHTML(item.metaRight) + '</span>' +
+          '</div>' +
+          '<div class="bz-turns">' +
+            '<div class="gm-detail-meta">' +
+              '<div class="gm-meta-cell">' +
+                '<span class="gm-meta-lbl">Module</span>' +
+                '<span class="gm-meta-val">' + escapeHTML(item.module) + '</span>' +
+              '</div>' +
+              '<div class="gm-meta-cell">' +
+                '<span class="gm-meta-lbl">' + escapeHTML(item.metricLabel) + '</span>' +
+                '<span class="gm-meta-val">' + escapeHTML(item.metricValue) + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="bz-turn">' +
+              '<span class="bz-turn-who bz-turn-who--bot">' + escapeHTML(item.eventLabel) + '</span>' +
+              '<p>' + escapeHTML(item.summary) + '</p>' +
+            '</div>' +
+            '<div class="bz-turn">' +
+              '<span class="bz-turn-who">PostgreSQL audit event (illustrative)</span>' +
+              '<pre class="gm-payload">' + escapeHTML(item.payload) + '</pre>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+
+      function resetFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        filterBtns.forEach(function (btn) {
+          var isAll = btn.getAttribute('data-filter') === 'all';
+          btn.classList.toggle('is-active', isAll);
+          btn.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        activeId = WORKFLOWS[0].id;
+        renderWorkbench(true);
+      }
+
+      function syncOptimisticBar(item) {
+        if (!optBtn || !optStatus) return;
+        if (!item) {
+          optBtn.disabled = true;
+          optBtn.textContent = 'Run live check';
+          optStatus.setAttribute('data-opt-status', 'idle');
+          optStatus.textContent = 'No workflow selected';
+          return;
+        }
+        optBtn.disabled = false;
+        optBtn.textContent = item.actionLabel;
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = 'Ready · ' + item.node.split(' · ')[0] + ' synced';
+      }
+
+      function renderWorkbench(useSkeleton) {
+        var filtered = getFilteredWorkflows();
+
+        if (filtered.length === 0) {
+          tableBody.innerHTML =
+            '<tr class="gm-empty-row">' +
+              '<td colspan="4">No club workflows match the current filter or search.</td>' +
+            '</tr>';
+          syncOptimisticBar(null);
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            window.ProjectHome.renderEmptyState(detailContent, {
+              title: 'No matching gym workflows',
+              message: 'No billing, QR access, or retention events match your query. Reset filters to inspect all club operations.',
+              actionLabel: 'Reset filters',
+              onReset: resetFilters
+            });
+          }
+          return;
+        }
+
+        var selected = filtered.find(function (w) { return w.id === activeId; }) || filtered[0];
+        activeId = selected.id;
+
+        tableBody.innerHTML = filtered.map(function (item) {
+          var rowClass = item.id === activeId ? ' class="is-active"' : '';
+          return (
+            '<tr' + rowClass + ' data-id="' + escapeHTML(item.id) + '">' +
+              '<td class="bz-mono">' + escapeHTML(item.node) + '</td>' +
+              '<td class="bz-mono">' + escapeHTML(item.trigger) + '</td>' +
+              '<td><span class="' + escapeHTML(item.statusClass) + '">' + escapeHTML(item.statusText) + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn" data-select="' + escapeHTML(item.id) + '">Inspect</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        syncOptimisticBar(selected);
+
+        if (useSkeleton && window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(detailContent, function () {
+            return buildDetailHTML(selected);
+          }, 160);
+        } else {
+          detailContent.innerHTML = buildDetailHTML(selected);
+        }
+      }
+
+      tableBody.addEventListener('click', function (e) {
+        var row = e.target.closest('tr[data-id]');
+        if (!row) return;
+        var id = row.getAttribute('data-id');
+        if (!id || id === activeId) return;
+        activeId = id;
+        renderWorkbench(true);
+      });
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle('is-active', active);
+            other.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          renderWorkbench(true);
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          searchQuery = searchInput.value || '';
+          renderWorkbench(true);
+        });
+      }
+
+      if (optBtn && optStatus) {
+        optBtn.addEventListener('click', function () {
+          var selected = WORKFLOWS.find(function (w) { return w.id === activeId; });
+          if (!selected) return;
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              optBtn,
+              optStatus,
+              selected.pendingText,
+              selected.confirmedText
+            );
+          }
+        });
+      }
+    })();
+  </script>
+</body>
 </html>

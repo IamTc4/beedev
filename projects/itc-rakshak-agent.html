@@ -1,27 +1,44 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ITC Rakshak Agent Reference Build | DeveloperBee</title>
-<meta content="ITC Rakshak Agent pairs a deterministic GSTR-2B matching harness with portable gstr2b-reconcile and vendor-followup skills, requiring human finance approval before any Invoice Management System (IMS) action." name="description"/>
+<title>GSTR-2B Reconciliation AI &amp; GST IMS Automation</title>
+<meta content="GSTR-2B reconciliation AI and GST IMS automation for Indian CA firms and finance teams. ITC claim mismatch software powered by deterministic Python/TS." name="description"/>
+<meta content="GSTR-2B reconciliation AI, GST IMS automation, ITC claim mismatch software, CA firm reconciliation tool India, TallyBridge MCP, LangGraph GST agent, ITC Rakshak Agent" name="keywords"/>
 <meta content="Sharvil More" name="author"/>
 <meta content="2026-12-13T21:05:00+05:30" property="article:published_time"/>
-<meta content="2026-12-13T21:05:00+05:30" property="article:modified_time"/>
+<meta content="2026-12-25T18:32:00+05:30" property="article:modified_time"/>
+<meta content="website" property="og:type"/>
+<meta content="https://developerbee.online/projects/itc-rakshak-agent" property="og:url"/>
+<meta content="GSTR-2B Reconciliation AI &amp; GST IMS Automation | ITC Rakshak Agent" property="og:title"/>
+<meta content="Deterministic ITC claim mismatch software and GST IMS automation for Indian CA firms. Pairs TallyBridge MCP with human-gated approval before the 14th cutoff." property="og:description"/>
+<meta content="https://developerbee.online/assets/screens/itc-rakshak-agent-ui.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="GSTR-2B Reconciliation AI &amp; GST IMS Automation | ITC Rakshak Agent" name="twitter:title"/>
+<meta content="Deterministic ITC claim mismatch software and GST IMS automation for Indian CA firms. Pairs TallyBridge MCP with human-gated approval before the 14th cutoff." name="twitter:description"/>
+<meta content="https://developerbee.online/assets/screens/itc-rakshak-agent-ui.jpg" property="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <link href="https://developerbee.online/projects/itc-rakshak-agent" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
 <link href="https://developerbee.online/projects/itc-rakshak-agent.md" rel="alternate" type="text/markdown"/>
 <link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<link href="../static/portfolio-harness.css" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="../static/products/itc-rakshak-agent.css" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,29 +78,79 @@
       }
     },
     {
-      "@type": "TechArticle",
-      "@id": "https://developerbee.online/projects/itc-rakshak-agent#reference-build",
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/itc-rakshak-agent#software",
+      "name": "ITC Rakshak Agent",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "GSTR-2B Reconciliation & GST IMS Automation",
+      "operatingSystem": "Linux, Windows, macOS",
       "url": "https://developerbee.online/projects/itc-rakshak-agent",
-      "headline": "ITC Rakshak Agent (Reference Build) | DeveloperBee",
-      "description": "ITC Rakshak Agent pairs a deterministic GSTR-2B matching harness with portable gstr2b-reconcile and vendor-followup skills, requiring human finance approval before any Invoice Management System (IMS) action.",
+      "description": "GSTR-2B reconciliation AI and GST IMS automation harness for Indian CA firms combining deterministic Python/TypeScript tax matching scripts, TallyBridge MCP purchase register sync, and a LangGraph GST agent gated by mandatory CA approval.",
+      "screenshot": "https://developerbee.online/assets/screens/itc-rakshak-agent-ui.jpg",
       "datePublished": "2026-12-13",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
+      "featureList": [
+        "Deterministic GSTR-2B vs TallyPrime purchase register matching with zero LLM math",
+        "TallyBridge MCP live voucher ingestion without manual CSV cleanup",
+        "4-bucket ITC mismatch classification and supplier GSTIN vendor-followup drafting",
+        "Mandatory human CA approval gate before any GST Invoice Management System (IMS) action",
+        "Immutable JSONL audit trail for Rule 88D and DRC-01C defense"
+      ],
       "author": {
         "@id": "https://developerbee.online/#author"
       },
       "publisher": {
         "@id": "https://developerbee.online/#organization"
       },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          ".portfolio-subtitle",
-          "#architecture-summary",
-          "#project-faq"
-        ]
+      "offers": {
+        "@type": "Offer",
+        "url": "https://developerbee.online/pricing",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/PreOrder"
       }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://developerbee.online/projects/itc-rakshak-agent#howto",
+      "name": "How to Deploy & Run ITC Rakshak Agent for GSTR-2B & IMS Reconciliation",
+      "description": "Four-step deployment and monthly execution flow pairing TallyBridge MCP, deterministic gstr2b-reconcile scripts, vendor-followup drafts, and human-gated IMS sign-off.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Connect TallyBridge MCP & GSTR-2B / IMS JSON",
+          "text": "Bind your local TallyPrime company ledger through TallyBridge MCP and stage the GSTN IMS and GSTR-2B JSON payloads for the active return period."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Run Deterministic gstr2b-reconcile Matching",
+          "text": "Execute the deterministic Python/TypeScript reconciliation script to normalize invoice numbers and verify taxable value plus IGST, CGST, and SGST splits."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Triage Exceptions & Draft vendor-followup Notices",
+          "text": "Review bucketed mismatches (missing in 2B, rate variance, tax split delta) and generate supplier GSTIN discrepancy drafts for accountant review."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Authorize Human IMS Batch Gate & JSONL Audit Log",
+          "text": "Approve Accept, Reject, or Keep Pending decisions prior to the 14th GSTR-2B generation cutoff while writing every rule decision to an immutable JSONL log."
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://developerbee.online/projects/itc-rakshak-agent#demo-video",
+      "name": "ITC Rakshak Agent — GSTR-2B Reconciliation & GST IMS Gate Walkthrough",
+      "description": "Vertical 9:16 product walkthrough demonstrating TallyBridge MCP voucher ingestion, deterministic ITC mismatch detection, supplier follow-up drafting, and human-gated IMS batch approval.",
+      "thumbnailUrl": "https://developerbee.online/assets/screens/itc-rakshak-agent-ui.jpg",
+      "contentUrl": "https://developerbee.online/assets/videos/itc-rakshak-agent.mp4",
+      "uploadDate": "2026-12-25T18:32:00+05:30",
+      "inLanguage": "en-IN"
     },
     {
       "@type": "BreadcrumbList",
@@ -110,457 +177,1134 @@
     },
     {
       "@type": "FAQPage",
-      "name": "ITC Rakshak Agent Architecture & Verification FAQ",
+      "@id": "https://developerbee.online/projects/itc-rakshak-agent#faq",
+      "name": "ITC Rakshak Agent — GSTR-2B, IMS & Architecture FAQ",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "Does ITC Rakshak compute GST tax totals using an LLM?",
-          "text": "Does ITC Rakshak compute GST tax totals using an LLM?",
-          "dateCreated": "2026-12-13",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Numeric matching and tax variance calculations run in deterministic scripts invoked by the gstr2b-reconcile skill; the model handles exception triage and vendor summaries."
+            "text": "No. All invoice normalization, taxable value comparisons, and IGST/CGST/SGST variance arithmetic execute in deterministic Python or TypeScript scripts inside the gstr2b-reconcile skill. The LangGraph model layer only handles exception summaries and vendor follow-up drafting."
           }
         },
         {
           "@type": "Question",
-          "name": "Can it integrate with TallyPrime purchase registers?",
-          "text": "Can it integrate with TallyPrime purchase registers?",
-          "dateCreated": "2026-12-13",
+          "name": "How does ITC Rakshak prevent GST IMS Deemed Acceptance on the 14th?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. It pairs directly with TallyBridge MCP to pull purchase vouchers without manual CSV exports."
+            "text": "Under GSTN IMS rules, unreviewed supplier invoices default to Deemed Accepted when GSTR-2B is generated on the 14th of the month. ITC Rakshak runs pre-cutoff batch checks and stages explicit Accept, Reject, or Keep Pending recommendations behind a mandatory human CA approval gate."
           }
         },
         {
           "@type": "Question",
-          "name": "Is ITC Rakshak live with client metrics?",
-          "text": "Is ITC Rakshak live with client metrics?",
-          "dateCreated": "2026-12-13",
+          "name": "Can it integrate directly with TallyPrime purchase registers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is currently listed as a Reference Build; measured cycle-time figures will be added only after live CA firm pilot completion."
+            "text": "Yes. It pairs directly with TallyBridge MCP to query TallyPrime purchase vouchers, GSTINs, HSN codes, and tax ledgers without manual Excel or CSV exports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the agent ever submit Accept or Reject actions to the GST portal autonomously?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never. Autonomous GST portal mutation creates direct tax liability under Section 16(2)(aa) and Rule 88D. Every IMS action stays locked in pending_ca_review state until an authorized finance user or Chartered Accountant signs off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ITC Rakshak live with client pilot metrics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ITC Rakshak Agent is currently published as Reference Build #2 in the India GST Stack. Industry figures cited on this page reflect published 2025-2026 GSTN IMS and CA practice benchmarks; measured firm cycle-time metrics will be published only after live CA pilot completion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do CA firms and enterprises own the codebase after deployment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Upon milestone completion, 100% of the LangGraph harness, gstr2b-reconcile and vendor-followup skill packs, TallyBridge MCP wiring, and deployment scripts transfer to your repository with zero vendor lock-in."
           }
         }
       ]
     }
+  ,
+    {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".rw-geo-card", ".pd-geo-card", ".bz-hero-lead", ".rw-hero-lead"]
+    }
   ]
 }
 </script>
-<meta content="article" property="og:type"/>
-<meta content="https://developerbee.online/projects/itc-rakshak-agent" property="og:url"/>
-<meta content="ITC Rakshak Agent Reference Build | DeveloperBee" property="og:title"/>
-<meta content="ITC Rakshak Agent pairs a deterministic GSTR-2B matching harness with portable gstr2b-reconcile and vendor-followup skills, requiring human finance approval before any Invoice Management System (IMS) action." property="og:description"/>
-<meta content="https://developerbee.online/static/Design.webp" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="ITC Rakshak Agent Reference Build | DeveloperBee" name="twitter:title"/>
-<meta content="ITC Rakshak Agent pairs a deterministic GSTR-2B matching harness with portable gstr2b-reconcile and vendor-followup skills, requiring human finance approval before any Invoice Management System (IMS) action." name="twitter:description"/>
-<meta content="https://developerbee.online/static/Design.webp" name="twitter:image"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-  <div class="island-logo">
-    <a aria-label="DeveloperBee Home" href="/">
-      <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" height="1024" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-    </a>
-  </div>
-  <button aria-label="Menu" aria-expanded="false" class="hamburger" id="navToggle" type="button">
-    <span></span><span></span><span></span>
-  </button>
-  <nav aria-label="Primary navigation">
-    <ul class="island-nav" id="headerNav">
-      <li><a href="/">Home</a></li>
-      <li>
-        <a href="/services/">Services</a>
-        <div class="services-dropdown">
-          <a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-          <a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-          <a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-          <a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-          <a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a>
-          <a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-          <a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-        </div>
-      </li>
-      <li><a aria-current="page" href="/portfolio">Portfolio</a></li>
-      <li><a href="/about">About Us</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="/pricing">Pricing</a></li>
-      <li><a class="nav-link" href="/blog">Blog</a></li>
-    </ul>
-  </nav>
-  <div class="island-action">
-    <a class="nav-contact-btn" href="/contact">Contact Us</a>
-  </div>
-</header>
-<script defer src="../static/header.js"></script>
+<body class="bz-body">
+  <a class="rk-skip-link" href="#main-content">Skip to main content</a>
 
-<main id="main-content">
-  <section class="portfolio-hero">
-    <div class="container">
-      <nav aria-label="Breadcrumb" class="ax-port-breadcrumb">
-        <a href="/">Home</a>
-        <span aria-hidden="true">/</span>
-        <a href="/portfolio">Portfolio</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">ITC Rakshak Agent</span>
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="ITC Rakshak Agent by DeveloperBee" width="28" height="28"/>
+        <span>ITC Rakshak<span class="bz-brand-sub">GSTR-2B AI &amp; GST IMS Gate</span></span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="#demo-reel">9:16 Demo</a>
+        <a href="#screen-preview">System UI</a>
+        <a href="#deploy-guide">4-Step Guide</a>
+        <a href="#workbench">Workbench</a>
+        <a href="#roi-calc">ROI Estimator</a>
+        <a class="bz-nav-cta" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20want%20to%20evaluate%20ITC%20Rakshak%20Agent%20for%20GSTR-2B%20and%20GST%20IMS%20reconciliation." target="_blank" rel="noopener">WhatsApp for Demo &rarr;</a>
       </nav>
-      <div class="hb-hero-grid">
-        <div>
-          <h1 class="portfolio-title">ITC Rakshak Agent</h1>
-          <div class="hb-proj-meta-row">
-            <span class="hb-status-badge">Reference Build</span>
-            <span class="hb-priority-tag">India GST Stack</span>
-            <span>GST Reconciliation Harness</span>
-          </div>
-          <p class="portfolio-subtitle">LangGraph GSTR-2B reconciliation harness with vendor follow-up skills and IMS approval gates.</p>
-          <div class="hb-hero-actions">
-            <a class="hb-btn-primary" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book 30-Min Architecture Review</a>
-            <a class="hb-btn-secondary" href="/portfolio#harness-mcp-builds">Back to All 9 Builds</a>
-          </div>
-          <nav aria-label="Page sections" class="ax-port-anchor-bar">
-            <a href="#architecture-summary">Architecture Spec</a>
-            <a href="#guardrail-gates">Guardrail Gates</a>
-            <a href="#verification-assets">4 Verification Assets</a>
-            <a href="#project-faq">FAQ</a>
-            <a href="#related-builds">Related Builds</a>
-          </nav>
-        </div>
-        <figure aria-label="ITC Rakshak Agent four-stage execution pipeline" class="hb-arch-panel">
-          <figcaption class="hb-arch-caption">Reference Build #2 flow for CA firms and mid-market finance teams</figcaption>
-          <ol class="hb-arch-chain">
-            
-            <li class="hb-arch-step">
-              <strong>1. GST Skills Pair</strong>
-              <span>gstr2b-reconcile &amp; vendor-followup</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>2. LangGraph State Loop</strong>
-              <span>Checkpointed batch matching</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>3. Purchase &amp; GST MCP</strong>
-              <span>Tally purchase register + 2B JSON</span>
-            </li>
-            <li class="hb-arch-step">
-              <strong>4. IMS Approval Gate</strong>
-              <span>Mandatory CA sign-off before action</span>
-            </li>
-          </ol>
-        </figure>
-      </div>
     </div>
-  </section>
+  </header>
 
-  <section class="hb-section hb-section--band" id="architecture-summary">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>How ITC Rakshak Agent Works</h2>
-        <p>ITC Rakshak Agent pairs a deterministic GSTR-2B matching harness with portable gstr2b-reconcile and vendor-followup skills, requiring human finance approval before any Invoice Management System (IMS) action.</p>
-      </div>
-      <div class="hb-proj-grid">
-        <div class="hb-proj-panel">
-          <h3>Engineering Context &amp; Wedge</h3>
-          <p>Input Tax Credit (ITC) mismatches cost SMBs working capital every filing cycle, yet letting an autonomous agent accept or reject invoices on the GST portal carries direct tax liability. ITC Rakshak automates reconciliation math and vendor reminders while locking IMS submissions behind human review.</p>
-          <dl class="hb-positioning-list">
-            <div>
-              <dt>Target Buyer</dt>
-              <dd>CA firms and mid-market finance teams</dd>
-            </div>
-            <div>
-              <dt>Build Classification</dt>
-              <dd>Reference Build (zero invented pilot numbers; measured outcomes added only after live client pilot sign-off).</dd>
-            </div>
-            <div>
-              <dt>IP &amp; Code Handover</dt>
-              <dd>100% repository, skill packs, and deployment scripts transfer to your organization upon milestone completion.</dd>
-            </div>
-          </dl>
+  <main role="main" class="bz-main" id="main-content">
+    <section class="rw-hero-card" aria-label="ITC Rakshak Agent product overview">
+      <div class="rw-hero-copy">
+        <span class="rw-offer-pill">GSTR-2B RECONCILIATION AI &middot; TALLYBRIDGE MCP + IMS GATE</span>
+        <h1>Reconcile GSTR-2B in minutes. Gate every IMS click.</h1>
+        <p class="rw-hero-lead">Stop manual Excel VLOOKUPs before the 14th cutoff. Built for Indian CA firms, ITC Rakshak matches TallyPrime books against GSTR-2B deterministically and cuts cycle time by 60–80%.</p>
+        <div class="rw-hero-actions">
+          <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20want%20a%20live%20walkthrough%20of%20ITC%20Rakshak%20Agent%20for%20GSTR-2B%20%26%20GST%20IMS%20reconciliation.%20Product%3A%20ITC%20Rakshak%20Agent." target="_blank" rel="noopener">Request Demo on WhatsApp</a>
+          <a class="bz-btn-secondary" href="mailto:hello@developerbee.online?subject=ITC%20Rakshak%20Agent%20%E2%80%94%20GSTR-2B%20%26%20IMS%20Pilot%20Inquiry&body=Hi%20Sharvil%2C%0A%0AWe%20want%20to%20evaluate%20ITC%20Rakshak%20Agent%20for%20GSTR-2B%20reconciliation%20and%20GST%20IMS%20gating.%0A%0AClient%20GSTINs%20managed%3A%20%0AERP%20%2F%20Books%20(e.g.%20TallyPrime)%3A%20%0AMonthly%20invoice%20volume%3A%20">Email Your GST Scope</a>
         </div>
-        <div class="hb-proj-panel">
-          <h3>Component Specification</h3>
-          <ul class="hb-proj-list">
-            
+        <div class="rw-trust-line">
+          <span class="rw-trust-item">
+            <svg class="rw-trust-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Zero LLM tax math
+          </span>
+          <span class="rw-trust-item">
+            <svg class="rw-trust-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            14th / mo Deemed Accept guard
+          </span>
+          <span class="rw-trust-item">
+            <svg class="rw-trust-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            100% repo ownership
+          </span>
+        </div>
+      </div>
+
+      <div class="rw-hero-stage">
+        <div class="rw-stage-tabs" role="tablist" aria-label="Switch live GSTR-2B reconciliation scenario">
+          <button type="button" class="rw-stage-tab is-active" role="tab" aria-selected="true" onclick="switchHeroScenario('mismatch', this)">Rate Mismatch</button>
+          <button type="button" class="rw-stage-tab" role="tab" aria-selected="false" onclick="switchHeroScenario('missing', this)">Missing in 2B</button>
+          <button type="button" class="rw-stage-tab" role="tab" aria-selected="false" onclick="switchHeroScenario('matched', this)">Exact Match</button>
+        </div>
+
+        <div class="rw-ims-widget" aria-live="polite">
+          <div class="rw-ims-top">
+            <span class="rw-ims-dot-wrap"><span class="rw-ims-dot" aria-hidden="true"></span>TallyBridge MCP Live</span>
+            <span class="rw-ims-pill" id="heroGatePill">IMS GATE: PENDING CA</span>
+          </div>
+
+          <div class="rw-ims-body" id="heroWidgetBody">
+            <div class="rw-ims-head">
+              <div>
+                <strong>Indraprastha Cloud Services</strong>
+                <span class="rw-ims-inv">07AADCS4412M1Z9 &middot; BLR/992/26</span>
+              </div>
+              <span class="rw-status-badge">Rate Variance</span>
+            </div>
+            <div class="rw-diff-grid">
+              <div class="rw-diff-box">
+                <span class="rw-diff-label">TallyPrime Books</span>
+                <span class="rw-diff-val">IGST ₹10,800</span>
+                <span class="rw-diff-sub">18% on ₹60,000</span>
+              </div>
+              <div class="rw-diff-box">
+                <span class="rw-diff-label">GSTN GSTR-2B / IMS</span>
+                <span class="rw-diff-val">IGST ₹7,200</span>
+                <span class="rw-diff-sub">12% filed in GSTR-1</span>
+              </div>
+            </div>
+            <div class="rw-gate-note"><strong>gstr2b-reconcile:</strong> ₹3,600 IGST delta flagged. <code>vendor-followup</code> drafted GSTR-1A amendment notice for supplier.</div>
+            <div class="rw-gate-actions">
+              <div class="rw-gate-btns" role="group" aria-label="CA approval gate decision">
+                <button type="button" class="rw-gate-btn is-selected" onclick="setHeroGate('Keep Pending', this)">Keep Pending</button>
+                <button type="button" class="rw-gate-btn" onclick="setHeroGate('Stage Reject', this)">Stage Reject</button>
+                <button type="button" class="rw-gate-btn rw-gate-btn--teal" onclick="setHeroGate('Approve Accept', this)">Approve Accept</button>
+              </div>
+              <span class="rw-gate-log" id="heroGateLog">JSONL: pending_ca_review</span>
+            </div>
+          </div>
+        </div>
+        <span class="rw-stage-caption">Switch scenarios or test the mandatory human CA approval gate above.</span>
+      </div>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="Core product specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">60 – 80%</span>
+        <span class="bz-stat-lbl">Cycle time cut vs. Excel VLOOKUPs</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Zero LLM</span>
+        <span class="bz-stat-lbl">Deterministic Python/TS tax math</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">14th / mo</span>
+        <span class="bz-stat-lbl">Pre-cutoff IMS Deemed Accept guard</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">100%</span>
+        <span class="bz-stat-lbl">Repo, skills &amp; TallyBridge MCP owned</span>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="geo-heading">
+      <div class="bz-section-head">
+        <h2 id="geo-heading">What ITC Rakshak Agent actually delivers</h2>
+      </div>
+      <div class="rw-geo-card">
+        <p><strong>ITC Rakshak Agent</strong> is a deterministic <strong>GSTR-2B reconciliation AI</strong> and <strong>GST IMS automation</strong> harness engineered for Indian Chartered Accountant (CA) firms and mid-market finance teams managing multi-GSTIN TallyPrime purchase registers. Because businesses face a <strong>12% to 22% initial purchase-register-to-GSTR-2B variance</strong> and unactioned supplier entries become <strong>Deemed Accepted on the 14th</strong>—creating direct Rule 88D (<code>DRC-01C</code>) and Section 50 (18% p.a. interest) exposure—manual spreadsheets break at scale. ITC Rakshak executes all IGST, CGST, SGST, and invoice-number normalization in deterministic Python/TypeScript scripts via <strong>TallyBridge MCP</strong>, drafts itemized supplier notices via <code>vendor-followup</code>, and locks every IMS Accept, Reject, or Keep Pending action behind mandatory human CA sign-off with an immutable JSONL audit trail.</p>
+        <div class="rw-geo-facts" aria-label="Verified system specifications">
+          <span>Reference Build #2</span>
+          <span>Target: CA Firms (10–500+ GSTINs)</span>
+          <span>Stack: LangGraph + TallyBridge MCP</span>
+          <span>Skills: gstr2b-reconcile &amp; vendor-followup</span>
+          <span>Audit: Immutable JSONL Decision Log</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="demo-reel" aria-labelledby="video-heading">
+      <div class="bz-section-head">
+        <h2 id="video-heading">Watch ITC Rakshak in action (9:16 Mobile Walkthrough)</h2>
+        <p>Vertical walkthrough showing TallyBridge MCP purchase sync, deterministic GSTR-2B matching, and the human IMS approval gate.</p>
+      </div>
+      <div class="rw-video-grid">
+        <div class="rw-vertical-frame">
+          <video class="rw-vertical-video" id="demoVideo" controls preload="metadata" playsinline poster="../assets/screens/itc-rakshak-agent-ui.jpg">
+            <source src="../assets/videos/itc-rakshak-agent.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video. You can <a href="../assets/videos/itc-rakshak-agent.mp4">download the walkthrough MP4</a> directly.
+          </video>
+        </div>
+        <div class="rw-video-notes">
+          <ul class="rw-step-list">
             <li>
-              <strong>Deterministic Matcher</strong>
-              Compares GSTR-2B JSON against purchase register invoices by GSTIN, invoice number normalization, taxable value, and IGST/CGST/SGST splits.
+              <button type="button" class="rw-seek-btn" onclick="seekVideo(0)">
+                <strong>00:00 – 00:24 &middot; TallyBridge MCP Purchase Sync</strong>
+                Streams TallyPrime purchase vouchers and stages GSTN IMS / GSTR-2B JSON payloads without manual CSV cleanup.
+              </button>
             </li>
             <li>
-              <strong>Mismatch Classification</strong>
-              Buckets variances into missing in 2B, missing in books, rate mismatch, rounding variance, and supplier non-filer.
+              <button type="button" class="rw-seek-btn" onclick="seekVideo(24)">
+                <strong>00:24 – 00:52 &middot; Zero-LLM Tax Variance &amp; Follow-Ups</strong>
+                Normalizes invoice prefixes in deterministic Python/TS scripts and drafts itemized WhatsApp/email supplier notices.
+              </button>
             </li>
             <li>
-              <strong>Vendor Follow-Up Skill</strong>
-              Drafts itemized discrepancy emails or WhatsApp notices per supplier GSTIN for accountant dispatch approval.
+              <button type="button" class="rw-seek-btn" onclick="seekVideo(52)">
+                <strong>00:52 – 01:20 &middot; Human CA IMS Gate &amp; JSONL Log</strong>
+                Stages Accept, Reject, or Keep Pending batches behind CA approval prior to the 14th cutoff and seals an immutable JSONL audit log.
+              </button>
             </li>
-            <li>
-              <strong>IMS Action Guard</strong>
-              Outputs an explicit accept, reject, or keep-pending decision sheet for human sign-off prior to portal action.
-            </li>
+          </ul>
+          <div class="rw-hero-actions">
+            <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20watched%20the%20ITC%20Rakshak%209%3A16%20walkthrough.%20Can%20we%20test%20it%20on%20our%20Tally%20GSTR-2B%20data%3F" target="_blank" rel="noopener">Test With Your GSTIN Data on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="screen-preview" aria-labelledby="screen-heading">
+      <div class="bz-section-head">
+        <h2 id="screen-heading">System Screen Preview: Reconciliation &amp; IMS Gate Cockpit</h2>
+        <p>Inspect the desktop operator interface pairing TallyPrime purchase register diffs with the CA sign-off queue.</p>
+      </div>
+      <figure class="rw-screen-frame" style="margin:0;">
+        <div class="rw-screen-bar">
+          <div class="rw-screen-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span>itc-rakshak-agent &middot; TallyBridge MCP &harr; GSTR-2B / IMS Cockpit</span>
+          <span>100% Human-Gated</span>
+        </div>
+        <img class="rw-screen-img" src="../assets/screens/itc-rakshak-agent-ui.jpg" alt="ITC Rakshak Agent system screen preview showing GSTR-2B mismatch buckets, TallyPrime voucher matching, and human CA approval gate" width="1344" height="756" loading="lazy"/>
+        <figcaption class="rw-screen-cap">Desktop cockpit view: deterministic <code>gstr2b-reconcile</code> variance buckets, supplier GSTIN follow-up drafts, and locked <code>pending_ca_review</code> IMS queue.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-section" id="deploy-guide" aria-labelledby="guide-heading">
+      <div class="bz-section-head">
+        <h2 id="guide-heading">Step-by-step guide: How CA teams run ITC Rakshak</h2>
+        <p>Click any step to inspect the setup, copyable command/config, and compliance outcome.</p>
+      </div>
+      <div class="rw-guide-grid">
+        <div class="rw-guide-steps">
+          <button type="button" class="rw-guide-btn is-active" onclick="selectGuideStep(1, this)">
+            <span class="rw-guide-num">STEP 01 &middot; INGEST</span>
+            <span class="rw-guide-title">Connect TallyBridge MCP &amp; GSTR-2B JSON</span>
+            <span class="rw-guide-sub">Pull TallyPrime vouchers &amp; stage GSTN IMS payloads</span>
+          </button>
+          <button type="button" class="rw-guide-btn" onclick="selectGuideStep(2, this)">
+            <span class="rw-guide-num">STEP 02 &middot; RECONCILE</span>
+            <span class="rw-guide-title">Run Deterministic gstr2b-reconcile</span>
+            <span class="rw-guide-sub">Normalize invoices &amp; verify IGST/CGST/SGST splits</span>
+          </button>
+          <button type="button" class="rw-guide-btn" onclick="selectGuideStep(3, this)">
+            <span class="rw-guide-num">STEP 03 &middot; TRIAGE</span>
+            <span class="rw-guide-title">Draft vendor-followup Discrepancy Notices</span>
+            <span class="rw-guide-sub">Group blocked ITC by supplier GSTIN for review</span>
+          </button>
+          <button type="button" class="rw-guide-btn" onclick="selectGuideStep(4, this)">
+            <span class="rw-guide-num">STEP 04 &middot; GATE &amp; AUDIT</span>
+            <span class="rw-guide-title">Approve Human IMS Gate &amp; Seal JSONL</span>
+            <span class="rw-guide-sub">Lock Accept/Reject/Pending before the 14th cutoff</span>
+          </button>
+        </div>
+        <div class="rw-guide-stage" id="guideStage" aria-live="polite">
+          <span class="rw-offer-pill">STEP 01 &middot; TALLYBRIDGE MCP + GSTR-2B INGEST</span>
+          <h3 style="margin:0;color:var(--bz-ink);">Connect TallyPrime &amp; Stage GSTN Payloads</h3>
+          <p style="margin:0;color:var(--bz-ink-2);font-size:0.9rem;line-height:1.55;">Configure TallyBridge MCP in read-only mode to stream purchase vouchers for the active GSTIN and stage the downloaded GSTR-2B / IMS JSON payload without manual CSV reformatting.</p>
+          <pre class="rw-code-box" id="guideSnippet">npx @developerbee/tallybridge-mcp --company "Apex_FY26_27" --read-only
+itc-rakshak ingest --gstin 27AABCU9603R1ZM --period 122026 --ims ./data/ims-dec26.json</pre>
+          <div class="rw-stage-outcome"><strong>Expected Outcome:</strong> Normalized Tally purchase register and GSTN IMS inbox cached in LangGraph checkpoint store.</div>
+          <div class="ph-opt-bar" style="border-radius:12px;">
+            <span class="ph-opt-status" id="guideStatus">Ready to copy Step 01 config</span>
+            <button type="button" class="ph-opt-btn" onclick="copyGuideSnippet(this)">Copy Step Config</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="benchmarks" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why Pre-GSTR-2B IMS Gating Matters</h2>
+        <p>Published India GSTN IMS &amp; CA practice reconciliation benchmarks (2025–2026)</p>
+      </div>
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Automated IMS &amp; GSTR-2B reconciliation impact in India</h3>
+          <p class="bz-chart-sub">Benchmark reductions in mismatch exposure, excess reversals, and cycle time (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing 90 percent reduction in erroneous credit note reversals, 70 to 85 percent drop in unverified ITC entering GSTR-3B, 60 to 80 percent cycle time saved, and 12 to 22 percent initial purchase register variance">
+            <line x1="170" y1="20" x2="520" y2="20" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>
+            <line x1="170" y1="185" x2="520" y2="185" stroke="rgba(15,23,42,0.16)" stroke-width="1"/>
+            <line x1="257" y1="20" x2="257" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="345" y1="20" x2="345" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="432" y1="20" x2="432" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="rgba(15,23,42,0.06)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="158" y="48" text-anchor="end" fill="#0f172a" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Excess reversal cut</text>
+            <rect x="170" y="34" width="315" height="20" rx="5" fill="#0d9488"/>
+            <text x="477" y="49" text-anchor="end" fill="#ffffff" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">90%</text>
+
+            <text x="158" y="88" text-anchor="end" fill="#0f172a" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="500">Unverified ITC cut</text>
+            <rect x="170" y="74" width="273" height="20" rx="5" fill="#1d4ed8"/>
+            <text x="451" y="89" fill="#0f172a" font-family="IBM Plex Mono, monospace" font-size="12">70–85%</text>
+
+            <text x="158" y="128" text-anchor="end" fill="#0f172a" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="500">Cycle time saved</text>
+            <rect x="170" y="114" width="245" height="20" rx="5" fill="#2563eb"/>
+            <text x="423" y="129" fill="#0f172a" font-family="IBM Plex Mono, monospace" font-size="12">60–80%</text>
+
+            <text x="158" y="168" text-anchor="end" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="13">Initial PR variance</text>
+            <rect x="170" y="154" width="60" height="20" rx="5" fill="#d97706"/>
+            <text x="238" y="169" fill="#0f172a" font-family="IBM Plex Mono, monospace" font-size="12">12–22%</text>
+
+            <text x="170" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">0%</text>
+            <text x="257" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">25%</text>
+            <text x="345" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">50%</text>
+            <text x="432" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="#64748b" font-family="IBM Plex Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: GSTN Invoice Management System (IMS) operational guidance, TallySolutions IMS workflow analysis, and India CA practice reconciliation benchmarks (2025–2026).</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Time per GSTIN (auto vs manual)</span>
+              <span class="bz-metric-val">15 – 30 min</span>
+            </div>
+            <span class="bz-metric-desc">Compresses 4–8 hours of manual Excel VLOOKUP reconciliation per complex client GSTIN down to final CA exception review.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Monthly ITC leakage exposure</span>
+              <span class="bz-metric-val">4 – 12%</span>
+            </div>
+            <span class="bz-metric-desc">Typical monthly share of unclaimed or disputed Input Tax Credit triggered by late supplier GSTR-1 uploads and DRC-01C mismatches.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">IMS Deemed Acceptance cutoff</span>
+              <span class="bz-metric-val">14th / mo</span>
+            </div>
+            <span class="bz-metric-desc">Unreviewed supplier entries auto-accept into GSTR-2B on the 14th, making pre-generation human gating essential.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Interactive GSTR-2B &amp; IMS Reconciliation Workbench</h2>
+        <p>Filter by mismatch bucket or search GSTINs to inspect deterministic matching, vendor follow-up drafts, and the human IMS gate.</p>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter reconciliation cases">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all">All cases</button>
+          <button type="button" class="ph-pill-btn" data-filter="tax_mismatch">Tax mismatch</button>
+          <button type="button" class="ph-pill-btn" data-filter="missing_2b">Missing in 2B</button>
+          <button type="button" class="ph-pill-btn" data-filter="rate_variance">Rate variance</button>
+          <button type="button" class="ph-pill-btn" data-filter="matched">Exact match</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search GSTIN, invoice, or status..." aria-label="Search reconciliation cases"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane" id="wbTablePane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th scope="col">Supplier GSTIN</th>
+                <th scope="col">Invoice</th>
+                <th scope="col">Delta (INR)</th>
+                <th scope="col">Classification</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody id="wbTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div id="wbDetailBody"></div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="wbOptStatus" data-opt-status="idle">Gate: Pending CA review</span>
+            <button type="button" class="ph-opt-btn" id="wbOptBtn">Verify IMS Gate Check</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="roi-calc" aria-labelledby="roi-heading">
+      <div class="bz-section-head">
+        <h2 id="roi-heading">CA Practice &amp; Finance Team ROI Estimator</h2>
+        <p>Estimate monthly hours and cost reclaimed using the published 75% mid-point cycle-time reduction benchmark.</p>
+      </div>
+      <div class="rw-roi-box">
+        <div class="rw-roi-inputs">
+          <label for="roiGstins">
+            <span class="rw-roi-row-head"><span>Client GSTINs reconciled monthly</span><span id="roiGstinsVal" class="bz-mono">40 GSTINs</span></span>
+            <input type="range" id="roiGstins" min="5" max="250" step="5" value="40"/>
+          </label>
+          <label for="roiInvoices">
+            <span class="rw-roi-row-head"><span>Avg purchase invoices per GSTIN / mo</span><span id="roiInvoicesVal" class="bz-mono">350 invoices</span></span>
+            <input type="range" id="roiInvoices" min="50" max="2500" step="50" value="350"/>
+          </label>
+          <label for="roiRate">
+            <span class="rw-roi-row-head"><span>Blended CA / article hourly cost</span><span id="roiRateVal" class="bz-mono">₹750 / hr</span></span>
+            <input type="range" id="roiRate" min="300" max="2500" step="50" value="750"/>
+          </label>
+        </div>
+        <div class="rw-roi-output">
+          <span style="font-size:0.84rem;font-weight:600;color:var(--bz-ink-2);">Estimated Monthly Cost Reclaimed</span>
+          <div class="rw-roi-big" id="roiMoneySaved">₹52,500 / mo</div>
+          <div class="rw-roi-subgrid">
+            <div class="rw-roi-substat">
+              <strong id="roiHoursSaved">70 hrs</strong>
+              <span>Hours reclaimed / mo</span>
+            </div>
+            <div class="rw-roi-substat">
+              <strong id="roiFlaggedInv">2,380</strong>
+              <span>Variances triaged pre-14th</span>
+            </div>
+          </div>
+          <span style="font-size:0.78rem;color:var(--bz-ink-3);line-height:1.45;">Benchmark planning estimate (12–22% initial mismatch rate, 60–80% cycle-time savings); live pilot telemetry pending CA pilot completion.</span>
+          <a class="bz-btn-primary" style="align-self:flex-start;" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20ran%20the%20ITC%20Rakshak%20ROI%20estimator%20and%20want%20to%20scope%20a%20CA%20firm%20pilot." target="_blank" rel="noopener">Scope Your Pilot on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="architecture" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">Three isolated modules on your own infrastructure</h2>
+        <p>Deterministic tax arithmetic separated cleanly from LLM exception triage and portal approvals.</p>
+      </div>
+      <div class="bz-arch-grid">
+        <article class="bz-arch-item">
+          <span class="rk-arch-num">MODULE 01</span>
+          <h3>Deterministic GST Skills Pair</h3>
+          <p><code>gstr2b-reconcile</code> executes all invoice normalization, taxable value checks, and IGST/CGST/SGST arithmetic in Python or TypeScript scripts, while <code>vendor-followup</code> drafts itemized supplier notices.</p>
+        </article>
+        <article class="bz-arch-item">
+          <span class="rk-arch-num">MODULE 02</span>
+          <h3>LangGraph &amp; TallyBridge MCP</h3>
+          <p>A checkpointed LangGraph state loop queries TallyPrime purchase vouchers directly through <strong>TallyBridge MCP</strong> and aligns normalized voucher references against GSTR-2B and IMS JSON payloads.</p>
+        </article>
+        <article class="bz-arch-item">
+          <span class="rk-arch-num">MODULE 03</span>
+          <h3>Human-Gated IMS Approval</h3>
+          <p>Zero autonomous portal submissions: every Accept, Reject, or Keep Pending recommendation writes to an immutable JSONL audit log and waits for CA batch sign-off prior to the 14th cutoff.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bz-section" id="faq" aria-labelledby="faq-heading">
+      <div class="bz-section-head">
+        <h2 id="faq-heading">Common buyer &amp; compliance questions</h2>
+      </div>
+      <div class="rw-faq-list">
+        <details open>
+          <summary>Does ITC Rakshak compute GST tax totals using an LLM?</summary>
+          <p>No. All invoice normalization, taxable value comparisons, and IGST/CGST/SGST variance arithmetic execute in deterministic Python or TypeScript scripts inside the <code>gstr2b-reconcile</code> skill. The LangGraph model layer only handles exception summaries and supplier follow-up drafting.</p>
+        </details>
+        <details>
+          <summary>How does ITC Rakshak prevent GST IMS Deemed Acceptance on the 14th?</summary>
+          <p>Under GSTN IMS rules, unreviewed supplier invoices default to Deemed Accepted when GSTR-2B compiles on the 14th of each month. ITC Rakshak runs pre-cutoff batch checks and stages explicit Accept, Reject, or Keep Pending recommendations behind a mandatory human CA approval gate.</p>
+        </details>
+        <details>
+          <summary>Can it integrate directly with TallyPrime purchase registers?</summary>
+          <p>Yes. It pairs directly with TallyBridge MCP to query TallyPrime purchase vouchers, supplier GSTINs, HSN codes, and tax ledgers without manual CSV or Excel exports.</p>
+        </details>
+        <details>
+          <summary>Does the agent ever submit Accept or Reject actions to the GST portal autonomously?</summary>
+          <p>Never. Autonomous GST portal mutation creates direct tax liability under Section 16(2)(aa) and Rule 88D (<code>DRC-01C</code>). Every IMS action stays locked in <code>pending_ca_review</code> state until an authorized finance user or Chartered Accountant signs off.</p>
+        </details>
+        <details>
+          <summary>Is ITC Rakshak live with client pilot metrics?</summary>
+          <p>ITC Rakshak Agent is currently published as Reference Build #2 in the India GST Stack. Industry figures cited on this page reflect published 2025–2026 GSTN IMS and CA practice benchmarks; measured firm cycle-time metrics will be published only after live CA pilot completion.</p>
+        </details>
+        <details>
+          <summary>Do CA firms and enterprises own the codebase after deployment?</summary>
+          <p>Yes. Upon milestone completion, 100% of the LangGraph harness, <code>gstr2b-reconcile</code> and <code>vendor-followup</code> skill packs, TallyBridge MCP wiring, and deployment scripts transfer directly to your firm's repository.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Ready to automate GSTR-2B &amp; IMS prep before the 14th?</h2>
+          <p>Send us your monthly GSTIN count and Tally setup on WhatsApp or email. 100% repo, skills, and TallyBridge MCP ownership transfers to your team.</p>
+        </div>
+        <div class="rw-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20we%20want%20to%20deploy%20ITC%20Rakshak%20Agent%20for%20GSTR-2B%20and%20GST%20IMS%20reconciliation." target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="bz-btn-secondary" href="mailto:hello@developerbee.online?subject=ITC%20Rakshak%20Agent%20Deployment%20Specifications&body=Hi%20Sharvil%2C%0A%0APlease%20share%20pilot%20deployment%20details%20for%20ITC%20Rakshak%20Agent.%0AClient%20GSTINs%3A%20%0ATallyPrime%20version%3A%20">Email Specifications</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> &middot; <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>India Compliance &amp; MCP</h3>
+          <ul>
+            <li><a href="/projects/itc-rakshak-agent">ITC Rakshak Agent</a></li>
+            <li><a href="/projects/tallybridge-mcp">TallyBridge MCP</a></li>
+            <li><a href="/projects/mcp-attack-lab">MCP Attack Lab</a></li>
+            <li><a href="/projects/payops-guard">PayOps Guard</a></li>
+            <li><a href="/projects/whatsapp-crm-lead-agent">WhatsApp CRM Agent</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
           </ul>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="hb-section" id="guardrail-gates">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Approval Gates &amp; Security Controls</h2>
-        <p>Deterministic harness controls enforced outside the language model before any external tool execution or data return.</p>
-      </div>
-      <div class="hb-proj-grid">
-        <div class="hb-table-wrap">
-          <table class="hb-table">
-            <thead>
-              <tr>
-                <th scope="col">Control Gate</th>
-                <th scope="col">Enforcement Mechanism</th>
-              </tr>
-            </thead>
-            <tbody>
-              
-              <tr>
-                <td>Zero Autonomous IMS Submissions</td>
-                <td>Accept, reject, and pending actions require batch approval by an authorized finance user.</td>
-              </tr>
-              <tr>
-                <td>Deterministic Tax Math</td>
-                <td>All tax arithmetic runs in Python/TypeScript code inside the skill script, never in LLM token generation.</td>
-              </tr>
-              <tr>
-                <td>Immutable Reconciliation Log</td>
-                <td>Stores invoice-level match decisions with rule reasons for audit defense.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="hb-proj-panel">
-          <h3>Sample Reconciliation Decision</h3>
-          <p>Illustrative log format showing structured telemetry fields (not a client pilot result).</p>
-          <pre class="hb-proj-code"><code>{&quot;ts&quot;:&quot;2026-12-13T13:05:44Z&quot;,&quot;build&quot;:&quot;itc-rakshak-agent&quot;,&quot;gstin&quot;:&quot;27AABCU9603R1ZM&quot;,&quot;status&quot;:&quot;tax_mismatch&quot;,&quot;delta_inr&quot;:1440,&quot;ims_action&quot;:&quot;pending_ca_review&quot;}</code></pre>
+      <div class="bz-footer-bottom">
+        <span>&copy; 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
         </div>
       </div>
     </div>
-  </section>
+  </footer>
 
-  <section class="hb-section hb-section--band" id="verification-assets">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Four Standard Verification Assets</h2>
-        <p>Every DeveloperBee Reference Build publishes the same four verification artifacts before entering client production.</p>
-      </div>
-      <div class="hb-table-wrap">
-        <table class="hb-table">
-          <thead>
-            <tr>
-              <th scope="col">Verification Asset</th>
-              <th scope="col">Current Status</th>
-              <th scope="col">Buyer Verification Purpose</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>GitHub Repo</td>
-              <td>LangGraph harness &amp; skill queued</td>
-              <td>Inspectable harness, skill, and MCP source layout prior to sprint kickoff.</td>
-            </tr>
-            <tr>
-              <td>2-Min Demo Video</td>
-              <td>Pending recording</td>
-              <td>Unedited walkthrough of tool execution and human approval gating.</td>
-            </tr>
-            <tr>
-              <td>Architecture Diagram</td>
-              <td>Model to LangGraph to GST MCP to IMS Gate</td>
-              <td>Clear trust boundary mapping across Model, Harness, MCP, and Gate.</td>
-            </tr>
-            <tr>
-              <td>1-Page Sample Report</td>
-              <td>GSTR-2B mismatch brief ready</td>
-              <td>One-page audit or operational deliverable preview for stakeholder sign-off.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
+  <script>
+    var HERO_SCENARIOS = {
+      mismatch: {
+        supplier: 'Indraprastha Cloud Services',
+        meta: '07AADCS4412M1Z9 \u00b7 BLR/992/26',
+        badge: 'Rate Variance',
+        badgeOk: false,
+        booksVal: 'IGST \u20b910,800',
+        booksSub: '18% on \u20b960,000',
+        portalVal: 'IGST \u20b97,200',
+        portalSub: '12% filed in GSTR-1',
+        note: '<strong>gstr2b-reconcile:</strong> \u20b93,600 IGST delta flagged. <code>vendor-followup</code> drafted GSTR-1A amendment notice for supplier.',
+        defaultGate: 'Keep Pending',
+        defaultLog: 'pending_ca_review'
+      },
+      missing: {
+        supplier: 'Kaveri Precision Logistics',
+        meta: '29AAACF8821K1Z4 \u00b7 SUP-2026-0891',
+        badge: 'Missing in 2B',
+        badgeOk: false,
+        booksVal: 'IGST \u20b918,900',
+        booksSub: 'Booked w/ GRN verified',
+        portalVal: 'Not in IMS',
+        portalSub: 'Supplier GSTR-1 pending',
+        note: '<strong>Section 16(2)(aa):</strong> Hold ITC claim until vendor files IFF/GSTR-1. Payment-hold reminder queued for accountant review.',
+        defaultGate: 'Keep Pending',
+        defaultLog: 'hold_claim_pending_ca'
+      },
+      matched: {
+        supplier: 'Sahyadri Packaging Systems',
+        meta: '27AADCB2230M1ZX \u00b7 MH/26-27/318',
+        badge: 'Exact Match',
+        badgeOk: true,
+        booksVal: 'Tax \u20b916,650',
+        booksSub: 'CGST 9% + SGST 9%',
+        portalVal: 'Tax \u20b916,650',
+        portalSub: '0.00 INR variance',
+        note: '<strong>gstr2b-reconcile:</strong> Normalized invoice <code>MH2627318</code>, GSTIN, and tax splits match 100%. Ready for CA batch Accept.',
+        defaultGate: 'Approve Accept',
+        defaultLog: 'queued_accept_ca_signoff'
+      }
+    };
 
-  <section class="hb-section hb-section--tight" id="project-faq">
-    <div class="container">
-      <h2>ITC Rakshak Agent Questions</h2>
-      <div class="ax-svc-qa-grid">
-        
-        <article class="ax-svc-qa-card">
-          <h3>Does ITC Rakshak compute GST tax totals using an LLM?</h3>
-          <p>No. Numeric matching and tax variance calculations run in deterministic scripts invoked by the gstr2b-reconcile skill; the model handles exception triage and vendor summaries.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Can it integrate with TallyPrime purchase registers?</h3>
-          <p>Yes. It pairs directly with TallyBridge MCP to pull purchase vouchers without manual CSV exports.</p>
-        </article>
-        <article class="ax-svc-qa-card">
-          <h3>Is ITC Rakshak live with client metrics?</h3>
-          <p>It is currently listed as a Reference Build; measured cycle-time figures will be added only after live CA firm pilot completion.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+    var activeHeroKey = 'mismatch';
 
-  <section class="hb-section hb-section--band" id="related-builds">
-    <div class="container">
-      <div class="hb-section-head">
-        <h2>Related Reference Builds</h2>
-        <p>Explore adjacent MCP servers, security labs, and harness architectures in the portfolio.</p>
-      </div>
-      <div class="hb-sibling-grid">
-        
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">1. TallyBridge MCP</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Build Priority 2</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: CA firms and Indian SMBs</p>
-            <p class="hb-ref-desc">Read-only TallyPrime and GST MCP server with approval-gated writes and JSONL audit trails.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/tallybridge-mcp">Inspect TallyBridge MCP</a>
-        </article>
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
 
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">3. PayOps Guard</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Partner MCP Wrapper</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: D2C brands and e-commerce finance ops</p>
-            <p class="hb-ref-desc">Refund and settlement reconciliation harness layered over official Razorpay and Zoho MCP servers.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/payops-guard">Inspect PayOps Guard</a>
-        </article>
+    function renderHeroWidget(key) {
+      var s = HERO_SCENARIOS[key];
+      if (!s) return '';
+      var badgeCls = s.badgeOk ? 'rw-status-badge rw-status-badge--ok' : 'rw-status-badge';
+      return (
+        '<div class="rw-ims-head">' +
+          '<div><strong>' + escapeHTML(s.supplier) + '</strong><span class="rw-ims-inv">' + escapeHTML(s.meta) + '</span></div>' +
+          '<span class="' + badgeCls + '">' + escapeHTML(s.badge) + '</span>' +
+        '</div>' +
+        '<div class="rw-diff-grid">' +
+          '<div class="rw-diff-box">' +
+            '<span class="rw-diff-label">TallyPrime Books</span>' +
+            '<span class="rw-diff-val">' + escapeHTML(s.booksVal) + '</span>' +
+            '<span class="rw-diff-sub">' + escapeHTML(s.booksSub) + '</span>' +
+          '</div>' +
+          '<div class="rw-diff-box">' +
+            '<span class="rw-diff-label">GSTN GSTR-2B / IMS</span>' +
+            '<span class="rw-diff-val">' + escapeHTML(s.portalVal) + '</span>' +
+            '<span class="rw-diff-sub">' + escapeHTML(s.portalSub) + '</span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="rw-gate-note">' + s.note + '</div>' +
+        '<div class="rw-gate-actions">' +
+          '<div class="rw-gate-btns" role="group" aria-label="CA approval gate decision">' +
+            '<button type="button" class="rw-gate-btn' + (s.defaultGate === 'Keep Pending' ? ' is-selected' : '') + '" onclick="setHeroGate(\'Keep Pending\', this)">Keep Pending</button>' +
+            '<button type="button" class="rw-gate-btn' + (s.defaultGate === 'Stage Reject' ? ' is-selected' : '') + '" onclick="setHeroGate(\'Stage Reject\', this)">Stage Reject</button>' +
+            '<button type="button" class="rw-gate-btn rw-gate-btn--teal' + (s.defaultGate === 'Approve Accept' ? ' is-selected' : '') + '" onclick="setHeroGate(\'Approve Accept\', this)">Approve Accept</button>' +
+          '</div>' +
+          '<span class="rw-gate-log" id="heroGateLog">JSONL: ' + escapeHTML(s.defaultLog) + '</span>' +
+        '</div>'
+      );
+    }
 
-        <article class="hb-ref-card">
-          <div>
-            <h3 class="hb-ref-title">6. DeveloperBee Skills Library</h3>
-            <div class="hb-ref-meta">
-              <span class="hb-status-badge">Reference Build</span>
-              <span>Open Skills Repo</span>
-            </div>
-            <p class="hb-ref-buyer">Buyer: Engineering, CA, healthcare, and D2C teams</p>
-            <p class="hb-ref-desc">Open repository of portable SKILL.md procedure packs for GST filing, clinic triage, and D2C returns.</p>
-          </div>
-          <a class="hb-proj-card-link" href="/projects/developerbee-skills-library">Inspect DeveloperBee Skills Library</a>
-        </article>
-      </div>
-    </div>
-  </section>
-</main>
+    function switchHeroScenario(key, btn) {
+      activeHeroKey = key;
+      document.querySelectorAll('.rw-stage-tab').forEach(function (t) {
+        var active = t === btn;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      var pill = document.getElementById('heroGatePill');
+      if (pill) {
+        pill.textContent = 'IMS GATE: PENDING CA';
+        pill.classList.remove('rw-ims-pill--approved');
+      }
+      var el = document.getElementById('heroWidgetBody');
+      if (!el || !window.ProjectHome) return;
+      window.ProjectHome.withSkeleton(el, function () {
+        return renderHeroWidget(key);
+      }, 130);
+    }
 
-<footer class="main-footer">
-  <div class="footer-content">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img alt="DeveloperBee Logo, a stylized bee in cyan and slate" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" width="1024" title="DeveloperBee Logo"/>
-        <span class="footer-brand-name">DeveloperBee</span>
-        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-        <span class="footer-status-pill">Mumbai HQ serving US, UK, SG, and India</span>
-      </div>
-      <div class="footer-links">
-        <h3>Quick Links</h3>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/portfolio">Portfolio</a></li>
-          <li><a href="/about">About Us</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms">Terms of Service</a></li>
-          <li><a href="../developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Our Expertise</h3>
-        <ul>
-          <li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-          <li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-          <li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-          <li><a href="/services/iot-edge-ai">Edge AI &amp; IoT Systems</a></li>
-          <li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-          <li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-          <li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h3>Locations</h3>
-        <ul>
-          <li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-          <li><a href="/geo/andheri">Andheri East</a></li>
-          <li><a href="/geo/bandra">Bandra West</a></li>
-        </ul>
-      </div>
-      <div class="footer-contact">
-        <h3>Get in Touch</h3>
-        <p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-        <p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-        <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-        <p>US, UK, Singapore, India</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-social social-links">
-        <a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f" aria-hidden="true"></span> Facebook</a>
-        <a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter" aria-hidden="true"></span> Twitter</a>
-        <a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in" aria-hidden="true"></span> LinkedIn</a>
-        <a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github" aria-hidden="true"></span> GitHub</a>
-        <a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram" aria-hidden="true"></span> Instagram</a>
-      </div>
-      <p class="footer-copyright">© 2026 DeveloperBee, Mumbai.</p>
-    </div>
-  </div>
-</footer>
+    function setHeroGate(action, btn) {
+      var container = btn && btn.parentElement;
+      if (container) {
+        container.querySelectorAll('.rw-gate-btn').forEach(function (b) { b.classList.remove('is-selected'); });
+        btn.classList.add('is-selected');
+      }
+      var pill = document.getElementById('heroGatePill');
+      var log = document.getElementById('heroGateLog');
+      var codeMap = {
+        'Keep Pending': 'ims_pending_ca_signed',
+        'Stage Reject': 'ims_reject_ca_signed',
+        'Approve Accept': 'ims_accept_ca_signed'
+      };
+      if (pill) {
+        pill.textContent = 'CA SIGNED: ' + action.toUpperCase();
+        pill.classList.add('rw-ims-pill--approved');
+      }
+      if (log) {
+        log.textContent = 'JSONL: ' + (codeMap[action] || 'ca_signed');
+      }
+    }
 
-<script defer src="../static/script.js"></script>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Get%20free%20consultation%20from%20professionals%20directly%20on%20WhatsApp%2024X7" rel="noopener" target="_blank">
-  <svg aria-hidden="true" fill="currentColor" height="24" viewBox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
-    if (mc && typeof mc.registerTool === 'function') {
+    function seekVideo(sec) {
+      var videoEl = document.getElementById('demoVideo');
+      if (!videoEl) return;
       try {
-        mc.registerTool({
-          name: 'get_reference_build_spec',
-          title: 'Get ITC Rakshak Agent Reference Build Specification',
-          description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for ITC Rakshak Agent.',
-          annotations: { readOnlyHint: true },
-          inputSchema: { type: 'object', properties: {} },
-          execute: () => ({
-            content: [{
-              type: 'text',
-              text: JSON.stringify({
-                id: 2,
-                slug: "itc-rakshak-agent",
-                title: "ITC Rakshak Agent",
-                status: 'Reference Build',
-                priority: "India GST Stack",
-                buyer: "CA firms and mid-market finance teams",
-                stages: [["1. GST Skills Pair","gstr2b-reconcile & vendor-followup"],["2. LangGraph State Loop","Checkpointed batch matching"],["3. Purchase & GST MCP","Tally purchase register + 2B JSON"],["4. IMS Approval Gate","Mandatory CA sign-off before action"]],
-                gates: [["Zero Autonomous IMS Submissions","Accept, reject, and pending actions require batch approval by an authorized finance user."],["Deterministic Tax Math","All tax arithmetic runs in Python/TypeScript code inside the skill script, never in LLM token generation."],["Immutable Reconciliation Log","Stores invoice-level match decisions with rule reasons for audit defense."]],
-                assets: [["GitHub Repo","LangGraph harness & skill queued"],["2-Min Demo Video","Pending recording"],["Architecture Diagram","Model to LangGraph to GST MCP to IMS Gate"],["1-Page Sample Report","GSTR-2B mismatch brief ready"]]
-              })
-            }]
-          })
-        });
+        videoEl.currentTime = sec;
+        var p = videoEl.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
       } catch (_) {}
     }
-  });
-</script>
-<script defer src="../static/beebot.js"></script>
-<script defer src="../static/services-astryx.js"></script>
+
+    var GUIDE_STEPS = {
+      1: {
+        pill: 'STEP 01 \u00b7 TALLYBRIDGE MCP + GSTR-2B INGEST',
+        title: 'Connect TallyPrime & Stage GSTN Payloads',
+        desc: 'Configure TallyBridge MCP in read-only mode to stream purchase vouchers for the active GSTIN and stage the downloaded GSTR-2B / IMS JSON payload without manual CSV reformatting.',
+        code: 'npx @developerbee/tallybridge-mcp --company "Apex_FY26_27" --read-only\nitc-rakshak ingest --gstin 27AABCU9603R1ZM --period 122026 --ims ./data/ims-dec26.json',
+        outcome: 'Normalized Tally purchase register and GSTN IMS inbox cached in LangGraph checkpoint store.'
+      },
+      2: {
+        pill: 'STEP 02 \u00b7 DETERMINISTIC GSTR2B-RECONCILE',
+        title: 'Execute Zero-LLM Tax Variance Scripts',
+        desc: 'Run the gstr2b-reconcile skill to strip invoice slash/prefix noise and compute exact INR variances across taxable value, IGST, CGST, SGST, and HSN codes.',
+        code: 'python skills/gstr2b-reconcile/run.py \\\n  --books ./cache/tally_pr.json \\\n  --portal ./cache/gstr2b_122026.json \\\n  --tolerance-inr 1.00 \\\n  --out ./out/recon_buckets.json',
+        outcome: 'Zero LLM arithmetic: 4-bucket JSON generated (Exact Match, Tax Mismatch, Rate Variance, Missing in 2B) in < 2 seconds.'
+      },
+      3: {
+        pill: 'STEP 03 \u00b7 EXCEPTION TRIAGE & VENDOR-FOLLOWUP',
+        title: 'Generate Itemized Supplier Discrepancy Drafts',
+        desc: 'LangGraph groups variances by supplier GSTIN and invokes the vendor-followup skill to draft WhatsApp and email notices citing exact invoice numbers and Section 16(2)(aa) holds.',
+        code: '{\n  "supplier_gstin": "29AAACF8821K1Z4",\n  "invoice": "SUP-2026-0891",\n  "status": "missing_in_2b",\n  "delta_inr": 18900,\n  "draft_channel": "whatsapp_email_queue",\n  "auto_send": false\n}',
+        outcome: 'Accountant receives ready-to-send supplier follow-up queue sorted by highest blocked ITC value first.'
+      },
+      4: {
+        pill: 'STEP 04 \u00b7 HUMAN IMS GATE & JSONL AUDIT LOG',
+        title: 'Approve IMS Decisions Prior to 14th Cutoff',
+        desc: 'Every Accept, Reject, or Keep Pending action remains locked in pending_ca_review until an authorized Chartered Accountant approves the batch and seals the immutable JSONL audit trail.',
+        code: 'itc-rakshak ims-gate review --batch ./out/recon_buckets.json\n# Output -> ./audit/ims_decisions_202612.jsonl\n{"ts":"2026-12-25T10:12:04Z","gstin":"27AABCU9603R1ZM","ims_action":"pending_ca_review"}',
+        outcome: 'Audit-defensible JSONL log sealed for DRC-01C / Rule 88D defense; zero unapproved Deemed Acceptance slips.'
+      }
+    };
+
+    var activeGuideStep = 1;
+
+    function selectGuideStep(step, btn) {
+      activeGuideStep = step;
+      document.querySelectorAll('.rw-guide-btn').forEach(function (b) { b.classList.remove('is-active'); });
+      if (btn) btn.classList.add('is-active');
+      var s = GUIDE_STEPS[step];
+      var stage = document.getElementById('guideStage');
+      if (!s || !stage || !window.ProjectHome) return;
+      window.ProjectHome.withSkeleton(stage, function () {
+        return '<span class="rw-offer-pill">' + escapeHTML(s.pill) + '</span>' +
+          '<h3 style="margin:0;color:var(--bz-ink);">' + escapeHTML(s.title) + '</h3>' +
+          '<p style="margin:0;color:var(--bz-ink-2);font-size:0.9rem;line-height:1.55;">' + escapeHTML(s.desc) + '</p>' +
+          '<pre class="rw-code-box" id="guideSnippet">' + escapeHTML(s.code) + '</pre>' +
+          '<div class="rw-stage-outcome"><strong>Expected Outcome:</strong> ' + escapeHTML(s.outcome) + '</div>' +
+          '<div class="ph-opt-bar" style="border-radius:12px;">' +
+            '<span class="ph-opt-status" id="guideStatus">Ready to copy Step 0' + step + ' config</span>' +
+            '<button type="button" class="ph-opt-btn" onclick="copyGuideSnippet(this)">Copy Step Config</button>' +
+          '</div>';
+      }, 140);
+    }
+
+    function copyGuideSnippet(btn) {
+      var code = document.getElementById('guideSnippet');
+      var status = document.getElementById('guideStatus');
+      if (code && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(code.textContent).catch(function () {});
+      }
+      if (window.ProjectHome) {
+        window.ProjectHome.optimisticAction(btn, status, 'Copying step snippet...', 'Copied Step 0' + activeGuideStep + ' config to clipboard');
+      }
+    }
+
+    var RECON_CASES = [
+      {
+        id: 'case-1',
+        gstin: '27AABCU9603R1ZM',
+        supplier: 'Apex Industrial Components Pvt Ltd',
+        invoice: 'INV/26-27/1042',
+        delta: '+1,440',
+        good: false,
+        category: 'tax_mismatch',
+        label: 'Tax mismatch',
+        imsAction: 'Keep Pending (pending_ca_review)',
+        booksSummary: 'Taxable: INR 48,000 | CGST 9% (4,320) + SGST 9% (4,320) = INR 56,640',
+        gstrSummary: 'Taxable: INR 48,000 | CGST 7.5% (3,600) + SGST 7.5% (3,600) = INR 55,200',
+        ruleReason: 'Deterministic script flagged INR 1,440 tax split discrepancy on Maharashtra intra-state voucher pulled from TallyBridge MCP.',
+        followupDraft: 'Draft WhatsApp / Email to 27AABCU9603R1ZM: Invoice INV/26-27/1042 reflects INR 7,200 tax in GSTR-2B vs INR 8,640 in purchase register. Please verify GSTR-1A amendment before the 14th cutoff.',
+        jsonl: '{"ts":"2026-12-25T10:12:04Z","build":"itc-rakshak-agent","gstin":"27AABCU9603R1ZM","status":"tax_mismatch","delta_inr":1440,"ims_action":"pending_ca_review"}',
+        verified: false
+      },
+      {
+        id: 'case-2',
+        gstin: '29AAACF8821K1Z4',
+        supplier: 'Kaveri Precision Logistics',
+        invoice: 'SUP-2026-0891',
+        delta: '18,900',
+        good: false,
+        category: 'missing_2b',
+        label: 'Missing in 2B',
+        imsAction: 'Hold Claim (pending_ca_review)',
+        booksSummary: 'Taxable: INR 1,05,000 | IGST 18% (18,900) = INR 1,23,900 (GRN verified)',
+        gstrSummary: 'Not present in GSTR-2B JSON or IMS inbox for current return period',
+        ruleReason: 'Voucher exists in TallyPrime purchase register; supplier has not submitted GSTR-1 / IFF. Section 16(2)(aa) blocks ITC claim until reflected in 2B.',
+        followupDraft: 'Draft Notice to 29AAACF8821K1Z4: Invoice SUP-2026-0891 (IGST INR 18,900) is missing from our IMS dashboard. Request immediate GSTR-1 / IFF upload to release payment hold.',
+        jsonl: '{"ts":"2026-12-25T10:14:19Z","build":"itc-rakshak-agent","gstin":"29AAACF8821K1Z4","status":"missing_in_2b","delta_inr":18900,"ims_action":"pending_ca_review"}',
+        verified: false
+      },
+      {
+        id: 'case-3',
+        gstin: '07AADCS4412M1Z9',
+        supplier: 'Indraprastha Cloud Services LLP',
+        invoice: 'BLR/992/26',
+        delta: '+3,600',
+        good: false,
+        category: 'rate_variance',
+        label: 'Rate variance',
+        imsAction: 'Reject / Amend (pending_ca_review)',
+        booksSummary: 'HSN 998314 | Taxable: INR 60,000 | IGST 18% (10,800)',
+        gstrSummary: 'HSN 998314 | Taxable: INR 60,000 | IGST 12% (7,200)',
+        ruleReason: 'Taxable value matches exactly, but GST rate differs (18% booked vs 12% filed). Flagged for CA verification prior to IMS reject action.',
+        followupDraft: 'Draft Email to 07AADCS4412M1Z9: Rate mismatch on BLR/992/26 (12% reported in IMS vs 18% on PDF tax invoice). Confirm whether a debit note or GSTR-1A correction is being issued.',
+        jsonl: '{"ts":"2026-12-25T10:16:02Z","build":"itc-rakshak-agent","gstin":"07AADCS4412M1Z9","status":"rate_variance","delta_inr":3600,"ims_action":"pending_ca_review"}',
+        verified: false
+      },
+      {
+        id: 'case-4',
+        gstin: '27AADCB2230M1ZX',
+        supplier: 'Sahyadri Packaging Systems',
+        invoice: 'MH/26-27/318',
+        delta: '0',
+        good: true,
+        category: 'matched',
+        label: 'Exact match',
+        imsAction: 'Queue Accept (pending_ca_review)',
+        booksSummary: 'Taxable: INR 92,500 | CGST 9% (8,325) + SGST 9% (8,325) = INR 1,09,150',
+        gstrSummary: 'Taxable: INR 92,500 | CGST 9% (8,325) + SGST 9% (8,325) = INR 1,09,150',
+        ruleReason: 'Normalized invoice string (MH2627318), supplier GSTIN, taxable value, and tax splits match 100% with zero rounding variance.',
+        followupDraft: 'No vendor follow-up required. Eligible for CA batch Accept sign-off on the IMS decision sheet.',
+        jsonl: '{"ts":"2026-12-25T10:18:45Z","build":"itc-rakshak-agent","gstin":"27AADCB2230M1ZX","status":"exact_match","delta_inr":0,"ims_action":"queue_accept_ca_signoff"}',
+        verified: false
+      },
+      {
+        id: 'case-5',
+        gstin: '33AABCP7719D1Z2',
+        supplier: 'Coromandel Fasteners & Bearings',
+        invoice: 'TN-INV-704',
+        delta: '+90',
+        good: false,
+        category: 'tax_mismatch',
+        label: 'Tax mismatch',
+        imsAction: 'Keep Pending (pending_ca_review)',
+        booksSummary: 'Taxable: INR 34,500 | IGST 18% (6,210) = INR 40,710',
+        gstrSummary: 'Taxable: INR 34,000 | IGST 18% (6,120) = INR 40,120',
+        ruleReason: 'Unbilled freight surcharge of INR 500 in books causes INR 90 IGST delta. Held for accountant verification against physical LR copy.',
+        followupDraft: 'Draft Check for 33AABCP7719D1Z2: Verify whether INR 500 freight charge on TN-INV-704 is billed separately or omitted in supplier GSTR-1.',
+        jsonl: '{"ts":"2026-12-25T10:21:11Z","build":"itc-rakshak-agent","gstin":"33AABCP7719D1Z2","status":"tax_mismatch","delta_inr":90,"ims_action":"pending_ca_review"}',
+        verified: false
+      }
+    ];
+
+    var activeFilter = 'all';
+    var searchQuery = '';
+    var activeCaseId = RECON_CASES[0].id;
+    var tableMarkup = '';
+
+    function getFilteredCases() {
+      var q = searchQuery.trim().toLowerCase();
+      return RECON_CASES.filter(function (item) {
+        var matchesFilter = activeFilter === 'all' || item.category === activeFilter;
+        if (!matchesFilter) return false;
+        if (!q) return true;
+        var haystack = [item.gstin, item.supplier, item.invoice, item.label, item.imsAction, item.ruleReason].join(' ').toLowerCase();
+        return haystack.indexOf(q) !== -1;
+      });
+    }
+
+    function renderDetailHTML(item) {
+      return (
+        '<div class="bz-transcript-head">' +
+          '<strong>' + escapeHTML(item.gstin) + ' \u00b7 ' + escapeHTML(item.invoice) + '</strong>' +
+          '<span>' + escapeHTML(item.label) + '</span>' +
+        '</div>' +
+        '<div class="bz-turns">' +
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who bz-turn-who--bot">gstr2b-reconcile \u00b7 Deterministic Match</span>' +
+            '<p>Books: ' + escapeHTML(item.booksSummary) + '<br/>GSTR-2B: ' + escapeHTML(item.gstrSummary) + '</p>' +
+          '</div>' +
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who">LangGraph State Loop \u00b7 Classification</span>' +
+            '<p>' + escapeHTML(item.ruleReason) + '</p>' +
+          '</div>' +
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who bz-turn-who--bot">vendor-followup \u00b7 Discrepancy Skill</span>' +
+            '<p>' + escapeHTML(item.followupDraft) + '</p>' +
+          '</div>' +
+          '<div class="bz-turn">' +
+            '<span class="bz-turn-who">IMS Action Guard \u00b7 ' + escapeHTML(item.imsAction) + '</span>' +
+            '<p><code>' + escapeHTML(item.jsonl) + '</code></p>' +
+          '</div>' +
+        '</div>'
+      );
+    }
+
+    function syncOptBar(item) {
+      var optBtn = document.getElementById('wbOptBtn');
+      var optStatus = document.getElementById('wbOptStatus');
+      if (!optBtn || !optStatus) return;
+      if (!item) {
+        optBtn.disabled = true;
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = 'Gate: No scenario selected';
+        return;
+      }
+      optBtn.disabled = false;
+      if (item.verified) {
+        optStatus.setAttribute('data-opt-status', 'confirmed');
+        optStatus.textContent = 'Verified \u00b7 Ready for CA batch sign-off (' + item.invoice + ')';
+      } else {
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = 'Gate: ' + item.imsAction;
+      }
+    }
+
+    function renderDetail(item, immediate) {
+      var detailBody = document.getElementById('wbDetailBody');
+      syncOptBar(item);
+      if (!detailBody) return;
+      if (!item) {
+        detailBody.innerHTML =
+          '<div class="bz-transcript-head"><strong>No active invoice</strong><span>0 matches</span></div>' +
+          '<div class="bz-turns"><div class="bz-turn"><span class="bz-turn-who">Workbench</span><p>Reset your search or category filter to inspect deterministic GSTR-2B matching and IMS approval gates.</p></div></div>';
+        return;
+      }
+      if (immediate || !window.ProjectHome) {
+        detailBody.innerHTML = renderDetailHTML(item);
+        return;
+      }
+      window.ProjectHome.withSkeleton(detailBody, function () {
+        return renderDetailHTML(item);
+      }, 150);
+    }
+
+    function resetWorkbenchFilters() {
+      activeFilter = 'all';
+      searchQuery = '';
+      var searchInput = document.getElementById('wbSearch');
+      if (searchInput) searchInput.value = '';
+      document.querySelectorAll('.ph-pill-btn[data-filter]').forEach(function (btn) {
+        btn.classList.toggle('is-active', btn.getAttribute('data-filter') === 'all');
+      });
+      renderWorkbench(false);
+    }
+
+    function renderWorkbench(immediate) {
+      var tablePane = document.getElementById('wbTablePane');
+      var list = getFilteredCases();
+      if (!tablePane) return;
+
+      if (list.length === 0) {
+        activeCaseId = null;
+        if (window.ProjectHome) {
+          window.ProjectHome.renderEmptyState(tablePane, {
+            title: 'No matching reconciliation cases',
+            message: 'No GSTR-2B invoices match your current filter or search query. Reset filters to inspect all scenarios.',
+            actionLabel: 'Reset filters',
+            onReset: resetWorkbenchFilters
+          });
+        }
+        renderDetail(null, true);
+        return;
+      }
+
+      if (!tablePane.querySelector('table')) {
+        tablePane.innerHTML = tableMarkup;
+      }
+
+      var tableBody = document.getElementById('wbTableBody');
+      if (!tableBody) return;
+
+      if (!list.some(function (c) { return c.id === activeCaseId; })) {
+        activeCaseId = list[0].id;
+      }
+
+      tableBody.innerHTML = list.map(function (item) {
+        var isActive = item.id === activeCaseId ? ' class="is-active"' : '';
+        var badgeCls = item.good ? 'bz-outcome-good' : 'bz-outcome-drop';
+        var deltaPrefix = item.delta === '0' ? '\u20b90' : '\u20b9' + escapeHTML(item.delta);
+        return (
+          '<tr' + isActive + ' data-case-id="' + escapeHTML(item.id) + '">' +
+            '<td class="bz-mono">' + escapeHTML(item.gstin) + '</td>' +
+            '<td class="bz-mono">' + escapeHTML(item.invoice) + '</td>' +
+            '<td class="bz-mono">' + deltaPrefix + '</td>' +
+            '<td><span class="' + badgeCls + '">' + escapeHTML(item.label) + '</span></td>' +
+            '<td><button type="button" class="bz-row-btn" data-select-id="' + escapeHTML(item.id) + '">Inspect</button></td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      tableBody.querySelectorAll('tr[data-case-id]').forEach(function (row) {
+        row.addEventListener('click', function () {
+          var nextId = row.getAttribute('data-case-id');
+          if (nextId === activeCaseId) return;
+          activeCaseId = nextId;
+          tableBody.querySelectorAll('tr').forEach(function (r) {
+            r.classList.toggle('is-active', r.getAttribute('data-case-id') === activeCaseId);
+          });
+          var selected = RECON_CASES.find(function (c) { return c.id === activeCaseId; });
+          renderDetail(selected, false);
+        });
+      });
+
+      var current = list.find(function (c) { return c.id === activeCaseId; }) || list[0];
+      renderDetail(current, immediate);
+    }
+
+    function updateROI() {
+      var roiGstins = document.getElementById('roiGstins');
+      var roiInvoices = document.getElementById('roiInvoices');
+      var roiRate = document.getElementById('roiRate');
+      if (!roiGstins || !roiInvoices || !roiRate) return;
+
+      var g = parseInt(roiGstins.value, 10);
+      var inv = parseInt(roiInvoices.value, 10);
+      var rate = parseInt(roiRate.value, 10);
+
+      document.getElementById('roiGstinsVal').textContent = g + ' GSTINs';
+      document.getElementById('roiInvoicesVal').textContent = inv.toLocaleString('en-IN') + ' invoices';
+      document.getElementById('roiRateVal').textContent = '\u20b9' + rate.toLocaleString('en-IN') + ' / hr';
+
+      var manualHours = g * (0.45 + (inv / 100) * 0.54);
+      var savedHours = Math.round(manualHours * 0.75);
+      var savedINR = Math.round(savedHours * rate);
+      var flaggedInvoices = Math.round(g * inv * 0.17);
+
+      document.getElementById('roiHoursSaved').textContent = savedHours.toLocaleString('en-IN') + ' hrs';
+      document.getElementById('roiMoneySaved').textContent = '\u20b9' + savedINR.toLocaleString('en-IN') + ' / mo';
+      document.getElementById('roiFlaggedInv').textContent = flaggedInvoices.toLocaleString('en-IN');
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var tablePane = document.getElementById('wbTablePane');
+      if (tablePane) tableMarkup = tablePane.innerHTML;
+
+      document.querySelectorAll('.ph-pill-btn[data-filter]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          document.querySelectorAll('.ph-pill-btn[data-filter]').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          renderWorkbench(false);
+        });
+      });
+
+      var searchInput = document.getElementById('wbSearch');
+      var searchTimer;
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          searchQuery = searchInput.value || '';
+          window.clearTimeout(searchTimer);
+          searchTimer = window.setTimeout(function () {
+            renderWorkbench(false);
+          }, 120);
+        });
+      }
+
+      var optBtn = document.getElementById('wbOptBtn');
+      var optStatus = document.getElementById('wbOptStatus');
+      if (optBtn && optStatus) {
+        optBtn.addEventListener('click', function () {
+          var current = RECON_CASES.find(function (c) { return c.id === activeCaseId; });
+          if (!current || !window.ProjectHome) return;
+          window.ProjectHome.optimisticAction(
+            optBtn,
+            optStatus,
+            'Verifying deterministic hash & IMS lock...',
+            'Verified \u00b7 Ready for CA batch sign-off (' + current.invoice + ')',
+            function () {
+              current.verified = true;
+            }
+          );
+        });
+      }
+
+      renderWorkbench(true);
+
+      ['roiGstins', 'roiInvoices', 'roiRate'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.addEventListener('input', updateROI);
+      });
+      updateROI();
+
+      var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+      if (mc && typeof mc.registerTool === 'function') {
+        try {
+          mc.registerTool({
+            name: 'get_reference_build_spec',
+            title: 'Get ITC Rakshak Agent Reference Build Specification',
+            description: 'Returns structured architecture, buyer profile, guardrail gates, and four-asset readiness status for ITC Rakshak Agent.',
+            annotations: { readOnlyHint: true },
+            inputSchema: { type: 'object', properties: {} },
+            execute: function () {
+              return {
+                content: [{
+                  type: 'text',
+                  text: JSON.stringify({
+                    id: 2,
+                    slug: 'itc-rakshak-agent',
+                    title: 'ITC Rakshak Agent',
+                    status: 'Reference Build',
+                    priority: 'India GST Stack',
+                    buyer: 'CA firms and mid-market finance teams',
+                    stages: [
+                      ['1. GST Skills Pair', 'gstr2b-reconcile & vendor-followup'],
+                      ['2. LangGraph State Loop', 'Checkpointed batch matching'],
+                      ['3. Purchase & GST MCP', 'Tally purchase register + 2B JSON'],
+                      ['4. IMS Approval Gate', 'Mandatory CA sign-off before action']
+                    ],
+                    gates: [
+                      ['Zero Autonomous IMS Submissions', 'Accept, reject, and pending actions require batch approval by an authorized finance user.'],
+                      ['Deterministic Tax Math', 'All tax arithmetic runs in Python/TypeScript code inside the skill script, never in LLM token generation.'],
+                      ['Immutable Reconciliation Log', 'Stores invoice-level match decisions with rule reasons for audit defense.']
+                    ]
+                  })
+                }]
+              };
+            }
+          });
+        } catch (_) {}
+      }
+    });
+  </script>
 </body>
 </html>

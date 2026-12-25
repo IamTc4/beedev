@@ -35,8 +35,8 @@
   --color-warn: oklch(82% 0.13 80);
   --color-whatsapp: oklch(74% 0.19 148);
 
-  --container: 1360px;
-  --gutter: 64px;
+  --container: 1440px;
+  --gutter: 48px;
   --gap-columns: 32px;
   --section-gap-s: 120px;
   --section-gap: 144px;
@@ -68,7 +68,7 @@
   --color-focus: oklch(87% 0.18 195);
   --color-shadow: oklch(8% 0.01 205 / 0.45);
 
-  --font-display: 'Playfair Display', Georgia, serif;
+  --font-display: 'Montserrat', system-ui, -apple-system, sans-serif;
   --font-body: 'Montserrat', system-ui, -apple-system, sans-serif;
   --font-outlier: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, monospace;
 

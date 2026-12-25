@@ -197,11 +197,15 @@ Key Guidelines for Responses:
         }
     });
 
-    // 5. Append message helper
+    // 5. Append message helper (XSS-safe for user input)
     const appendMessage = (text, sender) => {
         const msgDiv = document.createElement('div');
         msgDiv.className = `beebot-msg ${sender}`;
-        msgDiv.innerHTML = text;
+        if (sender === 'user') {
+            msgDiv.textContent = text;
+        } else {
+            msgDiv.innerHTML = text;
+        }
         messagesContainer.appendChild(msgDiv);
         messagesContainer.scrollTop = messagesContainer.scrollHeight;
 
@@ -284,47 +288,43 @@ Key Guidelines for Responses:
         return formatted;
     };
 
-    // Helper: Call Gemini REST API
+    // Helper: Call secure backend proxy (/api/chat) so no API keys are exposed in client JS
     const callGeminiAPI = async (history) => {
-        const apiKey = "AIzaSyAF7gUWqcYrlyiRTZCtUye4_al8VTyRU6k";
-        const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
-
-        const payload = {
-            contents: history,
-            systemInstruction: {
-                parts: [{ text: SYSTEM_PROMPT }]
-            },
-            generationConfig: {
-                maxOutputTokens: 600,
-                temperature: 0.7
-            }
-        };
-
-        const response = await fetch(url, {
+        const response = await fetch('/api/chat', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
             },
-            body: JSON.stringify(payload)
+            body: JSON.stringify({
+                contents: history.slice(-12),
+                systemPrompt: SYSTEM_PROMPT
+            })
         });
 
         if (!response.ok) {
-            throw new Error(`Gemini API HTTP Error: ${response.status}`);
+            throw new Error(`Chat API HTTP Error: ${response.status}`);
         }
 
         const data = await response.json();
-        if (data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts && data.candidates[0].content.parts[0]) {
-            return data.candidates[0].content.parts[0].text;
-        } else {
-            throw new Error("Invalid API response format");
+        if (data && data.reply) {
+            return data.reply;
         }
+        throw new Error("Invalid chat proxy response format");
     };
 
-    // Fallback Offline NLP Keyword Matcher
+    // Fallback Offline NLP Keyword Matcher (always works locally & without API keys)
     const generateOfflineResponse = (userQuery) => {
         const query = userQuery.toLowerCase();
         if (query.includes('hi') || query.includes('hello') || query.includes('hey') || query.includes('greet')) {
             return responses.greeting;
+        } else if (query.includes('mcp') && (query.includes('attack') || query.includes('security') || query.includes('red') || query.includes('pentest'))) {
+            return "**MCP Attack Lab** is our Model Context Protocol penetration testing & prompt-injection defense workbench. It pairs a deliberately vulnerable MCP server with SHA-256 manifest pinning and DLP masking. <a href='/projects/mcp-attack-lab' style='color:#5FF7FF;text-decoration:underline;'>Open MCP Attack Lab</a>";
+        } else if (query.includes('tally')) {
+            return "**TallyBridge MCP** bridges TallyPrime's local XML gateway to AI workflows with read-only queries, human approval for ledger writes, and JSONL audit logs. <a href='/projects/tallybridge-mcp' style='color:#5FF7FF;text-decoration:underline;'>Open TallyBridge MCP</a>";
+        } else if (query.includes('itc') || query.includes('gstr') || query.includes('ims')) {
+            return "**ITC Rakshak Agent** automates GSTR-2B vs. purchase register reconciliation with vendor WhatsApp follow-ups and a human-approval gate before IMS actions. <a href='/projects/itc-rakshak-agent' style='color:#5FF7FF;text-decoration:underline;'>Open ITC Rakshak</a>";
+        } else if (query.includes('payops') || query.includes('razorpay') || query.includes('refund') || query.includes('settlement')) {
+            return "**PayOps Guard** reconciles Razorpay/Zoho settlements and enforces amount-cap + human confirmation guardrails on refunds. <a href='/projects/payops-guard' style='color:#5FF7FF;text-decoration:underline;'>Open PayOps Guard</a>";
         } else if (query.includes('system') || query.includes('portfolio') || query.includes('project') || query.includes('work') || query.includes('ops') || query.includes('os')) {
             return responses.systems;
         } else if (query.includes('intelliops') || query.includes('real estate') || query.includes('sainath')) {
@@ -334,7 +334,7 @@ Key Guidelines for Responses:
         } else if (query.includes('fraudshield') || query.includes('secure') || query.includes('cyber') || query.includes('security')) {
             return responses.fraudshield;
         } else if (query.includes('book') || query.includes('contact') || query.includes('consultation') || query.includes('strategy') || query.includes('whatsapp') || query.includes('call')) {
-            return responses.call;
+            return "Message Sharvil directly on <a href='https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20would%20like%20to%20discuss%20an%20AI%20project.' target='_blank' rel='noopener' style='color:#5FF7FF;text-decoration:underline;'>WhatsApp (+91 7021975373)</a> or email <a href='mailto:hello@developerbee.online' style='color:#5FF7FF;text-decoration:underline;'>hello@developerbee.online</a>.";
         } else if (query.includes('bizbot') || query.includes('imagica') || query.includes('voice') || query.includes('dialing') || query.includes('dialer')) {
             return responses.bizbot;
         } else if (query.includes('hireiq') || query.includes('hr') || query.includes('recruit') || query.includes('talent')) {

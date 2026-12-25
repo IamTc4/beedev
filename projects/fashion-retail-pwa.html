@@ -1,37 +1,100 @@
 <!DOCTYPE html>
-
 <html lang="en-IN">
 <head>
-<!-- Google Tag (GTM-WN6VDWPT) -->
+<!-- Google Tag (GTM-WN6VDWPT + GTM-T7J64VZF + GA4) -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V3RD6G987"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-9V3RD6G987');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Fashion Retail PWA | DeveloperBee</title>
 <meta content="Case study: How DeveloperBee built the Fashion Retail PWA using modern E-commerce technologies to solve complex business problems." name="description"/>
-<link href="../static/style.css" rel="stylesheet"/>
-<link href="../static/project-details-universal.css" rel="stylesheet"/>
-<link href="../static/mobile-optimization.css" rel="stylesheet"/>
-<script defer="" src="../static/header.js"></script>
-<link href="../static/beebot.css" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<meta content="Fashion Retail PWA, AI automation India, DeveloperBee" name="keywords"/>
 <meta content="article" property="og:type"/>
 <meta content="https://developerbee.online/projects/fashion-retail-pwa" property="og:url"/>
 <meta content="Fashion Retail PWA | DeveloperBee" property="og:title"/>
 <meta content="Case study: How DeveloperBee built the Fashion Retail PWA using modern E-commerce technologies to solve complex business problems." property="og:description"/>
 <meta content="https://developerbee.online/static/photo/proj-fashion-retail-pwa.webp" property="og:image"/>
+<meta content="1280" property="og:image:width"/>
+<meta content="720" property="og:image:height"/>
+<meta content="System architecture blueprint for Fashion Retail PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://developerbee.online/projects/fashion-retail-pwa" name="twitter:url"/>
 <meta content="Fashion Retail PWA | DeveloperBee" name="twitter:title"/>
 <meta content="Case study: How DeveloperBee built the Fashion Retail PWA using modern E-commerce technologies to solve complex business problems." name="twitter:description"/>
 <meta content="https://developerbee.online/static/photo/proj-fashion-retail-pwa.webp" name="twitter:image"/>
+<meta content="System architecture blueprint for Fashion Retail PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" name="twitter:image:alt"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-<link href="../static/polish.css" rel="stylesheet"/>
-<meta content="Fashion Retail PWA, AI automation India, DeveloperBee" name="keywords"/><meta content="Sharvil More" name="author"/><meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/><meta content="2026-12-12T18:30:00+05:30" property="article:modified_time"/><link href="https://developerbee.online/projects/fashion-retail-pwa" rel="canonical"/><link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/><link href="../static/interactive-tools.css" rel="stylesheet"/><link href="../static/ai-showcase.css" rel="stylesheet"/><script type="application/ld+json">{
+<meta content="noindex, follow" name="robots"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-08T09:00:00+05:30" property="article:published_time"/>
+<meta content="2026-12-25T00:00:00+05:30" property="article:modified_time"/>
+<link href="https://developerbee.online/projects/fashion-retail-pwa" rel="canonical"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/page-bizbot.css" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<style>
+  :root {
+    --bz-accent: #fb7185;
+  }
+  .fp-detail-wrap {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 24px;
+  }
+  .fp-detail-specs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .fp-spec-box {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--bz-line);
+    background: var(--bz-surface);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .fp-spec-label {
+    font-family: var(--bz-font-mono);
+    font-size: 0.72rem;
+    color: var(--bz-text-3);
+  }
+  .fp-spec-val {
+    font-family: var(--bz-font-mono);
+    font-size: 0.875rem;
+    color: var(--bz-text);
+    font-weight: 500;
+  }
+  .fp-empty-row td {
+    text-align: center;
+    padding: 32px 16px;
+    color: var(--bz-text-3);
+    font-size: 0.84rem;
+  }
+  @media (max-width: 640px) {
+    .fp-detail-wrap {
+      padding: 16px;
+    }
+    .fp-detail-specs {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
+<script defer src="../static/project-home.js"></script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -99,7 +162,7 @@
       },
       "wordCount": 820,
       "datePublished": "2026-12-08T09:00:00+05:30",
-      "dateModified": "2026-12-13T00:05:00+05:30",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN",
       "publisher": {
         "@id": "https://developerbee.online/#organization"
@@ -111,8 +174,8 @@
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "h1",
-          ".blog-tldr-box",
-          "#ai-showcase"
+          ".bz-hero-lead",
+          "#workbench"
         ]
       }
     },
@@ -168,338 +231,655 @@
       ]
     }
   ]
-}</script><meta content="noindex, follow" name="robots"/><meta content="1280" property="og:image:width"/><meta content="720" property="og:image:height"/><meta content="System architecture blueprint for Fashion Retail PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" property="og:image:alt"/><meta content="https://developerbee.online/projects/fashion-retail-pwa" name="twitter:url"/><meta content="System architecture blueprint for Fashion Retail PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" name="twitter:image:alt"/><link href="../static/blog-showcase.css" rel="stylesheet"/></head>
-<body><a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="island-header" id="mainHeader">
-<div class="island-logo">
-<a aria-label="DeveloperBee Home" href="/" style="display:flex;align-items:center;text-decoration:none;color:inherit;">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-</a>
-</div>
-<button aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
-<nav aria-label="Primary navigation">
-<ul class="island-nav" id="headerNav">
-<li><a href="/">Home</a></li>
-<li tabindex="0">
-<a href="/services/">Services</a>
-<div class="services-dropdown">
-<a aria-label="AI Operating Systems" href="/services/ai-operating-systems">AI Operating Systems</a>
-<a aria-label="Agentic AI and MCP" href="/services/agentic-ai-automation">Agentic AI &amp; MCP</a>
-<a aria-label="Data Analytics and BI" href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
-<a aria-label="AI and Agentic Cybersecurity" href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a>
-<a aria-label="Edge AI and IoT Systems" href="/services/iot-edge-ai">Edge AI + IoT Systems</a>
-<a aria-label="Blockchain Provenance" href="/services/blockchain-solutions">Blockchain Provenance</a>
-<a aria-label="Web, Apps and GEO" href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
-</div>
-</li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/contact">Contact</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a class="nav-link" href="/blog">Blog</a></li>
-</ul>
-</nav>
-<div class="island-action">
-<a class="nav-contact-btn" href="/contact">Contact Us</a>
-</div>
-</header>
-<main id="main-content">
-<div class="project-hero">
-<div class="container">
-<span class="project-category">E-commerce</span>
-<nav aria-label="Breadcrumb" class="ax-subpage-breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/portfolio">Portfolio</a> <span aria-hidden="true">/</span> <span aria-current="page">Fashion Retail PWA</span></nav><h1 id="fashion-retail-pwa">Fashion Retail PWA</h1>
-<p class="project-subtitle">Fashion Retail PWA eliminates bottlenecks (slow scripts &amp; manual stock updates) by delivering sub-1.5s pages + live erp order sync with scoped security and 100% client source ownership.</p>
-<div style="margin-top:16px;"><a class="btn" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI &amp; Security Audit →</a></div>
-</div>
-</div>
-<div class="project-details-container">
-<figure class="blog-cover-figure" style="margin:1.25rem 0 1.65rem;">
-<img alt="System architecture blueprint for Fashion Retail PWA showing Storefront Speed, Checkout &amp; UPI Flow, and Inventory &amp; ERP Sync" decoding="async" fetchpriority="high" height="720" src="../static/photo/proj-fashion-retail-pwa.webp" title="Fashion Retail PWA Architecture Blueprint" width="1280"/>
-<figcaption>Reference Architecture Blueprint: how Fashion Retail PWA connects core workflows cleanly into measurable operations.</figcaption>
-</figure>
-<section aria-label="Architecture &amp; Outcomes Summary" class="blog-tldr-box">
-<span class="blog-tldr-label">System Outcomes &amp; Scope Summary</span>
-<p>Fashion Retail PWA eliminates bottlenecks (slow scripts &amp; manual stock updates) by delivering sub-1.5s pages + live erp order sync with scoped security and 100% client source ownership.</p>
-<div class="blog-tldr-kpis"><div class="blog-tldr-kpi"><strong>&lt; 1.5s LCP</strong><span>Fast Indian 4G mobile load</span></div><div class="blog-tldr-kpi"><strong>Live Stock Sync</strong><span>Eliminates oversell cancellations</span></div><div class="blog-tldr-kpi"><strong>WhatsApp Recovery</strong><span>Automated cart &amp; order pings</span></div></div>
-</section>
-<section class="project-section" id="problem-scope-fashion-retail-pwa">
-<h2 id="challenge-fashion-retail-pwa">1. Operational Bottleneck Solved by Fashion Retail PWA</h2>
-<p>Teams operating fashion retail pwa processes via manual spreadsheets, chat threads, and disconnected SaaS logins face slow handoffs, duplicate data entry, and zero audit visibility. Replacing brittle manual workflows with a purpose-built E-commerce system fixes response speed and unit economics directly at the data layer.</p>
-</section>
-<section class="project-section" id="architecture-fashion-retail-pwa">
-<h2 id="modules-fashion-retail-pwa">2. System Modules &amp; Architecture: Fashion Retail PWA</h2>
-<div aria-label="Fashion Retail PWA system stages" class="blog-workflow-grid">
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 01</span>
-<h3>Storefront Speed</h3>
-<p>Compressed &lt;90KB WebP media; Fast 4G mobile product pages; Clean schema + rich snippets.</p>
-</div>
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 02</span>
-<h3>Checkout &amp; UPI Flow</h3>
-<p>Frictionless Razorpay / UPI; Automated cart recovery ping; COD verification webhooks.</p>
-</div>
-<div class="blog-workflow-card">
-<span class="blog-workflow-step">Layer 03</span>
-<h3>Inventory &amp; ERP Sync</h3>
-<p>Live multi-warehouse stock lock; Auto GST invoicing + Tally push; Repeat WhatsApp refill triggers.</p>
-</div>
-</div>
-<figure class="blog-cover-figure" style="margin:1.35rem 0;">
-<img alt="Benchmark outcome comparison visual for Fashion Retail PWA: manual bottleneck vs engineered system" decoding="async" height="600" loading="lazy" src="../static/photo/arch-fashion-retail-pwa.webp" title="Fashion Retail PWA Benchmark Outcomes" width="1200"/>
-<figcaption>Reference Delivery Benchmark: comparing manual operational bottlenecks against scoped E-commerce architecture.</figcaption>
-</figure>
-</section>
-<section class="project-section" id="outcomes-fashion-retail-pwa">
-<h2 id="outcomes-table-fashion-retail-pwa">3. Deliverable &amp; Outcome Table: Fashion Retail PWA</h2>
-<div class="blog-data-table-wrap">
-<table class="blog-data-table">
-<thead>
-<tr>
-<th scope="col">System Dimension</th>
-<th scope="col">Before (Legacy Workflow)</th>
-<th scope="col">After (Engineered Fashion Retail PWA)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Core Bottleneck</strong></td>
-<td>Slow scripts &amp; manual stock updates</td>
-<td>Sub-1.5s pages + live ERP order sync</td>
-</tr>
-<tr>
-<td><strong>Security &amp; Access</strong></td>
-<td>Shared credentials &amp; unverified exports</td>
-<td>Least-privilege RBAC, HTTPS/CSP &amp; immutable logs</td>
-</tr>
-<tr>
-<td><strong>Delivery &amp; Ownership</strong></td>
-<td>SaaS per-seat fees or opaque vendor lock-in</td>
-<td>40/30/30 sprint milestones + 100% client GitHub IP</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h3 id="stack-fashion-retail-pwa">Core Engineering Stack</h3>
-<div class="tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">AWS</span><span class="tech-tag">Docker</span><span class="tech-tag">PostgreSQL</span></div>
-</section>
-<section aria-label="Next steps and related engineering playbooks" class="blog-related-section">
-<h2 id="next-fashion-retail-pwa">Next Steps &amp; Related Resources: Fashion Retail PWA</h2>
-<p>Review implementation timelines on our <a href="/services/web-apps-geo">Explore Commerce &amp; Web Launchpad</a> page, compare sprint options on <a href="/pricing">INR &amp; USD Pricing</a>, or see <a href="/blogs/week-1-ai-sprint-deliverables-and-ip">Week-1 Deliverables &amp; IP Ownership</a>.</p>
-</section>
-<div class="project-cta">
-<h3 id="have-a-similar-project-in-mind">Have a similar project in mind?</h3>
-<p>Let's build something amazing together.</p>
-<a class="btn-primary" href="/contact">Start Your Project</a>
-</div>
-</div>
-<section aria-label="Interactive AI Showcase" class="ax-showcase-box" id="ai-showcase">
-<div class="ax-showcase-head">
-<div>
-<span class="ax-showcase-kicker">Interactive AI Demo · Sample Trace</span>
-<h2 id="ai-showcase-heading">Interactive AI Demo: Fashion Retail PWA</h2>
-<p class="ax-showcase-sub">Test how DeveloperBee automates workflows related to Fashion Retail PWA with guardrailed MCP access, security checks, and transparent payback math.</p>
-</div>
-</div>
-<div class="ax-showcase-grid">
-<div class="ax-sim-panel">
-<div aria-label="Simulation scenarios" class="ax-sim-tab-row" role="tablist">
-<button aria-selected="true" class="ax-sim-tab" data-mode="intake" role="tab" type="button">01 AI Intake</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="security" role="tab" type="button">02 Prompt Firewall</button>
-<button aria-selected="false" class="ax-sim-tab" data-mode="analytics" role="tab" type="button">03 Live Telemetry</button>
-</div>
-<div class="ax-sim-terminal">
-<div class="ax-sim-prompt-line">Event: New inbound lead / ERP sync trigger -&gt; Scoped AI Router</div>
-<ul class="ax-sim-trace">
-<li class="is-active"><span>1. Context Match &amp; Intent Triage</span><span class="ax-sim-badge">42ms</span></li>
-<li><span>2. MCP Read Scope + PII Redaction</span><span class="ax-sim-badge">19ms</span></li>
-<li><span>3. Execution + Immutable Audit Log</span><span class="ax-sim-badge">88ms</span></li>
-</ul>
-</div>
-<div class="ax-sim-controls">
-<button class="ax-sim-run-btn" type="button">Run Live Trace →</button>
-<span class="ax-sim-metric">Sample Run · Latency: 149ms</span>
-</div>
-</div>
-<div class="ax-scope-panel">
-<form class="ax-scope-form" id="subpageAiShowcaseForm" tooldescription="Estimate net monthly savings, payback timeline, and recommended audit track for building a similar AI or software system." toolname="simulate_ai_showcase">
-<div>
-<label for="scTeamSize">Weekly Team Hours Automated</label>
-<select id="scTeamSize" name="teamSize" toolparamdescription="Estimated weekly manual team hours saved: 15, 30, or 60.">
-<option value="15">15 hrs / week (Single Team Workflow)</option>
-<option selected="" value="30">30 hrs / week (Multi-Step Ops)</option>
-<option value="60">60 hrs / week (Department Automation)</option>
-</select>
-</div>
-<div>
-<label for="scDeployMode">Security &amp; Compliance Mode</label>
-<select id="scDeployMode" name="deployMode" toolparamdescription="Deployment privacy mode: standard or nda.">
-<option selected="" value="standard">Standard Sprint · 40/30/30 Milestones</option>
-<option value="nda">Signed Mutual NDA + Private VPC</option>
-</select>
-</div>
-<div aria-live="polite" class="ax-scope-out">
-                    Est. Net Monthly Impact: <strong>₹66,945/mo</strong> · Payback: <strong>~4 weeks</strong>
-</div>
-<div class="ax-scope-cta-row">
-<a class="ax-scope-cta ax-scope-cta--primary" data-role="scope-book" href="https://cal.com/developerbee/30min" rel="noopener" target="_blank">Book Free 30-Min AI Audit →</a>
-<a class="ax-scope-cta ax-scope-cta--ghost" href="/pricing">View Pricing</a>
-</div>
-</form>
-</div>
-</div>
-</section><section aria-label="Architecture Comparison and FAQ" id="subpage-citability" style="margin:26px 0 18px;">
-<div class="ax-citability-grid">
-<div class="ax-compare-wrap">
-<h2 id="citability-compare-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Manual vs. Scoped Build: Fashion Retail PWA</h2>
-<table class="ax-compare-table">
-<thead>
-<tr>
-<th scope="col">Criteria</th>
-<th scope="col">Manual Ops</th>
-<th scope="col">DeveloperBee System</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Execution Speed</strong></td>
-<td>Hours of spreadsheet handoffs</td>
-<td>Sub-second webhook &amp; CRM sync</td>
-</tr>
-<tr>
-<td><strong>Data Privacy</strong></td>
-<td>Shared logins &amp; ad-hoc files</td>
-<td>Scoped RBAC &amp; PII redaction rules</td>
-</tr>
-<tr>
-<td><strong>Code &amp; IP Ownership</strong></td>
-<td>Locked in manual processes</td>
-<td>100% client GitHub &amp; cloud control</td>
-</tr>
-</tbody>
-</table>
-</div>
-<div class="ax-def-wrap">
-<h2 id="citability-terms-heading" style="font-size:1.05rem;border:none;padding:0;margin:0 0 12px;">Engineering Glossary: Fashion Retail PWA</h2>
-<dl class="ax-def-list">
-<div>
-<dt>Scoped MCP Integration</dt>
-<dd>Scoped MCP integration is a permissioned bridge letting AI workflows read CRMs or Tally without raw database keys.</dd>
-</div>
-<div>
-<dt>40/30/30 Milestone Split</dt>
-<dd>A 40/30/30 milestone split means buyers test a live staging prototype before paying 60% of sprint fees.</dd>
-</div>
-</dl>
-<div class="ax-trust-meta-row">
-<time datetime="2026-12-12">Updated Dec 12, 2026</time>
-<span>By <a href="/sharvil" style="color:#5ff7ff;text-decoration:none;">Sharvil More</a></span>
-</div>
-</div>
-</div>
-<div class="ax-subpage-qa-grid">
-<article class="ax-subpage-qa-card">
-<h3 id="sub-qa-cost">What does building Fashion Retail PWA cost at DeveloperBee?</h3>
-<p>Fixed-scope implementation starts on predictable sprint tiers: ₹65,000 ($790) for core CRM or AI workflows and ₹55,000 ($650) for security audits, billed under 40/30/30 gates with zero agency API markups.</p>
-</article>
-<article class="ax-subpage-qa-card">
-<h3 id="sub-how-to-launch">How to Launch This Solution in 4 Steps?</h3>
-<ol>
-<li>Book a free 30-minute audit or Confidential NDA briefing.</li>
-<li>Lock deliverables and pricing in a written Week-1 blueprint.</li>
-<li>Validate the live staging sandbox on real sample records.</li>
-<li>Roll out to production with full source repository handover.</li>
-</ol>
-</article>
-</div>
-</section><section class="pseo-enrichment" style="max-width:960px;margin:2rem auto;padding:1.75rem;background:#0c1014;border:1px solid #1e2630;border-radius:14px;text-align:left;">
-<p style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#5FF7FF;margin:0 0 0.5rem;">Architecture Specifications &amp; Practice Alignment</p>
-<h2 id="how-fashion-retail-pwa-case-study-connects-to-de" style="color:#ffffff;font-size:1.35rem;margin:0 0 0.75rem;">How Fashion Retail PWA Case Study Connects to DeveloperBee Pillars</h2>
-<p style="color:#cfd9de;line-height:1.7;margin:0 0 1rem;">
-                Engineered under <strong>Autonomous AI Agents &amp; MCP Integration</strong> and led by <strong>Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science</strong>. Typical production architecture leverages <strong>Scoped MCP Servers, Hybrid Open-Weight SLMs, Guardrailed RAG, Eval Telemetry</strong> with strict access control, automated monitoring, and full client code ownership.
-            </p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0 1.25rem;">
-<div style="padding:1rem;background:#070a0d;border:1px solid #1e2630;border-radius:10px;">
-<strong style="color:#5FF7FF;display:block;margin-bottom:4px;">What engineering stack powered Fashion Retail PWA Case Study?</strong>
-<span style="color:#b8c7cc;font-size:0.9rem;line-height:1.55;">Built with Scoped MCP Servers, Hybrid Open-Weight SLMs, Guardrailed RAG, Eval Telemetry, aligned with DeveloperBee's Autonomous AI Agents &amp; MCP Integration practice for production reliability and security.</span>
-</div>
-<div style="padding:1rem;background:#070a0d;border:1px solid #1e2630;border-radius:10px;">
-<strong style="color:#5FF7FF;display:block;margin-bottom:4px;">Does DeveloperBee hand over full source code and deployment access?</strong>
-<span style="color:#b8c7cc;font-size:0.9rem;line-height:1.55;">Yes. Clients retain 100% ownership of repositories, cloud configurations, model weights, and infrastructure documentation.</span>
-</div>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
-<a href="/services/agentic-ai-automation" style="color:#5FF7FF;font-weight:600;text-decoration:none;">Explore Autonomous AI Agents &amp; MCP Integration →</a>
-<a href="/pricing" style="color:#eafffa;text-decoration:underline;font-size:0.92rem;">View Dual-Currency Pricing (INR / USD)</a>
-<a href="https://cal.com/developerbee/30min" rel="noopener" style="color:#5FF7FF;font-weight:600;text-decoration:none;" target="_blank">Book 30-Min Audit →</a>
-</div>
-</section>
-</main>
-<footer class="main-footer">
-<div class="footer-content">
-<div class="footer-top">
-<div class="footer-brand">
-<img alt="DeveloperBee Logo - a stylized bee in shades of cyan and black" class="footer-logo" height="1024" loading="lazy" src="../static/Design.webp" title="DeveloperBee Logo - a stylized bee in shades of cyan and black" width="1024"/>
-<span class="footer-brand-name">DeveloperBee</span>
-<p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
-<span class="footer-status-pill">Mumbai HQ · US · UK · SG · IN</span>
-</div>
-<div class="footer-links">
-<h3 id="footer-quick-links">Quick Links</h3>
-<ul>
-<li><a href="/">Home</a></li>
-<li><a href="/portfolio">Portfolio</a></li>
-<li><a href="/about">About Us</a></li>
-<li><a href="/pricing">Pricing</a></li>
-<li><a href="/blog">Blog</a></li>
-<li><a href="/privacy-policy">Privacy Policy</a></li>
-<li><a href="/terms">Terms of Service</a></li>
-<li><a href="/developerbee-profile.pdf" rel="noopener" target="_blank">Company Profile</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-our-expertise">Our Expertise</h3>
-<ul>
-<li><a href="/services/ai-operating-systems">AI Operating Systems</a></li>
-<li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
-<li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
-<li><a href="/services/iot-edge-ai">Edge AI + IoT Systems</a></li>
-<li><a href="/services/blockchain-solutions">Blockchain Provenance</a></li>
-<li><a href="/services/data-analytics-bi">Data Analytics &amp; BI</a></li>
-<li><a href="/services/web-apps-geo">Web, Apps &amp; GEO</a></li>
-</ul>
-</div>
-<div class="footer-links">
-<h3 id="footer-locations">Locations</h3>
-<ul>
-<li><a href="/geo/mumbai">Mumbai (HQ)</a></li>
-<li><a href="/geo/andheri">Andheri East</a></li>
-<li><a href="/geo/bandra">Bandra West</a></li>
-</ul>
-</div>
-<div class="footer-contact">
-<h3 id="footer-get-in-touch">Get in Touch</h3>
-<p>Email: <a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
-<p>Phone: <a href="tel:+917021975373">+91 7021975373</a></p>
-<p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
-<p>US · UK · Singapore · India</p>
-</div>
-</div>
-<div class="footer-bottom">
-<div class="footer-social social-links">
-<a aria-label="Visit our Facebook page" href="https://www.facebook.com/developerbee" rel="noopener noreferrer" target="_blank" title="Facebook"><span class="fab fa-facebook-f"></span> Facebook</a>
-<a aria-label="Visit our Twitter profile" href="https://twitter.com/developerbeex" rel="noopener noreferrer" target="_blank" title="Twitter"><span class="fab fa-twitter"></span> Twitter</a>
-<a aria-label="Visit our LinkedIn page" href="https://www.linkedin.com/company/developerbee" rel="noopener noreferrer" target="_blank" title="LinkedIn"><span class="fab fa-linkedin-in"></span> LinkedIn</a>
-<a aria-label="Visit our GitHub profile" href="https://github.com/developerbee" rel="noopener noreferrer" target="_blank" title="GitHub"><span class="fab fa-github"></span> GitHub</a>
-<a aria-label="Visit our Instagram profile" href="https://www.instagram.com/developerbee/" rel="noopener noreferrer" target="_blank" title="Instagram"><span class="fab fa-instagram"></span> Instagram</a>
-</div>
-<p class="footer-copyright">© 2026 DeveloperBee. All rights reserved.</p>
-</div>
-</div>
-</footer>
-<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/917021975373?text=Hi%20DeveloperBee,%20I%20saw%20the%20Fashion Retail PWA%20case%20study%20and%20am%20interested%20in%20similar%20services." rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="#25D366" height="24" viewbox="0 0 24 24" width="24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"></path></svg>
-</a>
-<script defer="" src="../static/beebot.js"></script>
-<script defer="" src="../static/ai-showcase.js"></script></body>
+}</script>
+</head>
+<body class="bz-body">
+  <header class="bz-nav">
+    <div class="bz-nav-inner">
+      <a class="bz-brand" href="/">
+        <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+        <span>DeveloperBee</span>
+      </a>
+      <nav class="bz-nav-links" aria-label="Primary">
+        <a href="/#live-launches">Featured Builds</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/pricing">Pricing</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bz-main" id="main-content">
+    <section class="bz-hero">
+      <div class="bz-hero-copy">
+        <nav class="bz-crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/portfolio">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Fashion Retail PWA</span>
+        </nav>
+        <h1>Sub-1.5s fashion storefront with UPI checkout and live ERP stock sync</h1>
+        <p class="bz-hero-lead">Fashion Retail PWA eliminates slow mobile scripts and manual inventory updates across React, Node.js, Python, and PostgreSQL—pairing Razorpay UPI and WhatsApp cart recovery with multi-warehouse Tally GST sync and 100% source ownership.</p>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="#workbench">Inspect storefront workbench</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a 30-minute walkthrough</a>
+        </div>
+      </div>
+
+      <figure class="bz-hero-media">
+        <img src="../static/photo/proj-fashion-retail-pwa.webp" alt="System architecture blueprint for Fashion Retail PWA showing Storefront Speed, Checkout and UPI Flow, and Inventory and ERP Sync" width="1200" height="750" fetchpriority="high"/>
+        <figcaption>Reference architecture connecting sub-1.5s 4G lookbook pages, Razorpay UPI + WhatsApp recovery, and multi-warehouse Tally GST sync.</figcaption>
+      </figure>
+    </section>
+
+    <section class="bz-stats-strip" aria-label="System specifications">
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">&lt; 1.5s LCP</span>
+        <span class="bz-stat-lbl">Indian 4G mobile product load</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">&lt; 90 KB</span>
+        <span class="bz-stat-lbl">Compressed WebP lookbook media</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">UPI + COD</span>
+        <span class="bz-stat-lbl">Razorpay intent &amp; WhatsApp pings</span>
+      </div>
+      <div class="bz-stat-item">
+        <span class="bz-stat-num">Live ERP</span>
+        <span class="bz-stat-lbl">Multi-warehouse lock &amp; Tally GST</span>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why mobile speed and WhatsApp recovery drive fashion D2C revenue</h2>
+        <p>Published India fashion retail and mobile commerce benchmarks, 2025 to 2026</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">Fashion mobile &amp; checkout recovery benchmarks</h3>
+          <p class="bz-chart-sub">Share of recovery opens, mobile retail traffic, apparel cart drops, and 1-tap cart restoration (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart comparing WhatsApp recovery message open rate at 90 percent, global fashion mobile traffic share at 76 percent, apparel cart abandonment at 74 percent, and 1-tap WhatsApp cart recovery rate at 15 percent">
+            <line x1="186" y1="20" x2="520" y2="20" stroke="var(--bz-line)" stroke-width="1"/>
+            <line x1="186" y1="185" x2="520" y2="185" stroke="var(--bz-line-strong)" stroke-width="1"/>
+            <line x1="270" y1="20" x2="270" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="353" y1="20" x2="353" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="437" y1="20" x2="437" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--bz-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <!-- Bar 1: WhatsApp recovery open rate (90%) -->
+            <text x="174" y="48" text-anchor="end" fill="var(--bz-text)" font-family="var(--bz-font-sans)" font-size="12.5">WhatsApp open rate</text>
+            <rect x="186" y="34" width="301" height="20" rx="4" fill="var(--bz-accent)"/>
+            <text x="495" y="49" fill="var(--bz-text)" font-family="var(--bz-font-mono)" font-size="11.5" font-weight="500">90%+</text>
+
+            <!-- Bar 2: Mobile share of e-commerce visits (76%) -->
+            <text x="174" y="88" text-anchor="end" fill="var(--bz-text-2)" font-family="var(--bz-font-sans)" font-size="12.5">Mobile traffic share</text>
+            <rect x="186" y="74" width="254" height="20" rx="4" fill="var(--bz-positive)"/>
+            <text x="448" y="89" fill="var(--bz-text)" font-family="var(--bz-font-mono)" font-size="11.5">76%</text>
+
+            <!-- Bar 3: Apparel cart abandonment (74%) -->
+            <text x="174" y="128" text-anchor="end" fill="var(--bz-text-2)" font-family="var(--bz-font-sans)" font-size="12.5">Apparel cart drop</text>
+            <rect x="186" y="114" width="247" height="20" rx="4" fill="var(--bz-warning)"/>
+            <text x="441" y="129" fill="var(--bz-text)" font-family="var(--bz-font-mono)" font-size="11.5">74%</text>
+
+            <!-- Bar 4: 1-tap WhatsApp recovery (15%) -->
+            <text x="174" y="168" text-anchor="end" fill="var(--bz-text-2)" font-family="var(--bz-font-sans)" font-size="12.5">1-tap cart recovery</text>
+            <rect x="186" y="154" width="50" height="20" rx="4" fill="var(--bz-text-3)"/>
+            <text x="244" y="169" fill="var(--bz-text-2)" font-family="var(--bz-font-mono)" font-size="11.5">15%</text>
+
+            <text x="186" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="var(--bz-font-mono)" font-size="11">0%</text>
+            <text x="270" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="var(--bz-font-mono)" font-size="11">25%</text>
+            <text x="353" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="var(--bz-font-mono)" font-size="11">50%</text>
+            <text x="437" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="var(--bz-font-mono)" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--bz-text-3)" font-family="var(--bz-font-mono)" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: Bain &amp; Company / Flipkart "How India Shops Online" (2025–2026), McKinsey State of Fashion (2025–2026), and India D2C Checkout &amp; ClickPost Benchmarks.</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Speed-to-conversion lift</span>
+              <span class="bz-metric-val">+10 to 20% / 1s</span>
+            </div>
+            <span class="bz-metric-desc">Each 1-second reduction in mobile page load boosts apparel conversion by 10% to 20% on media-heavy product pages.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">India fashion D2C AOV</span>
+              <span class="bz-metric-val">₹1,500–1,900</span>
+            </div>
+            <span class="bz-metric-desc">Compact order values ($18–$23) require prepaid UPI routing and COD verification to protect unit margins from RTO losses.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Apparel Core Web Vitals</span>
+              <span class="bz-metric-val">&lt; 200ms INP</span>
+            </div>
+            <span class="bz-metric-desc">Sub-200ms Interaction to Next Paint and CLS below 0.1 keep size-matrix taps and color-swatch switches instant on 4G.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Storefront, UPI checkout &amp; Tally ERP workbench</h2>
+        <p>Filter by subsystem or search SKU, gateway, or warehouse traces to inspect live runtime execution.</p>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter workflow traces by layer">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all" aria-pressed="true">All modules</button>
+          <button type="button" class="ph-pill-btn" data-filter="storefront" aria-pressed="false">PWA Storefront</button>
+          <button type="button" class="ph-pill-btn" data-filter="checkout" aria-pressed="false">UPI &amp; WhatsApp</button>
+          <button type="button" class="ph-pill-btn" data-filter="erp" aria-pressed="false">ERP &amp; GST Sync</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search SKU, UPI, COD, or Tally..." aria-label="Search fashion PWA workflows"/>
+        </div>
+      </div>
+
+      <div class="bz-workbench">
+        <div class="bz-table-pane">
+          <table class="bz-table">
+            <thead>
+              <tr>
+                <th>Workflow trace</th>
+                <th>Timing</th>
+                <th>Outcome</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="wbTableBody">
+              <tr class="is-active" data-id="pdp-4g-webp" data-cat="storefront">
+                <td class="bz-mono">pdp-4g-webp</td>
+                <td class="bz-mono">1.28s</td>
+                <td><span class="bz-outcome-good">LCP passed</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="pdp-4g-webp">Inspect</button></td>
+              </tr>
+              <tr data-id="sw-swatch-inp" data-cat="storefront">
+                <td class="bz-mono">sw-swatch-inp</td>
+                <td class="bz-mono">42ms</td>
+                <td><span class="bz-outcome-good">Zero CLS</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="sw-swatch-inp">Inspect</button></td>
+              </tr>
+              <tr data-id="razorpay-upi-intent" data-cat="checkout">
+                <td class="bz-mono">razorpay-upi-intent</td>
+                <td class="bz-mono">310ms</td>
+                <td><span class="bz-outcome-good">Prepaid ACK</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="razorpay-upi-intent">Inspect</button></td>
+              </tr>
+              <tr data-id="cod-risk-webhook" data-cat="checkout">
+                <td class="bz-mono">cod-risk-webhook</td>
+                <td class="bz-mono">190ms</td>
+                <td><span class="bz-outcome-drop">COD verified</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="cod-risk-webhook">Inspect</button></td>
+              </tr>
+              <tr data-id="wa-cart-nudge" data-cat="checkout">
+                <td class="bz-mono">wa-cart-nudge</td>
+                <td class="bz-mono">1.15s</td>
+                <td><span class="bz-outcome-accent">Restored</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="wa-cart-nudge">Inspect</button></td>
+              </tr>
+              <tr data-id="multiwh-stock-lock" data-cat="erp">
+                <td class="bz-mono">multiwh-stock-lock</td>
+                <td class="bz-mono">145ms</td>
+                <td><span class="bz-outcome-good">Stock locked</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="multiwh-stock-lock">Inspect</button></td>
+              </tr>
+              <tr data-id="tally-gst-invoice" data-cat="erp">
+                <td class="bz-mono">tally-gst-invoice</td>
+                <td class="bz-mono">640ms</td>
+                <td><span class="bz-outcome-good">GST synced</span></td>
+                <td><button type="button" class="bz-row-btn" data-inspect="tally-gst-invoice">Inspect</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bz-transcript-pane bz-transcript-pane--flush ph-detail-pane" aria-live="polite">
+          <div class="fp-detail-wrap" id="wbDetailBody">
+            <div class="bz-transcript-head">
+              <strong>pdp-4g-webp · PWA Storefront</strong>
+              <span>1.28s LCP · Indian 4G</span>
+            </div>
+            <div class="fp-detail-specs">
+              <div class="fp-spec-box">
+                <span class="fp-spec-label">Media Budget</span>
+                <span class="fp-spec-val">84 KB WebP Lookbook</span>
+              </div>
+              <div class="fp-spec-box">
+                <span class="fp-spec-label">Schema &amp; Cache</span>
+                <span class="fp-spec-val">Service Worker + Product JSON-LD</span>
+              </div>
+            </div>
+            <div class="bz-turns">
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">PWA Shell · 00:00.09</span>
+                <p>Served precached React storefront shell from Service Worker while streaming compressed 84 KB WebP garment gallery over AWS CloudFront.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who">Mobile Browser · 00:01.28</span>
+                <p>Painted primary kurta lookbook hero and size selector (S / M / L / XL) under 1.5s LCP on throttled Indian 4G with zero layout shift.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">SEO &amp; Rich Snippets · 00:01.31</span>
+                <p>Validated Product schema with live INR pricing and in-stock size variants for Google Shopping and generative search crawlers.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="wbOptStatus" data-opt-status="idle">Ready to verify pdp-4g-webp</span>
+            <button type="button" class="ph-opt-btn" id="wbOptBtn">Run live check</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">How the system is built</h2>
+        <p>Three core modules engineered with React, Node.js, Python, PostgreSQL, Docker, and AWS</p>
+      </div>
+      <div class="bz-arch-grid">
+        <div class="bz-arch-item">
+          <h3>Storefront speed</h3>
+          <p>Delivers compressed under-90 KB WebP media, Service Worker offline resilience, fast 4G mobile product pages, and clean Product schema for rich snippets.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Checkout &amp; UPI flow</h3>
+          <p>Combines frictionless Razorpay UPI Intent checkout, automated WhatsApp cart recovery pings, and real-time COD verification webhooks to curb RTO.</p>
+        </div>
+        <div class="bz-arch-item">
+          <h3>Inventory &amp; ERP sync</h3>
+          <p>Enforces live multi-warehouse PostgreSQL stock locks, automatic HSN GST invoicing with Tally push, and repeat WhatsApp refill triggers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section">
+      <div class="bz-cta-band">
+        <div>
+          <h2>Want sub-1.5s mobile speed and live Tally ERP sync on your fashion store?</h2>
+          <p>40/30/30 milestone delivery starting with a Week-1 architecture sandbox and 100% client GitHub source transfer.</p>
+        </div>
+        <div class="bz-hero-actions" style="padding-top:0;">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+          <a class="bz-btn-secondary" href="/pricing">View pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bz-site-footer">
+    <div class="bz-site-footer-inner">
+      <div class="bz-footer-grid">
+        <div class="bz-footer-brand">
+          <a class="bz-brand" href="/">
+            <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
+            <span>DeveloperBee</span>
+          </a>
+          <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
+          <div class="bz-footer-meta">
+            Dynasty Business Park, Andheri East, Mumbai 400059<br/>
+            <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
+          </div>
+        </div>
+        <div class="bz-footer-col">
+          <h3>AI Products</h3>
+          <ul>
+            <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
+            <li><a href="/projects/hireiq">HireIQ Candidate Screener</a></li>
+            <li><a href="/projects/bizbot">BizBot Voice &amp; WhatsApp</a></li>
+            <li><a href="/projects/lexai">LexAI Contract Review</a></li>
+            <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>R&amp;D Lab</h3>
+          <ul>
+            <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
+            <li><a href="/projects/krishi-ai">Krishi AI Crop Advisory</a></li>
+            <li><a href="/projects/ai-traffic-signal">AI Traffic Signal IoT</a></li>
+            <li><a href="/projects/digital-forensics-toolkit">Digital Forensics Toolkit</a></li>
+            <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
+          </ul>
+        </div>
+        <div class="bz-footer-col">
+          <h3>Studio</h3>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bz-footer-bottom">
+        <span>© 2026 DeveloperBee. All rights reserved.</span>
+        <div class="bz-footer-socials">
+          <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var WORKFLOWS = {
+        'pdp-4g-webp': {
+          id: 'pdp-4g-webp',
+          cat: 'storefront',
+          catLabel: 'PWA Storefront',
+          name: 'pdp-4g-webp',
+          meta: '1.28s LCP · Indian 4G',
+          spec1Label: 'Media Budget',
+          spec1Val: '84 KB WebP Lookbook',
+          spec2Label: 'Schema & Cache',
+          spec2Val: 'Service Worker + Product JSON-LD',
+          keywords: 'webp 4g lcp storefront mobile react service worker schema seo',
+          optPending: 'Checking 4G LCP & WebP asset payload...',
+          optConfirmed: 'Verified · 1.28s LCP · 84 KB WebP payload',
+          turns: [
+            ['bot', 'PWA Shell · 00:00.09', 'Served precached React storefront shell from Service Worker while streaming compressed 84 KB WebP garment gallery over AWS CloudFront.'],
+            ['user', 'Mobile Browser · 00:01.28', 'Painted primary kurta lookbook hero and size selector (S / M / L / XL) under 1.5s LCP on throttled Indian 4G with zero layout shift.'],
+            ['bot', 'SEO & Rich Snippets · 00:01.31', 'Validated Product schema with live INR pricing and in-stock size variants for Google Shopping and generative search crawlers.']
+          ]
+        },
+        'sw-swatch-inp': {
+          id: 'sw-swatch-inp',
+          cat: 'storefront',
+          catLabel: 'PWA Storefront',
+          name: 'sw-swatch-inp',
+          meta: '42ms INP · Offline Ready',
+          spec1Label: 'Interaction Latency',
+          spec1Val: '42ms Size & Swatch Tap',
+          spec2Label: 'Layout Stability',
+          spec2Val: '0.00 CLS Aspect Lock',
+          keywords: 'swatch size matrix inp cls service worker offline pwa react',
+          optPending: 'Profiling swatch switch & CLS lock...',
+          optConfirmed: 'Verified · 42ms INP · 0.00 CLS on mobile',
+          turns: [
+            ['user', 'Shopper Tap · 00:00.00', 'Selected Indigo Linen colorway and switched garment size from M to L inside sticky mobile size drawer.'],
+            ['bot', 'State Hydration · 00:00.02', 'Resolved local IndexedDB variant matrix and preloaded adjacent lookbook frame without blocking the main UI thread.'],
+            ['bot', 'Paint Telemetry · 00:00.04', 'Updated SKU availability and INR 1,850 price badge in 42ms INP with reserved 16:10 image bounds preventing layout shift.']
+          ]
+        },
+        'razorpay-upi-intent': {
+          id: 'razorpay-upi-intent',
+          cat: 'checkout',
+          catLabel: 'UPI & WhatsApp',
+          name: 'razorpay-upi-intent',
+          meta: '310ms · Prepaid ACK',
+          spec1Label: 'Gateway Flow',
+          spec1Val: 'Razorpay UPI Intent',
+          spec2Label: 'Order Value',
+          spec2Val: '₹1,850 Prepaid',
+          keywords: 'razorpay upi intent checkout payment webhook prepaid gpay phonepe',
+          optPending: 'Testing Razorpay UPI Intent webhook...',
+          optConfirmed: 'Verified · HMAC valid · Order #FR-4092 settled',
+          turns: [
+            ['bot', 'Node Checkout API · 00:00.06', 'Issued idempotent Razorpay order token and launched native Android UPI Intent deep-link for GPay / PhonePe authorization.'],
+            ['user', 'Buyer UPI App · 00:00.24', 'Confirmed ₹1,850 PIN authorization in one app switch without typing card digits or waiting on SMS OTP timeouts.'],
+            ['bot', 'Settlement Webhook · 00:00.31', 'Verified X-Razorpay-Signature, marked order #FR-4092 prepaid in PostgreSQL, and triggered WhatsApp confirmation receipt.']
+          ]
+        },
+        'cod-risk-webhook': {
+          id: 'cod-risk-webhook',
+          cat: 'checkout',
+          catLabel: 'UPI & WhatsApp',
+          name: 'cod-risk-webhook',
+          meta: '190ms · COD Verified',
+          spec1Label: 'RTO Guard',
+          spec1Val: 'Pin-code + WhatsApp Confirm',
+          spec2Label: 'Prepaid Nudge',
+          spec2Val: 'UPI Swap Link Included',
+          keywords: 'cod cash on delivery verification webhook rto whatsapp risk pin code',
+          optPending: 'Running COD pin-code & webhook check...',
+          optConfirmed: 'Verified · COD order confirmed via WhatsApp',
+          turns: [
+            ['user', 'Checkout Submit · 00:00.04', 'Shopper selected Cash on Delivery for SKU-KRT-M-09 (₹1,690) shipping to Tier-2 pin code 302001.'],
+            ['bot', 'Python Risk Worker · 00:00.12', 'Evaluated address completeness and dispatched automated WhatsApp confirmation webhook with optional instant UPI discount switch.'],
+            ['bot', 'Dispatch Gate · 00:00.19', 'Recorded verified COD opt-in timestamp before releasing warehouse pick slip, preventing unverified RTO dispatches.']
+          ]
+        },
+        'wa-cart-nudge': {
+          id: 'wa-cart-nudge',
+          cat: 'checkout',
+          catLabel: 'UPI & WhatsApp',
+          name: 'wa-cart-nudge',
+          meta: '1.15s · Cart Restored',
+          spec1Label: 'Trigger Window',
+          spec1Val: '20m Checkout Drop',
+          spec2Label: 'Deep Link',
+          spec2Val: '1-Tap Pre-filled UPI',
+          keywords: 'whatsapp cart recovery abandoned checkout deep link ping',
+          optPending: 'Simulating WhatsApp cart recovery ping...',
+          optConfirmed: 'Verified · 1-tap cart link restored session',
+          turns: [
+            ['bot', 'Session Watcher · 00:20:00', 'Detected abandoned mobile cart (#CRT-718, Size M Linen Shirt) after UPI app timeout on cellular data.'],
+            ['bot', 'WhatsApp API · 00:20:01', 'Sent templated size-stock alert with 1-tap deep link restoring cart state and Razorpay UPI checkout screen.'],
+            ['user', 'Returning Shopper · 00:24:12', 'Tapped WhatsApp CTA, re-authorized UPI mandate in 18 seconds, and converted before inventory reservation expired.']
+          ]
+        },
+        'multiwh-stock-lock': {
+          id: 'multiwh-stock-lock',
+          cat: 'erp',
+          catLabel: 'ERP & GST Sync',
+          name: 'multiwh-stock-lock',
+          meta: '145ms · Stock Locked',
+          spec1Label: 'Warehouse Hubs',
+          spec1Val: 'Mumbai + Bengaluru',
+          spec2Label: 'Concurrency Guard',
+          spec2Val: 'PostgreSQL Row Lock',
+          keywords: 'erp inventory multi warehouse stock lock postgresql oversell',
+          optPending: 'Polling PostgreSQL multi-hub stock lock...',
+          optConfirmed: 'Verified · Hub stock locked · 0 oversell conflicts',
+          turns: [
+            ['bot', 'Inventory Engine · 00:00.03', 'Executed PostgreSQL SELECT FOR UPDATE across Mumbai (1 unit left) and Bengaluru (6 units) for SKU-DRESS-L-14.'],
+            ['bot', 'Allocation Router · 00:00.10', 'Reserved final Mumbai unit for checkout token #CHK-552 while routing concurrent session to Bengaluru fulfillment SLA.'],
+            ['user', 'Storefront API · 00:00.15', 'Updated live PDP variant badge without race-condition oversells or manual spreadsheet reconciliation.']
+          ]
+        },
+        'tally-gst-invoice': {
+          id: 'tally-gst-invoice',
+          cat: 'erp',
+          catLabel: 'ERP & GST Sync',
+          name: 'tally-gst-invoice',
+          meta: '640ms · GST Synced',
+          spec1Label: 'Tax Engine',
+          spec1Val: 'HSN 6204 · Auto CGST/SGST',
+          spec2Label: 'ERP Target',
+          spec2Val: 'Tally XML Ledger Push',
+          keywords: 'tally erp gst invoice hsn accounting docker python sync',
+          optPending: 'Testing GST invoice & Tally ledger push...',
+          optConfirmed: 'Verified · GST PDF issued · Tally voucher queued',
+          turns: [
+            ['bot', 'Python GST Worker · 00:00.18', 'Calculated intra-state CGST/SGST split (5% apparel slab under ₹1,000 / 12% above) from PostgreSQL order #FR-4092.'],
+            ['bot', 'Tally Bridge · 00:00.49', 'Generated GST-compliant PDF invoice and pushed structured sales voucher payload into TallyPrime XML queue.'],
+            ['user', 'Finance Audit · 00:00.64', 'Logged immutable voucher hash and Razorpay UTR reference for zero-manual month-end GST reconciliation.']
+          ]
+        }
+      };
+
+      var activeFilter = 'all';
+      var activeQuery = '';
+      var activeId = 'pdp-4g-webp';
+      var searchTimer = null;
+
+      var tableBody = document.getElementById('wbTableBody');
+      var detailBody = document.getElementById('wbDetailBody');
+      var optStatus = document.getElementById('wbOptStatus');
+      var optBtn = document.getElementById('wbOptBtn');
+      var searchInput = document.getElementById('wbSearch');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+
+      function buildDetailHTML(item) {
+        var turnsHtml = item.turns.map(function (t) {
+          var cls = t[0] === 'bot' ? 'bz-turn-who bz-turn-who--bot' : 'bz-turn-who';
+          return '<div class="bz-turn"><span class="' + cls + '">' + t[1] + '</span><p>' + t[2] + '</p></div>';
+        }).join('');
+
+        return (
+          '<div class="bz-transcript-head">' +
+            '<strong>' + item.name + ' · ' + item.catLabel + '</strong>' +
+            '<span>' + item.meta + '</span>' +
+          '</div>' +
+          '<div class="fp-detail-specs">' +
+            '<div class="fp-spec-box">' +
+              '<span class="fp-spec-label">' + item.spec1Label + '</span>' +
+              '<span class="fp-spec-val">' + item.spec1Val + '</span>' +
+            '</div>' +
+            '<div class="fp-spec-box">' +
+              '<span class="fp-spec-label">' + item.spec2Label + '</span>' +
+              '<span class="fp-spec-val">' + item.spec2Val + '</span>' +
+            '</div>' +
+          '</div>' +
+          '<div class="bz-turns">' + turnsHtml + '</div>'
+        );
+      }
+
+      function resetOptBar(item) {
+        if (!optStatus || !optBtn) return;
+        optStatus.setAttribute('data-opt-status', 'idle');
+        optStatus.textContent = item ? ('Ready to verify ' + item.name) : 'Select a workflow to verify';
+        optBtn.disabled = !item;
+      }
+
+      function selectItem(id, useSkeleton) {
+        var item = WORKFLOWS[id];
+        if (!item) return;
+        activeId = id;
+        tableBody.querySelectorAll('tr[data-id]').forEach(function (tr) {
+          tr.classList.toggle('is-active', tr.getAttribute('data-id') === id);
+        });
+        resetOptBar(item);
+
+        if (useSkeleton && window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(detailBody, function () {
+            return buildDetailHTML(item);
+          }, 180);
+        } else {
+          detailBody.innerHTML = buildDetailHTML(item);
+        }
+      }
+
+      function resetWorkbench() {
+        activeFilter = 'all';
+        activeQuery = '';
+        if (searchInput) searchInput.value = '';
+        filterBtns.forEach(function (b) {
+          var isAll = b.getAttribute('data-filter') === 'all';
+          b.classList.toggle('is-active', isAll);
+          b.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        applyFilters(true);
+      }
+
+      function applyFilters(useSkeleton) {
+        var q = activeQuery.trim().toLowerCase();
+        var visibleIds = [];
+
+        tableBody.querySelectorAll('tr[data-id]').forEach(function (tr) {
+          var id = tr.getAttribute('data-id');
+          var item = WORKFLOWS[id];
+          var matchCat = activeFilter === 'all' || item.cat === activeFilter;
+          var haystack = (item.name + ' ' + item.catLabel + ' ' + item.spec1Val + ' ' + item.spec2Val + ' ' + item.keywords).toLowerCase();
+          var matchQuery = !q || haystack.indexOf(q) !== -1;
+          var show = matchCat && matchQuery;
+          tr.style.display = show ? '' : 'none';
+          if (show) visibleIds.push(id);
+        });
+
+        var existingEmpty = tableBody.querySelector('.fp-empty-row');
+        if (existingEmpty) existingEmpty.remove();
+
+        if (visibleIds.length === 0) {
+          var emptyRow = document.createElement('tr');
+          emptyRow.className = 'fp-empty-row';
+          emptyRow.innerHTML = '<td colspan="4">No matching fashion PWA traces found.</td>';
+          tableBody.appendChild(emptyRow);
+          activeId = null;
+          resetOptBar(null);
+
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            var renderEmpty = function () {
+              window.ProjectHome.renderEmptyState(detailBody, {
+                title: 'No matching workflow traces',
+                message: 'No storefront speed, Razorpay UPI, WhatsApp, or Tally ERP traces match your filter or search query.',
+                actionLabel: 'Reset filters',
+                onReset: resetWorkbench
+              });
+            };
+            if (useSkeleton && typeof window.ProjectHome.renderSkeletonHTML === 'function') {
+              detailBody.innerHTML = window.ProjectHome.renderSkeletonHTML(2);
+              window.clearTimeout(detailBody._phTimer);
+              detailBody._phTimer = window.setTimeout(renderEmpty, 160);
+            } else {
+              renderEmpty();
+            }
+          }
+          return;
+        }
+
+        var nextId = visibleIds.indexOf(activeId) !== -1 ? activeId : visibleIds[0];
+        selectItem(nextId, useSkeleton);
+      }
+
+      tableBody.addEventListener('click', function (e) {
+        var row = e.target.closest('tr[data-id]');
+        if (!row) return;
+        selectItem(row.getAttribute('data-id'), true);
+      });
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          applyFilters(true);
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          activeQuery = searchInput.value || '';
+          window.clearTimeout(searchTimer);
+          searchTimer = window.setTimeout(function () {
+            applyFilters(true);
+          }, 140);
+        });
+      }
+
+      if (optBtn) {
+        optBtn.addEventListener('click', function () {
+          var item = activeId ? WORKFLOWS[activeId] : null;
+          if (!item || !window.ProjectHome || typeof window.ProjectHome.optimisticAction !== 'function') return;
+          window.ProjectHome.optimisticAction(
+            optBtn,
+            optStatus,
+            item.optPending,
+            item.optConfirmed
+          );
+        });
+      }
+    })();
+  </script>
+</body>
 </html>

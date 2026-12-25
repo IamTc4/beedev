@@ -13,36 +13,221 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AI Traffic Signal System: Adaptive Smart City IoT | DeveloperBee</title>
-<meta content="Case study of our adaptive AI Traffic Signal controller using YOLOv8, OpenCV ROI lane masking, and Raspberry Pi GPIO with watchdog fail-safe fallback." name="description"/>
+<title>AI Adaptive Traffic Signal System</title>
+<meta content="AI adaptive traffic signal system for computer vision traffic control in India. Real-time vehicle density AI using YOLOv8, OpenCV 4-lane ROI masking, and." name="description"/>
+<meta content="AI adaptive traffic signal system, computer vision traffic control India, smart city edge IoT traffic, real-time vehicle density AI, YOLOv8 traffic controller, Raspberry Pi GPIO traffic signal" name="keywords"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-19T10:00:00+05:30" property="article:published_time"/>
+<meta content="2026-12-25T17:24:22+05:30" property="article:modified_time"/>
+<meta content="website" property="og:type"/>
+<meta content="https://developerbee.online/projects/ai-traffic-signal" property="og:url"/>
+<meta content="AI Adaptive Traffic Signal System | Computer Vision Traffic Control India" property="og:title"/>
+<meta content="Real-time vehicle density AI on the edge: YOLOv8 mixed-traffic detection, OpenCV 4-lane ROI masking, and Raspberry Pi GPIO phase control with hardware watchdog failover." name="og:description"/>
+<meta content="https://developerbee.online/static/traffic.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AI Adaptive Traffic Signal System | Computer Vision Traffic Control India" name="twitter:title"/>
+<meta content="Real-time vehicle density AI on the edge: YOLOv8 mixed-traffic detection, OpenCV 4-lane ROI masking, and Raspberry Pi GPIO phase control with hardware watchdog failover." name="twitter:description"/>
+<meta content="https://developerbee.online/static/traffic.webp" name="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <link href="https://developerbee.online/projects/ai-traffic-signal" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
+<link href="https://developerbee.online/projects/ai-traffic-signal.md" rel="alternate" type="text/markdown"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
-<link href="../static/page-bizbot.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<link href="../static/products/ai-traffic-signal.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Article",
-      "headline": "AI Traffic Signal System — Adaptive Smart City IoT",
-      "description": "Edge-deployed YOLOv8 + OpenCV adaptive traffic signal controller with Raspberry Pi GPIO watchdog failover.",
+      "@type": "Organization",
+      "@id": "https://developerbee.online/#organization",
+      "name": "DeveloperBee",
+      "url": "https://developerbee.online/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://developerbee.online/static/Design.webp"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dynasty Business Park, Andheri East",
+        "addressLocality": "Mumbai",
+        "addressRegion": "MH",
+        "postalCode": "400059",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-7021975373",
+        "email": "hello@developerbee.online",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://developerbee.online/#author",
+      "name": "Sharvil More",
+      "jobTitle": "Founder & Systems Architect",
+      "url": "https://developerbee.online/sharvil",
+      "worksFor": {
+        "@id": "https://developerbee.online/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/ai-traffic-signal#software",
+      "name": "AI Adaptive Traffic Signal System",
+      "alternateName": "Smart-City Edge Computer Vision Traffic Controller",
       "url": "https://developerbee.online/projects/ai-traffic-signal",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Smart City Edge IoT & Computer Vision Traffic Control",
+      "operatingSystem": "Linux, Raspberry Pi OS (ARM64), Edge AI Gateways",
+      "softwareVersion": "2.1.0-edge",
+      "description": "Edge-deployed AI adaptive traffic signal controller using YOLOv8 mixed-traffic detection, OpenCV 4-lane perspective ROI masking, and Raspberry Pi GPIO relay actuation with deterministic watchdog fail-safe fallback and zero cloud GPU dependency.",
+      "featureList": [
+        "YOLOv8 mixed Indian traffic detection (two-wheelers, auto-rickshaws, cars, heavy vehicles)",
+        "4-lane OpenCV perspective ROI polygon masking isolating approach queues",
+        "Weighted Passenger Car Unit (PCU) density scoring and dynamic green extension",
+        "Hardware-locked amber and all-red clearance intervals via Raspberry Pi GPIO",
+        "Deterministic watchdog failover reverting immediately to fixed-timer cycles on camera or inference stall"
+      ],
+      "screenshot": "https://developerbee.online/static/traffic.webp",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-19",
-      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
-      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+      "dateModified": "2026-12-25",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://developerbee.online/#author"
+      },
+      "publisher": {
+        "@id": "https://developerbee.online/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://cal.com/developerbee/30min",
+        "priceCurrency": "INR",
+        "description": "Fixed-milestone campus or smart city junction pilot with full edge repository handover"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".bz-hero-lead",
+          ".ats-geo-copy",
+          "#bench-heading",
+          "#workbench-heading"
+        ]
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://developerbee.online/projects/ai-traffic-signal#howto",
+      "name": "How to Deploy & Use AI Adaptive Traffic Signal in 4 Steps",
+      "description": "Calibrate 4-lane OpenCV ROI polygons, configure mixed-traffic YOLOv8 weights, enforce green/amber bounds, and arm the Raspberry Pi GPIO watchdog.",
+      "totalTime": "PT25M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Calibrate 4-Lane OpenCV ROI Polygons",
+          "text": "Define perspective Region of Interest polygons per junction camera feed so detection counts incoming approach lanes while ignoring sidewalks and opposing traffic."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Configure Mixed-Traffic YOLOv8 Weights",
+          "text": "Run local YOLOv8 inference with weighted PCU multipliers for two-wheelers, auto-rickshaws, passenger cars, and buses or trucks directly on the edge node."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Set Adaptive Green Bounds & Clearance Locks",
+          "text": "Bind min/max green ceilings (15s to 60s) and non-skippable amber plus all-red clearance timers so no approach starves or transitions unsafely."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Arm Raspberry Pi GPIO Watchdog & Failover",
+          "text": "Enable the hardware heartbeat service so any RTSP frame drop or inference stall reverts the signal cabinet cleanly to deterministic fixed-timer operation."
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://developerbee.online/portfolio" },
-        { "@type": "ListItem", "position": 3, "name": "AI Traffic Signal", "item": "https://developerbee.online/projects/ai-traffic-signal" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://developerbee.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://developerbee.online/portfolio"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Traffic Signal",
+          "item": "https://developerbee.online/projects/ai-traffic-signal"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "name": "AI Adaptive Traffic Signal Architecture, Fail-Safe & Smart City Deployment FAQ",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens if an intersection camera feed drops or edge inference stalls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dedicated hardware-linked watchdog monitors inference heartbeats continuously. If an RTSP stream disconnects or frame latency exceeds threshold, the Raspberry Pi GPIO controller reverts deterministically to a standard fixed-timer cycle without locking or skipping clearance intervals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the AI traffic signal system require cloud GPU servers or continuous internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Zero video frames leave the junction. YOLOv8 detection, OpenCV ROI masking, and phase timing decisions execute locally on the edge node, eliminating cloud bandwidth costs and internet outage risks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does it handle mixed Indian traffic like two-wheelers and auto-rickshaws?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instead of raw vehicle counts that treat a motorbike identically to a bus, the controller applies weighted Passenger Car Unit (PCU) density scores across two-wheelers, auto-rickshaws, cars, and heavy commercial vehicles within each perspective ROI polygon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the AI skip amber or all-red clearance phases during heavy congestion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never. Minimum green floors, maximum green ceilings, amber transitions, and all-red clearance intervals are enforced in deterministic controller code outside the vision loop and cannot be overridden by vehicle density scores."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is this AI adaptive traffic controller deployed or piloted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is engineered for private tech-park campuses, industrial townships, and Smart City intersection pilots across Mumbai, Pune, and Indian municipal corridors, with full code and calibration tooling handed over to the operations team."
+          }
+        }
       ]
     }
   ]
-}</script>
+}
+</script>
 </head>
 <body class="bz-body">
   <header class="bz-nav">
@@ -52,18 +237,19 @@
         <span>DeveloperBee</span>
       </a>
       <nav class="bz-nav-links" aria-label="Primary">
-        <a href="/#live-launches">Featured Builds</a>
-        <a href="/services/">Services</a>
+        <a href="#ui-stage">Telemetry Stage</a>
+        <a href="#deploy-guide">4-Step Setup</a>
+        <a href="#workbench">Phase Workbench</a>
+        <a href="#roi-estimator">Impact Estimator</a>
         <a href="/portfolio">Portfolio</a>
-        <a href="/pricing">Pricing</a>
-        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
       </nav>
     </div>
   </header>
 
-  <main class="bz-main" id="main-content">
-    <section class="bz-hero">
-      <div class="bz-hero-copy">
+  <main role="main" class="bz-main" id="main-content">
+    <section class="ats-hero" aria-labelledby="hero-heading">
+      <div class="ats-hero-copy">
         <nav class="bz-crumbs" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span aria-hidden="true">/</span>
@@ -71,21 +257,66 @@
           <span aria-hidden="true">/</span>
           <span aria-current="page">AI Traffic Signal</span>
         </nav>
-        <h1>Adaptive signal timing built for mixed Indian traffic, right on the edge</h1>
-        <p class="bz-hero-lead">Counts two-wheelers, autos, cars, and heavy vehicles per approach lane with YOLOv8 and adjusts Raspberry Pi GPIO green phases inside strict hardware safety bounds.</p>
+
+        <div class="ats-eyebrow">
+          <span class="ats-eyebrow-lights" aria-hidden="true">
+            <span class="ats-light ats-light--green"></span>
+            <span class="ats-light ats-light--amber"></span>
+          </span>
+          <span>Smart City Edge IoT · YOLOv8 + OpenCV + RPi GPIO</span>
+        </div>
+
+        <h1 id="hero-heading">AI adaptive traffic signal control built for mixed Indian traffic—right on the edge</h1>
+        <p class="bz-hero-lead">Real-time vehicle density AI counts two-wheelers, autos, cars, and heavy vehicles per OpenCV lane ROI and tunes Raspberry Pi GPIO green phases inside deterministic hardware safety bounds.</p>
+
+        <div class="ats-metric-chips" aria-label="Adaptive signal benchmarks and edge constraints">
+          <div class="ats-metric-chip">
+            <span class="ats-metric-val">15–20%</span>
+            <span class="ats-metric-lbl">ATCS wait-time drop on Indian arterials</span>
+          </div>
+          <div class="ats-metric-chip ats-metric-chip--amber">
+            <span class="ats-metric-val">4-Lane ROI</span>
+            <span class="ats-metric-lbl">Perspective OpenCV masking</span>
+          </div>
+          <div class="ats-metric-chip">
+            <span class="ats-metric-val">0 Cloud</span>
+            <span class="ats-metric-lbl">Frames stay on edge device</span>
+          </div>
+        </div>
+
         <div class="bz-hero-actions">
-          <a class="bz-btn-primary" href="#phase-sim">Test phase simulator</a>
-          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Discuss a pilot</a>
+          <a class="bz-btn-primary" href="#deploy-guide">Try Interactive Guide</a>
+          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
+        </div>
+
+        <div class="ats-hero-sublink">
+          Scoping a campus or municipal pilot? <a href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20to%20scope%20the%20AI%20Adaptive%20Traffic%20Signal%20system%20for%20our%20intersections." target="_blank" rel="noopener">WhatsApp +91 7021975373</a> · <a href="#workbench">Test Phase Workbench</a>
         </div>
       </div>
 
-      <figure class="bz-hero-media">
-        <img src="../static/traffic.webp" alt="AI Traffic Signal adaptive intersection controller preview" width="1200" height="750" fetchpriority="high"/>
-        <figcaption>OpenCV lane ROI polygons and local GPIO controller with zero dependency on cloud GPU uptime.</figcaption>
-      </figure>
+      <div class="ats-screen-frame">
+        <div class="ats-screen-bar">
+          <span class="ats-screen-id">
+            <span class="ats-led" aria-hidden="true"></span>
+            <span>junction-mum-04 · Edge RPi GPIO</span>
+          </span>
+          <div class="ats-screen-tags">
+            <span class="ats-tag-pill ats-tag-pill--green">YOLOv8 EDGE</span>
+            <span class="ats-tag-pill">4-LANE ROI</span>
+            <span class="ats-tag-pill ats-tag-pill--amber">WATCHDOG: ARMED</span>
+          </div>
+        </div>
+        <figure class="bz-hero-media">
+          <img src="../static/traffic.webp" alt="AI adaptive traffic signal intersection detection screen with OpenCV lane ROI polygons and vehicle bounding boxes" width="1200" height="800" fetchpriority="high"/>
+        </figure>
+        <div class="ats-screen-foot">
+          <span>OpenCV ROI → Weighted PCU → GPIO Phase</span>
+          <span>Failover: <strong>Fixed-Timer Armed</strong></span>
+        </div>
+      </div>
     </section>
 
-    <section class="bz-stats-strip" aria-label="System specifications">
+    <section class="bz-stats-strip" aria-label="Edge controller specifications">
       <div class="bz-stat-item">
         <span class="bz-stat-num">Raspberry Pi</span>
         <span class="bz-stat-lbl">Local GPIO edge controller</span>
@@ -104,10 +335,218 @@
       </div>
     </section>
 
-    <section class="bz-section" id="phase-sim" aria-labelledby="sim-heading">
+    <section class="bz-section" aria-labelledby="geo-heading">
+      <div class="ats-geo-card">
+        <div class="ats-geo-head">
+          <h2 id="geo-heading">What is AI Adaptive Traffic Signal &amp; Who Uses It?</h2>
+          <span class="ats-geo-badge">Edge Computer Vision · Smart City IoT India</span>
+        </div>
+        <p class="ats-geo-copy"><strong>AI Adaptive Traffic Signal</strong> is a smart-city edge IoT traffic controller engineered for Indian municipal corridors, industrial townships, and private tech-park junctions in Mumbai and Pune. Using <strong>YOLOv8</strong> object detection and <strong>OpenCV perspective ROI masking</strong>, the controller isolates four incoming approach lanes and computes weighted Passenger Car Unit (PCU) occupancy across two-wheelers, auto-rickshaws, passenger cars, and heavy vehicles—without uploading video frames to cloud GPUs. Dynamic green durations are actuated via <strong>Raspberry Pi GPIO</strong> within locked minimum/maximum bounds, while non-skippable amber and all-red clearance intervals and an independent <strong>hardware watchdog</strong> revert cleanly to fixed timers if a camera feed drops. Across 2025–2026 deployments, Delhi ITMS and Bengaluru BATCS report <strong>15–20% wait-time reductions</strong>, NITI Aayog / ATCS studies cite up to <strong>30% peak throughput gains</strong>, and emission-aware adaptive control cuts idle <strong>CO₂ by ~18%</strong>.</p>
+      </div>
+    </section>
+
+    <section class="bz-section" id="ui-stage" aria-labelledby="stage-heading">
       <div class="bz-section-head">
-        <h2 id="sim-heading">Adaptive Intersection Phase Simulator</h2>
-        <p>Switch junction conditions to inspect allocated green duration across all four approaches.</p>
+        <h2 id="stage-heading">Interactive Edge Telemetry &amp; Signal Controller Stage</h2>
+        <p>Inspect each stage of the intersection pipeline—from local YOLOv8 mixed-traffic detection to Raspberry Pi GPIO watchdog failover.</p>
+      </div>
+
+      <div class="ats-stage-card">
+        <div class="ats-stage-tabs" role="tablist" aria-label="Traffic signal edge pipeline stages">
+          <button type="button" class="ats-stage-tab is-active" role="tab" aria-selected="true" data-stage="detect">
+            <span class="ats-stage-kicker">STAGE 01 · VISION</span>
+            <span class="ats-stage-name">YOLOv8 Mixed Traffic</span>
+          </button>
+          <button type="button" class="ats-stage-tab" role="tab" aria-selected="false" data-stage="roi">
+            <span class="ats-stage-kicker">STAGE 02 · MASKING</span>
+            <span class="ats-stage-name">OpenCV 4-Lane ROI</span>
+          </button>
+          <button type="button" class="ats-stage-tab" role="tab" aria-selected="false" data-stage="phase">
+            <span class="ats-stage-kicker">STAGE 03 · TIMING</span>
+            <span class="ats-stage-name">Adaptive Green Engine</span>
+          </button>
+          <button type="button" class="ats-stage-tab" role="tab" aria-selected="false" data-stage="watchdog">
+            <span class="ats-stage-kicker">STAGE 04 · FAIL-SAFE</span>
+            <span class="ats-stage-name">GPIO Watchdog Lock</span>
+          </button>
+        </div>
+
+        <div class="ats-stage-body" id="atsStageBody" aria-live="polite">
+          <div class="ats-stage-copy">
+            <h3>1. YOLOv8 Mixed Traffic · Weighted PCU Density</h3>
+            <p>Classifies two-wheelers, auto-rickshaws, cars, and buses/trucks locally on the edge node, converting raw object counts into calibrated road-space occupancy.</p>
+            <ul class="ats-stage-checks">
+              <li>Weights heavy vehicles (2.8x) and autos (0.8x) vs. two-wheelers (0.5x)</li>
+              <li>Handles monsoon glare, dust, and dense two-wheeler filtering at stop lines</li>
+              <li>Zero cloud video egress—only compact JSON lane counts leave the node</li>
+            </ul>
+          </div>
+          <div class="ats-stage-console">
+            <div class="ats-console-bar">
+              <span>yolov8-edge-frame.json</span>
+              <span class="ats-console-badge">LOCAL INFERENCE · 0 CLOUD</span>
+            </div>
+            <pre class="ats-console-pre">{
+  "junction_id": "junction-mum-04",
+  "approach": "north_bound",
+  "counts": { "two_wheeler": 18, "auto": 7, "car": 11, "heavy": 3 },
+  "weighted_pcu_score": 34.0,
+  "queue_occupancy_pct": 86,
+  "frames_uploaded_to_cloud": 0
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" id="deploy-guide" aria-labelledby="guide-heading">
+      <div class="bz-section-head">
+        <h2 id="guide-heading">How to Deploy &amp; Use AI Traffic Signal in 4 Steps</h2>
+        <p>Select any step to preview the edge configuration, copy the deployment snippet, and verify the hardware safety outcome.</p>
+      </div>
+
+      <div class="ats-guide-grid">
+        <div class="ats-step-list" role="tablist" aria-label="4-step deployment guide">
+          <button type="button" class="ats-step-card is-active" data-step="0" aria-selected="true">
+            <span class="ats-step-num">01</span>
+            <span>
+              <span class="ats-step-title">Calibrate 4-Lane OpenCV ROI Polygons</span>
+              <span class="ats-step-sub">Isolate incoming approaches &amp; exclude sidewalks</span>
+            </span>
+          </button>
+          <button type="button" class="ats-step-card" data-step="1" aria-selected="false">
+            <span class="ats-step-num">02</span>
+            <span>
+              <span class="ats-step-title">Configure Mixed-Traffic YOLOv8 Weights</span>
+              <span class="ats-step-sub">Score two-wheelers, autos, cars &amp; buses locally</span>
+            </span>
+          </button>
+          <button type="button" class="ats-step-card" data-step="2" aria-selected="false">
+            <span class="ats-step-num">03</span>
+            <span>
+              <span class="ats-step-title">Set Adaptive Green Bounds &amp; Clearance</span>
+              <span class="ats-step-sub">Lock min/max green &amp; non-skippable amber</span>
+            </span>
+          </button>
+          <button type="button" class="ats-step-card" data-step="3" aria-selected="false">
+            <span class="ats-step-num">04</span>
+            <span>
+              <span class="ats-step-title">Arm Raspberry Pi GPIO Watchdog</span>
+              <span class="ats-step-sub">Verify instant fixed-timer fallback on camera drop</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="ats-guide-preview" aria-live="polite">
+          <div class="ats-guide-stage-inner" id="guideStageBody">
+            <div class="ats-guide-stage-head">
+              <h3>Step 1: Calibrate 4-Lane OpenCV ROI Polygons</h3>
+              <span class="ats-guide-tag">roi-polygons.json</span>
+            </div>
+            <p>Map normalized perspective polygons for North, South, East, and West approach feeds so pedestrians on footpaths and cross-street queues never inflate lane density.</p>
+            <pre class="ats-snippet-box" id="guideSnippet">{
+  "junction": "junction-mum-04",
+  "lanes": {
+    "north": [[210, 410], [490, 410], [640, 760], [110, 760]],
+    "east":  [[680, 390], [980, 405], [1120, 740], [710, 740]]
+  },
+  "exclude_sidewalks": true
+}</pre>
+            <div class="ats-outcome-pill">Expected Outcome: 4 isolated approach masks active; sidewalk pedestrians and opposite-lane queues filtered out prior to inference.</div>
+          </div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="guideCopyStatus" data-opt-status="idle">Ready · Copy snippet to inspect or deploy</span>
+            <button type="button" class="ph-opt-btn" id="guideCopyBtn">Copy snippet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="bench-heading">
+      <div class="bz-section-head">
+        <h2 id="bench-heading">Why adaptive edge traffic control outperforms fixed timers</h2>
+        <p>Published Indian Smart City ATCS and global intelligent transportation benchmarks (2025–2026)</p>
+      </div>
+
+      <div class="bz-data-layout">
+        <div class="bz-chart-surface">
+          <h3 class="bz-chart-title">AI adaptive traffic signal performance benchmarks</h3>
+          <p class="bz-chart-sub">Industry consensus, arterial throughput gains, corridor delay cuts, and idle emissions reduction (%)</p>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing 94 percent transportation professional AI adoption expectation, 30 percent peak throughput gain, 15 to 20 percent wait-time cut on Indian corridors, and 18 percent idle CO2 emissions reduction">
+            <line x1="175" y1="20" x2="520" y2="20" stroke="var(--ats-line)" stroke-width="1"/>
+            <line x1="175" y1="185" x2="520" y2="185" stroke="var(--ats-line-strong)" stroke-width="1"/>
+            <line x1="261" y1="20" x2="261" y2="185" stroke="var(--ats-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="347" y1="20" x2="347" y2="185" stroke="var(--ats-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="433" y1="20" x2="433" y2="185" stroke="var(--ats-line)" stroke-width="1" stroke-dasharray="3 3"/>
+            <line x1="520" y1="20" x2="520" y2="185" stroke="var(--ats-line)" stroke-width="1" stroke-dasharray="3 3"/>
+
+            <text x="163" y="48" text-anchor="end" fill="var(--ats-text)" font-family="Space Grotesk, sans-serif" font-size="13">AI timing outlook</text>
+            <rect x="175" y="34" width="324" height="20" rx="4" fill="var(--ats-green)"/>
+            <text x="506" y="49" fill="var(--ats-text)" font-family="JetBrains Mono, monospace" font-size="12">94%</text>
+
+            <text x="163" y="88" text-anchor="end" fill="var(--ats-text-2)" font-family="Space Grotesk, sans-serif" font-size="13">Peak throughput</text>
+            <rect x="175" y="74" width="104" height="20" rx="4" fill="var(--ats-amber)"/>
+            <text x="287" y="89" fill="var(--ats-text)" font-family="JetBrains Mono, monospace" font-size="12">+30%</text>
+
+            <text x="163" y="128" text-anchor="end" fill="var(--ats-text-2)" font-family="Space Grotesk, sans-serif" font-size="13">Wait-time drop</text>
+            <rect x="175" y="114" width="69" height="20" rx="4" fill="var(--ats-cyan)"/>
+            <text x="252" y="129" fill="var(--ats-text)" font-family="JetBrains Mono, monospace" font-size="12">15–20%</text>
+
+            <text x="163" y="168" text-anchor="end" fill="var(--ats-text-2)" font-family="Space Grotesk, sans-serif" font-size="13">Idle CO₂ cut</text>
+            <rect x="175" y="154" width="62" height="20" rx="4" fill="var(--ats-raised-hover)"/>
+            <text x="245" y="169" fill="var(--ats-text-2)" font-family="JetBrains Mono, monospace" font-size="12">~18%</text>
+
+            <text x="175" y="205" text-anchor="middle" fill="var(--ats-text-3)" font-family="JetBrains Mono, monospace" font-size="11">0%</text>
+            <text x="261" y="205" text-anchor="middle" fill="var(--ats-text-3)" font-family="JetBrains Mono, monospace" font-size="11">25%</text>
+            <text x="347" y="205" text-anchor="middle" fill="var(--ats-text-3)" font-family="JetBrains Mono, monospace" font-size="11">50%</text>
+            <text x="433" y="205" text-anchor="middle" fill="var(--ats-text-3)" font-family="JetBrains Mono, monospace" font-size="11">75%</text>
+            <text x="520" y="205" text-anchor="middle" fill="var(--ats-text-3)" font-family="JetBrains Mono, monospace" font-size="11">100%</text>
+          </svg>
+          <p class="bz-source">Sources: 2026 Transportation Professional Survey (94% expect AI signal timing dominance), NITI Aayog / ATCS urban mobility benchmarks (up to 30% peak throughput gain), Delhi ITMS &amp; Bengaluru BATCS corridor reports (15–20% wait-time reduction), and CEUR-WS emission-aware signal control studies (~18% idle CO₂ drop).</p>
+        </div>
+
+        <ul class="bz-metric-list">
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Indian metro ATCS</span>
+              <span class="bz-metric-val">15–20% cut</span>
+            </div>
+            <span class="bz-metric-desc">Delhi ITMS (1,000+ junctions), Bengaluru BATCS, and Ahmedabad ATCS target 15–20% lower arterial queue waiting times.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Security concern</span>
+              <span class="bz-metric-val">85% engineers</span>
+            </div>
+            <span class="bz-metric-desc">Over 85% of traffic engineers cite remote-cloud hacking risk—solved here by keeping camera inference and GPIO offline on the edge.</span>
+          </li>
+          <li>
+            <div class="bz-metric-row">
+              <span class="bz-metric-name">Clearance safety</span>
+              <span class="bz-metric-val">Locked bounds</span>
+            </div>
+            <span class="bz-metric-desc">Minimum green, maximum green ceiling, amber phase, and all-red clearance timers are enforced deterministically outside AI inference.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bz-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="bz-section-head">
+        <h2 id="workbench-heading">Adaptive Intersection Phase Workbench</h2>
+        <p>Filter live junction conditions or search by approach load to inspect real-time green allocations and watchdog transitions.</p>
+      </div>
+
+      <div class="ph-controls-bar" role="region" aria-label="Filter intersection scenarios">
+        <div class="ph-filter-group" role="group" aria-label="Controller mode filter">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all">All conditions</button>
+          <button type="button" class="ph-pill-btn" data-filter="adaptive">Adaptive</button>
+          <button type="button" class="ph-pill-btn" data-filter="nominal">Nominal</button>
+          <button type="button" class="ph-pill-btn" data-filter="failover">Failover</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" class="ph-search-input" id="wbSearch" placeholder="Search condition, lane, or mode..." aria-label="Search traffic signal conditions"/>
+        </div>
       </div>
 
       <div class="bz-workbench">
@@ -115,92 +554,220 @@
           <table class="bz-table">
             <thead>
               <tr>
-                <th>Condition</th>
-                <th>Load</th>
-                <th>Mode</th>
-                <th></th>
+                <th scope="col">Condition</th>
+                <th scope="col">Load Profile</th>
+                <th scope="col">Mode</th>
+                <th scope="col">Inspect</th>
               </tr>
             </thead>
-            <tbody>
-              <tr class="is-active" onclick="selectTraffic('peak', this)">
+            <tbody id="wbTableBody">
+              <tr class="is-active" data-id="peak">
                 <td>Peak Hour Queue</td>
-                <td class="bz-mono">North heavy</td>
-                <td><span class="bz-outcome-drop">Adaptive</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectTraffic('peak', this.closest('tr'))">Run</button></td>
+                <td class="bz-mono">North heavy (34 PCU)</td>
+                <td><span class="bz-outcome-accent">Adaptive</span></td>
+                <td><button type="button" class="bz-row-btn">Run</button></td>
               </tr>
-              <tr onclick="selectTraffic('balanced', this)">
+              <tr data-id="balanced">
                 <td>Balanced Flow</td>
-                <td class="bz-mono">Even 4-way</td>
+                <td class="bz-mono">Even 4-way (14 PCU)</td>
                 <td><span class="bz-outcome-good">Nominal</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectTraffic('balanced', this.closest('tr'))">Run</button></td>
+                <td><button type="button" class="bz-row-btn">Run</button></td>
               </tr>
-              <tr onclick="selectTraffic('fault', this)">
+              <tr data-id="ambulance">
+                <td>Emergency Corridor</td>
+                <td class="bz-mono">West ambulance siren/CV</td>
+                <td><span class="bz-outcome-accent">Adaptive</span></td>
+                <td><button type="button" class="bz-row-btn">Run</button></td>
+              </tr>
+              <tr data-id="school">
+                <td>School Zone VRU</td>
+                <td class="bz-mono">Pedestrian surge</td>
+                <td><span class="bz-outcome-good">Nominal</span></td>
+                <td><button type="button" class="bz-row-btn">Run</button></td>
+              </tr>
+              <tr data-id="fault">
                 <td>Camera Fault Test</td>
-                <td class="bz-mono">Feed dropped</td>
-                <td><span class="bz-outcome-accent">Failover</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectTraffic('fault', this.closest('tr'))">Run</button></td>
+                <td class="bz-mono">RTSP feed dropped</td>
+                <td><span class="bz-outcome-drop">Failover</span></td>
+                <td><button type="button" class="bz-row-btn">Run</button></td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div class="bz-transcript-pane" aria-live="polite">
-          <div class="bz-transcript-head">
-            <strong id="tTitle">Dynamic green extension</strong>
-            <span id="tMeta">Bounds locked · amber safe</span>
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div class="ats-detail-wrap" id="wbDetailBody">
+            <div class="bz-transcript-head">
+              <strong>Dynamic green extension · North heavy</strong>
+              <span>Bounds locked · amber safe</span>
+            </div>
+            <div class="ats-phase-bars" aria-label="4-lane green phase duration allocation">
+              <div class="ats-phase-row">
+                <span class="ats-phase-lane">North</span>
+                <div class="ats-phase-track"><div class="ats-phase-fill ats-phase-fill--amber" style="transform: scaleX(0.9)"></div></div>
+                <span class="ats-phase-sec">54s</span>
+              </div>
+              <div class="ats-phase-row">
+                <span class="ats-phase-lane">South</span>
+                <div class="ats-phase-track"><div class="ats-phase-fill ats-phase-fill--cyan" style="transform: scaleX(0.55)"></div></div>
+                <span class="ats-phase-sec">33s</span>
+              </div>
+              <div class="ats-phase-row">
+                <span class="ats-phase-lane">West</span>
+                <div class="ats-phase-track"><div class="ats-phase-fill ats-phase-fill--cyan" style="transform: scaleX(0.45)"></div></div>
+                <span class="ats-phase-sec">27s</span>
+              </div>
+              <div class="ats-phase-row">
+                <span class="ats-phase-lane">East</span>
+                <div class="ats-phase-track"><div class="ats-phase-fill ats-phase-fill--cyan" style="transform: scaleX(0.27)"></div></div>
+                <span class="ats-phase-sec">16s</span>
+              </div>
+            </div>
+            <div class="bz-turns">
+              <div class="bz-turn">
+                <span class="bz-turn-who bz-turn-who--bot">1. OpenCV ROI + YOLOv8 Density Read</span>
+                <p>North approach recorded 86% ROI occupancy (18 two-wheelers, 7 autos, 11 cars, 3 buses); East approach held only 4 vehicles.</p>
+              </div>
+              <div class="bz-turn">
+                <span class="bz-turn-who">2. Deterministic Bounds &amp; GPIO Actuation</span>
+                <p>Extended North green phase to 54s (60s ceiling) while trimming East to its 16s floor. 3s amber and 2s all-red clearance intervals remain non-skippable.</p>
+              </div>
+            </div>
+            <pre class="ats-payload">{"junction":"junction-mum-04","mode":"adaptive","phases_sec":{"N":54,"S":33,"W":27,"E":16},"amber_lock_sec":3,"watchdog":"healthy"}</pre>
           </div>
-          <svg id="tChart" class="bz-svg-chart" viewBox="0 0 420 156" role="img" aria-label="Lane green phase duration bar chart">
-            <text x="58" y="30" text-anchor="end" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">North</text>
-            <rect id="barN" x="70" y="17" width="270" height="16" rx="3" fill="#e5a93b"/>
-            <text id="lblN" x="348" y="30" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">54s</text>
 
-            <text x="58" y="66" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Mono, monospace" font-size="12">South</text>
-            <rect id="barS" x="70" y="53" width="165" height="16" rx="3" fill="#5ff7ff"/>
-            <text id="lblS" x="243" y="66" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">33s</text>
-
-            <text x="58" y="102" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Mono, monospace" font-size="12">West</text>
-            <rect id="barW" x="70" y="89" width="135" height="16" rx="3" fill="#5ff7ff"/>
-            <text id="lblW" x="213" y="102" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">27s</text>
-
-            <text x="58" y="138" text-anchor="end" fill="#a1a1a6" font-family="IBM Plex Mono, monospace" font-size="12">East</text>
-            <rect id="barE" x="70" y="125" width="80" height="16" rx="3" fill="#5ff7ff"/>
-            <text id="lblE" x="158" y="138" fill="#ededed" font-family="IBM Plex Mono, monospace" font-size="12">16s</text>
-          </svg>
-          <p id="tNote" class="bz-pane-note">Extends North green phase up to the safety ceiling while trimming the low-density East phase. Amber and all-red clearance intervals cannot be skipped.</p>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="wbOptStatus" data-opt-status="idle">Ready · GPIO phase schedule staged</span>
+            <button type="button" class="ph-opt-btn" id="wbOptBtn">Simulate GPIO dispatch</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="bz-section">
+    <section class="bz-section" id="roi-estimator" aria-labelledby="roi-heading">
       <div class="bz-section-head">
-        <h2>Pipeline architecture</h2>
+        <h2 id="roi-heading">Corridor Congestion &amp; Idle-Fuel Impact Estimator</h2>
+        <p>Model commuter delay and fuel-idle savings using the conservative 18% arterial wait-time reduction benchmark (15–20% Indian ATCS range).</p>
+      </div>
+
+      <div class="ats-roi-card">
+        <div class="ats-roi-inputs">
+          <div class="ats-slider-group">
+            <div class="ats-slider-head">
+              <label for="roiJunctions">Signalized junctions on corridor</label>
+              <span class="ats-slider-val" id="roiJunctionsVal">8 junctions</span>
+            </div>
+            <input class="ats-range" id="roiJunctions" type="range" min="2" max="40" step="1" value="8"/>
+          </div>
+
+          <div class="ats-slider-group">
+            <div class="ats-slider-head">
+              <label for="roiVehicles">Daily vehicles per junction</label>
+              <span class="ats-slider-val" id="roiVehiclesVal">25,000 / day</span>
+            </div>
+            <input class="ats-range" id="roiVehicles" type="range" min="5000" max="80000" step="1000" value="25000"/>
+          </div>
+
+          <div class="ats-slider-group">
+            <div class="ats-slider-head">
+              <label for="roiWaitSec">Average fixed-timer wait per junction</label>
+              <span class="ats-slider-val" id="roiWaitSecVal">65 sec</span>
+            </div>
+            <input class="ats-range" id="roiWaitSec" type="range" min="35" max="120" step="5" value="65"/>
+          </div>
+        </div>
+
+        <div class="ats-roi-output" aria-live="polite">
+          <div class="ats-roi-kpis">
+            <div class="ats-roi-kpi">
+              <span class="ats-roi-kpi-val" id="roiSecSaved">11.7 sec</span>
+              <span class="ats-roi-kpi-lbl">Wait cut per junction (18%)</span>
+            </div>
+            <div class="ats-roi-kpi">
+              <span class="ats-roi-kpi-val" id="roiHoursDay">650 hrs/day</span>
+              <span class="ats-roi-kpi-lbl">Commuter time saved corridor-wide</span>
+            </div>
+            <div class="ats-roi-kpi">
+              <span class="ats-roi-kpi-val ats-roi-kpi-val--amber" id="roiFuelMonth">11,700 L/mo</span>
+              <span class="ats-roi-kpi-lbl">Est. idling fuel saved (~0.6 L/hr)</span>
+            </div>
+            <div class="ats-roi-kpi">
+              <span class="ats-roi-kpi-val" id="roiCo2Year">324 t/yr</span>
+              <span class="ats-roi-kpi-lbl">Estimated idle CO₂ avoided</span>
+            </div>
+          </div>
+          <p class="ats-roi-note">Illustrative corridor model based on published Indian ATCS wait-time benchmarks (15–20%); live junction throughput and queue reductions are measured on-site during your pilot.</p>
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Lock in fixed-milestone pilot sprint</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bz-section" aria-labelledby="arch-heading">
+      <div class="bz-section-head">
+        <h2 id="arch-heading">Pipeline architecture</h2>
         <p>Targeted for campus intersections and Smart City pilots across Mumbai and Pune</p>
       </div>
       <div class="bz-arch-grid">
         <div class="bz-arch-item">
+          <span class="ats-arch-kicker">MODULE 01 · VISION ROI</span>
           <h3>OpenCV ROI masking</h3>
           <p>Perspective polygons isolate each incoming approach lane and exclude sidewalks and oncoming queues.</p>
         </div>
         <div class="bz-arch-item">
+          <span class="ats-arch-kicker">MODULE 02 · PCU SCORING</span>
           <h3>Weighted vehicle count</h3>
           <p>Scores two-wheelers, autos, cars, and heavy vehicles separately for accurate queue occupancy.</p>
         </div>
         <div class="bz-arch-item">
+          <span class="ats-arch-kicker">MODULE 03 · HARDWARE FAIL-SAFE</span>
           <h3>Fail-safe GPIO watchdog</h3>
           <p>Reverts immediately to deterministic fixed timers if a camera feed drops or frame inference stalls.</p>
         </div>
       </div>
     </section>
 
+    <section class="bz-section" id="faq" aria-labelledby="faq-heading">
+      <div class="bz-section-head">
+        <h2 id="faq-heading">Architecture, Fail-Safe &amp; Smart City Deployment FAQ</h2>
+        <p>Technical answers for municipal traffic engineers, campus facility heads, and Smart City integrators.</p>
+      </div>
+
+      <div class="ats-faq-list">
+        <details class="ats-faq-item" open>
+          <summary>What happens if an intersection camera feed drops or edge inference stalls?</summary>
+          <div class="ats-faq-body">A dedicated hardware-linked watchdog monitors inference heartbeats continuously. If an RTSP stream disconnects or frame latency exceeds threshold, the Raspberry Pi GPIO controller reverts deterministically to a standard fixed-timer cycle without locking or skipping clearance intervals.</div>
+        </details>
+        <details class="ats-faq-item">
+          <summary>Does the AI traffic signal system require cloud GPU servers or continuous internet?</summary>
+          <div class="ats-faq-body">No. Zero video frames leave the junction. YOLOv8 detection, OpenCV ROI masking, and phase timing decisions execute locally on the edge node, eliminating cloud bandwidth costs and internet outage risks.</div>
+        </details>
+        <details class="ats-faq-item">
+          <summary>How does it handle mixed Indian traffic like two-wheelers and auto-rickshaws?</summary>
+          <div class="ats-faq-body">Instead of raw vehicle counts that treat a motorbike identically to a bus, the controller applies weighted Passenger Car Unit (PCU) density scores across two-wheelers, auto-rickshaws, cars, and heavy commercial vehicles within each perspective ROI polygon.</div>
+        </details>
+        <details class="ats-faq-item">
+          <summary>Can the AI skip amber or all-red clearance phases during heavy congestion?</summary>
+          <div class="ats-faq-body">Never. Minimum green floors, maximum green ceilings, amber transitions, and all-red clearance intervals are enforced in deterministic controller code outside the vision loop and cannot be overridden by vehicle density scores.</div>
+        </details>
+        <details class="ats-faq-item">
+          <summary>Where is this AI adaptive traffic controller deployed or piloted?</summary>
+          <div class="ats-faq-body">It is engineered for private tech-park campuses, industrial townships, and Smart City intersection pilots across Mumbai, Pune, and Indian municipal corridors, with full code and calibration tooling handed over to the operations team.</div>
+        </details>
+      </div>
+    </section>
+
     <section class="bz-section">
       <div class="bz-cta-band">
         <div>
-          <h2>Continue through the R&amp;D Lab</h2>
-          <p>Next build: Digital Forensics Toolkit with SHA-256 chain-of-custody ledger and brief drafting.</p>
+          <h2>Scope an edge AI traffic pilot or continue through the R&amp;D Lab</h2>
+          <p>Fixed-milestone edge hardware + computer-vision pilot with 100% repository handover. Next build: Digital Forensics Toolkit with SHA-256 chain-of-custody ledger.</p>
+          <div class="ats-cta-direct">
+            Mumbai Engineering Desk: <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · WhatsApp <a href="https://wa.me/917021975373" target="_blank" rel="noopener">+91 7021975373</a>
+          </div>
         </div>
-        <div class="bz-hero-actions" style="padding-top:0;">
-          <a class="bz-btn-primary" href="/projects/digital-forensics-toolkit">Next: Digital Forensics</a>
-          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+        <div class="bz-hero-actions">
+          <a class="bz-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-min pilot scoping</a>
+          <a class="bz-btn-secondary" href="/projects/digital-forensics-toolkit">Next: Digital Forensics</a>
         </div>
       </div>
     </section>
@@ -265,44 +832,561 @@
   </footer>
 
   <script>
-    var TRAFFIC = {
-      peak: {
-        title: "Dynamic green extension",
-        meta: "Bounds locked · amber safe",
-        bars: [["N", 54, "#e5a93b"], ["S", 33, "#5ff7ff"], ["W", 27, "#5ff7ff"], ["E", 16, "#5ff7ff"]],
-        note: "Extends North green phase up to the safety ceiling while trimming the low-density East phase. Amber and all-red clearance intervals cannot be skipped."
-      },
-      balanced: {
-        title: "Standard balanced cycle",
-        meta: "All 4 approaches nominal",
-        bars: [["N", 30, "#4cc38a"], ["S", 30, "#4cc38a"], ["W", 30, "#4cc38a"], ["E", 30, "#4cc38a"]],
-        note: "Distributes green time evenly across all lanes with deterministic amber clearance between transitions."
-      },
-      fault: {
-        title: "Watchdog safe fallback",
-        meta: "Camera interrupted · static cycle",
-        bars: [["N", 30, "#6b7280"], ["S", 30, "#6b7280"], ["W", 30, "#6b7280"], ["E", 30, "#6b7280"]],
-        note: "Inference stall detected. Raspberry Pi controller reverted automatically to a safe fixed-timer cycle with zero lockup."
+    (function () {
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
       }
-    };
-    function selectTraffic(id, row) {
-      var d = TRAFFIC[id];
-      if (!d) return;
-      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
-      if (row) row.classList.add('is-active');
-      document.getElementById('tTitle').textContent = d.title;
-      document.getElementById('tMeta').textContent = d.meta;
-      document.getElementById('tNote').textContent = d.note;
-      d.bars.forEach(function (b) {
-        var w = b[1] * 5;
-        var rect = document.getElementById('bar' + b[0]);
-        var lbl = document.getElementById('lbl' + b[0]);
-        rect.setAttribute('width', w);
-        rect.setAttribute('fill', b[2]);
-        lbl.setAttribute('x', 70 + w + 8);
-        lbl.textContent = b[1] + 's';
+
+      /* 1. Interactive Edge Telemetry & Signal Stage */
+      var STAGES = {
+        detect: {
+          title: '1. YOLOv8 Mixed Traffic · Weighted PCU Density',
+          desc: 'Classifies two-wheelers, auto-rickshaws, cars, and buses/trucks locally on the edge node, converting raw object counts into calibrated road-space occupancy.',
+          checks: [
+            'Weights heavy vehicles (2.8x) and autos (0.8x) vs. two-wheelers (0.5x)',
+            'Handles monsoon glare, dust, and dense two-wheeler filtering at stop lines',
+            'Zero cloud video egress—only compact JSON lane counts leave the node'
+          ],
+          file: 'yolov8-edge-frame.json',
+          badge: 'LOCAL INFERENCE · 0 CLOUD',
+          badgeClass: 'ats-console-badge',
+          code: '{\n  "junction_id": "junction-mum-04",\n  "approach": "north_bound",\n  "counts": { "two_wheeler": 18, "auto": 7, "car": 11, "heavy": 3 },\n  "weighted_pcu_score": 34.0,\n  "queue_occupancy_pct": 86,\n  "frames_uploaded_to_cloud": 0\n}'
+        },
+        roi: {
+          title: '2. OpenCV 4-Lane ROI · Perspective Polygon Isolation',
+          desc: 'Applies calibrated perspective polygons to each camera feed so pedestrians on footpaths and opposing exit lanes never skew approach queue counts.',
+          checks: [
+            '4 independent approach masks (North, South, East, West) in pixel space',
+            'Excludes pedestrian crossings, medians, and parked roadside clutter',
+            'Runs in <4 ms per frame before YOLOv8 bounding-box intersection'
+          ],
+          file: 'opencv-roi-mask.json',
+          badge: '4 APPROACHES ISOLATED',
+          badgeClass: 'ats-console-badge',
+          code: '{\n  "roi_filter": "perspective_polygon_v2",\n  "north_boxes_in_roi": 39,\n  "sidewalk_pedestrians_excluded": 14,\n  "opposing_exit_ignored": 12,\n  "mask_latency_ms": 3.2\n}'
+        },
+        phase: {
+          title: '3. Adaptive Green Engine · Bounded Phase Scheduler',
+          desc: 'Reallocates unused green seconds from empty side roads to congested arterials while locking minimum floor, maximum ceiling, and clearance intervals.',
+          checks: [
+            'North extended to 54s while low-density East trimmed to 16s floor',
+            'Prevents side-street starvation with hard per-cycle maximum wait caps',
+            'Amber (3s) and all-red (2s) clearance intervals are non-skippable'
+          ],
+          file: 'phase-scheduler.decision.json',
+          badge: 'BOUNDS LOCKED',
+          badgeClass: 'ats-console-badge ats-console-badge--amber',
+          code: '{\n  "cycle_id": 1094,\n  "allocated_green_sec": { "N": 54, "S": 33, "W": 27, "E": 16 },\n  "amber_clearance_sec": 3,\n  "all_red_clearance_sec": 2,\n  "starvation_guard": "active"\n}'
+        },
+        watchdog: {
+          title: '4. GPIO Watchdog Lock · Hardware Fail-Safe Fallback',
+          desc: 'Monitors RTSP frame freshness and inference heartbeats on Raspberry Pi GPIO; any stall triggers deterministic fallback to fixed-timer relays.',
+          checks: [
+            'Triggers within 1,500 ms if camera feed disconnects or inference freezes',
+            'Reverts cleanly to balanced 30s fixed-timer cycle with zero lockup',
+            'Preserves physical cabinet relay interlocks against conflicting greens'
+          ],
+          file: 'gpio-watchdog.status.json',
+          badge: 'FAIL-SAFE ARMED',
+          badgeClass: 'ats-console-badge ats-console-badge--amber',
+          code: '{\n  "watchdog_daemon": "ats-gpio-wd.service",\n  "heartbeat_timeout_ms": 1500,\n  "last_frame_age_ms": 64,\n  "fallback_mode": "fixed_timer_30s",\n  "relay_interlock": "verified_safe"\n}'
+        }
+      };
+
+      var stageTabs = document.querySelectorAll('.ats-stage-tab[data-stage]');
+      var stageBody = document.getElementById('atsStageBody');
+
+      function renderStageHTML(data) {
+        var checksHtml = data.checks.map(function (c) {
+          return '<li>' + escapeHtml(c) + '</li>';
+        }).join('');
+        return (
+          '<div class="ats-stage-copy">' +
+            '<h3>' + escapeHtml(data.title) + '</h3>' +
+            '<p>' + escapeHtml(data.desc) + '</p>' +
+            '<ul class="ats-stage-checks">' + checksHtml + '</ul>' +
+          '</div>' +
+          '<div class="ats-stage-console">' +
+            '<div class="ats-console-bar">' +
+              '<span>' + escapeHtml(data.file) + '</span>' +
+              '<span class="' + escapeHtml(data.badgeClass) + '">' + escapeHtml(data.badge) + '</span>' +
+            '</div>' +
+            '<pre class="ats-console-pre">' + escapeHtml(data.code) + '</pre>' +
+          '</div>'
+        );
+      }
+
+      stageTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-stage');
+          var data = STAGES[key];
+          if (!data || !stageBody) return;
+          stageTabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+            window.ProjectHome.withSkeleton(stageBody, function () {
+              return renderStageHTML(data);
+            }, 150);
+          } else {
+            stageBody.innerHTML = renderStageHTML(data);
+          }
+        });
       });
-    }
+
+      /* 2. Interactive 4-Step Deployment Guide */
+      var STEPS = [
+        {
+          title: 'Step 1: Calibrate 4-Lane OpenCV ROI Polygons',
+          tag: 'roi-polygons.json',
+          desc: 'Map normalized perspective polygons for North, South, East, and West approach feeds so pedestrians on footpaths and cross-street queues never inflate lane density.',
+          snippet: '{\n  "junction": "junction-mum-04",\n  "lanes": {\n    "north": [[210, 410], [490, 410], [640, 760], [110, 760]],\n    "east":  [[680, 390], [980, 405], [1120, 740], [710, 740]]\n  },\n  "exclude_sidewalks": true\n}',
+          outcome: 'Expected Outcome: 4 isolated approach masks active; sidewalk pedestrians and opposite-lane queues filtered out prior to inference.'
+        },
+        {
+          title: 'Step 2: Configure Mixed-Traffic YOLOv8 Weights',
+          tag: 'detector-config.yaml',
+          desc: 'Set local YOLOv8 edge inference parameters and Indian Passenger Car Unit (PCU) multipliers so two-wheelers, autos, cars, and buses score accurately.',
+          snippet: 'model:\n  weights: yolov8n-traffic-in.onnx\n  device: edge_cpu_npu\n  cloud_frame_egress: false\npcu_weights:\n  two_wheeler: 0.5\n  auto_rickshaw: 0.8\n  car: 1.0\n  bus_truck: 2.8',
+          outcome: 'Expected Outcome: Weighted queue density calculated locally on-device with zero frames transmitted over WAN.'
+        },
+        {
+          title: 'Step 3: Set Adaptive Green Bounds & Clearance',
+          tag: 'phase-bounds.json',
+          desc: 'Lock deterministic minimum green floors, maximum green ceilings, and non-skippable amber and all-red clearance intervals in controller code.',
+          snippet: '{\n  "min_green_sec": 15,\n  "max_green_sec": 60,\n  "amber_sec": 3,\n  "all_red_sec": 2,\n  "allow_skip_clearance": false\n}',
+          outcome: 'Expected Outcome: Congested lanes extend up to 60s safely while low-load approaches still receive guaranteed service.'
+        },
+        {
+          title: 'Step 4: Arm Raspberry Pi GPIO Watchdog',
+          tag: 'gpio-watchdog.service',
+          desc: 'Start the systemd hardware watchdog so any RTSP stream drop or inference stall reverts the signal relays back to deterministic fixed-timer mode.',
+          snippet: 'sudo systemctl enable --now ats-gpio-wd.service\nats-cli watchdog status --junction junction-mum-04\n# [OK] Heartbeat 64ms | Fallback: fixed_timer_30s armed',
+          outcome: 'Expected Outcome: Instant fail-safe transition to fixed-timer control verified under simulated camera disconnect.'
+        }
+      ];
+
+      var stepCards = document.querySelectorAll('.ats-step-card[data-step]');
+      var guideBody = document.getElementById('guideStageBody');
+      var guideCopyBtn = document.getElementById('guideCopyBtn');
+      var guideCopyStatus = document.getElementById('guideCopyStatus');
+      var activeStepIdx = 0;
+
+      function renderStepHTML(step) {
+        return (
+          '<div class="ats-guide-stage-head">' +
+            '<h3>' + escapeHtml(step.title) + '</h3>' +
+            '<span class="ats-guide-tag">' + escapeHtml(step.tag) + '</span>' +
+          '</div>' +
+          '<p>' + escapeHtml(step.desc) + '</p>' +
+          '<pre class="ats-snippet-box" id="guideSnippet">' + escapeHtml(step.snippet) + '</pre>' +
+          '<div class="ats-outcome-pill">' + escapeHtml(step.outcome) + '</div>'
+        );
+      }
+
+      stepCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var idx = parseInt(card.getAttribute('data-step'), 10);
+          if (isNaN(idx) || !STEPS[idx]) return;
+          activeStepIdx = idx;
+          stepCards.forEach(function (c) {
+            var active = c === card;
+            c.classList.toggle('is-active', active);
+            c.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (guideCopyStatus) {
+            guideCopyStatus.setAttribute('data-opt-status', 'idle');
+            guideCopyStatus.textContent = 'Ready · Copy snippet to inspect or deploy';
+          }
+          if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+            window.ProjectHome.withSkeleton(guideBody, function () {
+              return renderStepHTML(STEPS[idx]);
+            }, 150);
+          } else if (guideBody) {
+            guideBody.innerHTML = renderStepHTML(STEPS[idx]);
+          }
+        });
+      });
+
+      if (guideCopyBtn && guideCopyStatus) {
+        guideCopyBtn.addEventListener('click', function () {
+          var currentStep = STEPS[activeStepIdx] || STEPS[0];
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(currentStep.snippet).catch(function () {});
+          }
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              guideCopyBtn,
+              guideCopyStatus,
+              'Copying ' + currentStep.tag + '...',
+              'Copied ' + currentStep.tag + ' to clipboard'
+            );
+          }
+        });
+      }
+
+      /* 3. Interactive Adaptive Intersection Phase Workbench */
+      var SCENARIOS = [
+        {
+          id: 'peak',
+          category: 'adaptive',
+          condition: 'Peak Hour Queue',
+          load: 'North heavy (34 PCU)',
+          badgeClass: 'bz-outcome-accent',
+          badgeLabel: 'Adaptive',
+          title: 'Dynamic green extension · North heavy',
+          meta: 'Bounds locked · amber safe',
+          btnLabel: 'Simulate GPIO dispatch',
+          pendingText: 'Validating clearance interlocks & pulsing GPIO relay...',
+          confirmedText: 'Dispatched · North green extended to 54s safely',
+          idleText: 'Ready · GPIO phase schedule staged',
+          bars: [
+            ['North', 54, 'ats-phase-fill--amber'],
+            ['South', 33, 'ats-phase-fill--cyan'],
+            ['West', 27, 'ats-phase-fill--cyan'],
+            ['East', 16, 'ats-phase-fill--cyan']
+          ],
+          turns: [
+            ['bot', '1. OpenCV ROI + YOLOv8 Density Read', 'North approach recorded 86% ROI occupancy (18 two-wheelers, 7 autos, 11 cars, 3 buses); East approach held only 4 vehicles.'],
+            ['user', '2. Deterministic Bounds & GPIO Actuation', 'Extended North green phase to 54s (60s ceiling) while trimming East to its 16s floor. 3s amber and 2s all-red clearance intervals remain non-skippable.']
+          ],
+          payload: '{"junction":"junction-mum-04","mode":"adaptive","phases_sec":{"N":54,"S":33,"W":27,"E":16},"amber_lock_sec":3,"watchdog":"healthy"}'
+        },
+        {
+          id: 'balanced',
+          category: 'nominal',
+          condition: 'Balanced Flow',
+          load: 'Even 4-way (14 PCU)',
+          badgeClass: 'bz-outcome-good',
+          badgeLabel: 'Nominal',
+          title: 'Standard balanced cycle · Even 4-way',
+          meta: 'All 4 approaches nominal',
+          btnLabel: 'Sync balanced cycle',
+          pendingText: 'Checking 4-lane occupancy symmetry...',
+          confirmedText: 'Synced · 30s balanced green cycle active across all lanes',
+          idleText: 'Nominal · Equal green time across all 4 approaches',
+          bars: [
+            ['North', 30, ''],
+            ['South', 30, ''],
+            ['West', 30, ''],
+            ['East', 30, '']
+          ],
+          turns: [
+            ['bot', '1. OpenCV ROI + YOLOv8 Density Read', 'All four approach lanes reported symmetric 12–15 PCU density within nominal off-peak thresholds.'],
+            ['user', '2. Balanced GPIO Phase Plan', 'Distributes 30s green evenly across North, South, West, and East with deterministic 3s amber clearance between transitions.']
+          ],
+          payload: '{"junction":"junction-mum-04","mode":"nominal","phases_sec":{"N":30,"S":30,"W":30,"E":30},"amber_lock_sec":3,"watchdog":"healthy"}'
+        },
+        {
+          id: 'ambulance',
+          category: 'adaptive',
+          condition: 'Emergency Corridor',
+          load: 'West ambulance siren/CV',
+          badgeClass: 'bz-outcome-accent',
+          badgeLabel: 'Adaptive',
+          title: 'Emergency vehicle preemption · West approach',
+          meta: 'Safe clearance before green wave',
+          btnLabel: 'Test green-wave flush',
+          pendingText: 'Executing active amber + all-red flush before West green...',
+          confirmedText: 'Preempted · West emergency green wave active with zero conflict',
+          idleText: 'Ready · Emergency preemption respects amber clearance',
+          bars: [
+            ['North', 18, 'ats-phase-fill--cyan'],
+            ['South', 18, 'ats-phase-fill--cyan'],
+            ['West', 52, 'ats-phase-fill--amber'],
+            ['East', 16, 'ats-phase-fill--cyan']
+          ],
+          turns: [
+            ['bot', '1. Priority Class Detection · West ROI', 'YOLOv8 emergency-vehicle class flagged an ambulance 70m upstream on the West approach queue.'],
+            ['user', '2. Interlock-Safe Transition', 'Completes active phase minimum green plus mandatory 3s amber and 2s all-red clearance before opening a 52s West green corridor.']
+          ],
+          payload: '{"junction":"junction-mum-04","mode":"emergency_preempt","priority_lane":"W","phases_sec":{"N":18,"S":18,"W":52,"E":16},"clearance_skipped":false}'
+        },
+        {
+          id: 'school',
+          category: 'nominal',
+          condition: 'School Zone VRU',
+          load: 'Pedestrian surge',
+          badgeClass: 'bz-outcome-good',
+          badgeLabel: 'Nominal',
+          title: 'Protected VRU crossing window',
+          meta: 'Pedestrian floor locked',
+          btnLabel: 'Verify VRU window',
+          pendingText: 'Locking all-red pedestrian protection floor...',
+          confirmedText: 'Locked · VRU crossing window protected against vehicle override',
+          idleText: 'Nominal · Vulnerable road user floor active',
+          bars: [
+            ['North', 28, ''],
+            ['South', 28, ''],
+            ['West', 26, ''],
+            ['East', 26, '']
+          ],
+          turns: [
+            ['bot', '1. Crosswalk Crowd Detection', 'Detected school-dismissal pedestrian surge near crosswalk boundary while keeping sidewalk regions excluded from vehicle lane counts.'],
+            ['user', '2. VRU Clearance Enforcement', 'Caps vehicle green extensions and inserts a protected pedestrian scramble interval before resuming adaptive cycles.']
+          ],
+          payload: '{"junction":"junction-mum-04","mode":"vru_protected","pedestrian_phase_sec":14,"phases_sec":{"N":28,"S":28,"W":26,"E":26},"watchdog":"healthy"}'
+        },
+        {
+          id: 'fault',
+          category: 'failover',
+          condition: 'Camera Fault Test',
+          load: 'RTSP feed dropped',
+          badgeClass: 'bz-outcome-drop',
+          badgeLabel: 'Failover',
+          title: 'Watchdog safe fallback · Camera interrupted',
+          meta: 'Inference stall · fixed timer',
+          btnLabel: 'Trigger watchdog self-test',
+          pendingText: 'Simulating RTSP loss & measuring GPIO fallback latency...',
+          confirmedText: 'Failover verified · Reverted to 30s fixed timer in 1.4s',
+          idleText: 'Failover · Hardware watchdog holding fixed-timer safety',
+          bars: [
+            ['North', 30, 'ats-phase-fill--muted'],
+            ['South', 30, 'ats-phase-fill--muted'],
+            ['West', 30, 'ats-phase-fill--muted'],
+            ['East', 30, 'ats-phase-fill--muted']
+          ],
+          turns: [
+            ['bot', '1. Heartbeat Timeout · RTSP Stream Lost', 'Edge detector missed three consecutive frames (>1,500 ms threshold) on North/East camera feed.'],
+            ['user', '2. Deterministic Fixed-Timer Fallback', 'Raspberry Pi GPIO watchdog bypassed adaptive scoring immediately and locked into deterministic 30s fixed-timer operation with zero signal freeze.']
+          ],
+          payload: '{"junction":"junction-mum-04","mode":"watchdog_fallback","trigger":"rtsp_timeout_1500ms","phases_sec":{"N":30,"S":30,"W":30,"E":30},"signal_lockup":false}'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var searchQuery = '';
+      var activeId = 'peak';
+
+      var tbodyEl = document.getElementById('wbTableBody');
+      var detailEl = document.getElementById('wbDetailBody');
+      var searchEl = document.getElementById('wbSearch');
+      var optBtnEl = document.getElementById('wbOptBtn');
+      var optStatusEl = document.getElementById('wbOptStatus');
+      var filterBtns = document.querySelectorAll('.ph-pill-btn[data-filter]');
+
+      function getFiltered() {
+        var q = searchQuery.trim().toLowerCase();
+        return SCENARIOS.filter(function (item) {
+          var matchFilter = activeFilter === 'all' || item.category === activeFilter;
+          if (!matchFilter) return false;
+          if (!q) return true;
+          var haystack = (item.condition + ' ' + item.load + ' ' + item.badgeLabel + ' ' + item.title + ' ' + item.payload).toLowerCase();
+          return haystack.indexOf(q) !== -1;
+        });
+      }
+
+      function renderDetailHTML(item) {
+        var barsHtml = item.bars.map(function (b) {
+          var scale = Math.min(1, Math.max(0.15, b[1] / 60)).toFixed(2);
+          var cls = b[2] ? 'ats-phase-fill ' + b[2] : 'ats-phase-fill';
+          return (
+            '<div class="ats-phase-row">' +
+              '<span class="ats-phase-lane">' + escapeHtml(b[0]) + '</span>' +
+              '<div class="ats-phase-track"><div class="' + cls + '" style="transform: scaleX(' + scale + ')"></div></div>' +
+              '<span class="ats-phase-sec">' + escapeHtml(b[1]) + 's</span>' +
+            '</div>'
+          );
+        }).join('');
+
+        var turnsHtml = item.turns.map(function (t) {
+          var cls = t[0] === 'bot' ? 'bz-turn-who bz-turn-who--bot' : 'bz-turn-who';
+          return '<div class="bz-turn"><span class="' + cls + '">' + escapeHtml(t[1]) + '</span><p>' + escapeHtml(t[2]) + '</p></div>';
+        }).join('');
+
+        return (
+          '<div class="bz-transcript-head">' +
+            '<strong>' + escapeHtml(item.title) + '</strong>' +
+            '<span>' + escapeHtml(item.meta) + '</span>' +
+          '</div>' +
+          '<div class="ats-phase-bars" aria-label="4-lane green phase duration allocation">' + barsHtml + '</div>' +
+          '<div class="bz-turns">' + turnsHtml + '</div>' +
+          '<pre class="ats-payload">' + escapeHtml(item.payload) + '</pre>'
+        );
+      }
+
+      function updateOptBar(item) {
+        if (!item) {
+          optBtnEl.disabled = true;
+          optBtnEl.textContent = 'No active condition';
+          optStatusEl.setAttribute('data-opt-status', 'idle');
+          optStatusEl.textContent = 'Clear filters to inspect junction scenarios';
+          return;
+        }
+        optBtnEl.disabled = false;
+        optBtnEl.textContent = item.btnLabel;
+        optStatusEl.setAttribute('data-opt-status', 'idle');
+        optStatusEl.textContent = item.idleText;
+      }
+
+      function resetFilters() {
+        activeFilter = 'all';
+        searchQuery = '';
+        if (searchEl) searchEl.value = '';
+        filterBtns.forEach(function (btn) {
+          btn.classList.toggle('is-active', btn.getAttribute('data-filter') === 'all');
+        });
+        activeId = SCENARIOS[0].id;
+        syncWorkbench(true);
+      }
+
+      function renderRows(items) {
+        if (!items.length) {
+          tbodyEl.innerHTML = '<tr class="ats-empty-row"><td colspan="4">No junction conditions match the current filter.</td></tr>';
+          return;
+        }
+        tbodyEl.innerHTML = items.map(function (item) {
+          var isSelected = item.id === activeId;
+          return (
+            '<tr class="' + (isSelected ? 'is-active' : '') + '" data-id="' + escapeHtml(item.id) + '">' +
+              '<td>' + escapeHtml(item.condition) + '</td>' +
+              '<td class="bz-mono">' + escapeHtml(item.load) + '</td>' +
+              '<td><span class="' + item.badgeClass + '">' + escapeHtml(item.badgeLabel) + '</span></td>' +
+              '<td><button type="button" class="bz-row-btn">Run</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      function syncWorkbench(useSkeleton) {
+        var items = getFiltered();
+        if (!items.length) {
+          activeId = '';
+          renderRows(items);
+          updateOptBar(null);
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            window.ProjectHome.renderEmptyState(detailEl, {
+              title: 'No matching junction conditions',
+              message: 'Clear your active mode filter or search term to inspect all adaptive and failover scenarios.',
+              actionLabel: 'Reset filters',
+              onReset: resetFilters
+            });
+          }
+          return;
+        }
+
+        var selected = items.find(function (x) { return x.id === activeId; }) || items[0];
+        activeId = selected.id;
+        renderRows(items);
+        updateOptBar(selected);
+
+        if (useSkeleton && window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(detailEl, function () {
+            return renderDetailHTML(selected);
+          }, 160);
+        } else {
+          detailEl.innerHTML = renderDetailHTML(selected);
+        }
+      }
+
+      if (tbodyEl) {
+        tbodyEl.addEventListener('click', function (e) {
+          var row = e.target.closest('tr[data-id]');
+          if (!row) return;
+          var nextId = row.getAttribute('data-id');
+          if (!nextId || nextId === activeId) return;
+          activeId = nextId;
+          syncWorkbench(true);
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (b) {
+            b.classList.toggle('is-active', b === btn);
+          });
+          syncWorkbench(true);
+        });
+      });
+
+      if (searchEl) {
+        searchEl.addEventListener('input', function () {
+          searchQuery = searchEl.value || '';
+          syncWorkbench(true);
+        });
+      }
+
+      if (optBtnEl) {
+        optBtnEl.addEventListener('click', function () {
+          var current = SCENARIOS.find(function (x) { return x.id === activeId; });
+          if (!current || !window.ProjectHome || typeof window.ProjectHome.optimisticAction !== 'function') return;
+          window.ProjectHome.optimisticAction(
+            optBtnEl,
+            optStatusEl,
+            current.pendingText,
+            current.confirmedText
+          );
+        });
+      }
+
+      /* 4. Interactive Corridor Congestion & Idle-Fuel Impact Estimator */
+      var junctionsEl = document.getElementById('roiJunctions');
+      var vehiclesEl = document.getElementById('roiVehicles');
+      var waitSecEl = document.getElementById('roiWaitSec');
+
+      function updateROI() {
+        if (!junctionsEl || !vehiclesEl || !waitSecEl) return;
+        var junctions = parseInt(junctionsEl.value, 10) || 8;
+        var vehicles = parseInt(vehiclesEl.value, 10) || 25000;
+        var waitSec = parseInt(waitSecEl.value, 10) || 65;
+
+        document.getElementById('roiJunctionsVal').textContent = junctions + (junctions === 1 ? ' junction' : ' junctions');
+        document.getElementById('roiVehiclesVal').textContent = vehicles.toLocaleString('en-IN') + ' / day';
+        document.getElementById('roiWaitSecVal').textContent = waitSec + ' sec';
+
+        var secSaved = waitSec * 0.18;
+        var hoursPerDay = (junctions * vehicles * secSaved) / 3600;
+        var fuelMonthLiters = hoursPerDay * 0.6 * 30;
+        var co2YearTonnes = (fuelMonthLiters * 12 * 2.31) / 1000;
+
+        document.getElementById('roiSecSaved').textContent = secSaved.toFixed(1) + ' sec';
+        document.getElementById('roiHoursDay').textContent = Math.round(hoursPerDay).toLocaleString('en-IN') + ' hrs/day';
+        document.getElementById('roiFuelMonth').textContent = Math.round(fuelMonthLiters).toLocaleString('en-IN') + ' L/mo';
+        document.getElementById('roiCo2Year').textContent = Math.round(co2YearTonnes).toLocaleString('en-IN') + ' t/yr';
+      }
+
+      [junctionsEl, vehiclesEl, waitSecEl].forEach(function (el) {
+        if (el) el.addEventListener('input', updateROI);
+      });
+      updateROI();
+    })();
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var mc = (typeof document !== 'undefined' && document.modelContext) || (typeof navigator !== 'undefined' && navigator.modelContext);
+      if (mc && typeof mc.registerTool === 'function') {
+        try {
+          mc.registerTool({
+            name: 'get_ai_traffic_signal_spec',
+            title: 'Get AI Adaptive Traffic Signal Edge Specification',
+            description: 'Returns architecture, OpenCV ROI masking, YOLOv8 PCU weighting, and Raspberry Pi GPIO watchdog failover details for the AI Traffic Signal system.',
+            annotations: { readOnlyHint: true },
+            inputSchema: { type: 'object', properties: {} },
+            execute: function () {
+              return {
+                content: [{
+                  type: 'text',
+                  text: JSON.stringify({
+                    slug: 'ai-traffic-signal',
+                    title: 'AI Adaptive Traffic Signal System',
+                    stack: ['YOLOv8', 'OpenCV Perspective ROI', 'Raspberry Pi GPIO', 'Hardware Watchdog'],
+                    cloud_frame_egress: false,
+                    safety_bounds: 'Non-skippable amber/all-red clearance + deterministic fixed-timer watchdog fallback',
+                    target_environments: ['Smart City intersection pilots', 'Tech-park campuses', 'Industrial townships across Mumbai and Pune']
+                  })
+                }]
+              };
+            }
+          });
+        } catch (_) {}
+      }
+    });
   </script>
 </body>
 </html>

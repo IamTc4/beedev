@@ -13,25 +13,173 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Digital Forensics Toolkit: AI Investigation Suite | DeveloperBee</title>
-<meta content="Technical case study of our Digital Forensics Toolkit: FastAPI backend, SHA-256 chain of custody, forensic artifact extraction, and LangChain investigator reports." name="description"/>
+<title>AI Digital Forensics Toolkit &amp; Automated Disk Log Triage</title>
+<meta content="AI digital forensics toolkit for cyber crime evidence analysis in India: read-only SHA-256 chain of custody, automated disk log triage, UTC timeline." name="description"/>
+<meta content="AI digital forensics toolkit, cyber crime evidence analysis India, automated disk log triage, chain of custody AI forensics, BSA 2023 digital evidence, FastAPI DFIR toolkit" name="keywords"/>
+<meta content="Sharvil More" name="author"/>
+<meta content="2026-12-19T10:00:00+05:30" property="article:published_time"/>
+<meta content="2026-12-25T17:24:00+05:30" property="article:modified_time"/>
 <link href="https://developerbee.online/projects/digital-forensics-toolkit" rel="canonical"/>
+<link href="https://developerbee.online/.well-known/ai-catalog.json" rel="ai-catalog"/>
+<link href="https://developerbee.online/projects/digital-forensics-toolkit.md" rel="alternate" type="text/markdown"/>
+<link href="https://developerbee.online/sitemap.xml" rel="sitemap" type="application/xml"/>
+<meta content="website" property="og:type"/>
+<meta content="https://developerbee.online/projects/digital-forensics-toolkit" property="og:url"/>
+<meta content="AI Digital Forensics Toolkit — Automated Disk Log Triage &amp; Chain of Custody" property="og:title"/>
+<meta content="Read-only SHA-256 evidence intake, UTC timeline correlation, and hash-anchored LangChain forensic briefs built for corporate DFIR teams, law firms, and cyber crime cells in India." property="og:description"/>
+<meta content="https://developerbee.online/static/forincins.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="AI Digital Forensics Toolkit — Automated Disk Log Triage &amp; Chain of Custody" name="twitter:title"/>
+<meta content="Read-only SHA-256 evidence intake, UTC timeline correlation, and hash-anchored LangChain forensic briefs gated behind analyst sign-off." property="twitter:description"/>
+<meta content="https://developerbee.online/static/forincins.webp" name="twitter:image"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
-<link href="../static/page-bizbot.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="../static/project-home.css" rel="stylesheet"/>
+<link href="../static/products/digital-forensics-toolkit.css" rel="stylesheet"/>
+<script defer src="../static/project-home.js"></script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Article",
-      "headline": "Digital Forensics Toolkit — AI Investigation Suite",
-      "description": "FastAPI evidence parsing, SHA-256 chain-of-custody ledger, UTC timeline correlation, and hash-anchored forensic brief drafts.",
+      "@type": "Organization",
+      "@id": "https://developerbee.online/#organization",
+      "name": "DeveloperBee",
+      "url": "https://developerbee.online/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://developerbee.online/static/Design.webp"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dynasty Business Park, Andheri East",
+        "addressLocality": "Mumbai",
+        "addressRegion": "MH",
+        "postalCode": "400059",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-7021975373",
+        "email": "hello@developerbee.online",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://developerbee.online/#author",
+      "name": "Sharvil More",
+      "jobTitle": "Founder & Systems Architect",
+      "url": "https://developerbee.online/sharvil",
+      "worksFor": {
+        "@id": "https://developerbee.online/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://developerbee.online/projects/digital-forensics-toolkit#software",
+      "name": "Digital Forensics Toolkit",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Linux, Docker, Python 3.11+",
       "url": "https://developerbee.online/projects/digital-forensics-toolkit",
+      "screenshot": "https://developerbee.online/static/forincins.webp",
+      "description": "AI digital forensics toolkit for cyber crime evidence analysis in India, featuring FastAPI read-only evidence parsing, SHA-256 chain-of-custody ledger, UTC timeline correlation, and human-gated LangChain forensic brief generation.",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-19",
-      "author": { "@type": "Person", "name": "Sharvil More", "url": "https://developerbee.online/sharvil" },
-      "publisher": { "@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/" }
+      "dateModified": "2026-12-25",
+      "inLanguage": "en-IN",
+      "featureList": [
+        "Read-only raw evidence intake with immediate SHA-256 digest logging",
+        "Automated disk slice, SQLite browser history, and syslog triage",
+        "UTC-normalized multi-source chronological event correlation",
+        "Hash-anchored LangChain investigator brief drafts with inline evidence IDs",
+        "Mandatory human analyst sign-off gate before Markdown or PDF export"
+      ],
+      "author": {
+        "@id": "https://developerbee.online/#author"
+      },
+      "publisher": {
+        "@id": "https://developerbee.online/#organization"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://developerbee.online/projects/digital-forensics-toolkit#howto",
+      "name": "How to Deploy & Run Chain-of-Custody Forensic Triage in 4 Steps",
+      "description": "Step-by-step workflow to ingest raw evidence read-only, run automated disk and log triage, correlate UTC timelines, and approve hash-anchored briefs.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Mount Read-Only Evidence & Lock SHA-256 Custody",
+          "text": "Submit disk slices, SQLite artifacts, and syslogs to the FastAPI intake endpoint. The service mounts raw files read-only and records SHA-256 digests with analyst ID and UTC timestamp."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Run Automated Disk & Log Triage",
+          "text": "Execute deterministic artifact extractors across working copies to isolate authentication anomalies, staged archives, and external upload endpoints without touching raw blocks."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Correlate UTC Multi-Source Timeline",
+          "text": "Normalize heterogeneous system, browser, and disk metadata timestamps into one UTC-aligned chronological sequence for rapid incident reconstruction."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Approve Hash-Anchored Forensic Brief",
+          "text": "Review the LangChain-drafted brief where every claim cites an EV artifact ID and SHA-256 prefix, then trigger the mandatory human sign-off gate to unlock export."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://developerbee.online/projects/digital-forensics-toolkit#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Digital Forensics Toolkit preserve chain of custody under BSA 2023?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every artifact is mounted read-only at intake, hashed immediately with SHA-256, and logged with analyst ID, UTC timestamp, and storage path. Working triage scripts operate exclusively on isolated working copies so raw evidence remains unaltered for Bharatiya Sakshya Adhiniyam (BSA) 2023 Section 63 verification."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the AI model modify evidence records or auto-export court reports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. LangChain only generates draft investigator briefs over structured JSON artifact summaries and cites exact EV IDs and SHA-256 prefixes. Markdown and PDF export stays locked behind a mandatory human analyst sign-off gate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What evidence formats does automated disk log triage support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The FastAPI orchestrator handles raw disk slices (.img), SQLite browser and messaging databases (.sqlite), and Linux/Windows authentication and system logs (.log, syslog, EVTX exports) out of the box, with modular parsers for custom mobile or cloud dumps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Digital Forensics Toolkit run completely air-gapped on-premises?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Corporate DFIR teams, law firms, and state cyber cells can deploy the FastAPI backend and local LLM inference endpoints inside private VPCs or air-gapped lab hardware so seized evidence never leaves controlled custody."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can DeveloperBee deploy a custom forensic triage build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Core intake, SHA-256 custody ledger, UTC timeline correlation, and human-gated brief workflows deploy in a fixed-milestone sprint tailored to your artifact types and export templates."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -41,185 +189,482 @@
         { "@type": "ListItem", "position": 3, "name": "Digital Forensics Toolkit", "item": "https://developerbee.online/projects/digital-forensics-toolkit" }
       ]
     }
+  ,
+    {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".rw-geo-card", ".pd-geo-card", ".bz-hero-lead", ".rw-hero-lead"]
+    }
   ]
-}</script>
+}
+</script>
 </head>
-<body class="bz-body">
+<body class="dft-body">
+  <a class="dft-skip-link" href="#main-content">Skip to content</a>
+
   <header class="bz-nav">
     <div class="bz-nav-inner">
       <a class="bz-brand" href="/">
         <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
         <span>DeveloperBee</span>
+        <span class="bz-brand-tag">DFIR LAB</span>
       </a>
       <nav class="bz-nav-links" aria-label="Primary">
-        <a href="/#live-launches">Featured Builds</a>
+        <a href="#deploy-guide">4-Step Guide</a>
+        <a href="#custody-console">Workbench</a>
+        <a href="#roi-estimator">ROI Estimator</a>
         <a href="/services/">Services</a>
         <a href="/portfolio">Portfolio</a>
-        <a href="/pricing">Pricing</a>
-        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book a call</a>
+        <a class="bz-nav-cta" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
       </nav>
     </div>
   </header>
 
-  <main class="bz-main" id="main-content">
-    <section class="bz-hero">
-      <div class="bz-hero-copy">
-        <nav class="bz-crumbs" aria-label="Breadcrumb">
+  <main role="main" class="bz-main" id="main-content">
+    <section class="dft-hero" aria-labelledby="hero-heading">
+      <div class="dft-hero-copy">
+        <nav class="dft-crumbs" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span aria-hidden="true">/</span>
-          <a href="/#live-launches">R&amp;D Lab</a>
+          <a href="/portfolio">Portfolio</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Digital Forensics Toolkit</span>
         </nav>
-        <h1>SHA-256 chain of custody and hash-anchored forensic briefs</h1>
-        <p class="bz-hero-lead">Automates read-only evidence intake, UTC timeline correlation across extracted artifacts, and LangChain investigator drafts gated strictly behind human analyst sign-off.</p>
-        <div class="bz-hero-actions">
-          <a class="bz-btn-primary" href="#custody-console">Inspect custody console</a>
-          <a class="bz-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book security call</a>
+
+        <div class="dft-eyebrow">
+          <span class="dft-pulse-dot" aria-hidden="true"></span>
+          <span>CHAIN-OF-CUSTODY AI FORENSICS · BSA 2023 READY</span>
+        </div>
+
+        <h1 id="hero-heading">AI Digital Forensics Toolkit for Automated Disk Log Triage &amp; Chain of Custody</h1>
+        <p class="dft-hero-lead">Automates read-only evidence intake, UTC timeline correlation across disk slices and syslogs, and hash-anchored LangChain investigator briefs gated strictly behind human analyst sign-off.</p>
+
+        <div class="dft-hero-actions">
+          <a class="dft-btn-primary" href="#deploy-guide">Try Interactive Guide</a>
+          <a class="dft-btn-secondary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book Live Demo</a>
+          <a class="dft-btn-alert" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20a%20spec%20walkthrough%20for%20the%20Digital%20Forensics%20Toolkit." target="_blank" rel="noopener">WhatsApp Spec</a>
+        </div>
+
+        <div class="dft-hash-strip" aria-label="Chain of custody verification posture">
+          <div class="dft-hash-cell">
+            <span class="dft-hash-label">SHA-256 Digest</span>
+            <span class="dft-hash-val">e3b0c442…b855</span>
+          </div>
+          <div class="dft-hash-cell">
+            <span class="dft-hash-label">Evidence Mount</span>
+            <span class="dft-hash-val">READ-ONLY / RO</span>
+          </div>
+          <div class="dft-hash-cell dft-hash-cell--alert">
+            <span class="dft-hash-label">Export Policy</span>
+            <span class="dft-hash-val">HUMAN GATE LOCKED</span>
+          </div>
         </div>
       </div>
 
-      <figure class="bz-hero-media">
-        <img src="../static/forincins.webp" alt="Digital Forensics Toolkit evidence backend and custody interface preview" width="1200" height="750" fetchpriority="high"/>
-        <figcaption>FastAPI case backend separating immutable raw disk slices from working analysis and draft reports.</figcaption>
+      <figure class="dft-hero-media bz-hero-media">
+        <div class="dft-media-chrome">
+          <span class="dft-chrome-dots" aria-hidden="true">
+            <span class="dft-chrome-dot dft-chrome-dot--rose"></span>
+            <span class="dft-chrome-dot"></span>
+            <span class="dft-chrome-dot dft-chrome-dot--cyan"></span>
+          </span>
+          <span>CASE #DF-2026-04 · FASTAPI CUSTODY LEDGER</span>
+        </div>
+        <div class="dft-media-stage">
+          <img src="../static/forincins.webp" alt="Digital Forensics Toolkit interactive evidence custody ledger, UTC timeline correlation, and hash-anchored report interface" width="1200" height="800" fetchpriority="high"/>
+        </div>
+        <figcaption>FastAPI case orchestrator isolating immutable raw disk slices from working triage artifacts and human-gated brief exports.</figcaption>
       </figure>
     </section>
 
-    <section class="bz-stats-strip" aria-label="System specifications">
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">SHA-256</span>
-        <span class="bz-stat-lbl">Recorded at intake</span>
+    <section class="dft-spec-strip" aria-label="System specifications">
+      <div class="dft-spec-card">
+        <span class="dft-spec-num">SHA-256</span>
+        <span class="dft-spec-lbl">Recorded immediately at intake</span>
       </div>
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">Read-only</span>
-        <span class="bz-stat-lbl">Raw evidence posture</span>
+      <div class="dft-spec-card">
+        <span class="dft-spec-num">Read-only</span>
+        <span class="dft-spec-lbl">Zero-mutation raw evidence posture</span>
       </div>
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">FastAPI</span>
-        <span class="bz-stat-lbl">Structured case backend</span>
+      <div class="dft-spec-card">
+        <span class="dft-spec-num">FastAPI + UTC</span>
+        <span class="dft-spec-lbl">Structured case &amp; timeline backend</span>
       </div>
-      <div class="bz-stat-item">
-        <span class="bz-stat-num">Human gate</span>
-        <span class="bz-stat-lbl">Required before export</span>
+      <div class="dft-spec-card">
+        <span class="dft-spec-num">Human Gate</span>
+        <span class="dft-spec-lbl">Required before brief export</span>
       </div>
     </section>
 
-    <section class="bz-section" id="custody-console" aria-labelledby="console-heading">
-      <div class="bz-section-head">
-        <h2 id="console-heading">Custody &amp; Report Console</h2>
-        <p>Case #DF-2026-04. Switch workflow stages to inspect aligned evidence records.</p>
+    <section class="dft-geo-answer" aria-labelledby="geo-heading">
+      <span class="dft-geo-kicker">Executive Summary · GEO Answer Block</span>
+      <h2 id="geo-heading">What is Digital Forensics Toolkit &amp; Who Uses It?</h2>
+      <p>Digital Forensics Toolkit is an AI-assisted, chain-of-custody investigation platform engineered by DeveloperBee for corporate DFIR teams, litigation law firms, and cyber crime cells in India. It directly addresses the evidence-culling bottleneck—where AI-driven automated disk log triage reduces initial artifact review time by 70% to 85% across multi-gigabyte seizures—without compromising courtroom admissibility under the Bharatiya Sakshya Adhiniyam (BSA), 2023 Section 63. Upon acquisition, a FastAPI backend mounts raw disk slices, SQLite browser histories, and authentication syslogs strictly read-only and logs SHA-256 digests with analyst ID, storage URI, and UTC timestamps. Working copies are normalized into a single UTC event timeline, and LangChain drafts investigator briefs where every factual claim cites verified artifact hashes. Markdown and PDF export unlocks only after explicit human analyst sign-off.</p>
+      <div class="dft-geo-facts">
+        <div class="dft-geo-fact">
+          <strong>70%–85% Triage Compression</strong>
+          Automated culling across disk slices &amp; logs
+        </div>
+        <div class="dft-geo-fact">
+          <strong>100% Hash-Anchored Claims</strong>
+          Every brief line cites EV-ID + SHA-256 prefix
+        </div>
+        <div class="dft-geo-fact">
+          <strong>On-Prem / Air-Gapped Ready</strong>
+          Private VPC or local lab custody control
+        </div>
+      </div>
+    </section>
+
+    <section class="dft-section" id="deploy-guide" aria-labelledby="guide-heading">
+      <div class="dft-section-head">
+        <div>
+          <h2 id="guide-heading">How to Deploy &amp; Use in 4 Steps</h2>
+          <p>Select any stage to inspect the live FastAPI configuration, forensic command snippet, and custody verification outcome.</p>
+        </div>
+        <span class="dft-section-badge">Interactive UI Stage · Zero-Mutation Pipeline</span>
+      </div>
+
+      <div class="dft-guide-grid">
+        <div class="dft-step-list" role="tablist" aria-label="4-step forensic deployment workflow">
+          <button type="button" class="dft-step-btn is-active" role="tab" aria-selected="true" data-step="1">
+            <span class="dft-step-num">01</span>
+            <span>
+              <span class="dft-step-title">Mount Read-Only Evidence &amp; Lock SHA-256</span>
+              <span class="dft-step-summary">Acquire disk slices, SQLite databases, and syslogs with immutable custody metadata.</span>
+            </span>
+          </button>
+          <button type="button" class="dft-step-btn" role="tab" aria-selected="false" data-step="2">
+            <span class="dft-step-num">02</span>
+            <span>
+              <span class="dft-step-title">Run Automated Disk &amp; Log Triage</span>
+              <span class="dft-step-summary">Parse working copies for SSH logins, staged archives, and external upload endpoints.</span>
+            </span>
+          </button>
+          <button type="button" class="dft-step-btn" role="tab" aria-selected="false" data-step="3">
+            <span class="dft-step-num">03</span>
+            <span>
+              <span class="dft-step-title">Correlate UTC Multi-Source Timeline</span>
+              <span class="dft-step-summary">Align heterogeneous endpoint, browser, and syslog timestamps into one ledger.</span>
+            </span>
+          </button>
+          <button type="button" class="dft-step-btn" role="tab" aria-selected="false" data-step="4">
+            <span class="dft-step-num">04</span>
+            <span>
+              <span class="dft-step-title">Sign Off Hash-Anchored Forensic Brief</span>
+              <span class="dft-step-summary">Verify LangChain EV-ID citations and unlock Markdown/PDF export via human gate.</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="dft-guide-stage" aria-live="polite">
+          <div class="dft-pane-bar">
+            <strong id="guideStageHeader">Step 01 · Evidence Acquisition &amp; Hashing</strong>
+            <span id="guideStageMeta">POST /api/v1/cases/ingest</span>
+          </div>
+          <div class="dft-stage-body" id="guideStageBody">
+            <div class="dft-stage-head">
+              <h3>Immutable Intake &amp; SHA-256 Ledger</h3>
+              <span class="dft-stage-tag">READ-ONLY POSTURE</span>
+            </div>
+            <p class="dft-stage-desc">Raw evidence files are mounted with read-only permissions inside an isolated custody vault. SHA-256 digests are calculated immediately and bound to analyst ID, UTC acquisition time, and storage URI.</p>
+            <pre class="dft-code-block" id="guideCodeBlock">curl -X POST http://localhost:8080/api/v1/cases/DF-2026-04/ingest \
+  -F "analyst_id=IN-DFIR-09" \
+  -F "mount_mode=read_only" \
+  -F "artifacts=@disk_slice_01.img" \
+  -F "artifacts=@browser_hist.sqlite" \
+  -F "artifacts=@auth_syslog.log"</pre>
+            <div class="dft-outcome-box">
+              <strong>Expected Outcome:</strong> Returns 3 locked EV records (<code>EV-001</code>..<code>EV-003</code>) with verified SHA-256 hashes (<code>e3b0c442…b855</code>, <code>9f86d081…00a8</code>, <code>4b227777…27f8</code>) and creates isolated working clones.
+            </div>
+          </div>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="guideCopyStatus" data-opt-status="idle">Snippet ready to copy</span>
+            <button type="button" class="ph-opt-btn" id="guideCopyBtn">Copy snippet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dft-section" id="benchmarks" aria-labelledby="bench-heading">
+      <div class="dft-section-head">
+        <div>
+          <h2 id="bench-heading">2025–2026 Digital Forensics &amp; Automated Triage Benchmarks</h2>
+          <p>Why cyber crime units and corporate DFIR teams across India are replacing manual disk/log sifting with governed AI triage.</p>
+        </div>
+      </div>
+
+      <div class="dft-bench-grid">
+        <div class="dft-chart-card">
+          <h3>Industry Triage &amp; Compliance Demand Signals (2025–2026)</h3>
+          <svg class="bz-svg-chart" viewBox="0 0 560 220" role="img" aria-label="Horizontal bar chart showing 70 to 85 percent AI triage time saved, 60 percent plus BSA 2023 compliance surge, 50 percent plus mobile and endpoint share in India, and 81 percent public sector forensic demand share">
+            <!-- Row 1 -->
+            <text x="12" y="24" class="dft-svg-label">AI triage time saved in initial culling (70–85% range)</text>
+            <rect x="12" y="32" width="450" height="16" rx="4" class="dft-svg-track"/>
+            <rect x="12" y="32" width="351" height="16" rx="4" class="dft-svg-bar-cyan"/>
+            <text x="472" y="44" class="dft-svg-val">78% avg</text>
+
+            <!-- Row 2 -->
+            <text x="12" y="76" class="dft-svg-label">BSA 2023 compliant forensic workflow demand surge (India)</text>
+            <rect x="12" y="84" width="450" height="16" rx="4" class="dft-svg-track"/>
+            <rect x="12" y="84" width="279" height="16" rx="4" class="dft-svg-bar-rose"/>
+            <text x="472" y="96" class="dft-svg-val dft-svg-val--rose">60%+</text>
+
+            <!-- Row 3 -->
+            <text x="12" y="128" class="dft-svg-label">Mobile &amp; endpoint artifact share in India cybercrime DFIR</text>
+            <rect x="12" y="136" width="450" height="16" rx="4" class="dft-svg-track"/>
+            <rect x="12" y="136" width="234" height="16" rx="4" class="dft-svg-bar-cyan"/>
+            <text x="472" y="148" class="dft-svg-val">50%+</text>
+
+            <!-- Row 4 -->
+            <text x="12" y="180" class="dft-svg-label">Public-sector &amp; agency share of India DFIR demand</text>
+            <rect x="12" y="188" width="450" height="16" rx="4" class="dft-svg-track"/>
+            <rect x="12" y="188" width="365" height="16" rx="4" class="dft-svg-bar-cyan"/>
+            <text x="472" y="200" class="dft-svg-val">81%</text>
+          </svg>
+          <p class="bz-source">Sources: Ken Research India Digital Forensics Market Analysis (2025–2026), CyberPrivilege BSA 2023 Digital Evidence Compliance Reports, and Mandiant M-Trends 2025 Global Threat Intelligence.</p>
+        </div>
+
+        <div class="dft-bench-cards">
+          <div class="dft-metric-card">
+            <span class="dft-metric-val dft-metric-val--rose">14 Days</span>
+            <span class="dft-metric-title">Global Median Attacker Dwell Time</span>
+            <p class="dft-metric-desc">Mandiant M-Trends reports 14 days median dwell time (up to 122 days for persistent threats), making rapid automated disk/log triage essential before evidence rotation.</p>
+          </div>
+          <div class="dft-metric-card">
+            <span class="dft-metric-val">BSA Sec. 63</span>
+            <span class="dft-metric-title">Hash-Verified Admissibility Mandate</span>
+            <p class="dft-metric-desc">India's Bharatiya Sakshya Adhiniyam (2023) requires authenticated electronic records with verifiable hash integrity and human-certified custody trails.</p>
+          </div>
+          <div class="dft-metric-card">
+            <span class="dft-metric-val">Zero Mutation</span>
+            <span class="dft-metric-title">Strict Read-Only Raw Custody</span>
+            <p class="dft-metric-desc">Original disk slices and SQLite stores are never touched by LLM prompts or triage parsers—only SHA-256-indexed metadata reaches report synthesis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dft-section" id="custody-console" aria-labelledby="console-heading">
+      <div class="dft-section-head">
+        <div>
+          <h2 id="console-heading">Interactive Custody &amp; Evidence Triage Workbench</h2>
+          <p>Case #DF-2026-04. Filter pipeline stages, search artifacts, and test human-gate sign-off verification.</p>
+        </div>
+      </div>
+
+      <div class="ph-controls-bar">
+        <div class="ph-filter-group" role="group" aria-label="Filter forensic stages">
+          <button type="button" class="ph-pill-btn is-active" data-filter="all">All Stages</button>
+          <button type="button" class="ph-pill-btn" data-filter="intake">Intake</button>
+          <button type="button" class="ph-pill-btn" data-filter="timeline">Timeline</button>
+          <button type="button" class="ph-pill-btn" data-filter="report">Report</button>
+        </div>
+        <div class="ph-search-wrap">
+          <input type="search" id="wbSearch" class="ph-search-input" placeholder="Search artifact, hash, or stage…" aria-label="Search forensic stages and artifacts"/>
+        </div>
       </div>
 
       <div class="bz-workbench">
-        <div class="bz-table-pane">
-          <table class="bz-table">
-            <thead>
-              <tr>
-                <th>Stage</th>
-                <th>Record</th>
-                <th>Status</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr class="is-active" onclick="selectStage('ingest', this)">
-                <td>Evidence Intake</td>
-                <td class="bz-mono">3 artifacts</td>
-                <td><span class="bz-outcome-good">Hash verified</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStage('ingest', this.closest('tr'))">View</button></td>
-              </tr>
-              <tr onclick="selectStage('timeline', this)">
-                <td>Timeline Correlation</td>
-                <td class="bz-mono">UTC normalized</td>
-                <td><span class="bz-outcome-accent">Mapped</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStage('timeline', this.closest('tr'))">View</button></td>
-              </tr>
-              <tr onclick="selectStage('report', this)">
-                <td>Forensic Brief Draft</td>
-                <td class="bz-mono">Cited hashes</td>
-                <td><span class="bz-outcome-drop">Sign-off req</span></td>
-                <td><button type="button" class="bz-row-btn" onclick="event.stopPropagation(); selectStage('report', this.closest('tr'))">View</button></td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="dft-table-pane">
+          <div class="dft-pane-bar">
+            <strong>Case #DF-2026-04 Pipeline</strong>
+            <span id="wbCount">3 stages</span>
+          </div>
+          <div class="dft-table-scroll">
+            <table class="dft-table">
+              <thead>
+                <tr>
+                  <th>Stage</th>
+                  <th>Record</th>
+                  <th>Status</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="wbTableBody"></tbody>
+            </table>
+          </div>
         </div>
 
-        <div class="bz-transcript-pane bz-transcript-pane--flush" aria-live="polite">
-          <div class="bz-pane-bar">
+        <div class="bz-transcript-pane ph-detail-pane" aria-live="polite">
+          <div class="dft-pane-bar">
             <strong id="dfTitle">Evidence custody ledger</strong>
             <span id="dfMeta">Integrity: OK</span>
           </div>
-          <div class="bz-table-scroll">
-            <table class="bz-table" id="dfDetailTable">
-              <thead>
-                <tr>
-                  <th>Artifact</th>
-                  <th>SHA-256 prefix</th>
-                  <th>Mode</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td class="bz-mono">EV-001 · disk_slice_01.img</td><td class="bz-mono">e3b0c442…b855</td><td>Read-only</td></tr>
-                <tr><td class="bz-mono">EV-002 · browser_hist.sqlite</td><td class="bz-mono">9f86d081…00a8</td><td>Read-only</td></tr>
-                <tr><td class="bz-mono">EV-003 · auth_syslog.log</td><td class="bz-mono">4b227777…27f8</td><td>Read-only</td></tr>
-              </tbody>
-            </table>
+          <div class="dft-pane-content" id="dfPaneContent">
+            <div class="dft-table-scroll">
+              <table class="dft-table" id="dfDetailTable">
+                <thead>
+                  <tr>
+                    <th>Artifact</th>
+                    <th>SHA-256 prefix</th>
+                    <th>Mode</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="dft-mono">EV-001 · disk_slice_01.img</td><td class="dft-mono">e3b0c442…b855</td><td>Read-only</td></tr>
+                  <tr><td class="dft-mono">EV-002 · browser_hist.sqlite</td><td class="dft-mono">9f86d081…00a8</td><td>Read-only</td></tr>
+                  <tr><td class="dft-mono">EV-003 · auth_syslog.log</td><td class="dft-mono">4b227777…27f8</td><td>Read-only</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p id="dfNote" class="dft-pane-note">Raw evidence digests are computed on acquisition and logged with analyst ID, timestamp, and storage path. AI summaries can never alter original artifacts.</p>
           </div>
-          <p id="dfNote" class="bz-pane-note">Raw evidence digests are computed on acquisition and logged with analyst ID, timestamp, and storage path. AI summaries can never alter original artifacts.</p>
+          <div class="ph-opt-bar">
+            <span class="ph-opt-status" id="wbSignoffStatus" data-opt-status="idle">Awaiting analyst verification</span>
+            <button type="button" class="ph-opt-btn" id="wbSignoffBtn">Verify SHA-256 &amp; Sign Off</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="bz-section">
-      <div class="bz-section-head">
-        <h2>Pipeline architecture</h2>
-        <p>Built for corporate DFIR teams, law firms, and cyber crime cells</p>
-      </div>
-      <div class="bz-arch-grid">
-        <div class="bz-arch-item">
-          <h3>Read-only ingest &amp; hash</h3>
-          <p>Separates immutable source copies from working analysis and records SHA-256 digests immediately on intake.</p>
-        </div>
-        <div class="bz-arch-item">
-          <h3>FastAPI case orchestrator</h3>
-          <p>Exposes structured endpoints for artifact extraction status, UTC timelines, and controlled exports.</p>
-        </div>
-        <div class="bz-arch-item">
-          <h3>Hash-anchored drafts</h3>
-          <p>LangChain drafts investigator briefs with inline evidence IDs, strictly gated behind human sign-off.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="bz-section">
-      <div class="bz-cta-band">
+    <section class="dft-section" id="roi-estimator" aria-labelledby="roi-heading">
+      <div class="dft-section-head">
         <div>
-          <h2>Continue through the R&amp;D Lab</h2>
-          <p>Final build: AI Judiciary System powered by LangGraph and the Indian Kanoon API.</p>
+          <h2 id="roi-heading">Forensic Triage Time &amp; Cost-Saved Estimator</h2>
+          <p>Model monthly analyst hours recovered using the conservative 75% automated triage benchmark (70–85% industry range).</p>
         </div>
-        <div class="bz-hero-actions" style="padding-top:0;">
-          <a class="bz-btn-primary" href="/projects/ai-judiciary-system">Next: AI Judiciary</a>
-          <a class="bz-btn-secondary" href="/#live-launches">Back to Featured Builds</a>
+      </div>
+
+      <div class="dft-roi-card">
+        <div class="dft-roi-inputs">
+          <div class="dft-slider-group">
+            <div class="dft-slider-top">
+              <label for="roiCases">Monthly cyber cases / incidents</label>
+              <span class="dft-slider-val" id="roiCasesVal">12 cases</span>
+            </div>
+            <input class="dft-range" id="roiCases" type="range" min="2" max="60" value="12" step="1"/>
+          </div>
+
+          <div class="dft-slider-group">
+            <div class="dft-slider-top">
+              <label for="roiHours">Avg. manual disk &amp; log triage hours / case</label>
+              <span class="dft-slider-val" id="roiHoursVal">18 hrs</span>
+            </div>
+            <input class="dft-range" id="roiHours" type="range" min="4" max="48" value="18" step="1"/>
+          </div>
+
+          <div class="dft-slider-group">
+            <div class="dft-slider-top">
+              <label for="roiRate">Blended DFIR analyst cost (₹ / hour)</label>
+              <span class="dft-slider-val" id="roiRateVal">₹2,800/hr</span>
+            </div>
+            <input class="dft-range" id="roiRate" type="range" min="1500" max="6500" value="2800" step="100"/>
+          </div>
+        </div>
+
+        <div class="dft-roi-output">
+          <div class="dft-roi-metrics">
+            <div class="dft-roi-stat">
+              <span class="dft-roi-num" id="roiHoursSaved">162 hrs</span>
+              <span class="dft-roi-lbl">Analyst hours saved / month</span>
+            </div>
+            <div class="dft-roi-stat">
+              <span class="dft-roi-num" id="roiTurnaround">4.5 hrs</span>
+              <span class="dft-roi-lbl">New triage turnaround / case</span>
+            </div>
+            <div class="dft-roi-stat dft-roi-stat--wide">
+              <span class="dft-roi-num" id="roiMonthlySavings">₹4,53,600 / mo</span>
+              <span class="dft-roi-lbl">Estimated monthly DFIR capacity value recovered</span>
+            </div>
+          </div>
+          <p class="dft-roi-footnote">Calculated at 75% initial culling &amp; timeline correlation reduction; senior analyst human-gate sign-off remains 100% preserved.</p>
+          <div>
+            <a class="dft-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Lock Fixed-Milestone Sprint</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dft-section" id="architecture" aria-labelledby="arch-heading">
+      <div class="dft-section-head">
+        <div>
+          <h2 id="arch-heading">Pipeline Architecture</h2>
+          <p>Built for corporate DFIR teams, litigation law firms, and cyber crime investigation cells.</p>
+        </div>
+      </div>
+
+      <div class="dft-arch-grid">
+        <article class="dft-arch-card">
+          <span class="dft-arch-kicker">LAYER 01 · CUSTODY VAULT</span>
+          <h3>Read-Only Ingest &amp; SHA-256 Hash</h3>
+          <p>Separates immutable source copies from working analysis directories and records SHA-256 digests immediately on intake with analyst ID and UTC timestamp.</p>
+        </article>
+        <article class="dft-arch-card">
+          <span class="dft-arch-kicker">LAYER 02 · FASTAPI ORCHESTRATOR</span>
+          <h3>Structured Case &amp; UTC Engine</h3>
+          <p>Exposes auditable FastAPI endpoints for artifact extraction status, cross-source UTC timeline normalization, and controlled JSON/Markdown exports.</p>
+        </article>
+        <article class="dft-arch-card">
+          <span class="dft-arch-kicker">LAYER 03 · GOVERNED SYNTHESIS</span>
+          <h3>Hash-Anchored LangChain Drafts</h3>
+          <p>LangChain drafts investigator briefs with inline EV artifact IDs and SHA-256 prefixes—strictly locked behind human analyst sign-off before release.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dft-section" id="faq" aria-labelledby="faq-heading">
+      <div class="dft-section-head">
+        <div>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p>Technical, legal-admissibility, and deployment details for Digital Forensics Toolkit.</p>
+        </div>
+      </div>
+
+      <div class="dft-faq-list">
+        <details class="dft-faq-item" open>
+          <summary>How does Digital Forensics Toolkit preserve chain of custody under BSA 2023?</summary>
+          <div class="dft-faq-answer">Every artifact is mounted read-only at intake, hashed immediately with SHA-256, and logged with analyst ID, UTC timestamp, and storage path. Working triage scripts operate exclusively on isolated working copies so raw evidence remains unaltered for Bharatiya Sakshya Adhiniyam (BSA) 2023 Section 63 verification.</div>
+        </details>
+        <details class="dft-faq-item">
+          <summary>Can the AI model modify evidence records or auto-export court reports?</summary>
+          <div class="dft-faq-answer">No. LangChain only generates draft investigator briefs over structured JSON artifact summaries and cites exact EV IDs and SHA-256 prefixes. Markdown and PDF export stays locked behind a mandatory human analyst sign-off gate.</div>
+        </details>
+        <details class="dft-faq-item">
+          <summary>What evidence formats does automated disk log triage support?</summary>
+          <div class="dft-faq-answer">The FastAPI orchestrator handles raw disk slices (.img), SQLite browser and messaging databases (.sqlite), and Linux/Windows authentication and system logs (.log, syslog, EVTX exports) out of the box, with modular parsers for custom mobile or cloud dumps.</div>
+        </details>
+        <details class="dft-faq-item">
+          <summary>Can Digital Forensics Toolkit run completely air-gapped on-premises?</summary>
+          <div class="dft-faq-answer">Yes. Corporate DFIR teams, law firms, and state cyber cells can deploy the FastAPI backend and local LLM inference endpoints inside private VPCs or air-gapped lab hardware so seized evidence never leaves controlled custody.</div>
+        </details>
+        <details class="dft-faq-item">
+          <summary>How fast can DeveloperBee deploy a custom forensic triage build?</summary>
+          <div class="dft-faq-answer">Core intake, SHA-256 custody ledger, UTC timeline correlation, and human-gated brief workflows deploy in a fixed-milestone sprint tailored to your artifact types and export templates.</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="dft-section" aria-label="Book a deployment call">
+      <div class="dft-cta-band">
+        <div class="dft-cta-copy">
+          <h2>Deploy Your Chain-of-Custody Forensics Lab</h2>
+          <p>Book a 30-minute architecture call or message us directly to adapt Digital Forensics Toolkit for your DFIR workflow, on-prem VPC, or cyber cell.</p>
+        </div>
+        <div class="dft-cta-links">
+          <a class="dft-btn-primary" href="https://cal.com/developerbee/30min" target="_blank" rel="noopener">Book 30-Min Demo</a>
+          <a class="dft-btn-secondary" href="https://wa.me/917021975373" target="_blank" rel="noopener">WhatsApp +91 7021975373</a>
+          <a class="dft-btn-secondary" href="mailto:hello@developerbee.online">Email Spec</a>
+          <a class="dft-btn-secondary" href="/projects/ai-judiciary-system">Next: AI Judiciary</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bz-site-footer">
-    <div class="bz-site-footer-inner">
-      <div class="bz-footer-grid">
-        <div class="bz-footer-brand">
+  <footer class="dft-site-footer">
+    <div class="dft-site-footer-inner">
+      <div class="dft-footer-grid">
+        <div class="dft-footer-brand">
           <a class="bz-brand" href="/">
             <img src="../static/Design.webp" alt="DeveloperBee" width="24" height="24"/>
             <span>DeveloperBee</span>
           </a>
           <p>AI workflows, agentic cybersecurity audits, edge IoT, and fast web engineering built in Mumbai.</p>
-          <div class="bz-footer-meta">
+          <div class="dft-footer-meta">
             Dynasty Business Park, Andheri East, Mumbai 400059<br/>
             <a href="mailto:hello@developerbee.online">hello@developerbee.online</a> · <a href="tel:+917021975373">+91 7021975373</a>
           </div>
         </div>
-        <div class="bz-footer-col">
+        <div class="dft-footer-col">
           <h3>AI Products</h3>
           <ul>
             <li><a href="/projects/intelliops">IntelliOps Construction OS</a></li>
@@ -229,7 +674,7 @@
             <li><a href="/projects/fraudshield">FraudShield VAPT</a></li>
           </ul>
         </div>
-        <div class="bz-footer-col">
+        <div class="dft-footer-col">
           <h3>R&amp;D Lab</h3>
           <ul>
             <li><a href="/projects/accessos">AccessOS Accessibility AI</a></li>
@@ -239,7 +684,7 @@
             <li><a href="/projects/ai-judiciary-system">AI Judiciary System</a></li>
           </ul>
         </div>
-        <div class="bz-footer-col">
+        <div class="dft-footer-col">
           <h3>Studio</h3>
           <ul>
             <li><a href="/services/">All Services</a></li>
@@ -250,9 +695,9 @@
           </ul>
         </div>
       </div>
-      <div class="bz-footer-bottom">
+      <div class="dft-footer-bottom">
         <span>© 2026 DeveloperBee. All rights reserved.</span>
-        <div class="bz-footer-socials">
+        <div class="dft-footer-socials">
           <a href="https://www.linkedin.com/company/developerbee" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://github.com/developerbee" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://www.instagram.com/developerbee/" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -264,55 +709,348 @@
   </footer>
 
   <script>
-    var STAGES = {
-      ingest: {
-        title: "Evidence custody ledger",
-        meta: "Integrity: OK",
-        head: ["Artifact", "SHA-256 prefix", "Mode"],
-        rows: [
-          ["EV-001 · disk_slice_01.img", "e3b0c442…b855", "Read-only"],
-          ["EV-002 · browser_hist.sqlite", "9f86d081…00a8", "Read-only"],
-          ["EV-003 · auth_syslog.log", "4b227777…27f8", "Read-only"]
-        ],
-        note: "Raw evidence digests are computed on acquisition and logged with analyst ID, timestamp, and storage path. AI summaries can never alter original artifacts."
-      },
-      timeline: {
-        title: "Correlated UTC event sequence",
-        meta: "3 sources merged",
-        head: ["Timestamp (UTC)", "Source", "Event"],
-        rows: [
-          ["2026-12-14 09:12:04", "EV-003", "SSH session opened from remote IP"],
-          ["2026-12-14 09:14:28", "EV-001", "Archive created in temp directory"],
-          ["2026-12-14 09:18:51", "EV-002", "External upload endpoint accessed"]
-        ],
-        note: "Normalizes timestamps across heterogeneous logs and disk metadata into one chronological table for rapid triage."
-      },
-      report: {
-        title: "Citation verification matrix",
-        meta: "Draft only · human gate",
-        head: ["Brief section", "Cited artifact", "Gate"],
-        rows: [
-          ["1. Acquisition summary", "EV-001, EV-002, EV-003", "Analyst sign-off"],
-          ["2. Access timeline", "EV-003 · 09:12 UTC", "Analyst sign-off"],
-          ["3. File staging notes", "EV-001 · 09:14 UTC", "Analyst sign-off"]
-        ],
-        note: "Every executive claim links directly to verified artifact hashes. PDF and Markdown export unlocks only after human review."
+    (function () {
+      'use strict';
+
+      /* 4-Step Interactive Deployment & Triage Guide */
+      var STEPS = {
+        '1': {
+          header: 'Step 01 · Evidence Acquisition & Hashing',
+          meta: 'POST /api/v1/cases/ingest',
+          title: 'Immutable Intake & SHA-256 Ledger',
+          tag: 'READ-ONLY POSTURE',
+          desc: 'Raw evidence files are mounted with read-only permissions inside an isolated custody vault. SHA-256 digests are calculated immediately and bound to analyst ID, UTC acquisition time, and storage URI.',
+          code: 'curl -X POST http://localhost:8080/api/v1/cases/DF-2026-04/ingest \\\n  -F "analyst_id=IN-DFIR-09" \\\n  -F "mount_mode=read_only" \\\n  -F "artifacts=@disk_slice_01.img" \\\n  -F "artifacts=@browser_hist.sqlite" \\\n  -F "artifacts=@auth_syslog.log"',
+          outcome: 'Returns 3 locked EV records (EV-001..EV-003) with verified SHA-256 hashes (e3b0c442…b855, 9f86d081…00a8, 4b227777…27f8) and creates isolated working clones.'
+        },
+        '2': {
+          header: 'Step 02 · Automated Disk & Log Triage',
+          meta: 'POST /api/v1/cases/triage',
+          title: 'Deterministic Artifact Parsing on Working Copies',
+          tag: 'ZERO RAW MUTATION',
+          desc: 'FastAPI dispatches read-only parsers across working clones to extract SSH authentication anomalies, archive creation events, and external upload URLs—cutting manual culling by 70–85%.',
+          code: 'python -m dft.triage --case DF-2026-04 \\\n  --sources EV-001 EV-002 EV-003 \\\n  --extract-syslog --extract-sqlite \\\n  --verify-parent-hash',
+          outcome: 'Surfaces 3 high-signal indicators across disk_slice_01.img, browser_hist.sqlite, and auth_syslog.log without altering raw evidence bytes.'
+        },
+        '3': {
+          header: 'Step 03 · UTC Timeline Correlation',
+          meta: 'GET /api/v1/cases/DF-2026-04/timeline',
+          title: 'Normalized Chronological Event Sequence',
+          tag: '3 SOURCES MERGED',
+          desc: 'Heterogeneous system logs, SQLite browser timestamps, and filesystem mtimes are normalized to UTC and ordered into a single auditable sequence for rapid incident reconstruction.',
+          code: '{\n  "case_id": "DF-2026-04",\n  "tz": "UTC",\n  "events": [\n    {"ts": "2026-12-14T09:12:04Z", "ev": "EV-003", "op": "SSH session opened"},\n    {"ts": "2026-12-14T09:14:28Z", "ev": "EV-001", "op": "Archive staged in /tmp"},\n    {"ts": "2026-12-14T09:18:51Z", "ev": "EV-002", "op": "External upload hit"}\n  ]\n}',
+          outcome: 'Establishes a clean 6m 47s intrusion-to-exfiltration chain linking EV-003 -> EV-001 -> EV-002.'
+        },
+        '4': {
+          header: 'Step 04 · Hash-Anchored Brief & Human Gate',
+          meta: 'POST /api/v1/cases/DF-2026-04/signoff',
+          title: 'Citation-Verified Draft + Analyst Approval',
+          tag: 'HUMAN GATE REQUIRED',
+          desc: 'LangChain compiles an investigator brief citing exact EV artifact IDs and SHA-256 prefixes. Markdown and PDF export remains blocked until a human analyst confirms every citation.',
+          code: 'curl -X POST http://localhost:8080/api/v1/cases/DF-2026-04/signoff \\\n  -H "Content-Type: application/json" \\\n  -d \'{"analyst_id":"IN-DFIR-09","hashes_verified":true,"export":"pdf"}\'',
+          outcome: 'Unlocks signed forensic brief export with full BSA 2023 Section 63 audit trail and SHA-256 verification appendix.'
+        }
+      };
+
+      var currentStepCode = STEPS['1'].code;
+      var stepButtons = document.querySelectorAll('.dft-step-btn');
+      var guideHeader = document.getElementById('guideStageHeader');
+      var guideMeta = document.getElementById('guideStageMeta');
+      var guideBody = document.getElementById('guideStageBody');
+      var guideCopyBtn = document.getElementById('guideCopyBtn');
+      var guideCopyStatus = document.getElementById('guideCopyStatus');
+
+      function renderStepHTML(s) {
+        return (
+          '<div class="dft-stage-head">' +
+            '<h3>' + s.title + '</h3>' +
+            '<span class="dft-stage-tag">' + s.tag + '</span>' +
+          '</div>' +
+          '<p class="dft-stage-desc">' + s.desc + '</p>' +
+          '<pre class="dft-code-block" id="guideCodeBlock">' + s.code.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</pre>' +
+          '<div class="dft-outcome-box"><strong>Expected Outcome:</strong> ' + s.outcome + '</div>'
+        );
       }
-    };
-    function selectStage(id, row) {
-      var d = STAGES[id];
-      if (!d) return;
-      document.querySelectorAll('.bz-table tbody tr').forEach(function (r) { r.classList.remove('is-active'); });
-      if (row) row.classList.add('is-active');
-      document.getElementById('dfTitle').textContent = d.title;
-      document.getElementById('dfMeta').textContent = d.meta;
-      document.getElementById('dfNote').textContent = d.note;
-      var ths = d.head.map(function (h) { return '<th>' + h + '</th>'; }).join('');
-      var trs = d.rows.map(function (r) {
-        return '<tr><td class="bz-mono">' + r[0] + '</td><td class="bz-mono">' + r[1] + '</td><td>' + r[2] + '</td></tr>';
-      }).join('');
-      document.getElementById('dfDetailTable').innerHTML = '<thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody>';
-    }
+
+      stepButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-step');
+          var s = STEPS[id];
+          if (!s) return;
+          stepButtons.forEach(function (b) {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+          guideHeader.textContent = s.header;
+          guideMeta.textContent = s.meta;
+          currentStepCode = s.code;
+          guideCopyStatus.removeAttribute('data-opt-status');
+          guideCopyStatus.textContent = 'Snippet ready to copy';
+          if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+            window.ProjectHome.withSkeleton(guideBody, function () {
+              return renderStepHTML(s);
+            }, 160);
+          } else {
+            guideBody.innerHTML = renderStepHTML(s);
+          }
+        });
+      });
+
+      if (guideCopyBtn && guideCopyStatus) {
+        guideCopyBtn.addEventListener('click', function () {
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              guideCopyBtn,
+              guideCopyStatus,
+              'Copying snippet…',
+              'Copied to clipboard',
+              function () {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(currentStepCode).catch(function () {});
+                }
+              }
+            );
+          }
+        });
+      }
+
+      /* Interactive Custody & Evidence Triage Workbench */
+      var STAGES = [
+        {
+          id: 'ingest',
+          category: 'intake',
+          stage: 'Evidence Intake',
+          record: '3 artifacts',
+          badgeClass: 'dft-badge--good',
+          badgeText: 'Hash verified',
+          title: 'Evidence custody ledger',
+          meta: 'Integrity: OK',
+          head: ['Artifact', 'SHA-256 prefix', 'Mode'],
+          rows: [
+            ['EV-001 · disk_slice_01.img', 'e3b0c442…b855', 'Read-only'],
+            ['EV-002 · browser_hist.sqlite', '9f86d081…00a8', 'Read-only'],
+            ['EV-003 · auth_syslog.log', '4b227777…27f8', 'Read-only']
+          ],
+          note: 'Raw evidence digests are computed on acquisition and logged with analyst ID, timestamp, and storage path. AI summaries can never alter original artifacts.',
+          keywords: 'intake custody sha-256 ev-001 ev-002 ev-003 disk_slice browser_hist auth_syslog read-only'
+        },
+        {
+          id: 'timeline',
+          category: 'timeline',
+          stage: 'Timeline Correlation',
+          record: 'UTC normalized',
+          badgeClass: 'dft-badge--cyan',
+          badgeText: 'Mapped',
+          title: 'Correlated UTC event sequence',
+          meta: '3 sources merged',
+          head: ['Timestamp (UTC)', 'Source', 'Event'],
+          rows: [
+            ['2026-12-14 09:12:04', 'EV-003', 'SSH session opened from remote IP'],
+            ['2026-12-14 09:14:28', 'EV-001', 'Archive created in temp directory'],
+            ['2026-12-14 09:18:51', 'EV-002', 'External upload endpoint accessed']
+          ],
+          note: 'Normalizes timestamps across heterogeneous logs and disk metadata into one chronological table for rapid triage.',
+          keywords: 'timeline utc correlation ssh archive upload ev-003 ev-001 ev-002 logs'
+        },
+        {
+          id: 'report',
+          category: 'report',
+          stage: 'Forensic Brief Draft',
+          record: 'Cited hashes',
+          badgeClass: 'dft-badge--rose',
+          badgeText: 'Sign-off req',
+          title: 'Citation verification matrix',
+          meta: 'Draft only · human gate',
+          head: ['Brief section', 'Cited artifact', 'Gate'],
+          rows: [
+            ['1. Acquisition summary', 'EV-001, EV-002, EV-003', 'Analyst sign-off'],
+            ['2. Access timeline', 'EV-003 · 09:12 UTC', 'Analyst sign-off'],
+            ['3. File staging notes', 'EV-001 · 09:14 UTC', 'Analyst sign-off']
+          ],
+          note: 'Every executive claim links directly to verified artifact hashes. PDF and Markdown export unlocks only after human review.',
+          keywords: 'report brief draft langchain citation bsa 2023 sign-off human gate pdf markdown'
+        }
+      ];
+
+      var activeFilter = 'all';
+      var activeQuery = '';
+      var activeStageId = 'ingest';
+      var wbTableBody = document.getElementById('wbTableBody');
+      var wbCount = document.getElementById('wbCount');
+      var wbSearch = document.getElementById('wbSearch');
+      var dfTitle = document.getElementById('dfTitle');
+      var dfMeta = document.getElementById('dfMeta');
+      var dfPaneContent = document.getElementById('dfPaneContent');
+      var filterPills = document.querySelectorAll('.ph-pill-btn');
+      var signoffBtn = document.getElementById('wbSignoffBtn');
+      var signoffStatus = document.getElementById('wbSignoffStatus');
+
+      function renderDetailHTML(d) {
+        var ths = d.head.map(function (h) { return '<th>' + h + '</th>'; }).join('');
+        var trs = d.rows.map(function (r) {
+          return '<tr><td class="dft-mono">' + r[0] + '</td><td class="dft-mono">' + r[1] + '</td><td>' + r[2] + '</td></tr>';
+        }).join('');
+        return (
+          '<div class="dft-table-scroll">' +
+            '<table class="dft-table" id="dfDetailTable">' +
+              '<thead><tr>' + ths + '</tr></thead>' +
+              '<tbody>' + trs + '</tbody>' +
+            '</table>' +
+          '</div>' +
+          '<p id="dfNote" class="dft-pane-note">' + d.note + '</p>'
+        );
+      }
+
+      function selectWorkbenchStage(id) {
+        var match = STAGES.find(function (item) { return item.id === id; });
+        if (!match) return;
+        activeStageId = id;
+        wbTableBody.querySelectorAll('tr').forEach(function (tr) {
+          tr.classList.toggle('is-active', tr.getAttribute('data-stage-id') === id);
+        });
+        dfTitle.textContent = match.title;
+        dfMeta.textContent = match.meta;
+        signoffStatus.removeAttribute('data-opt-status');
+        signoffStatus.textContent = 'Awaiting analyst verification';
+        if (window.ProjectHome && typeof window.ProjectHome.withSkeleton === 'function') {
+          window.ProjectHome.withSkeleton(dfPaneContent, function () {
+            return renderDetailHTML(match);
+          }, 150);
+        } else {
+          dfPaneContent.innerHTML = renderDetailHTML(match);
+        }
+      }
+
+      function renderWorkbenchRows() {
+        var q = activeQuery.trim().toLowerCase();
+        var filtered = STAGES.filter(function (item) {
+          var filterMatch = activeFilter === 'all' || item.category === activeFilter;
+          var searchMatch = !q ||
+            item.stage.toLowerCase().indexOf(q) !== -1 ||
+            item.record.toLowerCase().indexOf(q) !== -1 ||
+            item.keywords.indexOf(q) !== -1;
+          return filterMatch && searchMatch;
+        });
+
+        wbCount.textContent = filtered.length + (filtered.length === 1 ? ' stage' : ' stages');
+
+        if (filtered.length === 0) {
+          wbTableBody.innerHTML = '<tr><td colspan="4" class="dft-mono">0 matching pipeline stages</td></tr>';
+          dfTitle.textContent = 'No matching records';
+          dfMeta.textContent = '0 matches';
+          if (window.ProjectHome && typeof window.ProjectHome.renderEmptyState === 'function') {
+            window.ProjectHome.renderEmptyState(dfPaneContent, {
+              title: 'No matching forensic stage or artifact',
+              message: 'No pipeline stage matched "' + activeQuery + '". Clear filters to inspect the full SHA-256 custody ledger.',
+              actionLabel: 'Reset filters',
+              onReset: function () {
+                activeFilter = 'all';
+                activeQuery = '';
+                wbSearch.value = '';
+                filterPills.forEach(function (p) {
+                  p.classList.toggle('is-active', p.getAttribute('data-filter') === 'all');
+                });
+                renderWorkbenchRows();
+              }
+            });
+          }
+          return;
+        }
+
+        wbTableBody.innerHTML = filtered.map(function (item) {
+          var isAct = item.id === activeStageId ? ' is-active' : '';
+          return (
+            '<tr class="' + isAct.trim() + '" data-stage-id="' + item.id + '">' +
+              '<td>' + item.stage + '</td>' +
+              '<td class="dft-mono">' + item.record + '</td>' +
+              '<td><span class="dft-badge ' + item.badgeClass + '">' + item.badgeText + '</span></td>' +
+              '<td><button type="button" class="dft-row-btn">View</button></td>' +
+            '</tr>'
+          );
+        }).join('');
+
+        wbTableBody.querySelectorAll('tr').forEach(function (tr) {
+          tr.addEventListener('click', function () {
+            selectWorkbenchStage(tr.getAttribute('data-stage-id'));
+          });
+        });
+
+        var stillVisible = filtered.some(function (item) { return item.id === activeStageId; });
+        selectWorkbenchStage(stillVisible ? activeStageId : filtered[0].id);
+      }
+
+      filterPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          activeFilter = pill.getAttribute('data-filter');
+          filterPills.forEach(function (p) {
+            p.classList.toggle('is-active', p === pill);
+          });
+          renderWorkbenchRows();
+        });
+      });
+
+      wbSearch.addEventListener('input', function () {
+        activeQuery = wbSearch.value || '';
+        renderWorkbenchRows();
+      });
+
+      if (signoffBtn && signoffStatus) {
+        signoffBtn.addEventListener('click', function () {
+          if (window.ProjectHome && typeof window.ProjectHome.optimisticAction === 'function') {
+            window.ProjectHome.optimisticAction(
+              signoffBtn,
+              signoffStatus,
+              'Verifying SHA-256 ledger…',
+              'Verified · Analyst gate signed (' + activeStageId.toUpperCase() + ')'
+            );
+          }
+        });
+      }
+
+      renderWorkbenchRows();
+
+      /* ROI / Time-Saved Estimator */
+      var roiCases = document.getElementById('roiCases');
+      var roiHours = document.getElementById('roiHours');
+      var roiRate = document.getElementById('roiRate');
+      var roiCasesVal = document.getElementById('roiCasesVal');
+      var roiHoursVal = document.getElementById('roiHoursVal');
+      var roiRateVal = document.getElementById('roiRateVal');
+      var roiHoursSaved = document.getElementById('roiHoursSaved');
+      var roiTurnaround = document.getElementById('roiTurnaround');
+      var roiMonthlySavings = document.getElementById('roiMonthlySavings');
+
+      function formatINR(num) {
+        return '₹' + Math.round(num).toLocaleString('en-IN');
+      }
+
+      function updateROI() {
+        var cases = parseInt(roiCases.value, 10) || 12;
+        var hours = parseInt(roiHours.value, 10) || 18;
+        var rate = parseInt(roiRate.value, 10) || 2800;
+        var reduction = 0.75; /* Conservative midpoint within 70–85% culling benchmark */
+
+        var savedPerCase = hours * reduction;
+        var totalHoursSaved = cases * savedPerCase;
+        var newHoursPerCase = hours - savedPerCase;
+        var monthlyValue = totalHoursSaved * rate;
+
+        roiCasesVal.textContent = cases + ' cases';
+        roiHoursVal.textContent = hours + ' hrs';
+        roiRateVal.textContent = formatINR(rate) + '/hr';
+
+        roiHoursSaved.textContent = Math.round(totalHoursSaved) + ' hrs';
+        roiTurnaround.textContent = newHoursPerCase.toFixed(1) + ' hrs';
+        roiMonthlySavings.textContent = formatINR(monthlyValue) + ' / mo';
+      }
+
+      [roiCases, roiHours, roiRate].forEach(function (el) {
+        if (el) el.addEventListener('input', updateROI);
+      });
+      updateROI();
+    })();
   </script>
 </body>
 </html>

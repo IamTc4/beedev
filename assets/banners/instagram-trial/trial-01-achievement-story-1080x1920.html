@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>DeveloperBee — Trial 01 Instagram Achievement Story (1080x1920)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #04060C;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Instagram Story Safe Zone: Top 220px clear for profile/progress bar, Bottom 260px clear for reply box */
+    .canvas {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      padding: 230px 76px 260px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        radial-gradient(circle at 50% 24%, rgba(37, 99, 235, 0.36) 0%, rgba(37, 99, 235, 0.10) 40%, transparent 68%),
+        radial-gradient(circle at 80% 78%, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0.04) 38%, transparent 64%),
+        #04060C;
+    }
+
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 68px 68px;
+      mask-image: radial-gradient(circle at 50% 48%, black 35%, transparent 90%);
+      pointer-events: none;
+    }
+
+    /* TOP BRAND + BADGE */
+    .header {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 22px 10px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .brand-pill img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .brand-name {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .brand-name span { color: #FBBF24; }
+
+    .story-badge {
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1.5px solid rgba(251, 191, 36, 0.45);
+      color: #FDE68A;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    /* STORY HERO */
+    .hero {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    .big-stat {
+      font-size: 146px;
+      font-weight: 800;
+      line-height: 0.94;
+      letter-spacing: -0.05em;
+      color: #FBBF24;
+      text-shadow: 0 24px 60px rgba(245, 158, 11, 0.28);
+    }
+
+    .hero-title {
+      margin-top: 14px;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+
+    .hero-title .serif {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 72px;
+      color: #93C5FD;
+      margin-left: 10px;
+    }
+
+    .hero-sub {
+      margin: 18px auto 0;
+      max-width: 780px;
+      font-size: 27px;
+      line-height: 1.42;
+      color: #CBD5E1;
+      font-weight: 500;
+    }
+
+    /* ACHIEVEMENT STORY CARDS (BEFORE -> RESULT) */
+    .story-stack {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    .win-card {
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.10) 0%, rgba(15, 23, 42, 0.62) 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 34px;
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.36);
+    }
+
+    .win-icon {
+      width: 74px;
+      height: 74px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(37, 99, 235, 0.35), rgba(37, 99, 235, 0.12));
+      border: 1.5px solid rgba(96, 165, 250, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      flex-shrink: 0;
+    }
+
+    .win-icon.gold {
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.34), rgba(245, 158, 11, 0.12));
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+
+    .win-icon.green {
+      background: linear-gradient(145deg, rgba(16, 185, 129, 0.32), rgba(16, 185, 129, 0.12));
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .win-tag {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93C5FD;
+    }
+
+    .win-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-top: 4px;
+      line-height: 1.2;
+    }
+
+    .win-desc {
+      font-size: 20px;
+      font-weight: 500;
+      color: #CBD5E1;
+      margin-top: 5px;
+    }
+
+    /* STORY INTERACTIVE STICKER / CTA BOX */
+    .cta-box {
+      position: relative;
+      z-index: 2;
+      background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%);
+      color: #09090B;
+      border-radius: 34px;
+      padding: 32px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 24px 60px rgba(245, 158, 11, 0.34);
+    }
+
+    .cta-eyebrow {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.78;
+    }
+
+    .cta-headline {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-top: 4px;
+    }
+
+    .cta-pill {
+      background: #09090B;
+      color: #FFFFFF;
+      padding: 16px 26px;
+      border-radius: 20px;
+      font-size: 22px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="grid-bg"></div>
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="brand-pill">
+        <img src="../../../reels-studio/public/assets/ad04_own/brand_mascot.png" alt="DeveloperBee" />
+        <div class="brand-name">DEVELOPER<span>BEE</span></div>
+      </div>
+      <div class="story-badge">ACHIEVEMENT STORY</div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="big-stat">50+</div>
+      <div class="hero-title">
+        Live Business Systems<br />
+        Built <span class="serif">Across 4 Countries</span>
+      </div>
+      <div class="hero-sub">
+        Real systems we engineered so business owners save hours every day and stay 100% protected.
+      </div>
+    </div>
+
+    <!-- REAL DELIVERED ACHIEVEMENTS + SERVICES -->
+    <div class="story-stack">
+      <div class="win-card">
+        <div class="win-icon gold">⚡</div>
+        <div>
+          <div class="win-tag">AI Contract &amp; Office Speed</div>
+          <div class="win-title">45-Second Document Review</div>
+          <div class="win-desc">Automated risk checks across 22 points for CA &amp; Law firms</div>
+        </div>
+      </div>
+
+      <div class="win-card">
+        <div class="win-icon">💬</div>
+        <div>
+          <div class="win-tag">WhatsApp &amp; Voice AI Sales</div>
+          <div class="win-title">Zero Missed Customer Leads</div>
+          <div class="win-desc">24/7 Hinglish replies, auto follow-ups &amp; instant CRM logging</div>
+        </div>
+      </div>
+
+      <div class="win-card">
+        <div class="win-icon green">📊</div>
+        <div>
+          <div class="win-tag">Live Business Dashboards</div>
+          <div class="win-title">Reports in Seconds, Not Days</div>
+          <div class="win-desc">Real-time profit, inventory &amp; store clarity without manual Excel</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STORY CTA -->
+    <div class="cta-box">
+      <div>
+        <div class="cta-eyebrow">100% Ownership · 40/30/30 Milestones</div>
+        <div class="cta-headline">Want this for your business?</div>
+      </div>
+      <div class="cta-pill">Reply "BUILD" →</div>
+    </div>
+  </div>
+</body>
+</html>
