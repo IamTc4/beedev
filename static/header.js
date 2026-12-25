@@ -105,6 +105,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Initial check
         handleScroll();
+
+        // 3. New Year Offer Hanging on Dynamic Island
+        try {
+            if (sessionStorage.getItem('db_ny_offer_dismissed') !== '1' && !header.querySelector('.island-ny-offer')) {
+                const offerBar = document.createElement('div');
+                offerBar.className = 'island-ny-offer';
+                offerBar.setAttribute('role', 'region');
+                offerBar.setAttribute('aria-label', 'New Year Offer');
+                offerBar.innerHTML =
+                    '<span class="island-ny-badge">New Year</span>' +
+                    '<span class="island-ny-text">20% Off AI Agents &amp; Web Builds</span>' +
+                    '<a class="island-ny-cta" href="https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20want%20to%20claim%20the%20New%20Year%2020%25%20Off%20offer." target="_blank" rel="noopener">Claim →</a>' +
+                    '<button type="button" class="island-ny-close" aria-label="Dismiss New Year offer">&times;</button>';
+                offerBar.querySelector('.island-ny-close').addEventListener('click', () => {
+                    offerBar.remove();
+                    try { sessionStorage.setItem('db_ny_offer_dismissed', '1'); } catch (_) {}
+                });
+                header.appendChild(offerBar);
+            }
+        } catch (_) {}
     }
 
     // 4. Lightweight Snow Falling Effect
