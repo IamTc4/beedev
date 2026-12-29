@@ -2,9 +2,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Preloader removed
 
 
-    // Carousel Auto-scroll
+    // Carousel Auto-scroll (disabled when explicit prev/next deck controls exist)
     const carousel = document.querySelector('.carousel');
-    if (carousel) {
+    if (carousel && !document.getElementById('axCasePrev')) {
         let isPaused = false;
         let animationId;
 
@@ -42,8 +42,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const icon = item.querySelector('.icon');
 
         if (question && answer && icon) {
+            question.setAttribute('aria-expanded', answer.classList.contains('open') ? 'true' : 'false');
             question.addEventListener('click', () => {
                 const isOpen = answer.classList.toggle('open');
+                question.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
                 icon.textContent = isOpen ? '−' : '+';
             });
         }
@@ -106,85 +108,81 @@ document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('.motion-card').forEach(card => card.classList.add('in-view'));
     }
 
-    const revealSection = () => {
-        const windowHeight = window.innerHeight;
-        sections.forEach(section => {
-            const sectionTop = section.getBoundingClientRect().top;
-            if (sectionTop < windowHeight - 150) {
-                section.classList.add('reveal');
+    // Scroll reveal / parallax / GSAP cards are owned by motion-craft.js when present (avoids double layout reads)
+    if (!document.querySelector('script[src*="motion-craft.js"]')) {
+        const revealSection = () => {
+            const windowHeight = window.innerHeight;
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop < windowHeight - 150) {
+                    section.classList.add('reveal');
+                }
+            });
+        };
+
+        const applyParallax = () => {
+            const scrollPosition = window.scrollY;
+            parallaxItems.forEach(item => {
+                const intensity = parseFloat(item.dataset.parallax) || 0.05;
+                const offset = Math.min(scrollPosition * intensity, 160) * -1;
+                item.style.setProperty('--parallax-offset', `${offset}px`);
+            });
+        };
+
+        window.addEventListener('scroll', () => {
+            const scrollPosition = window.scrollY;
+            if (header) {
+                if (scrollPosition > 50) header.classList.add('scrolled');
+                else header.classList.remove('scrolled');
             }
-        });
-    };
-
-    const applyParallax = () => {
-        const scrollPosition = window.scrollY;
-        parallaxItems.forEach(item => {
-            const intensity = parseFloat(item.dataset.parallax) || 0.05;
-            const offset = Math.min(scrollPosition * intensity, 160) * -1;
-            item.style.setProperty('--parallax-offset', `${offset}px`);
-        });
-    };
-
-    window.addEventListener('scroll', () => {
-        const scrollPosition = window.scrollY;
-
-        // Sticky Header Effect
-        if (header) {
-            if (scrollPosition > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
+            if (heroTitle) {
+                heroTitle.style.transform = `translateY(${scrollPosition * 0.05}px)`;
             }
-        }
-
-        if (heroTitle) {
-            heroTitle.style.transform = `translateY(${scrollPosition * 0.05}px)`;
-        }
+            revealSection();
+            applyParallax();
+        }, { passive: true });
 
         revealSection();
         applyParallax();
-    });
 
-    revealSection();
-    applyParallax();
-
-    if (window.gsap && window.ScrollTrigger) {
-        gsap.registerPlugin(ScrollTrigger);
-
-        // Subtle fast entrance without hiding CTAs at opacity: 0 on initial paint
-        gsap.from('.hero-visual', { duration: 0.35, y: 12, ease: 'power2.out', clearProps: 'transform' });
-
-        const scrollGroups = [
-            { selector: '.services-grid .service-card', y: 18 },
-            { selector: '.category-grid .category-card', y: 16 },
-            { selector: '.pricing-card', y: 16 },
-            { selector: '.carousel-item', y: 18 },
-            { selector: '.testimonial-card', y: 16 },
-            { selector: '.contact-details-grid .detail-card', y: 16 }
-        ];
-
-        scrollGroups.forEach(group => {
-            gsap.utils.toArray(group.selector).forEach((el) => {
-                gsap.from(el, {
-                    scrollTrigger: {
-                        trigger: el,
-                        start: 'top 90%',
-                        once: true
-                    },
-                    y: group.y,
-                    duration: 0.28,
-                    ease: 'power2.out',
-                    clearProps: 'transform'
+        if (window.gsap && window.ScrollTrigger) {
+            gsap.registerPlugin(ScrollTrigger);
+            gsap.from('.hero-visual', { duration: 0.35, y: 12, ease: 'power2.out', clearProps: 'transform' });
+            const scrollGroups = [
+                { selector: '.services-grid .service-card', y: 18 },
+                { selector: '.category-grid .category-card', y: 16 },
+                { selector: '.pricing-card', y: 16 },
+                { selector: '.carousel-item', y: 18 },
+                { selector: '.testimonial-card', y: 16 },
+                { selector: '.contact-details-grid .detail-card', y: 16 }
+            ];
+            scrollGroups.forEach(group => {
+                gsap.utils.toArray(group.selector).forEach((el) => {
+                    gsap.from(el, {
+                        scrollTrigger: { trigger: el, start: 'top 90%', once: true },
+                        y: group.y,
+                        duration: 0.28,
+                        ease: 'power2.out',
+                        clearProps: 'transform'
+                    });
                 });
             });
-        });
+        }
+    } else {
+        sections.forEach(section => section.classList.add('reveal'));
     }
 
-    // Contact Form: Inline Confirmation + Cal.com Booking Options + Explicit WhatsApp Secondary Action
+    // Contact Form: Server POST /api/lead + Daylight Inline Confirmation (skip #directContactForm handled by tools-roi-mcq.js)
     const contactForm = document.querySelector('.contact-form');
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
+    if (contactForm && contactForm.id !== 'directContactForm') {
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const origLabel = submitBtn ? submitBtn.textContent : 'Send Message';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending…';
+            }
 
             const getVal = (selectors) => {
                 for (const sel of selectors) {
@@ -201,6 +199,28 @@ document.addEventListener('DOMContentLoaded', () => {
             const budget = getVal(['#budget', '[name="budget"]']) || 'To be scoped';
             const message = getVal(['#message', '[name="message"]']);
 
+            let leadId = '';
+            try {
+                const res = await fetch('/api/lead', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name, email, phone, service, budget, message,
+                        sourcePage: window.location.pathname || '/contact',
+                        sourceForm: contactForm.id || 'contactForm'
+                    })
+                });
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data && data.leadId) leadId = data.leadId;
+                }
+            } catch (_) {}
+
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = origLabel;
+            }
+
             if (typeof gtag === 'function') {
                 gtag('event', 'generate_lead', {
                     event_category: 'Conversion',
@@ -210,6 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const whatsappNumber = '917021975373';
             let text = `*New Project Inquiry — developerbee.online*\n\n`;
+            if (leadId) text += `*Ref ID:* ${leadId}\n`;
             text += `*Name:* ${name}\n`;
             text += `*Email:* ${email}\n`;
             if (phone) text += `*Phone:* ${phone}\n`;
@@ -219,7 +240,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
             const mailtoSubject = encodeURIComponent(`[DeveloperBee Inquiry] ${service} — ${name}`);
-            const mailtoBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nService: ${service}\nBudget: ${budget}\n\nDetails:\n${message}`);
+            const mailtoBody = encodeURIComponent(`${leadId ? `Ref: ${leadId}\n` : ''}Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nService: ${service}\nBudget: ${budget}\n\nDetails:\n${message}`);
             const mailtoUrl = `mailto:hello@developerbee.online?subject=${mailtoSubject}&body=${mailtoBody}`;
 
             const isConfidential = /cyber|security|pqc|blockchain|iot|enterprise|nda/i.test(service);
@@ -234,28 +255,28 @@ document.addEventListener('DOMContentLoaded', () => {
                 contactForm.insertAdjacentElement('afterend', confirmBox);
             }
 
-            confirmBox.style.cssText = 'margin-top:1.5rem;padding:1.5rem;border-radius:14px;background:#101215;border:1px solid #5FF7FF;color:#eafffa;text-align:left;';
+            confirmBox.style.cssText = 'margin-top:1.5rem;padding:1.5rem;border-radius:16px;background:#ecfdf5;border:1px solid rgba(5,150,105,0.32);color:#064e3b;text-align:left;';
             confirmBox.innerHTML = `
-                <h4 style="margin:0 0 0.5rem;color:#5FF7FF;font-size:1.15rem;">Inquiry Logged — Ready for Next Step</h4>
-                <p style="margin:0 0 1rem;color:#eafffa;font-size:0.95rem;line-height:1.6;">
-                    Thank you, <strong>${name.replace(/[<>&]/g, '')}</strong>. Pick your preferred booking track below or send your brief directly to <a href="${mailtoUrl}" style="color:#5FF7FF;text-decoration:underline;">hello@developerbee.online</a>.
+                <h4 style="margin:0 0 0.5rem;color:#065f46;font-size:1.1rem;">${leadId ? `Inquiry Received (Ref: ${leadId})` : 'Inquiry Ready for Next Step'}</h4>
+                <p style="margin:0 0 1rem;color:#064e3b;font-size:0.95rem;line-height:1.6;">
+                    Thank you, <strong>${name.replace(/[<>&]/g, '')}</strong>. Pick your preferred booking track below or send directly to <a href="${mailtoUrl}" style="color:#0e7490;text-decoration:underline;font-weight:600;">hello@developerbee.online</a>.
                 </p>
                 <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.85rem;">
-                    <a href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="display:inline-block;padding:0.65rem 1.15rem;border-radius:999px;background:#5FF7FF;color:#000000;font-weight:700;text-decoration:none;font-size:0.88rem;${isConfidential || isWebGeo ? 'opacity:0.9;' : 'box-shadow:0 0 16px rgba(95, 247, 255,0.35);'}">
+                    <a href="https://cal.com/developerbee/30min" target="_blank" rel="noopener" style="display:inline-block;padding:0.65rem 1.15rem;border-radius:999px;background:#0e7490;color:#ffffff;font-weight:700;text-decoration:none;font-size:0.88rem;">
                         Book 30-Min AI &amp; Security Audit
                     </a>
-                    <a href="https://cal.com/developerbee/secret" target="_blank" rel="noopener" style="display:inline-block;padding:0.65rem 1.15rem;border-radius:999px;background:${isConfidential ? '#5FF7FF' : '#1e2630'};color:${isConfidential ? '#000000' : '#eafffa'};border:1px solid #5FF7FF;font-weight:700;text-decoration:none;font-size:0.88rem;">
+                    <a href="https://cal.com/developerbee/secret" target="_blank" rel="noopener" style="display:inline-block;padding:0.65rem 1.15rem;border-radius:999px;background:${isConfidential ? '#0b1324' : '#ffffff'};color:${isConfidential ? '#ffffff' : '#0b1324'};border:1px solid #0e7490;font-weight:700;text-decoration:none;font-size:0.88rem;">
                         Confidential NDA Briefing
                     </a>
-                    <a href="https://cal.com/developerbee/15min" target="_blank" rel="noopener" style="display:inline-block;padding:0.65rem 1.15rem;border-radius:999px;background:${isWebGeo ? '#5FF7FF' : '#1e2630'};color:${isWebGeo ? '#000000' : '#eafffa'};border:1px solid #00b8c1;font-weight:600;text-decoration:none;font-size:0.88rem;">
+                    <a href="https://cal.com/developerbee/15min" target="_blank" rel="noopener" style="display:inline-block;padding:0.65rem 1.15rem;border-radius:999px;background:${isWebGeo ? '#0b1324' : '#ffffff'};color:${isWebGeo ? '#ffffff' : '#0b1324'};border:1px solid #cbd5e1;font-weight:600;text-decoration:none;font-size:0.88rem;">
                         15-Min Web &amp; GEO Discovery
                     </a>
                 </div>
-                <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding-top:0.75rem;border-top:1px solid #1e2630;">
-                    <a href="${whatsappUrl}" target="_blank" rel="noopener" style="display:inline-block;padding:0.5rem 1rem;border-radius:999px;border:1px solid #5FF7FF;color:#eafffa;text-decoration:none;font-size:0.85rem;font-weight:600;">
+                <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;padding-top:0.75rem;border-top:1px solid rgba(5,150,105,0.2);">
+                    <a href="${whatsappUrl}" target="_blank" rel="noopener" style="display:inline-block;padding:0.5rem 1rem;border-radius:999px;border:1px solid #0e7490;color:#0e7490;text-decoration:none;font-size:0.85rem;font-weight:600;background:#ffffff;">
                         Send via WhatsApp (Optional) →
                     </a>
-                    <a href="${mailtoUrl}" style="display:inline-block;padding:0.5rem 1rem;border-radius:999px;border:1px solid #00b8c1;color:#eafffa;text-decoration:none;font-size:0.85rem;font-weight:600;">
+                    <a href="${mailtoUrl}" style="display:inline-block;padding:0.5rem 1rem;border-radius:999px;border:1px solid #cbd5e1;color:#0b1324;text-decoration:none;font-size:0.85rem;font-weight:600;background:#ffffff;">
                         Open in Email App →
                     </a>
                 </div>

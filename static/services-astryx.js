@@ -93,7 +93,7 @@
   });
 
   /* 4. Interactive Pillar Category Filter + Mobile Swipe Deck / Stack Toggle */
-  var filterBtns = document.querySelectorAll('.ax-filter-btn');
+  var filterBtns = document.querySelectorAll('#services .ax-filter-btn');
   filterBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
       var cat = btn.getAttribute('data-filter') || 'all';
@@ -112,9 +112,11 @@
   var deckToggle = document.getElementById('axDeckToggle');
   var svcGrid = document.querySelector('.ax-svc-grid');
   if (deckToggle && svcGrid) {
+    deckToggle.setAttribute('aria-expanded', 'false');
     deckToggle.addEventListener('click', function () {
       var expanded = svcGrid.classList.toggle('is-expanded-mobile');
       deckToggle.textContent = expanded ? 'Swipe view' : 'Stack all';
+      deckToggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
     });
   }
 

@@ -1,20 +1,15 @@
 /* ========================================================================= */
-/* BeeBot AI Chatbot JavaScript Logic */
+/* BeeBot AI Chatbot JavaScript Logic (Ask DevBee Voice & TTS Edition) */
 /* ========================================================================= */
+const __beebotScriptEl = document.currentScript;
 
 document.addEventListener('DOMContentLoaded', () => {
     // Detect base path — works from root or /services/ subdirectory
-    const scriptEl = document.currentScript || (function () {
-        const scripts = document.getElementsByTagName('script');
-        return scripts[scripts.length - 1];
-    })();
-    const scriptSrc = (scriptEl && scriptEl.src) ? scriptEl.src : '';
-    // Determine bee image path by detecting depth via base tag or meta
+    const scriptSrc = (__beebotScriptEl && __beebotScriptEl.src) ? __beebotScriptEl.src : '';
     const beePath = (function () {
-        // Use window.__beebotBase if set in the page, otherwise detect from scriptSrc or stylesheets
         if (window.__beebotBase) return window.__beebotBase + 'bee.webp';
         if (scriptSrc && scriptSrc.includes('/static/beebot.js')) {
-            return scriptSrc.replace('/static/beebot.js', '/bee.webp');
+            return scriptSrc.replace(/\/static\/beebot\.js(?:\?.*)?$/i, '/bee.webp');
         }
         const links = document.querySelectorAll('link[rel=stylesheet]');
         for (let l of links) {
@@ -22,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 return l.href.replace(/\/static\/.*$/, '/bee.webp');
             }
         }
-        return 'bee.webp';
+        return '/bee.webp';
     })();
 
     // 1. Create and inject the Chatbot HTML structure dynamically if not present
@@ -39,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
 
             <!-- Chat Window Panel -->
-            <div class="beebot-chat-window" id="beebotWindow">
+            <div class="beebot-chat-window" id="beebotWindow" aria-hidden="true">
                 <!-- Header -->
                 <div class="beebot-header">
                     <div class="beebot-profile">
@@ -47,11 +42,14 @@ document.addEventListener('DOMContentLoaded', () => {
                             <img src="${beePath}" alt="BeeBot AI" class="beebot-bee-img" width="36" height="36" loading="lazy" />
                         </div>
                         <div class="beebot-info">
-                            <span class="beebot-name">BeeBot AI</span>
-                            <span class="beebot-status">Active Online</span>
+                            <span class="beebot-name">Ask DevBee AI</span>
+                            <span class="beebot-status">Voice &amp; Architecture Co-Pilot</span>
                         </div>
                     </div>
-                    <button class="beebot-close-btn" id="beebotClose" aria-label="Close Chat">&times;</button>
+                    <div style="display:flex;align-items:center;gap:6px;">
+                        <button type="button" class="beebot-tts-btn" id="beebotTts" aria-label="Toggle voice read-aloud" title="Toggle voice reply" aria-pressed="false">🔊</button>
+                        <button class="beebot-close-btn" id="beebotClose" aria-label="Close Chat">&times;</button>
+                    </div>
                 </div>
 
                 <!-- Messages Area -->
@@ -59,17 +57,26 @@ document.addEventListener('DOMContentLoaded', () => {
                     <!-- Dynamic Messages go here -->
                 </div>
 
+                <!-- Voice Recording Live Waveform -->
+                <div class="beebot-voice-wave" id="beebotVoiceWave" aria-live="polite">
+                    <div class="beebot-voice-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                    <span id="beebotVoiceText">Listening… speak your question</span>
+                </div>
+
                 <!-- Suggestion Chips -->
                 <div class="beebot-suggestions" id="beebotSuggestions">
-                    <span class="beebot-chip" data-query="Show top systems">Show top systems</span>
-                    <span class="beebot-chip" data-query="What is LexAI?">What is LexAI?</span>
-                    <span class="beebot-chip" data-query="Calculate project cost">Calculate cost</span>
-                    <span class="beebot-chip" data-query="Book a call">Book a call</span>
+                    <button type="button" class="beebot-chip" data-query="MCP Security Audit">MCP Security Audit</button>
+                    <button type="button" class="beebot-chip" data-query="Show All Products">Show All Products</button>
+                    <button type="button" class="beebot-chip" data-query="Calculate project cost">Calculate ROI</button>
+                    <button type="button" class="beebot-chip" data-query="Book NDA Briefing">Book NDA Briefing</button>
                 </div>
 
                 <!-- Input Area -->
                 <div class="beebot-input-bar">
-                    <input type="text" id="beebotInput" aria-label="Ask BeeBot a question" placeholder="Ask BeeBot anything..." autocomplete="off" />
+                    <button type="button" class="beebot-mic-btn" id="beebotMic" aria-label="Record voice message" title="Voice input (Speak)">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+                    </button>
+                    <input type="text" id="beebotInput" aria-label="Ask DevBee a question" placeholder="Ask or record voice..." autocomplete="off" />
                     <button class="beebot-send-btn" id="beebotSend" aria-label="Send Message">
                         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                             <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
@@ -89,7 +96,132 @@ document.addEventListener('DOMContentLoaded', () => {
     const messagesContainer = document.getElementById('beebotMessages');
     const inputField = document.getElementById('beebotInput');
     const sendBtn = document.getElementById('beebotSend');
+    const micBtn = document.getElementById('beebotMic');
+    const ttsBtn = document.getElementById('beebotTts');
+    const voiceWave = document.getElementById('beebotVoiceWave');
+    const voiceText = document.getElementById('beebotVoiceText');
     const suggestionsContainer = document.getElementById('beebotSuggestions');
+
+    let ttsEnabled = false;
+    const speakReply = (htmlText) => {
+        if (!ttsEnabled || !('speechSynthesis' in window)) return;
+        try {
+            window.speechSynthesis.cancel();
+            const tmp = document.createElement('div');
+            tmp.innerHTML = htmlText;
+            const plain = (tmp.textContent || '').replace(/https?:\/\/\S+/g, '').trim();
+            if (!plain) return;
+            const u = new SpeechSynthesisUtterance(plain);
+            u.lang = 'en-IN';
+            u.rate = 1.03;
+            window.speechSynthesis.speak(u);
+        } catch (_) {}
+    };
+
+    if (ttsBtn) {
+        ttsBtn.addEventListener('click', () => {
+            ttsEnabled = !ttsEnabled;
+            ttsBtn.setAttribute('aria-pressed', ttsEnabled ? 'true' : 'false');
+            ttsBtn.classList.toggle('is-active', ttsEnabled);
+            if (!ttsEnabled && window.speechSynthesis) window.speechSynthesis.cancel();
+        });
+    }
+
+    if (micBtn && voiceWave) {
+        const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+        let recognition = null;
+        let isRecording = false;
+        let mediaStream = null;
+        let mediaRecorder = null;
+        let recStartAt = 0;
+
+        const stopRecUI = () => {
+            isRecording = false;
+            micBtn.classList.remove('is-recording');
+            micBtn.setAttribute('aria-pressed', 'false');
+            voiceWave.classList.remove('is-active');
+        };
+
+        micBtn.addEventListener('click', async () => {
+            if (isRecording) {
+                if (recognition) try { recognition.stop(); } catch (_) {}
+                if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+                    mediaRecorder.stop();
+                    return;
+                }
+                if (mediaStream) mediaStream.getTracks().forEach(t => t.stop());
+                stopRecUI();
+                return;
+            }
+
+            if (SpeechRec) {
+                recognition = new SpeechRec();
+                recognition.lang = 'en-IN';
+                recognition.interimResults = true;
+                recognition.maxAlternatives = 1;
+                isRecording = true;
+                micBtn.classList.add('is-recording');
+                micBtn.setAttribute('aria-pressed', 'true');
+                voiceWave.classList.add('is-active');
+                if (voiceText) voiceText.textContent = 'Listening… speak your question';
+
+                recognition.onresult = (ev) => {
+                    let finalTxt = '';
+                    let interimTxt = '';
+                    for (let i = 0; i < ev.results.length; i++) {
+                        const res = ev.results[i];
+                        if (res.isFinal) finalTxt += res[0].transcript;
+                        else interimTxt += res[0].transcript;
+                    }
+                    inputField.value = (finalTxt + interimTxt).trim();
+                    const last = ev.results[ev.results.length - 1];
+                    if (last && last.isFinal && inputField.value.trim()) {
+                        stopRecUI();
+                        handleMessageSubmit();
+                    }
+                };
+                recognition.onerror = (ev) => {
+                    const msg = ev && ev.error === 'not-allowed'
+                        ? 'Mic permission blocked — allow mic in browser settings'
+                        : (ev && ev.error === 'no-speech' ? 'No speech detected — try again' : 'Voice input unavailable');
+                    if (voiceText) voiceText.textContent = msg;
+                    setTimeout(stopRecUI, 1600);
+                };
+                recognition.onend = () => {
+                    const hadActive = isRecording;
+                    stopRecUI();
+                    if (hadActive && inputField.value.trim()) handleMessageSubmit();
+                };
+                recognition.start();
+            } else if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                try {
+                    mediaStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                    mediaRecorder = new MediaRecorder(mediaStream);
+                    const chunks = [];
+                    recStartAt = Date.now();
+                    isRecording = true;
+                    micBtn.classList.add('is-recording');
+                    micBtn.setAttribute('aria-pressed', 'true');
+                    voiceWave.classList.add('is-active');
+                    if (voiceText) voiceText.textContent = 'Recording voice note… click mic to attach';
+                    mediaRecorder.ondataavailable = (e) => { if (e.data.size > 0) chunks.push(e.data); };
+                    mediaRecorder.onstop = () => {
+                        if (mediaStream) mediaStream.getTracks().forEach(t => t.stop());
+                        const secs = Math.max(1, Math.round((Date.now() - recStartAt) / 1000));
+                        const blob = new Blob(chunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+                        const audioUrl = URL.createObjectURL(blob);
+                        appendMessage(`🎙️ Voice note recorded (${secs}s):<br><audio controls src="${audioUrl}" style="width:100%;max-width:240px;margin-top:6px;height:32px;"></audio><br>Type a quick keyword or <a href="https://cal.com/developerbee/secret" target="_blank" rel="noopener">book a 30-min audit</a>.`, 'bot');
+                        stopRecUI();
+                    };
+                    mediaRecorder.start(500);
+                } catch (_) {
+                    if (voiceText) voiceText.textContent = 'Microphone access blocked';
+                    voiceWave.classList.add('is-active');
+                    setTimeout(stopRecUI, 1500);
+                }
+            }
+        });
+    }
 
     // Session Storage Keys
     const MSG_STORAGE_KEY = 'beebot_chat_html';
@@ -174,6 +306,7 @@ Key Guidelines for Responses:
     // 4. Toggle Chat Window
     const toggleChat = () => {
         const isOpen = chatWindow.classList.toggle('open');
+        chatWindow.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
         if (isOpen) {
             inputField.focus();
             if (ctaLabel) ctaLabel.classList.add('hidden');
@@ -184,6 +317,13 @@ Key Guidelines for Responses:
             if (ctaLabel) ctaLabel.classList.remove('hidden');
         }
     };
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && chatWindow.classList.contains('open')) {
+            toggleChat();
+            trigger.focus();
+        }
+    });
 
     trigger.addEventListener('click', toggleChat);
     if (ctaLabel) ctaLabel.addEventListener('click', toggleChat);
@@ -232,14 +372,10 @@ Key Guidelines for Responses:
         if (indicator) indicator.remove();
     };
 
-    // 7. Initial Greeting
+    // 7. Initial Greeting (Instant for crisp UX; typing animation reserved for replies)
     const showGreeting = () => {
         initialGreetDone = true;
-        showTypingIndicator();
-        setTimeout(() => {
-            removeTypingIndicator();
-            appendMessage(responses.greeting, 'bot');
-        }, 1000);
+        appendMessage(responses.greeting, 'bot');
     };
 
     // Helper: Simple Markdown formatting for Gemini responses
@@ -333,8 +469,10 @@ Key Guidelines for Responses:
             return responses.lexai;
         } else if (query.includes('fraudshield') || query.includes('secure') || query.includes('cyber') || query.includes('security')) {
             return responses.fraudshield;
+        } else if (query.includes('nda') || query.includes('confidential') || query.includes('secret')) {
+            return "Schedule a **Confidential Mutual-NDA Architecture Briefing** directly on <a href='https://cal.com/developerbee/secret' target='_blank' rel='noopener'>Cal.com (cal.com/developerbee/secret)</a>, or message Sharvil on <a href='https://wa.me/917021975373?text=Hi%20DeveloperBee%2C%20I%20would%20like%20a%20Mutual-NDA%20Architecture%20Briefing.' target='_blank' rel='noopener'>WhatsApp (+91 7021975373)</a>.";
         } else if (query.includes('book') || query.includes('contact') || query.includes('consultation') || query.includes('strategy') || query.includes('whatsapp') || query.includes('call')) {
-            return "Message Sharvil directly on <a href='https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20would%20like%20to%20discuss%20an%20AI%20project.' target='_blank' rel='noopener' style='color:#5FF7FF;text-decoration:underline;'>WhatsApp (+91 7021975373)</a> or email <a href='mailto:hello@developerbee.online' style='color:#5FF7FF;text-decoration:underline;'>hello@developerbee.online</a>.";
+            return responses.call;
         } else if (query.includes('bizbot') || query.includes('imagica') || query.includes('voice') || query.includes('dialing') || query.includes('dialer')) {
             return responses.bizbot;
         } else if (query.includes('hireiq') || query.includes('hr') || query.includes('recruit') || query.includes('talent')) {
@@ -373,6 +511,7 @@ Key Guidelines for Responses:
             const formattedReply = formatMarkdown(rawBotReply);
             removeTypingIndicator();
             appendMessage(formattedReply, 'bot');
+            speakReply(formattedReply);
 
             // Save bot reply to history
             conversationHistory.push({
@@ -386,6 +525,7 @@ Key Guidelines for Responses:
             const fallbackReply = generateOfflineResponse(userQuery);
             removeTypingIndicator();
             appendMessage(fallbackReply, 'bot');
+            speakReply(fallbackReply);
 
             // Save bot reply to history
             conversationHistory.push({

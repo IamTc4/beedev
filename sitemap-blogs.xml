@@ -59,4 +59,14 @@
   <url><loc>https://developerbee.online/blogs/why-you-should-refresh-your-brand-identity</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://developerbee.online/blogs/why-your-business-needs-automation</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://developerbee.online/blogs/zero-trust-security-remote-teams</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://developerbee.online/blogs/shadow-mcp-credential-aggregation-risk</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/why-you-cannot-prompt-an-llm-to-be-secure</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/owasp-2026-excessive-agency-autonomous-agents</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/hidden-context-exposure-rag-memory-leaks</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/agbom-agent-bill-of-materials-compliance</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/indirect-prompt-injection-pdfs-emails-resumes</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/unbounded-consumption-agentic-dos-token-drain</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/vibe-coding-ai-backend-vulnerabilities</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/autonomous-offensive-ai-vs-static-defenses</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://developerbee.online/blogs/post-quantum-cryptography-ai-telemetry-vector-db</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
 </urlset>
