@@ -186,8 +186,8 @@
       }
     });
 
-    // Section headings
-    Array.prototype.slice.call(doc.querySelectorAll('main section:not(#hero) h2')).forEach(function (el) {
+    // Section headings (skip headings inside already-framed CTA/stats blocks)
+    Array.prototype.slice.call(doc.querySelectorAll('main section:not(#hero):not(.polish-cta-band):not(.db-stats-block) h2')).forEach(function (el) {
       watch(el, 'data-polish-reveal');
     });
 
@@ -196,14 +196,28 @@
       if (grid.children.length >= 2) watch(grid, 'data-polish-stagger');
     });
 
-    // Safety net: never leave anything hidden after fast scroll/hash jumps
-    setTimeout(function () {
+    // Sweep elements on fast scroll/hash jumps so nothing ever stays stuck at opacity: 0
+    function sweepVisible() {
+      var h = window.innerHeight || 800;
       observed.forEach(function (el) {
-        if (el.getBoundingClientRect().top < window.innerHeight * 1.15) {
+        if (!el.classList.contains('is-polished-in') && el.getBoundingClientRect().top < h * 1.15) {
           el.classList.add('is-polished-in');
+          io.unobserve(el);
         }
       });
-    }, 1000);
+    }
+    var sweepTick = false;
+    window.addEventListener('scroll', function () {
+      if (!sweepTick) {
+        sweepTick = true;
+        window.requestAnimationFrame(function () {
+          sweepVisible();
+          sweepTick = false;
+        });
+      }
+    }, { passive: true });
+    setTimeout(sweepVisible, 600);
+    setTimeout(sweepVisible, 1400);
   }
 
   onReady(function () {
