@@ -1,9 +1,11 @@
-# High-Speed Web, Apps & GEO
+# High-Speed Web, Apps & GEO | AI and Security Consultancy
 
-> Fast Next.js web and mobile apps built with Schema.org JSON-LD, llms.txt, and GEO so AI search and buyers find you first.
+> Fast Next.js websites & apps built with security headers, Schema.org, llms.txt & GEO/AEO/AAO by our Mumbai AI and security consultancy. 100% IP owned.
 
 - **Canonical URL:** https://developerbee.online/services/web-apps-geo
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Service Area:** India, United States, United Kingdom, Singapore, United Arab Emirates
+- **Updated:** December 30, 2026
 
 Conversion-engineered Next.js apps & Generative Engine Optimization for AI search.
 Built for Mumbai & pan-India SMEs that need sub-second Next.js websites, mobile apps, and structured GEO (Generative Engine Optimization) to get cited inside ChatGPT, Perplexity, and Google AI Overviews — with a direct upgrade path into Autonomous AI Agents & Security Audits.

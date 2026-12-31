@@ -164,7 +164,7 @@ document.addEventListener('DOMContentLoaded', () => {
       usd: 650,
       runInr: 0,
       runUsd: 0,
-      cal: 'https://cal.com/developerbee/secret',
+      cal: 'https://cal.com/developerbee/30min',
       name: 'AI & LLM Red-Team Security Audit'
     },
     edge: {
@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
       usd: 1150,
       runInr: 2500,
       runUsd: 30,
-      cal: 'https://cal.com/developerbee/secret',
+      cal: 'https://cal.com/developerbee/30min',
       name: 'Edge AI + IoT Predictive Pilot'
     },
     blockchain: {
@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
       usd: 1300,
       runInr: 3000,
       runUsd: 35,
-      cal: 'https://cal.com/developerbee/secret',
+      cal: 'https://cal.com/developerbee/30min',
       name: 'Blockchain Provenance Build'
     },
     web: {
@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
       usd: 340,
       runInr: 0,
       runUsd: 0,
-      cal: 'https://cal.com/developerbee/15min',
+      cal: 'https://cal.com/developerbee/30min',
       name: 'Next.js + ChatGPT GEO Launchpad'
     }
   };
@@ -322,7 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
     if (waBtn) {
-      const msg = `Hi DeveloperBee, I ran the ROI & Milestone Calculator for ${t.name} (${team} team, ${hrs}h/wk @ ${fmt(rate, cur)}/hr). Est. net savings: ${fmt(netMonth, cur)}/mo, payback: ~${paybackWks} weeks, payment plan: ${planLabel} (${fmt(projectCost, cur)} base). Let's lock scope.`;
+      const msg = `Hi Sharvil, I'd like to book the free 30-minute AI security review. Estimate from calculator: ${t.name} (${team} team, ${hrs}h/wk @ ${fmt(rate, cur)}/hr, ${planLabel}, ${fmt(projectCost, cur)} base).`;
       waBtn.href = `https://wa.me/917021975373?text=${encodeURIComponent(msg)}`;
     }
   };
@@ -486,14 +486,8 @@ document.addEventListener('DOMContentLoaded', () => {
       slm: 'Quantized open-weight SLM + zero external retention'
     };
 
-    const isNda = comp === 'nda' || goal === 'security' || goal === 'edge';
-    const isWeb = goal === 'web' && comp === 'standard';
-    const calUrl = isNda
-      ? 'https://cal.com/developerbee/secret'
-      : (isWeb ? 'https://cal.com/developerbee/15min' : 'https://cal.com/developerbee/30min');
-    const calTxt = isNda
-      ? 'Book NDA Briefing →'
-      : (isWeb ? 'Book 15-Min Launchpad →' : 'Book 30-Min AI Audit →');
+    const calUrl = 'https://cal.com/developerbee/30min';
+    const calTxt = 'Book a free 30-minute AI security review';
 
     const scoreEl = document.getElementById('mcqScoreOut');
     const bandEl = document.getElementById('mcqBandOut');
@@ -527,8 +521,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (waBtn) {
       const waText = summaryLines
-        ? `Hi DeveloperBee, my 5-Click Scope Score is ${totalScore}/100:\n${summaryLines}`
-        : 'Hi DeveloperBee, I want to scope an AI or security sprint.';
+        ? `Hi Sharvil, I'd like to book the free 30-minute AI security review. Scope summary (${totalScore}/100):\n${summaryLines}`
+        : `Hi Sharvil, I'd like to book the free 30-minute AI security review.`;
       waBtn.href = `https://wa.me/917021975373?text=${encodeURIComponent(waText)}`;
     }
     if (summaryLines) syncFormFieldsFromMcq(`[5-Click Scope Blueprint — ${totalScore}/100]\n${summaryLines}`);
@@ -634,7 +628,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const safeName = name.replace(/[<>&]/g, '');
       const compiled = [
-        `New Project Brief from ${name}`,
+        `Hi Sharvil, I'd like to book the free 30-minute AI security review.`,
+        `From: ${name}`,
         leadId ? `Ref ID: ${leadId}` : '',
         `Email: ${email}`,
         `Phone: ${phone || 'Not provided'}`,
@@ -700,7 +695,7 @@ document.addEventListener('DOMContentLoaded', () => {
       week1: 'Threat Matrix + First 20 Probe Logs',
       ip: 'Full Vulnerability Report + Patch Diff',
       exit: 'Re-Test Included After Fix',
-      cal: 'https://cal.com/developerbee/secret'
+      cal: 'https://cal.com/developerbee/30min'
     },
     web: {
       title: 'Next.js Website & GEO Launchpad',
@@ -710,7 +705,7 @@ document.addEventListener('DOMContentLoaded', () => {
       week1: 'Figma Prototype + Live Staging URL',
       ip: '100% Repo, Cloudflare & Schema',
       exit: 'Pay Launch Gate After Core Vitals Check',
-      cal: 'https://cal.com/developerbee/15min'
+      cal: 'https://cal.com/developerbee/30min'
     },
     edge: {
       title: 'Edge AI + IoT Predictive Pilot',
@@ -720,7 +715,7 @@ document.addEventListener('DOMContentLoaded', () => {
       week1: 'Sensor Ingestion + Gateway Baseline',
       ip: 'Edge Model Weights + MQTT Broker',
       exit: 'Benchmark Accuracy Sign-Off Gate',
-      cal: 'https://cal.com/developerbee/secret'
+      cal: 'https://cal.com/developerbee/30min'
     }
   };
 
@@ -745,12 +740,17 @@ document.addEventListener('DOMContentLoaded', () => {
       ddBookBtn.removeAttribute('target');
     }
     if (ddVerifyWaBtn) {
-      const msg = `Hi DeveloperBee, I checked the Week-1 Inspector for "${spec.title}" (${gate === 'split' ? '3-Month Split' : '40/30/30 Milestones'}). Can you share a sample SOW & redacted report?`;
+      const msg = `Hi Sharvil, I'd like to book the free 30-minute AI security review. Track: "${spec.title}" (${gate === 'split' ? '3-Month Split' : '40/30/30 Milestones'}).`;
       ddVerifyWaBtn.href = `https://wa.me/917021975373?text=${encodeURIComponent(msg)}`;
     }
   };
   if (ddTrackSel) ddTrackSel.addEventListener('change', updateDdInspector);
-  ddGateRadios.forEach((r) => r.addEventListener('change', updateDdInspector));
+  ddGateRadios.forEach((r) => {
+    r.addEventListener('change', updateDdInspector);
+    r.addEventListener('click', updateDdInspector);
+    const lbl = document.querySelector(`label[for="${r.id}"]`);
+    if (lbl) lbl.addEventListener('click', () => { r.checked = true; updateDdInspector(); });
+  });
   updateDdInspector();
 
   /* ========================================================================
@@ -887,13 +887,13 @@ document.addEventListener('DOMContentLoaded', () => {
         title: 'DPDP Act 2023 & LLM Security Checklist: What We Actually Audit',
         href: '/blogs/dpdp-act-llm-security-checklist',
         band: '₹55,000 ($650) Audit · NDA First',
-        cal: 'https://cal.com/developerbee/secret'
+        cal: 'https://cal.com/developerbee/30min'
       },
       web: {
         title: 'Best Website Designs for Small Businesses (Engineering & GEO Edition)',
         href: '/blogs/best-website-designs-for-small-businesses',
         band: '₹28,000 ($340) Launchpad · 1–2 wks',
-        cal: 'https://cal.com/developerbee/15min'
+        cal: 'https://cal.com/developerbee/30min'
       }
     };
 

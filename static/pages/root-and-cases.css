@@ -1,0 +1,444 @@
+/* ==========================================================================
+   Dedicated Page Styles: Core Root Pages & Live Case Studies
+   (about, pricing, portfolio, contact, blog, pricing-policy,
+    privacy-policy, terms, projects/{revvix,rewio,metrocardz,akhandelite})
+   ========================================================================== */
+
+main .container,
+main .shell,
+main .wrap,
+.about-us-section,
+.pricing-section,
+.portfolio-section,
+.contact-section,
+.hm-main {
+  max-width: 1320px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-inline: 28px !important;
+  box-sizing: border-box;
+}
+main h1,
+.page-title,
+.section-title {
+  color: #0b1221 !important;
+  -webkit-text-fill-color: #0b1221 !important;
+  background: none !important;
+  letter-spacing: -0.028em !important;
+}
+.section-title::after { background: #f2741f !important; }
+main img:not(.nx-brand img):not(.bee-jarvis-sprite img):not(.bee-panel-title img):not(.bee-pop-img) {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* Breadcrumbs AA */
+main nav[aria-label="Breadcrumb"] span,
+main .breadcrumb-nav span,
+main [class*="breadcrumb"] span { color: #475467 !important; }
+main nav[aria-label="Breadcrumb"] a,
+main [class*="breadcrumb"] a { color: #0b1221 !important; font-weight: 600 !important; }
+
+/* Unified high-contrast buttons */
+main .btn-outline,
+main .btn-ghost,
+main a.btn[style*="5FF7FF"],
+main a.btn[style*="5ff7ff"],
+main .rv-btn-ghost {
+  background: #ffffff !important;
+  color: #0b1221 !important;
+  border: 1.5px solid #0b1221 !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+}
+main .btn-outline:hover,
+main .btn-ghost:hover,
+main .rv-btn-ghost:hover {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+}
+main button[class*="btn-primary"], main a[class*="btn-primary"],
+.mc-btn-primary, .ao-btn-primary, .bz-btn-primary, .btn-enquire {
+  background: #f2741f !important;
+  color: #000000 !important;
+  border: 1px solid #f2741f !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+}
+main button[class*="btn-secondary"], main a[class*="btn-secondary"],
+.mc-btn-secondary, .ao-btn-secondary, .bz-btn-secondary {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #000000 !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+}
+.mc-btn-mint {
+  background: #15803d !important;
+  color: #ffffff !important;
+  border: 1px solid #15803d !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+}
+
+/* Case Study Pills, Kickers & Badges (Revvix / Rewio / MetroCardz / AkhandElite) */
+.rv-consent-chip,
+.rw-hero-badge,
+.mc-section-eyebrow,
+.rv-section-kicker,
+.rw-section-kicker,
+main [class*="hero-badge"],
+main [class*="consent-chip"] {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+  -webkit-text-fill-color: #9a3412 !important;
+}
+.mc-section-eyebrow, .rv-section-kicker, .rw-section-kicker {
+  background: transparent !important;
+  border: none !important;
+  color: #c2410c !important;
+  -webkit-text-fill-color: #c2410c !important;
+}
+.ae-headline-gold { color: #9a3412 !important; -webkit-text-fill-color: #9a3412 !important; background: none !important; border: none !important; }
+main .bz-outcome-good { background: #dcfce7 !important; color: #166534 !important; }
+main .bz-outcome-accent { background: #e0f2fe !important; color: #075985 !important; }
+/* Dark step cards inside Revvix / Rewio / MetroCardz stay light-on-dark */
+[data-p27-dark="1"] h3, [data-p27-dark="1"] strong { color: #ffffff !important; }
+[data-p27-dark="1"] p { color: #d4d4d4 !important; }
+.rv-hero-pill, .rv-status-pill, .rv-live-pill {
+  background: #000000 !important;
+  color: #86efac !important;
+  border: 1px solid rgba(74, 222, 128, 0.45) !important;
+}
+
+/* Contact Page Fixes (form labels, inner form bg, trust badges, cyan button, cyan back-to-top) */
+.contact-form-container,
+.contact-form-container form,
+.contact-form-container .form-group {
+  background: #ffffff !important;
+  color: #0b1221 !important;
+}
+.contact-form-container {
+  border: 1px solid #e6e0d6 !important;
+  border-radius: 20px !important;
+  padding: 28px !important;
+}
+.contact-form-container label,
+.contact-form-container .form-group label { color: #0b1221 !important; font-weight: 600 !important; background: transparent !important; }
+.p27-cal-box, .p27-cal-box[data-p27-dark="1"] { background: #000000 !important; border: 1px solid #262626 !important; border-top: 2px solid #f2741f !important; }
+.p27-cal-box h3, .p27-cal-box[data-p27-dark="1"] h3 { color: #ffffff !important; }
+.p27-cal-box a.p27-cal-primary, .p27-cal-box[data-p27-dark="1"] a.p27-cal-primary { background: #f2741f !important; color: #000000 !important; border: 1px solid #f2741f !important; }
+.p27-cal-box a.p27-cal-ghost, .p27-cal-box[data-p27-dark="1"] a.p27-cal-ghost { background: #0a0a0a !important; color: #f5f5f5 !important; border: 1px solid #333333 !important; }
+.p27-cal-box a.p27-cal-ghost:hover { border-color: #f2741f !important; color: #ffffff !important; }
+main .mc-eyebrow,
+main [class*="eyebrow"]:not([class*="dark"]) {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+}
+main input[type="radio"]:checked + label,
+main label[style*="5FF7FF"],
+main label[style*="5ff7ff"] {
+  background: #000000 !important;
+  color: #f2741f !important;
+  border-color: #000000 !important;
+}
+.trust-badges .badge, .trust-badges .badge i { color: #0b1221 !important; }
+.trust-badges .badge i { color: #c2410c !important; }
+main a[style*="background:#5FF7FF"],
+main a[style*="background: #5FF7FF"],
+main a[style*="background:#5ff7ff"] {
+  background: #f2741f !important;
+  color: #000000 !important;
+  border: 1px solid #f2741f !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+button#scrollToTopBtn, button[aria-label*="top" i], button[style*="5FF7FF"] {
+  background: #000000 !important;
+  color: #f2741f !important;
+  border: 1px solid #262626 !important;
+}
+
+/* About Page Fixes */
+main [style*="color:#5FF7FF"],
+main [style*="color: #5FF7FF"],
+main [style*="color:#5ff7ff"] { color: #c2410c !important; }
+main a[style*="5FF7FF"]:not([style*="background"]) {
+  color: #c2410c !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+.team-card { background: #ffffff !important; border: 1px solid #e6e0d6 !important; color: #0b1221 !important; }
+.team-card h3, .team-card strong { color: #0b1221 !important; }
+.team-card p { color: #344054 !important; }
+
+/* Pricing Page Fixes */
+.pricing-grid, .pricing-cards, .tier-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)) !important;
+  gap: 20px !important;
+  align-items: stretch !important;
+}
+.pricing-card {
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 26px !important;
+  border-top: 3px solid #f2741f !important;
+}
+.pricing-card.popular, .pricing-card.featured {
+  border: 2px solid #f2741f !important;
+  background: linear-gradient(180deg, #fff6ee 0%, #ffffff 30%) !important;
+}
+.price-range { color: #c2410c !important; font-weight: 800 !important; }
+.currency-toggle label, .pricing-toggle label {
+  background: #ffffff !important;
+  color: #0b1221 !important;
+  border: 1px solid #d5cdc0 !important;
+}
+.currency-toggle input:checked + label, .pricing-toggle input:checked + label {
+  background: #000000 !important;
+  color: #f2741f !important;
+  border-color: #000000 !important;
+}
+.ax-tool-val, .ax-tool-kpi-num { color: #c2410c !important; font-weight: 800 !important; }
+main input[type="range"] { accent-color: #f2741f !important; }
+.ax-tool-kpi-label { color: #475467 !important; }
+/* Pricing ROI Calculator segmented toggles & pure-black highlight output card */
+.ax-tool-seg-row label {
+  background: #f5f1ea !important;
+  color: #0b1221 !important;
+  border: 1px solid #d5cdc0 !important;
+  font-weight: 600 !important;
+}
+.ax-tool-seg-row input:checked + label {
+  background: #000000 !important;
+  color: #fdba74 !important;
+  border-color: #000000 !important;
+}
+.ax-tool-card--highlight {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-top: 2px solid #f2741f !important;
+  border-radius: 18px !important;
+  color: #f5f5f5 !important;
+}
+.ax-tool-card--highlight .ax-tool-kpi {
+  background: #0a0a0a !important;
+  border: 1px solid #262626 !important;
+  border-radius: 12px !important;
+}
+.ax-tool-card--highlight .ax-tool-kpi--primary { border-color: rgba(242, 116, 31, 0.55) !important; }
+.ax-tool-card--highlight .ax-tool-kpi-label { color: #d4d4d4 !important; }
+.ax-tool-card--highlight .ax-tool-kpi-num { color: #ffffff !important; }
+.ax-tool-card--highlight .ax-tool-kpi--primary .ax-tool-kpi-num { color: #fdba74 !important; }
+.ax-tool-card--highlight .ax-tool-schedule li,
+.ax-tool-card--highlight .ax-tool-schedule span { color: #d4d4d4 !important; }
+.ax-tool-card--highlight .ax-tool-schedule strong { color: #ffffff !important; }
+.pricing-card li, .pricing-card li i { color: #344054 !important; }
+.pricing-card li i { color: #c2410c !important; }
+/* Fix alternating rows inside market-compare-table & any table on root pages */
+main table tbody tr,
+main table tbody tr:nth-child(odd),
+.market-compare-table tbody tr,
+.market-compare-table tbody tr:nth-child(odd) {
+  background: #ffffff !important;
+}
+main table tbody tr:nth-child(even),
+.market-compare-table tbody tr:nth-child(even) {
+  background: #faf7f2 !important;
+}
+main table tbody td,
+.market-compare-table tbody td {
+  color: #344054 !important;
+  border-bottom: 1px solid #eee9df !important;
+}
+main table tbody td strong,
+.market-compare-table tbody td strong {
+  color: #0b1221 !important;
+}
+/* Portfolio #industry-shift dark band -> Pure #000000 + crisp white text */
+#industry-shift,
+section#industry-shift,
+.pf-shift-section {
+  background: #000000 !important;
+  color: #f5f5f5 !important;
+  border-top: 2px solid #f2741f !important;
+  border-bottom: 1px solid #1f1f1f !important;
+}
+#industry-shift h2, #industry-shift h3, #industry-shift strong { color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+#industry-shift p, #industry-shift li, #industry-shift td { color: #d4d4d4 !important; }
+#industry-shift table { background: #0a0a0a !important; border: 1px solid #262626 !important; }
+#industry-shift table th { background: #141414 !important; color: #ffffff !important; border-bottom: 1px solid #262626 !important; }
+#industry-shift table tbody tr, #industry-shift table tbody tr:nth-child(even) { background: #0a0a0a !important; }
+#industry-shift table td { color: #d4d4d4 !important; border-bottom: 1px solid #1f1f1f !important; }
+.pf-flow-step code, .pf-step code, main .pf-arch-list span:last-child, .pf-stage code {
+  color: #fdba74 !important;
+}
+/* Blog Hub (.hm-*) pure-black focal cards & ember buttons (kills cyan & invisible dark-on-dark) */
+.hm-btn {
+  background: #f2741f !important;
+  color: #000000 !important;
+  border: 1px solid #f2741f !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+.hm-btn--quiet {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #000000 !important;
+}
+.hm-lead-issue,
+.ax-tool-mcq-box {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-top: 2px solid #f2741f !important;
+  border-radius: 18px !important;
+  color: #f5f5f5 !important;
+}
+.hm-lead-issue h2, .hm-lead-issue h3, .ax-tool-mcq-box h3, .ax-tool-mcq-q, .ax-tool-mcq-score {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+.hm-lead-issue p, .hm-fig-label, .hm-rec-band, .ax-tool-mcq-box p { color: #d4d4d4 !important; }
+.hm-fig { color: #fdba74 !important; font-weight: 800 !important; }
+.ax-tool-mcq-step { color: #fdba74 !important; font-weight: 700 !important; }
+.hm-lead-issue .hm-text-link { color: #fdba74 !important; font-weight: 700 !important; }
+main .ax-matcher-grid .ax-tool-kpi { padding: 14px 16px !important; }
+main .ax-def-wrap dt { color: #9a3412 !important; -webkit-text-fill-color: #9a3412 !important; }
+main .hb-positioning-list dt { color: #fdba74 !important; -webkit-text-fill-color: #fdba74 !important; }
+main .hb-positioning-list dd { color: #d4d4d4 !important; }
+.ax-tool-mini-btn { background: #171717 !important; color: #f5f5f5 !important; border: 1px solid #333333 !important; }
+
+main .blog-meta { color: #475467 !important; }
+main .rv-geo-card a,
+main .rv-stage-frame a,
+main .rv-pass-card a,
+main a[href*="revvix.in"] { color: #fdba74 !important; }
+main .rw-geo-card .rw-section-kicker,
+main [data-p27-dark="1"] .rw-section-kicker { color: #fdba74 !important; }
+main .mc-contact-row span,
+main .mc-cta-contact span,
+main span[style*="94a3b8"] { color: #475467 !important; }
+.mc-contact-list span,
+.mc-meta-list span,
+.ph-meta-list span { color: #475467 !important; }
+
+/* Case study hero image crisp ratio */
+.case-cover, .live-case-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid #e6e0d6;
+}
+
+/* Flagship Product Case Studies AA + Pure #000000 + Zero Cyan (Revvix, Rewio, MetroCardz, AkhandElite) */
+main .bz-outcome-drop {
+  background: #fef3c7 !important;
+  color: #92400e !important;
+  border: 1px solid rgba(180, 83, 9, 0.25) !important;
+}
+/* Revvix dark step cards -> pure #000000 + high-contrast text */
+main .rv-step-card,
+main .rv-roi-card,
+main .rv-stage-frame {
+  background: #000000 !important;
+  border-color: #262626 !important;
+  color: #f5f5f5 !important;
+}
+main .rv-step-card.is-active {
+  background: #0a0a0a !important;
+  border-color: #f2741f !important;
+}
+main .rv-step-card h3 { color: #ffffff !important; }
+main .rv-step-card p { color: #d4d4d4 !important; }
+main .rv-step-kicker { color: #fdba74 !important; }
+main .rv-roi-card label,
+main .rv-slider-head label,
+main .rv-roi-controls label { color: #e5e5e5 !important; }
+main .rv-roi-card .rv-slider-val { color: #fdba74 !important; }
+main .rv-geo-card,
+main .rv-pass-card,
+main .rv-stage-meta {
+  background: #000000 !important;
+  border-color: #262626 !important;
+}
+main .rv-geo-card a,
+main .rv-stage-frame a,
+main .rv-pass-card a { color: #fdba74 !important; }
+
+/* Rewio dark ROI & section kickers */
+main .rw-roi-card {
+  background: #000000 !important;
+  border-color: #262626 !important;
+  color: #f5f5f5 !important;
+}
+main .rw-roi-card label,
+main .rw-slider-head label { color: #e5e5e5 !important; }
+main .rw-slider-val { color: #fdba74 !important; }
+main .rw-section-kicker { color: #9a3412 !important; }
+main .rw-hero-badge {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+}
+
+/* MetroCardz zero-cyan pill + active tab + pure #000000 ROI & stats */
+main .mc-hero-kicker {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+}
+main .mc-kicker-dot { background: #f2741f !important; }
+main .mc-pass-tab.is-active {
+  background: #f2741f !important;
+  color: #000000 !important;
+  border-color: #f2741f !important;
+  font-weight: 700 !important;
+}
+main .mc-roi-card,
+main .mc-stat-box,
+main .mc-hero-stage,
+main .mc-proof-strip,
+main .mc-faq-item,
+main .mc-faq-item details {
+  background: #000000 !important;
+  border-color: #262626 !important;
+  color: #f5f5f5 !important;
+}
+main .mc-faq-item summary,
+main .mc-faq-question { color: #ffffff !important; }
+main .mc-faq-answer { color: #d4d4d4 !important; background: #000000 !important; }
+main .mc-roi-card label,
+main .mc-slider-head label { color: #e5e5e5 !important; }
+main .mc-slider-val { color: #fdba74 !important; }
+
+/* AkhandElite warm ember kicker + pure #000000 ROI labels */
+main .ae-kicker {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+}
+main .ae-kicker-dot { background: #f2741f !important; }
+main .ae-roi-card {
+  background: #000000 !important;
+  border-color: #262626 !important;
+  color: #f5f5f5 !important;
+}
+main .ae-roi-card label,
+main .ae-roi-card label span { color: #e5e5e5 !important; }
+main .ae-roi-card .ae-slider-val { color: #fdba74 !important; }
+
+@media (max-width: 640px) {
+  main .container, main .shell, main .wrap,
+  .about-us-section, .pricing-section, .portfolio-section, .contact-section, .hm-main {
+    padding-inline: 18px !important;
+  }
+}

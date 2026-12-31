@@ -1,9 +1,10 @@
-# Privacy Policy
+# Privacy Policy & DPDP Data Protection
 
-> DeveloperBee privacy policy covering inquiry data handling, analytics, NDA confidentiality, and user data rights under India's DPDP Act.
+> Privacy policy for DeveloperBee AI and security consultancy: DPDP Act 2023 compliance, NDA confidentiality, inquiry data handling & deletion rights.
 
 - **Canonical URL:** https://developerbee.online/privacy-policy
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 DeveloperBee (“we”, “us”) respects your privacy. This policy explains what information we collect when you visit developerbee.online , use our interactive ROI or scoping tools, book a consultation, or send a project inquiry.
 

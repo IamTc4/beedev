@@ -1,13 +1,78 @@
+# DeveloperBee — Robots & AI Crawler Access Policy
+# Updated: 2026-12-30 | Canonical: https://developerbee.online/
+
 User-agent: *
 Allow: /
-
-# Sitemap
-Sitemap: https://developerbee.online/static/sitemap.xml
-
-# Crawl-delay
-Crawl-delay: 1
-
-# Disallow admin areas (if any)
 Disallow: /admin/
 Disallow: /private/
-Disallow: /temp/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+# Primary Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /private/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Bingbot
+Allow: /
+Disallow: /private/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Applebot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+# AI Search & Citation Crawlers (Answer Engines / Grounding)
+User-agent: OAI-SearchBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Claude-SearchBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Claude-User
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: PerplexityBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Perplexity-User
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: ChatGPT-User
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+# Model Training & Multimodal AI Crawlers
+User-agent: GPTBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: ClaudeBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Google-Extended
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Applebot-Extended
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: CCBot
+Allow: /
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+# XML Sitemaps
+Sitemap: https://developerbee.online/sitemap.xml
+Sitemap: https://developerbee.online/sitemap-main.xml
+Sitemap: https://developerbee.online/sitemap-services.xml
+Sitemap: https://developerbee.online/sitemap-projects.xml
+Sitemap: https://developerbee.online/sitemap-blogs.xml
+Sitemap: https://developerbee.online/sitemap-geo.xml
+Sitemap: https://developerbee.online/sitemap-video.xml

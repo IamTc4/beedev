@@ -1,7 +1,8 @@
-# Digital membership pass & walk-in loyalty SaaS for local Indian businesses
+# MetroCardz — Digital Membership Pass & NFC Loyalty
 
 Canonical URL: https://developerbee.online/projects/metrocardz
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > MetroCardz turns one-time walk-in buyers into repeat members by wiring custom QR and NFC loyalty cards to an authenticated B2B merchant POS, zero-login point checks, and 98%-open-rate WhatsApp reward alerts.
 

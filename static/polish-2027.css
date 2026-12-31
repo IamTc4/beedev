@@ -1,0 +1,235 @@
+/* ==========================================================================
+   DeveloperBee Non-Destructive Polish Layer (static/polish-2027.css)
+   - Additive only: preserves 100% of existing layout, 3D bee, header & footer
+   - Viithiisys-inspired motion: hairline scroll bar, hero word reveal,
+     staggered below-fold card/section reveals, sticky header settle,
+     gentle FAQ expand, desktop-only float drift
+   - Minor WCAG AA contrast tuning + calm hairline border consistency
+   - Full prefers-reduced-motion kill-switch
+   ========================================================================== */
+
+:root {
+  --p27-ink-muted: #526071;
+  --p27-accent-deep: #b54708;
+  --p27-border: #e5dfd5;
+  --p27-border-strong: #cfc7ba;
+  --polish-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Smooth anchor landing below sticky #mainHeader capsule */
+section[id],
+div[id="contact-form"],
+div[id="attack-demo"],
+div[id="services"] {
+  scroll-margin-top: 92px;
+}
+
+/* Hairline 2px top scroll progress bar (compositor-only transform) */
+.polish-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 9998;
+  pointer-events: none;
+  background: transparent;
+}
+.polish-progress__bar {
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #0b1221 0%, #b54708 62%, #f2741f 100%);
+  will-change: transform;
+}
+
+/* Sticky header calm settle on scroll (matches reference polish) */
+#mainHeader.is-polish-scrolled {
+  box-shadow: 0 8px 24px -14px rgba(11, 18, 33, 0.14);
+  border-color: rgba(11, 18, 33, 0.14);
+}
+
+/* Hero word/line staggered entrance (never hides content without JS) */
+.polish-word {
+  display: inline-block;
+  transform: translate3d(0, 14px, 0);
+  opacity: 0.01;
+  transition: transform 0.52s var(--polish-ease), opacity 0.48s var(--polish-ease);
+  will-change: transform, opacity;
+}
+.polish-word.is-word-in {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+/* Subtle contrast & hairline border harmony (no layout shifts) */
+.p27-hero-proof span,
+.form-assurance,
+.rd-hero-lead {
+  color: #3e4c5e;
+}
+.p27-float-card {
+  border-color: rgba(11, 18, 33, 0.09);
+  transition: transform 0.28s var(--polish-ease), border-color 0.24s var(--polish-ease), box-shadow 0.24s var(--polish-ease);
+  will-change: transform;
+}
+
+/* Restrained tactile CTA & card feedback (never transition: all) */
+.rd-btn,
+.nav-contact-btn,
+.contact-form .btn[type="submit"],
+.wg-btn {
+  transition: transform 0.16s var(--polish-ease), background-color 0.18s var(--polish-ease), border-color 0.18s var(--polish-ease), box-shadow 0.18s var(--polish-ease);
+}
+.rd-btn:hover,
+.nav-contact-btn:hover,
+.contact-form .btn[type="submit"]:hover,
+.wg-btn:hover {
+  transform: translateY(-1px);
+}
+.rd-btn:active,
+.nav-contact-btn:active,
+.contact-form .btn[type="submit"]:active,
+.wg-btn:active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Subtle hover border settle on cards (non-layout-shifting) */
+.rd-card,
+.p27-card,
+.ax-svc-card,
+.hive-chart-card {
+  transition: border-color 0.2s var(--polish-ease), box-shadow 0.22s var(--polish-ease);
+}
+
+/* Smooth fade-slide reveal ONLY on elements opted-in by polish-2027.js */
+.polish-ready [data-polish-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition: opacity 0.46s var(--polish-ease), transform 0.46s var(--polish-ease);
+}
+.polish-ready [data-polish-reveal].is-polished-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Staggered card row reveal (45ms per sibling, max 6) */
+.polish-ready [data-polish-stagger] > * {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition: opacity 0.44s var(--polish-ease), transform 0.44s var(--polish-ease);
+}
+.polish-ready [data-polish-stagger].is-polished-in > * {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+.polish-ready [data-polish-stagger].is-polished-in > *:nth-child(2) { transition-delay: 45ms; }
+.polish-ready [data-polish-stagger].is-polished-in > *:nth-child(3) { transition-delay: 90ms; }
+.polish-ready [data-polish-stagger].is-polished-in > *:nth-child(4) { transition-delay: 135ms; }
+.polish-ready [data-polish-stagger].is-polished-in > *:nth-child(5) { transition-delay: 180ms; }
+.polish-ready [data-polish-stagger].is-polished-in > *:nth-child(6) { transition-delay: 225ms; }
+
+/* Smooth FAQ accordion reveal */
+details[open] > *:not(summary) {
+  animation: polishFaqIn 0.24s var(--polish-ease);
+}
+@keyframes polishFaqIn {
+  from { opacity: 0; transform: translate3d(0, -4px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Full reduced-motion safety */
+@media (prefers-reduced-motion: reduce) {
+  .polish-ready [data-polish-reveal],
+  .polish-ready [data-polish-stagger] > *,
+  .polish-word {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .p27-float-card,
+  .rd-btn,
+  .nav-contact-btn,
+  .contact-form .btn[type="submit"],
+  .wg-btn {
+    transform: none !important;
+    transition: none !important;
+  }
+  details[open] > *:not(summary) {
+    animation: none !important;
+  }
+  .polish-progress__bar {
+    transition: none !important;
+  }
+}
+
+/* Non-destructive editorial 3D glass visual strip (inserted below service hero) */
+.polish-glass-strip {
+  max-width: 1120px;
+  margin: 28px auto 12px;
+  padding: 0 24px;
+}
+.polish-glass-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 28px;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--p27-border, #e5dfd5);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 30px -16px rgba(11, 18, 33, 0.12);
+}
+.polish-glass-media {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5dfd5;
+  aspect-ratio: 16 / 9;
+  background: #f5f2ec;
+}
+.polish-glass-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.polish-glass-copy {
+  padding: 4px 8px;
+}
+.polish-glass-kicker {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #0f6b68;
+  margin-bottom: 8px;
+}
+.polish-glass-copy h2 {
+  font-size: clamp(1.2rem, 2.1vw, 1.55rem);
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: #0b1221;
+  margin: 0 0 8px;
+}
+.polish-glass-copy p {
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: #3e4c5e;
+  margin: 0 0 12px;
+}
+.polish-glass-note {
+  font-size: 0.8rem;
+  color: #526071;
+  font-style: normal;
+  border-top: 1px solid #e5dfd5;
+  padding-top: 10px;
+  margin: 0;
+}
+@media (max-width: 820px) {
+  .polish-glass-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+}

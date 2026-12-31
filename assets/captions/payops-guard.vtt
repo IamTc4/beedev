@@ -1,0 +1,7 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.000
+PayOps Guard demo: anomaly checks, velocity limits, and dual-approval gates for payout workflows.
+
+00:00:12.000 --> 00:00:26.000
+High-risk disbursements are held until a human reviewer verifies the transaction.

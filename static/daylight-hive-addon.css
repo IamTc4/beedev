@@ -1,0 +1,268 @@
+/* Cohesive Daylight Studio Addon: Region Toggle, Executive Charts & Futuristic Hover HUD */
+.hive-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.hive-scroll-progress-bar {
+  height: 100%;
+  width: 100%;
+  background: var(--db-accent, #f2741f);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+@media (min-width: 1100px) {
+  .nx-hero-inner,
+  .ax-frame-box,
+  .ts-showcase-wrap,
+  .hive-charts-band {
+    max-width: min(1440px, calc(100% - 48px));
+  }
+}
+
+.hive-eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.hive-region-toggle {
+  display: inline-flex;
+  align-items: center;
+  background: var(--db-bg-alt, #f5f2ec);
+  border: 1px solid var(--db-border-strong, #d5cfc4);
+  border-radius: 999px;
+  padding: 2px;
+}
+
+.hive-region-btn {
+  border: 0;
+  background: transparent;
+  color: var(--db-ink-2, #475467);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.hive-region-btn.is-active {
+  background: var(--db-ink, #0b1221);
+  color: #ffffff;
+}
+
+/* Glassmorphism + Warm Porcelain-Amber-Indigo Gradient Depth Across Containers */
+.hive-charts-band {
+  width: 100%;
+  max-width: min(1440px, calc(100% - 32px));
+  margin: 0 auto 32px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.hive-chart-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(255, 244, 234, 0.82));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(242, 116, 31, 0.22);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 14px 36px rgba(11, 18, 33, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.ax-svc-card,
+.ts-hinge-card,
+.ax-process-card,
+.review-card,
+.ax-tool-card,
+.carousel-item,
+.faq-item,
+.ax-contact-card,
+.ax-sim-panel,
+.ax-scope-panel,
+.ts-work-frame {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(255, 246, 238, 0.78) 55%, rgba(238, 244, 255, 0.72));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(213, 207, 196, 0.85);
+  box-shadow: 0 12px 32px rgba(11, 18, 33, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.nx-hero-stage-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.nx-bee-stage {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  background: transparent;
+  overflow: visible;
+}
+
+.nx-bee-stage .hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.nx-hero-stage-card .nx-toast--left {
+  left: -12px;
+  bottom: 24px;
+}
+
+.nx-hero-stage-card .nx-toast--right {
+  right: -12px;
+  top: 24px;
+}
+
+.hive-chart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.hive-chart-head h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hive-chart-sub {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.hive-bars {
+  display: grid;
+  gap: 14px;
+}
+
+.hive-bar-row {
+  display: grid;
+  gap: 6px;
+}
+
+.hive-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.86rem;
+  color: #334155;
+}
+
+.hive-bar-meta strong {
+  font-family: "JetBrains Mono", monospace;
+  color: #0f172a;
+}
+
+.hive-bar-track {
+  height: 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+.hive-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #94a3b8;
+}
+
+.hive-bar-fill--accent {
+  background: var(--db-accent, #f2741f);
+}
+
+/* Futuristic Frosted-Glass Hover Telemetry HUD */
+.hive-hover-hud {
+  position: fixed;
+  z-index: 9500;
+  width: min(310px, calc(100% - 24px));
+  pointer-events: none;
+  background: rgba(7, 20, 29, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(242, 116, 31, 0.55);
+  border-radius: 12px;
+  padding: 14px 16px;
+  color: #f8fafc;
+  box-shadow: 0 20px 44px rgba(15, 23, 42, 0.35);
+  opacity: 0;
+  transform: translate3d(0, 6px, 0) scale(0.98);
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.hive-hover-hud.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.hive-hover-hud-kicker {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  color: #fb923c;
+  margin-bottom: 4px;
+}
+
+.hive-hover-hud-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.hive-hover-hud-desc {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .hive-charts-band {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 100%;
+    padding-inline: 14px;
+  }
+
+  .nx-hero-inner,
+  .ax-frame-box,
+  .ts-showcase-wrap {
+    padding-inline: 14px;
+    max-width: 100%;
+  }
+
+  .nx-hero-split {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nx-hero-stage-card {
+    order: -1;
+    width: 100%;
+  }
+}

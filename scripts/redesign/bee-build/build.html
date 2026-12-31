@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DeveloperBee 3D Builder &amp; Renderer</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+<script type="module">
+import * as THREE from '/static/vendor/three/three.module.min.js';
+import { RoomEnvironment } from '/static/bee3d/lib/RoomEnvironment.js';
+import { GLTFExporter } from './GLTFExporter.js';
+import { createBeeModel } from './build-bee.js';
+
+const { bee, animations } = createBeeModel();
+
+// Build studio scene for crisp renders
+const scene = new THREE.Scene();
+
+const renderer = new THREE.WebGLRenderer({
+  antialias: true,
+  alpha: true,
+  preserveDrawingBuffer: true,
+});
+renderer.setPixelRatio(1);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.02;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+scene.environmentIntensity = 0.55;
+
+// Cinematic studio lighting: warm key, teal rim, soft lilac fill
+const hemi = new THREE.HemisphereLight('#DDF6F5', '#101828', 0.55);
+scene.add(hemi);
+
+const keyLight = new THREE.DirectionalLight('#FFE8B0', 1.85);
+keyLight.position.set(2.4, 3.2, 3.6);
+keyLight.castShadow = true;
+scene.add(keyLight);
+
+const tealRim = new THREE.DirectionalLight('#1FA7A2', 2.0);
+tealRim.position.set(-2.8, 1.4, -2.4);
+scene.add(tealRim);
+
+const warmRim = new THREE.PointLight('#FFB400', 1.35, 8);
+warmRim.position.set(2.2, -0.4, -1.6);
+scene.add(warmRim);
+
+const lilacFill = new THREE.DirectionalLight('#C9C2F5', 0.6);
+lilacFill.position.set(-2.4, -0.8, 2.2);
+scene.add(lilacFill);
+
+// Hero framing pose
+const beeRoot = new THREE.Group();
+beeRoot.add(bee);
+scene.add(beeRoot);
+
+const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 50);
+
+function renderShot({ width, height, camPos, lookAt, beeRot, bgMode }) {
+  renderer.setSize(width, height, false);
+  camera.aspect = width / height;
+  camera.position.set(...camPos);
+  camera.lookAt(...lookAt);
+  camera.updateProjectionMatrix();
+
+  beeRoot.rotation.set(...beeRot);
+  beeRoot.updateMatrixWorld(true);
+
+  if (bgMode === 'transparent') {
+    renderer.setClearColor(0x000000, 0);
+  }
+  renderer.render(scene, camera);
+  return renderer.domElement;
+}
+
+window.__BEE_BUILD__ = {
+  async exportGLB() {
+    // Export Bee in neutral bind pose (beeRoot rotation reset)
+    beeRoot.rotation.set(0, 0, 0);
+    bee.position.set(0, 0, 0);
+    bee.rotation.set(0, 0, 0);
+    bee.updateMatrixWorld(true);
+
+    const exporter = new GLTFExporter();
+    const arrayBuffer = await new Promise((resolve, reject) => {
+      exporter.parse(
+        bee,
+        (result) => resolve(result),
+        (err) => reject(err),
+        { binary: true, animations }
+      );
+    });
+    const bytes = new Uint8Array(arrayBuffer);
+    let binary = '';
+    const chunk = 0x8000;
+    for (let i = 0; i < bytes.length; i += chunk) {
+      binary += String.fromCharCode(...bytes.subarray(i, i + chunk));
+    }
+    return { base64: btoa(binary), byteLength: bytes.length };
+  },
+
+  renderHeroPoster() {
+    const c = renderShot({
+      width: 900,
+      height: 900,
+      camPos: [0.35, 0.30, 5.05],
+      lookAt: [0, 0.10, 0],
+      beeRot: [0.04, -0.34, 0.03],
+      bgMode: 'transparent',
+    });
+    return c.toDataURL('image/webp', 0.92);
+  },
+
+  renderAvatar(size) {
+    const c = renderShot({
+      width: size,
+      height: size,
+      camPos: [0.22, 0.38, 4.65],
+      lookAt: [0, 0.14, 0],
+      beeRot: [0.03, -0.24, 0.02],
+      bgMode: 'transparent',
+    });
+    return c.toDataURL('image/webp', 0.92);
+  },
+
+  renderOG() {
+    // Render crisp 3D bee at 720x720 transparent, then composite onto 1200x630 Ink -> Teal OG canvas
+    const beeCanvas = renderShot({
+      width: 720,
+      height: 720,
+      camPos: [0.35, 0.30, 5.05],
+      lookAt: [0, 0.10, 0],
+      beeRot: [0.04, -0.38, 0.03],
+      bgMode: 'transparent',
+    });
+
+    const og = document.createElement('canvas');
+    og.width = 1200;
+    og.height = 630;
+    const ctx = og.getContext('2d');
+
+    // Ink (#101828) -> Teal (#0F6B68) gradient backdrop
+    const bg = ctx.createLinearGradient(0, 0, 1200, 630);
+    bg.addColorStop(0.0, '#101828');
+    bg.addColorStop(0.55, '#0F3C46');
+    bg.addColorStop(1.0, '#0F6B68');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, 1200, 630);
+
+    // Soft radial glow behind the bee
+    const glow = ctx.createRadialGradient(890, 315, 30, 890, 315, 340);
+    glow.addColorStop(0.0, 'rgba(31, 167, 162, 0.38)');
+    glow.addColorStop(0.55, 'rgba(201, 194, 245, 0.10)');
+    glow.addColorStop(1.0, 'rgba(16, 24, 40, 0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, 1200, 630);
+
+    // Subtle geometric hexagon motif on right
+    function drawHex(cx, cy, r, stroke, lineWidth = 1.5, fill = null) {
+      ctx.beginPath();
+      for (let i = 0; i < 6; i++) {
+        const a = (Math.PI / 3) * i - Math.PI / 6;
+        const x = cx + r * Math.cos(a);
+        const y = cy + r * Math.sin(a);
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.closePath();
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lineWidth; ctx.stroke(); }
+    }
+
+    drawHex(895, 315, 225, 'rgba(255, 227, 154, 0.22)', 2, 'rgba(255, 255, 255, 0.03)');
+    drawHex(895, 315, 172, 'rgba(31, 167, 162, 0.32)', 1.5);
+    drawHex(1085, 145, 68, 'rgba(255, 180, 0, 0.24)', 1.5);
+    drawHex(705, 495, 58, 'rgba(201, 194, 245, 0.22)', 1.5);
+    drawHex(1105, 475, 48, 'rgba(255, 227, 154, 0.18)', 1.5);
+
+    // Composite the 3D bee cleanly on the right with full antenna clearance
+    ctx.drawImage(beeCanvas, 610, 22, 585, 585);
+
+    // Left typography block (clean, high-contrast Paper #F8F7F3 + Honey #FFB400 accent)
+    ctx.fillStyle = '#FFB400';
+    ctx.fillRect(72, 118, 56, 6);
+
+    ctx.fillStyle = '#FFE39A';
+    ctx.font = '600 22px "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif';
+    ctx.fillText('DEVELOPERBEE  ·  AI SECURITY CONSULTING', 72, 166);
+
+    ctx.fillStyle = '#F8F7F3';
+    ctx.font = '800 56px "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif';
+    ctx.fillText('Test your AI', 72, 254);
+    ctx.fillText('before attackers do.', 72, 322);
+
+    ctx.fillStyle = 'rgba(248, 247, 243, 0.86)';
+    ctx.font = '400 24px "Inter", "Segoe UI", system-ui, sans-serif';
+    ctx.fillText('Prompt injection & data-leak reviews for', 72, 388);
+    ctx.fillText('chatbots and AI agents. Founder-led from Mumbai.', 72, 424);
+
+    // Honey pill CTA badge (matches fixed primary CTA label)
+    ctx.fillStyle = '#FFB400';
+    const rx = 72, ry = 478, rw = 470, rh = 58, rad = 29;
+    ctx.beginPath();
+    ctx.roundRect(rx, ry, rw, rh, rad);
+    ctx.fill();
+
+    ctx.fillStyle = '#101828';
+    ctx.font = '700 20px "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif';
+    ctx.fillText('Book a free 30-minute AI security review', rx + 26, ry + 36);
+
+    return og.toDataURL('image/png');
+  },
+};
+window.__BEE_BUILD_READY__ = true;
+</script>
+</body>
+</html>

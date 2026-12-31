@@ -1,0 +1,170 @@
+/* ==========================================================================
+   Dedicated Page Styles: Industry Verticals
+   (/services/ai-for-{construction,healthcare,real-estate,retail})
+   Aesthetic: Full 1320px rail, compact Warm Porcelain hero, crisp white cards,
+   plain-English owner brief strip, zero dead gutters or emoji clutter.
+   ========================================================================== */
+
+.service-hero {
+  min-height: auto !important;
+  padding: 52px 28px 40px !important;
+  background: transparent !important;
+  text-align: center !important;
+}
+.service-hero .container,
+main .container,
+.container {
+  max-width: 1320px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding-inline: 28px !important;
+}
+.service-hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.service-hero .container > div[style*="flex"] {
+  justify-content: center !important;
+}
+.service-title,
+.service-hero h1 {
+  font-size: clamp(2rem, 4.2vw, 3.25rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.03em !important;
+  color: #0b1221 !important;
+  -webkit-text-fill-color: #0b1221 !important;
+  background: none !important;
+  margin: 10px 0 14px !important;
+}
+.service-subtitle {
+  max-width: 760px !important;
+  margin: 0 auto !important;
+  font-size: 1.04rem !important;
+  line-height: 1.65 !important;
+  color: #475467 !important;
+}
+.service-subtitle strong { color: #0b1221 !important; }
+
+.p27-owner-brief { max-width: 1320px; margin: 0 auto 24px; padding: 0 28px; }
+.p27-owner-brief-card { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: center; background: #ffffff; border: 1px solid #e6e0d6; border-left: 4px solid #f2741f; border-radius: 18px; padding: 22px 26px; box-shadow: 0 6px 20px rgba(11, 18, 33, 0.05); }
+.p27-owner-brief-kicker { display: inline-block; font-family: var(--p27-font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #c2410c; margin-bottom: 6px; }
+.p27-owner-brief h2 { margin: 0 0 6px !important; font-size: clamp(1.2rem, 1.9vw, 1.5rem) !important; color: #0b1221 !important; }
+.p27-owner-brief p { margin: 0 !important; font-size: 0.93rem; line-height: 1.58; color: #344054 !important; }
+.p27-owner-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.p27-owner-kpi { background: #faf7f2; border: 1px solid #e6e0d6; border-radius: 12px; padding: 12px 14px; }
+.p27-owner-kpi strong { display: block; font-size: 0.95rem; font-weight: 800; color: #0b1221 !important; margin-bottom: 2px; }
+.p27-owner-kpi span { display: block; font-size: 0.73rem; color: #556070 !important; }
+
+.service-features,
+.features-grid,
+.solutions-grid,
+.benefits-grid,
+.use-cases-grid,
+.grid-3,
+.grid-2 {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)) !important;
+  gap: 18px !important;
+  margin-top: 20px !important;
+}
+main section { padding-block: 44px !important; }
+.feature-card, .solution-card, .benefit-card, .service-card, .card {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d6 !important;
+  border-radius: 16px !important;
+  padding: 22px !important;
+  box-shadow: 0 4px 14px rgba(11, 18, 33, 0.04) !important;
+}
+.feature-card h3, .solution-card h3, .benefit-card h3, .service-card h3 { color: #0b1221 !important; }
+.feature-card p, .solution-card p, .benefit-card p, .service-card p { color: #475467 !important; }
+
+@media (max-width: 900px) { .p27-owner-brief-card { grid-template-columns: 1fr; } .p27-owner-kpis { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) {
+  .service-hero { padding: 38px 18px 28px !important; }
+  .service-hero .container, main .container, .container, .p27-owner-brief { padding-inline: 18px !important; }
+  .p27-owner-kpis { grid-template-columns: 1fr; }
+}
+
+
+/* === Service Card Optimization Pass === */
+/* Kill legacy cyan underline under section titles & center it under centered H2 */
+main .section-title::after,
+main h2::after {
+  background: #f2741f !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+main .p27-owner-brief h2::after {
+  left: 0 !important;
+  transform: none !important;
+  margin-left: 0 !important;
+}
+
+/* Compact, left-aligned plain-English brief card */
+main .p27-owner-brief-card {
+  padding: 20px 24px !important;
+  text-align: left !important;
+  min-height: 0 !important;
+}
+main .p27-owner-brief-card > div,
+main .p27-owner-brief h2,
+main .p27-owner-brief p,
+main .p27-owner-kpi,
+main .p27-owner-kpi strong,
+main .p27-owner-kpi span {
+  text-align: left !important;
+}
+
+/* Tighter left-aligned vertical content cards & remove 5-item 3+2 orphan row */
+main .service-content ul {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  margin: 16px 0 28px !important;
+  padding: 0 !important;
+}
+main .service-content ul li {
+  padding: 16px 20px !important;
+  text-align: left !important;
+  border: 1px solid #e6e0d6 !important;
+  border-left: 3px solid #f2741f !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: 0 2px 8px rgba(11, 18, 33, 0.03) !important;
+  line-height: 1.55 !important;
+  color: #344054 !important;
+}
+main .service-content ul li:last-child:nth-child(odd) {
+  grid-column: 1 / -1 !important;
+}
+main .feature-card,
+main .solution-card,
+main .benefit-card,
+main .service-card,
+main .card {
+  display: flex !important;
+  flex-direction: column !important;
+  text-align: left !important;
+  padding: 20px 22px !important;
+  border-top: 2px solid #e6e0d6 !important;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease !important;
+}
+main .feature-card:hover,
+main .solution-card:hover,
+main .benefit-card:hover,
+main .service-card:hover {
+  transform: translateY(-2px) !important;
+  border-top-color: #f2741f !important;
+  box-shadow: 0 8px 20px rgba(11, 18, 33, 0.06) !important;
+}
+@media (max-width: 720px) {
+  main .service-content ul {
+    grid-template-columns: 1fr !important;
+  }
+  main .service-content ul li:last-child:nth-child(odd) {
+    grid-column: auto !important;
+  }
+}

@@ -1,13 +1,13 @@
 /* DeveloperBee Editorial Blog UI & Google Discover Layer */
 :root {
-  --be-surface: #070d14;
-  --be-surface-2: #0d1621;
-  --be-border: rgba(148, 184, 212, 0.16);
-  --be-border-accent: rgba(95, 247, 255, 0.34);
-  --be-text: #eaf2f8;
-  --be-muted: #a6b9c9;
-  --be-accent: #5ff7ff;
-  --be-success: #5ce6a0;
+  --be-surface: #ffffff;
+  --be-surface-2: #000000;
+  --be-border: #e6e0d6;
+  --be-border-accent: rgba(242, 116, 31, 0.45);
+  --be-text: #0b1221;
+  --be-muted: #475467;
+  --be-accent: #f2741f;
+  --be-success: #15803d;
 }
 
 .blog-post.blog-editorial {

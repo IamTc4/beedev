@@ -1,9 +1,10 @@
-# Terms of Service & Engineering Engagement Policy
+# Terms of Service & Milestone Policy
 
-> Official DeveloperBee Terms of Service covering 40/30/30 sprint milestones, 100% client IP ownership, mutual NDAs, and revision rules.
+> Terms of Service for DeveloperBee AI and security consultancy: 40/30/30 sprint milestones, 100% client IP ownership, mutual NDAs & revision rules.
 
 - **Canonical URL:** https://developerbee.online/terms
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 Clear contractual expectations, 40/30/30 milestone gates, 100% code IP transfer, and refund protections for DeveloperBee clients.
 

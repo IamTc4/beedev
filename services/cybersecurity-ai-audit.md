@@ -1,9 +1,13 @@
-# AI & Agentic Cybersecurity
+# AI and Security Consultancy — OWASP LLM Audits & Red Team | DeveloperBee
 
-> Prompt-injection red teaming, MCP credential and RBAC hardening, DLP guardrails, VAPT audits, and PQC readiness for AI teams.
+> DeveloperBee is an AI and security consultancy delivering OWASP LLM Top 10 (2025) & NIST AI RMF 1.0 audits, prompt-injection red teaming, MCP RBAC hardening, DPDP PII redaction, and audit-ready traces.
 
 - **Canonical URL:** https://developerbee.online/services/cybersecurity-ai-audit
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Reference Standard:** `OWASP LLM Top 10 (2025) + NIST AI RMF 1.0` · Endpoint: `POST /v1/security/audit`
+- **4 Built-in Guarantees:** Prompt-injection filter · Scoped RBAC tokens · PII redaction (DPDP) · Audit-ready traces
+- **Service Regions:** India (Mumbai HQ), US, UK, Singapore, UAE
+- **Last Updated:** 2026-12-30
 
 LLM red teaming, MCP RBAC hardening, Zero-Trust DevSecOps & PQC readiness.
 Protect your AI agents, APIs, and cloud infrastructure before attackers exploit them. We deliver prompt-injection red teaming, MCP credential & RBAC hardening, DLP guardrails, SME Zero-Trust DevSecOps, and Post-Quantum Cryptography (PQC) readiness audits for funded startups, fintechs, and SaaS teams.

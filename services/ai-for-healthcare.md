@@ -1,9 +1,10 @@
-# AI for Healthcare India
+# AI Automation for Healthcare India | AI and Security Consultancy
 
-> DPDP-aware AI automation for clinics and hospitals: WhatsApp appointment triage, medical document parsing, and patient analytics.
+> DPDP-compliant AI and security consultancy for clinics & hospitals: WhatsApp appointment triage, medical doc parsing & secure patient analytics.
 
 - **Canonical URL:** https://developerbee.online/services/ai-for-healthcare
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 Industry AI Solutions — Healthcare
 DeveloperBee builds AI automation for Indian hospitals, clinics, and health startups . Patient appointment bots, medical record processing, clinical decision support, and health analytics — built for the Indian healthcare context.

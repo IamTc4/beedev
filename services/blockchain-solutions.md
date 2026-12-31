@@ -1,9 +1,13 @@
-# Blockchain Provenance & Trust Layers
+# Enterprise Blockchain & Security Consultancy — W3C VCDM 2.0 | DeveloperBee
 
-> Tamper-proof audit logs, smart contracts, and digital product provenance anchoring AI and IoT records for compliance teams.
+> Enterprise blockchain provenance and smart-account governance from DeveloperBee AI and security consultancy: W3C VCDM 2.0, ERC-4337 multi-sig & ISO 20022 ERP bridges with zero PII on-chain.
 
 - **Canonical URL:** https://developerbee.online/services/blockchain-solutions
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Reference Standard:** `W3C VCDM 2.0 + ERC-4337 + ISO 20022` · Endpoint: `POST /v1/provenance/anchor`
+- **4 Built-in Guarantees:** Verifiable credentials · Multi-sig governance · Session-key limits · ERP ISO 20022 bridge
+- **Service Regions:** India (Mumbai HQ), US, UK, Singapore, UAE
+- **Last Updated:** 2026-12-30
 
 Tamper-proof IoT & AI audit logs, digital provenance, and automated smart contracts.
 Anchor IoT sensor telemetry, AI compliance decisions, and supply chain handoffs onto immutable ledgers. We engineer enterprise provenance layers and smart contracts for physical goods, warranties, ESG reporting, and pharma cold-chains.

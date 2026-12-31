@@ -1,9 +1,13 @@
-# Autonomous AI Agents & MCP Integration
+# Secure AI Agents & MCP Consultancy | AI and Security Consultancy | DeveloperBee
 
-> Multi-agent workflows wired into CRMs and ERPs, custom MCP servers with RBAC, RAG pipelines, and fixed-milestone delivery.
+> Custom AI agents with built-in security from DeveloperBee AI and security consultancy: scoped MCP servers, RBAC, human approval gates, DPDP PII masking & audit logs.
 
 - **Canonical URL:** https://developerbee.online/services/agentic-ai-automation
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Reference Standard:** `OWASP Agentic Top 10 (ASI01–ASI10) + Scoped MCP` · Endpoint: `POST /v1/mcp/invoke`
+- **4 Built-in Guarantees:** Read/write separation · Pinned tool schemas · Human approval gates · Full action audit log
+- **Service Regions:** India (Mumbai HQ), US, UK, Singapore, UAE
+- **Last Updated:** 2026-12-30
 
 Guardrailed multi-agent ops, custom MCP servers, and cost-optimized SLMs.
 We wire multi-agent sales, support, and finance workflows directly into your CRMs/ERPs using custom Model Context Protocol (MCP) servers, RAG with human-in-the-loop guardrails, and cost-optimized small/open-weight models — built for US, UK, SG & Indian SMBs and mid-market teams.

@@ -1,9 +1,10 @@
-# AI for Real Estate India
+# AI Agents for Real Estate India | AI and Security Consultancy
 
-> WhatsApp AI lead qualification, automated site-visit scheduling, CRM sync, and inventory matching for builders and brokers.
+> AI and security consultancy for builders & brokers: WhatsApp AI lead qualification, site-visit scheduling, CRM sync & DPDP-safe buyer data masking.
 
 - **Canonical URL:** https://developerbee.online/services/ai-for-real-estate
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 Industry AI Solutions — Real Estate
 DeveloperBee builds AI automation for Indian real estate companies — intelligent lead qualification bots, property matching engines, automated WhatsApp follow-ups, and CRM integration. Convert more leads with less manual work.

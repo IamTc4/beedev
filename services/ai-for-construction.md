@@ -1,9 +1,10 @@
-# AI for Construction Management India
+# AI Automation for Construction India | AI and Security Consultancy
 
-> Custom AI agents for Indian builders: automated BOQ tracking, site progress logs, compliance checks, and cost forecasting.
+> AI and security consultancy for Indian builders: custom AI agents for BOQ tracking, site progress logs, DPDP-safe compliance & cost forecasting.
 
 - **Canonical URL:** https://developerbee.online/services/ai-for-construction
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 ️ Industry AI Solutions — Construction
 DeveloperBee builds custom AI automation systems for Indian construction companies — project tracking, cost forecasting, automated compliance, and intelligent contractor management. Save 15+ hours/week on manual coordination.

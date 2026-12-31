@@ -1,7 +1,8 @@
-# App-free digital stamp cards that pin to customer wallets in one tap
+# Rewio — PWA Digital Stamp Card & Loyalty Wallet
 
 Canonical URL: https://developerbee.online/projects/rewio
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > Rewio is a standalone Vite + React PWA loyalty card platform for Indian retail—letting shoppers save digital stamp cards straight from Chrome or Safari with zero Play Store or App Store friction.
 

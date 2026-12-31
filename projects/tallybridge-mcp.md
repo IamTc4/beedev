@@ -1,7 +1,8 @@
-# Connect AI to TallyPrime. Zero Unapproved Vouchers.
+# TallyBridge MCP — TallyPrime XML API & AI Security
 
 Canonical URL: https://developerbee.online/projects/tallybridge-mcp
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > Built for Indian CAs and SMB finance teams: TallyBridge MCP inspects GST ledgers in read-only mode on port 9000 and gates every voucher behind human approval.
 

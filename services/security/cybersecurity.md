@@ -1,9 +1,10 @@
-# Cybersecurity Services
+# Cybersecurity Services — AI & Security Consultancy
 
-> DeveloperBee is a leading cybersecurity company in Mumbai. We offer ethical hacking, vulnerability assessments, and cloud security to.
+> OWASP LLM audits, VAPT, cloud hardening & DPDP Act 2023 security from our Mumbai AI and security consultancy. Fixed milestones & code patches included.
 
 - **Canonical URL:** https://developerbee.online/services/security/cybersecurity
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 As a leading cybersecurity company in Mumbai , we provide comprehensive solutions to protect your business from the ever-evolving landscape of cyber threats.
 

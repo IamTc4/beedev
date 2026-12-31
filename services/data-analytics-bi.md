@@ -1,9 +1,13 @@
-# Data Analytics & Business Intelligence
+# Data Science, ML & BI Consultancy — CRISP-ML(Q) + OpenLineage | DeveloperBee
 
-> Live BI command centres, ML demand forecasting, and anomaly detection unifying Tally, ERP, and operational APIs in real time.
+> Data science & live BI from DeveloperBee AI and security consultancy: CRISP-ML(Q), OpenLineage dataset versioning, quality facets, drift promotion gates & auditable model lineage.
 
 - **Canonical URL:** https://developerbee.online/services/data-analytics-bi
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Reference Standard:** `CRISP-ML(Q) + OpenLineage Spec` · Endpoint: `POST /v1/lineage/run`
+- **4 Built-in Guarantees:** Dataset versioning · Data quality facets · Drift promotion gate · Model audit lineage
+- **Service Regions:** India (Mumbai HQ), US, UK, Singapore, UAE
+- **Last Updated:** 2026-12-30
 
 Live BI command centres and ML forecasting — decide in seconds, not days.
 Connect Tally, ERPs, POS feeds, and operational APIs into one real-time intelligence layer with predictive anomaly alerts, natural-language querying, and automated executive reporting.

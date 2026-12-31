@@ -1,57 +1,40 @@
-# Sharvil More.
+# Sharvil More — AI Systems Builder & Cybersecurity Founder | DeveloperBee
 
-> Profile of Sharvil More, Founder & AI Systems Builder at DeveloperBee. Built 50+ AI workflows, security audits, and Edge systems.
+> Sharvil More is the Founder and lead engineer of DeveloperBee (Andheri East, Mumbai, India). B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science (IIT Madras program). Builds secure AI agents, cybersecurity audits, Edge IoT pipelines, and blockchain provenance systems with 100% client IP ownership.
 
 - **Canonical URL:** https://developerbee.online/sharvil
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Languages:** English, Hindi, Marathi
+- **Service Regions:** India (Mumbai HQ), United States, United Kingdom, Singapore, UAE
+- **Standards:** OWASP LLM Top 10 (2025), NIST AI RMF 1.0, W3C VCDM 2.0, ERC-4337, ISO 20022, ISO/IEC 30141, MQTT Sparkplug B, CRISP-ML(Q), OpenLineage
+- **Last Updated:** 2026-12-30
 
-Building AI that actually works for Indian businesses
-I build AI operating systems that solve real operational problems — combining agentic AI, automation, cybersecurity, IoT, and blockchain into one complete solution per industry.
+## Projects & R&D Archive (15 Systems)
 
-## I don't build websites. I build AI systems.
-I'm Sharvil More — B.Tech CSE (Cyber Security, Blockchain, IoT) + Diploma in Data Science . I run DeveloperBee , an AI systems company based in Mumbai.
-My belief is simple — every industry in India has painful, expensive, manual problems that AI can eliminate. I build the systems that do exactly that. Not generic software. Not template tools. Complete AI operating systems built for one industry at a time.
-I've been shortlisted in the Top 200 at a National AI Summit , won 2nd place at Krishi AI , and built production-grade systems including an OS for blind navigation, an AI traffic signal system, a digital forensics toolkit, and an AI judiciary system.
+1. **IntelliOps — AI OS for Builders** — Monitors 11 departments across construction sites with one morning briefing for leadership. ([/projects/intelliops](https://developerbee.online/projects/intelliops))
+2. **AccessOS ThirdEye — Navigation for Blind** — On-device OpenCV + Hindi/regional voice navigation OS for visually impaired users. ([/projects/accessos](https://developerbee.online/projects/accessos))
+3. **Krishchetan (Krishi AI) — Crop Advisory** — Disease identification and treatment guidance in Hindi & regional languages (2nd place, national hackathon). ([/projects/krishi-ai](https://developerbee.online/projects/krishi-ai))
+4. **AI Traffic Signal System** — Real-time computer vision adaptive traffic signals for mixed Indian road conditions. ([/projects/ai-traffic-signal](https://developerbee.online/projects/ai-traffic-signal))
+5. **Digital Forensics Toolkit & Supply Chain** — AI-assisted cyber evidence extraction, chain-of-custody logs, and supply-chain verification. ([/projects/digital-forensics-toolkit](https://developerbee.online/projects/digital-forensics-toolkit))
+6. **Legal AI — AI Judiciary & LexAI** — Case research and Indian Kanoon precedent retrieval for legal workflows. ([/projects/ai-judiciary-system](https://developerbee.online/projects/ai-judiciary-system))
+7. **AI Reception System** *(R&D Build)* — Front-desk & inbound call assistant routing inquiries to Cal.com and WhatsApp.
+8. **2G Connectivity Helping System** *(R&D Prototype)* — Low-bandwidth / offline-first fallback messaging helper for rural and emergency connectivity.
+9. **Compliance + SOC Platform** — Unified security operations monitoring mapped to DPDP Act, ISO 27001, and OWASP LLM controls. ([/services/cybersecurity-ai-audit](https://developerbee.online/services/cybersecurity-ai-audit))
+10. **Autonomous Vulnerability Detection** — Automated VAPT and API endpoint security scanning with developer-ready patch guidance. ([/projects/cybersecurity-audit-tool](https://developerbee.online/projects/cybersecurity-audit-tool))
+11. **Supply Chain Count** — Inventory and batch-count reconciliation tracker paired with tamper-evident proofs. ([/projects/supply-chain-blockchain](https://developerbee.online/projects/supply-chain-blockchain))
+12. **Honeypot System** *(R&D Build)* — Isolated cyber-deception decoys capturing unauthorized probes and attacker behavior.
+13. **HR Management Platform** — AI-assisted CV screening, candidate pipelines, scheduling, and onboarding workflows. ([/projects/hr-recruitment-portal](https://developerbee.online/projects/hr-recruitment-portal))
+14. **Crypto Sentinel** *(R&D Build)* — On-chain threat monitoring for risky contract approvals and anomalous wallet flows.
+15. **BizBot — Business AI Assistant** — 24/7 multi-channel customer & WhatsApp operations agent. ([/projects/bizbot](https://developerbee.online/projects/bizbot))
 
-## Skills & Stack
-Every system I build combines multiple disciplines — from agentic AI to edge hardware. Here's the full arsenal.
+## FAQ
 
-## Projects
-Real systems solving real problems. Each one deployed, demo-ready, and built from scratch.
-
-### IntelliOps — AI OS for Builders
-An AI operating system for construction companies. Monitors all 11 departments across multiple sites 24/7 and delivers one morning briefing to the MD. No more WhatsApp chaos.
-
-### AccessOS — Navigation for Blind
-An AI-powered navigation OS for visually impaired users. Uses computer vision and audio cues to navigate real-world Indian city environments. Built for Hindi and regional language users.
-
-### Krishi AI — Crop Advisory
-AI crop advisory system for Indian farmers in Hindi and regional languages. Identifies crop diseases from photos and gives specific treatment advice. Won 2nd place at national hackathon.
-
-### AI Traffic Signal System
-Computer vision-based adaptive traffic signal system. Detects vehicle density in real-time and adjusts signal timing dynamically. Built for Indian road conditions and mixed traffic.
-
-### Digital Forensics Toolkit
-AI-powered digital investigation and evidence analysis toolkit. Automates evidence extraction, chain of custody, and forensic report generation. Used for cyber crime investigation.
-
-### AI Judiciary System
-AI assistant for court case management and legal research. Searches Indian Kanoon, extracts precedents, and assists with case preparation. India has 50M pending cases — this is built to help.
-
-## Products
-AI systems built for specific industries. Each one solves a real problem, has a real buyer, and is ready to deploy.
-AI OS that monitors all 11 departments across every construction site. One morning briefing to the MD. Zero surprise cost overruns.
-Reads 500 CVs in 8 minutes, scores every candidate, shortlists top 20, and books interviews automatically.
-WhatsApp AI agent that replies to every customer query, takes orders, and sends payment links — 24/7.
-Reviews any contract in 30 seconds — flags risky clauses, missing terms, and liability issues in plain English.
-Real-time ML fraud detection for every transaction. Catches fraud in milliseconds. RBI compliance framework included.
-
-## Experience
-From hackathons to building real products for real businesses.
-
-## Let's build something.
-If you run a business with an operational problem that's costing you time or money — I want to hear about it. I offer a free 30-minute AI audit where I map out exactly what to automate and what it would save you.
+- **Who is Sharvil More?** Founder & lead AI systems builder at DeveloperBee in Mumbai, holding a B.Tech CSE (Cyber Security, Blockchain, IoT) and Diploma in Data Science (IIT Madras program).
+- **Can non-technical owners reach out?** Yes — free 30-minute plain-English call mapping manual bottlenecks or data risks to a fixed-milestone quote.
+- **Is an NDA available?** Yes — mutual NDA available before reviewing CRM, Tally, legal, or architecture documents.
 
 ## Next Steps
-- [DeveloperBee Home](https://developerbee.online/)
 - [Book Free 30-Min AI & Security Audit](https://cal.com/developerbee/30min)
+- [WhatsApp Sharvil](https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20to%20book%20the%20free%2030-minute%20AI%20security%20review.)
+- [DeveloperBee Home](https://developerbee.online/)
 - [Contact DeveloperBee](https://developerbee.online/contact)

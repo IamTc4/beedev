@@ -1,0 +1,319 @@
+/* ==========================================================================
+   Dedicated Page Styles: Flagship AI & Security Labs / Reference Builds
+   (projects/{mcp-attack-lab,private-agent-workspace,tallybridge-mcp,
+    whatsapp-crm-lead-agent,agentops-console,payops-guard,itc-rakshak-agent,
+    factory-edge-mcp,intelliops,lexai,bizbot,healthops,hireiq,fraudshield})
+   ========================================================================== */
+
+main .container,
+.lab-shell,
+.bz-shell,
+.proj-shell,
+.project-hero-inner,
+.lab-hero-inner {
+  max-width: 1320px !important;
+  margin: 0 auto !important;
+  padding-inline: 28px !important;
+  box-sizing: border-box;
+}
+.lab-hero,
+.bz-hero,
+.project-hero {
+  padding: 48px 28px 40px !important;
+  min-height: auto !important;
+  background: transparent !important;
+}
+.lab-hero-grid,
+.project-hero-grid {
+  max-width: 1320px !important;
+  margin: 0 auto !important;
+  gap: 36px !important;
+  align-items: center !important;
+}
+.lab-hero h1,
+.bz-hero h1,
+.project-hero h1 {
+  color: #0b1221 !important;
+  -webkit-text-fill-color: #0b1221 !important;
+  background: none !important;
+  font-size: clamp(1.95rem, 3.6vw, 3rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.03em !important;
+}
+.lab-hero-visual img,
+.project-hero img,
+.lab-screen-img,
+.proj-cover-img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 520px !important;
+  object-fit: cover !important;
+  border-radius: 16px !important;
+  border: 1px solid #262626 !important;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.18) !important;
+  display: block;
+}
+
+/* Pure #000000 lab cards, vector cards, stat tiles & terminals */
+.lab-vector-card,
+.lab-terminal-mini,
+.lab-code-block {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-radius: 14px !important;
+  color: #f5f5f5 !important;
+}
+.lab-vector-card h4, .lab-vector-card strong, .lab-terminal-mini strong { color: #ffffff !important; }
+.lab-vector-card p, .lab-vector-card span, .lab-terminal-mini p, .lab-terminal-mini span { color: #d4d4d4 !important; background: transparent !important; border: none !important; }
+.lab-vector-card .lab-sev-tag, .lab-sev-pill { color: #fca5a5 !important; }
+.lab-sev-sub { color: #d4d4d4 !important; }
+.lab-mockup-bar span, .paw-term-bar span { color: #f5f5f5 !important; background: transparent !important; }
+.lab-section-eyebrow, .bz-eyebrow, .lab-eyebrow, .lab-badge, .project-badge, .status-badge, .paw-privacy-badge {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+  border-radius: 999px !important;
+}
+.lab-skip-link { background: #000000 !important; color: #ffffff !important; }
+
+/* Dark stat strip tiles (kills dark-on-dark in private-agent-workspace & others) */
+.bz-stats-strip .bz-stat-item,
+.bz-stat-card {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-radius: 14px !important;
+}
+.bz-stat-num { color: #ffffff !important; }
+.bz-stat-lbl { color: #d4d4d4 !important; }
+
+/* Breadcrumbs AA */
+main nav[aria-label="Breadcrumb"] span,
+main .breadcrumb-nav span,
+main [class*="breadcrumb"] span { color: #475467 !important; }
+main nav[aria-label="Breadcrumb"] a,
+main [class*="breadcrumb"] a { color: #0b1221 !important; font-weight: 600 !important; }
+
+/* Semantic pills AA */
+main .wa-tok, main .bz-outcome-accent { background: #e0f2fe !important; color: #075985 !important; }
+main .rw-guard-pill, main .rw-badge-mint, main .bz-outcome-good { background: #dcfce7 !important; color: #166534 !important; }
+main .pg-badge-blocked { background: #fee2e2 !important; color: #991b1b !important; }
+main .rw-roi-big { color: #0b1221 !important; }
+
+/* Dark interactive step lists / row buttons inside dark workbenches */
+[data-p27-dark="1"] strong,
+.bz-workbench strong,
+.ao-step-btn strong { color: #f5f5f5 !important; }
+.bz-row-btn { background: #141414 !important; color: #fdba74 !important; border: 1px solid #2e2e2e !important; border-radius: 8px !important; }
+
+/* Light card grids */
+.lab-grid, .features-grid, .metrics-grid, .proj-grid, .project-details-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+  gap: 18px !important;
+}
+.lab-card, .metric-card, .proj-card, .detail-card {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d6 !important;
+  border-radius: 16px !important;
+  padding: 22px !important;
+  color: #0b1221 !important;
+}
+main .lab-card p, main .lab-card li, main .detail-card p, main .bz-card p, main .bz-card li { color: #344054 !important; }
+main .bz-card h3, main .bz-card h4, main .lab-card h3 { color: #0b1221 !important; }
+
+/* Unified buttons */
+main .lab-btn-primary, main .btn-primary, main a[class*="btn-primary"], main button[class*="btn-primary"] {
+  background: #f2741f !important;
+  color: #000000 !important;
+  border: 1px solid #f2741f !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+}
+main .lab-btn-secondary, main .btn-secondary, main a[class*="btn-secondary"], main button[class*="btn-secondary"] {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #000000 !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+}
+
+/* IntelliOps dark hero (.io-hero-band) & AA contrast */
+.io-hero-band, main .io-hero-band, .io-hero-band .bz-hero {
+  background: #000000 !important;
+  color: #f5f5f5 !important;
+}
+main .io-hero-band { border-radius: 20px !important; border: 1px solid #262626 !important; border-top: 2px solid #f2741f !important; }
+main .io-hero-band h1, main .io-hero-band .bz-hero h1, main .io-hero-band h1#hero-heading {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+main .io-hero-band p, main .io-hero-band .bz-hero-lead { color: #d4d4d4 !important; }
+main .io-hero-band .bz-crumbs span, main .io-hero-band nav[aria-label="Breadcrumb"] span { color: #d4d4d4 !important; }
+main .io-hero-band .bz-crumbs a, main .io-hero-band nav[aria-label="Breadcrumb"] a { color: #fdba74 !important; }
+main .io-blueprint-pill {
+  background: rgba(242, 116, 31, 0.14) !important;
+  color: #fdba74 !important;
+  border: 1px solid rgba(242, 116, 31, 0.45) !important;
+}
+main .io-pulse-dot { background: #f2741f !important; }
+main .io-hero-band .bz-btn-secondary { border-color: #3f3f46 !important; }
+main .io-section-kicker { color: #9a3412 !important; }
+main [data-p27-dark="1"] .io-section-kicker { color: #fdba74 !important; }
+main .io-roi-card, main .io-roi-panel { background: #000000 !important; border-color: #262626 !important; color: #f5f5f5 !important; }
+main .io-roi-card label, main .io-roi-panel label, main .io-slider-head label, main .io-slider-top label { color: #e5e5e5 !important; }
+
+/* FraudShield AA + zero-cyan overrides */
+main a.fs-btn-whatsapp {
+  background: #15803d !important;
+  color: #ffffff !important;
+  border: 1px solid #15803d !important;
+  font-weight: 700 !important;
+}
+main .fs-section-kicker { color: #9a3412 !important; }
+main [data-p27-dark="1"] .fs-section-kicker { color: #fdba74 !important; }
+main .fs-vapt-val, main .fs-metric-val, main .fs-kicker,
+main .fs-tele-num, main .fs-stage-meta,
+main .fs-pane-bar span, main .fs-slider-val, main .fs-roi-stat-num { color: #fdba74 !important; }
+main .fs-geo-pill {
+  background: rgba(242, 116, 31, 0.14) !important;
+  color: #fdba74 !important;
+  border: 1px solid rgba(242, 116, 31, 0.45) !important;
+}
+main .fs-badge-ml, main .fs-badge-high { background: #fee2e2 !important; color: #991b1b !important; border: 1px solid rgba(153,27,27,0.25) !important; }
+main .fs-badge-med { background: #fef3c7 !important; color: #92400e !important; border: 1px solid rgba(146,64,14,0.25) !important; }
+main .fs-hero-card, main .fs-vapt-card, main .fs-roi-card { background: #000000 !important; border-color: #262626 !important; color: #f5f5f5 !important; }
+main .fs-roi-card label { color: #e5e5e5 !important; }
+main .fs-arch-num, main .fs-faq-plus { color: #fdba74 !important; }
+
+/* HealthOps AA + pure #000000 focal blocks */
+main .bz-hero-status {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-radius: 999px !important;
+  padding: 5px 14px !important;
+  display: inline-flex !important;
+}
+main .bz-hero-status span { color: #fdba74 !important; }
+main .bz-status-dot { background: #f2741f !important; }
+main tr.is-active td, main .bz-queue-table tr.is-active td { background: #0a0a0a !important; color: #e5e5e5 !important; }
+main .bz-metric-row { background: #000000 !important; border: 1px solid #262626 !important; border-radius: 12px !important; padding: 12px 14px !important; }
+main .bz-metric-name { color: #f5f5f5 !important; }
+main .bz-metric-val { color: #fdba74 !important; font-weight: 800 !important; }
+main .bz-metric-desc { color: #344054 !important; }
+main .bz-metric-row .bz-metric-desc { color: #d4d4d4 !important; }
+main .bz-slider-head label { color: #e5e5e5 !important; }
+main .bz-turn { background: #0a0a0a !important; border-color: #262626 !important; }
+main .bz-turn p, main .bz-turn div { color: #e5e5e5 !important; }
+main .bz-turn-who { color: #fdba74 !important; }
+main .bz-outcome-warn { background: #fef3c7 !important; color: #92400e !important; border: 1px solid rgba(146,64,14,0.25) !important; }
+
+/* HireIQ dark hero (.hq-hero-band) — fixes invisible 1.0:1 H1 */
+.hq-hero-band, main .hq-hero-band, .hq-hero-band .bz-hero {
+  background: #000000 !important;
+  color: #f5f5f5 !important;
+}
+main .hq-hero-band { border-radius: 20px !important; border: 1px solid #262626 !important; border-top: 2px solid #f2741f !important; }
+main .hq-hero-band h1, main .hq-hero-band .bz-hero h1, main .hq-hero-band h1#hero-heading {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+main .hq-hero-band p, main .hq-hero-band .bz-hero-lead { color: #d4d4d4 !important; }
+main .hq-hero-band .bz-crumbs span { color: #d4d4d4 !important; }
+main .hq-hero-band .bz-crumbs a { color: #fdba74 !important; }
+main .hq-hero-band .bz-btn-secondary { border-color: #3f3f46 !important; }
+main .hq-pipeline-pill { background: rgba(242,116,31,0.14) !important; color: #fdba74 !important; border: 1px solid rgba(242,116,31,0.45) !important; }
+main .hq-pulse-dot { background: #f2741f !important; }
+main .hq-section-kicker { color: #9a3412 !important; }
+main .hq-roi-card label, main .hq-roi-panel label { color: #e5e5e5 !important; }
+
+/* Factory Edge MCP AA + zero-cyan */
+main .fe-eyebrow, main .fe-eyebrow span, main .fe-geo-badge, main .fe-guide-tag {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242,116,31,0.35) !important;
+  border-radius: 999px !important;
+}
+main .fe-hero-sublink, main .fe-hero-sublink a { color: #475467 !important; }
+main .fe-hero-sublink a { color: #9a3412 !important; font-weight: 700 !important; }
+main .fe-roi-kpi-val { color: #fdba74 !important; }
+main .fe-slider-head label { color: #e5e5e5 !important; }
+main .bz-metric-desc { color: #344054 !important; }
+main .bz-metric-row .bz-metric-desc { color: #d4d4d4 !important; }
+
+/* AgentOps Console & Flagship Lab AA + zero-cyan overrides */
+main .ao-kicker {
+  background: #fff4ea !important;
+  color: #9a3412 !important;
+  border: 1px solid rgba(242, 116, 31, 0.35) !important;
+}
+main .ao-kicker-dot { background: #f2741f !important; }
+main .ao-cost-card,
+main .ao-stage,
+main .ao-roi-card {
+  background: #000000 !important;
+  border-color: #262626 !important;
+  color: #f5f5f5 !important;
+}
+main .ao-cost-val,
+main .ao-tele-v--sky,
+main .ao-geo-tag,
+main .ao-slider-val,
+main .pd-chapter-time,
+main .ao-step-num,
+main .ao-step-btn.is-active .ao-step-num,
+main .ao-spec-key,
+main .ao-badge-sky,
+main .bz-metric-val,
+main .bz-turn-who--bot,
+main .ao-roi-kpi-val,
+main .ao-roi-kpi-val--sky {
+  color: #fdba74 !important;
+}
+main .ao-geo-tag,
+main .ao-step-btn.is-active .ao-step-num {
+  background: rgba(242, 116, 31, 0.14) !important;
+  border-color: rgba(242, 116, 31, 0.45) !important;
+}
+main .ao-roi-card label,
+main .ao-slider-top label {
+  color: #e5e5e5 !important;
+}
+main .bz-outcome-drop {
+  background: #fef3c7 !important;
+  color: #92400e !important;
+  border: 1px solid rgba(180, 83, 9, 0.25) !important;
+}
+
+/* Dark metric list items (HireIQ, Factory Edge MCP) vs white metric cards (BizBot, TallyBridge, WhatsApp CRM) */
+main li .bz-metric-desc { color: #344054 !important; }
+main li[data-p27-dark="1"] .bz-metric-desc,
+main [data-p27-dark="1"] li .bz-metric-desc,
+main .bz-metric-row .bz-metric-desc { color: #d4d4d4 !important; }
+main .bz-transcript-head strong { color: #0b1221 !important; }
+main .bz-transcript-head[data-p27-dark="1"] strong,
+main [data-p27-dark="1"] .bz-transcript-head strong { color: #ffffff !important; }
+main table td .bz-mono { color: #0b1221 !important; }
+main table tbody tr:nth-child(even) td .bz-mono { color: #0b1221 !important; }
+main table tr.is-active td .bz-mono { color: #f5f5f5 !important; }
+main .bz-turn .bz-turn-who { color: #fdba74 !important; }
+main .bz-turn--light .bz-turn-who { color: #9a3412 !important; }
+main .lab-step-num { color: #fdba74 !important; }
+main .pa-hero-kicker, main .pa-stat-val, main .pa-metric-val, main .pa-chip, main .pa-step-num { color: #fdba74 !important; }
+main .bz-stat-lbl { color: #344054 !important; }
+main [data-p27-dark="1"] .bz-stat-lbl { color: #d4d4d4 !important; }
+main [data-p27-dark="1"] strong,
+main li[data-p27-dark="1"] strong { color: #ffffff !important; }
+main div[style*="background:#070a0d"] strong,
+main div[style*="background:#0c1014"] strong,
+main div[style*="background:#05080a"] strong { color: #fdba74 !important; }
+main div[style*="background:#070a0d"] span,
+main div[style*="background:#0c1014"] span,
+main div[style*="background:#05080a"] span { color: #d4d4d4 !important; }
+main [data-p27-dark="1"] label { color: #e5e5e5 !important; }
+main .lab-kicker span, main .lab-geo-fact strong, main .lab-chapter-text strong { color: #fdba74 !important; }
+main .lab-geo-fact span, main .lab-chapter-text span { color: #d4d4d4 !important; }
+
+@media (max-width: 640px) {
+  .lab-hero, .bz-hero, .project-hero { padding: 34px 18px 28px !important; }
+  main .container, .lab-shell, .bz-shell, .proj-shell { padding-inline: 18px !important; }
+}

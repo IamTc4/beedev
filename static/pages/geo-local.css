@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Dedicated Archetype Styles: ALL 11 Local / Geo Pages (/geo/*.html)
+   Aesthetic: Full 1320px rail, Warm Porcelain, crisp white local cards,
+   Pure #000000 hero/CTA banner, Ember (#f2741f), zero cyan.
+   ========================================================================== */
+
+:root { --studio-accent: #f2741f; --ax-accent: #f2741f; --cyan: #f2741f; }
+
+.service-hero, .geo-hero {
+  min-height: auto !important;
+  padding: 64px 28px 52px !important;
+  background:
+    radial-gradient(ellipse 58% 50% at 50% 0%, rgba(242, 116, 31, 0.14), transparent 68%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    #000000 !important;
+  background-size: auto, 64px 64px, 64px 64px, auto !important;
+  border-bottom: 1px solid #1f1f1f;
+  text-align: center;
+}
+.service-hero h1, .geo-hero h1 { color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; background: none !important; font-size: clamp(2rem, 4.4vw, 3.3rem) !important; line-height: 1.08 !important; }
+.service-hero p, .geo-hero p { color: #d4d4d4 !important; max-width: 720px; margin: 12px auto 22px; line-height: 1.65; }
+.service-hero a.btn, .geo-hero a.btn { background: #f2741f !important; color: #000000 !important; border: 1px solid #f2741f !important; border-radius: 999px !important; font-weight: 700 !important; padding: 12px 24px !important; }
+
+main .container, main .shell, .geo-section, .content-section {
+  max-width: 1320px !important;
+  margin: 0 auto !important;
+  padding: 48px 28px !important;
+  box-sizing: border-box;
+}
+.section-title::after, main h2::after { background: #f2741f !important; }
+main [style*="color:#5FF7FF"], main [style*="color: #5FF7FF"] { color: #fdba74 !important; }
+.services-grid, .features-grid, .geo-grid, .areas-grid, .faq-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)) !important;
+  gap: 18px !important;
+  margin-top: 24px !important;
+}
+.service-card, .feature-card, .geo-card, .area-card, .faq-item {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d6 !important;
+  border-radius: 16px !important;
+  padding: 24px !important;
+  color: #0b1221 !important;
+  box-shadow: 0 4px 16px rgba(11, 18, 33, 0.04) !important;
+}
+.service-card h3, .geo-card h3, .feature-card h3, .faq-item h3 { color: #0b1221 !important; }
+.service-card p, .geo-card p, .feature-card p, .faq-item p { color: #344054 !important; }
+.cta-section, .cta-block {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-top: 2px solid #f2741f !important;
+  border-radius: 20px !important;
+  padding: 40px 28px !important;
+  text-align: center;
+  color: #f5f5f5 !important;
+  margin: 32px auto !important;
+  max-width: 1264px !important;
+}
+.cta-section h2, .cta-block h2 { color: #ffffff !important; }
+.cta-section p, .cta-block p { color: #d4d4d4 !important; }
+
+@media (max-width: 640px) {
+  .service-hero, .geo-hero { padding: 44px 18px 36px !important; }
+  main .container, main .shell, .geo-section, .content-section { padding: 34px 18px !important; }
+}

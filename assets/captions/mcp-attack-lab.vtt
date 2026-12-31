@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+MCP Attack Lab: testing an AI agent against indirect prompt injection and tool poisoning.
+
+00:00:08.000 --> 00:00:18.000
+Without guardrails, a poisoned tool description tricks the agent into exporting customer data.
+
+00:00:18.000 --> 00:00:32.000
+With schema hash pinning, scoped RBAC, and human approval gates, the attack is blocked and logged.

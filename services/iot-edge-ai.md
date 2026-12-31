@@ -1,9 +1,13 @@
-# Edge AI + IoT Smart Systems
+# Edge AI & Industrial IoT Security Consultancy — MQTT Sparkplug B | DeveloperBee
 
-> Predictive maintenance and Edge ML on industrial gateways with device identity, encrypted telemetry, and OT security hardening.
+> Industrial Edge AI & IoT from DeveloperBee AI and security consultancy: ISO/IEC 30141, MQTT Sparkplug B, local edge inference, report-by-exception & signed DCMD updates.
 
 - **Canonical URL:** https://developerbee.online/services/iot-edge-ai
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Reference Standard:** `ISO/IEC 30141 + MQTT Sparkplug B` · Endpoint: `POST /spBv1.0/plant-a/DDATA/gw-01`
+- **4 Built-in Guarantees:** Birth/death health · Local edge inference · Report-by-exception · Signed DCMD updates
+- **Service Regions:** India (Mumbai HQ), US, UK, Singapore, UAE
+- **Last Updated:** 2026-12-30
 
 Predictive maintenance on edge gateways with hardened device identity & OT security.
 Deploy lightweight ML directly on industrial gateways for vibration, thermal, and anomaly detection without heavy cloud egress costs — secured end-to-end with hardware device identity and encrypted OT/edge telemetry for manufacturing, cold-chain, and smart facilities.

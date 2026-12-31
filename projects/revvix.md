@@ -1,7 +1,8 @@
-# QR Loyalty Platform India: App-Free Walk-In Passes & DPDP Consent
+# Revvix — QR Loyalty Platform & DPDP Consent
 
 Canonical URL: https://developerbee.online/projects/revvix
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > Replace 40 MB app installs at checkout with a 20-second browser QR & SMS OTP check-in, EN/HI/MR DPDP consent receipts, Google anti-gating review routing, and 5-minute expiring cashier PINs.
 

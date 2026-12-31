@@ -1,9 +1,11 @@
-# AI Operating Systems for Business
+# Sovereign AI Operating Systems | AI and Security Consultancy
 
-> Custom private and on-premise AI Operating Systems connecting CRM, ERP, Tally, and multi-agent workflows with DPDP-safe guardrails.
+> Private, on-prem AI Operating Systems from our AI and security consultancy: connect CRM, ERP & Tally with scoped RBAC, DPDP masking & full IP ownership.
 
 - **Canonical URL:** https://developerbee.online/services/ai-operating-systems
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Service Area:** India, Singapore, United States, United Kingdom, United Arab Emirates
+- **Updated:** December 30, 2026
 
 Private, DPDP-safe multi-agent orchestration built for your operations.
 Unify disconnected ERPs, Tally ledgers, compliance checks, and customer operations inside one sovereign AI Operating System — engineered with strict role-based access, audit trails, and optional on-premise/private cloud deployment.

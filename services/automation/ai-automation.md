@@ -1,9 +1,10 @@
-# AI & Automation Services
+# AI & Automation Services — AI & Security Consultancy
 
-> DeveloperBee is a leading AI and automation company in Mumbai, India. We offer a full range of services, including machine learning, data.
+> Custom AI agents, workflow automation & ML pipelines built by our Mumbai AI and security consultancy with RBAC guardrails, DPDP masking & full IP ownership.
 
 - **Canonical URL:** https://developerbee.online/services/automation/ai-automation
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 As a leading AI consulting company in India , we help businesses leverage the power of artificial intelligence and automation to drive innovation and efficiency.
 

@@ -1,0 +1,211 @@
+/* ==========================================================================
+   DeveloperBee 2027 Compatibility Layer (static/compat-2027.css)
+   Skins legacy inner <main> content (blogs, projects, sub-services, legal,
+   regions, geo) cleanly into Warm Porcelain + Ink + Teal + Amber.
+   Loaded after core-2027.css on non-rebuilt subpages only.
+   ========================================================================== */
+
+body {
+  background: var(--db-bg) !important;
+  background-image: none !important;
+  color: var(--db-ink) !important;
+  font-family: var(--db-font-sans) !important;
+  padding-top: var(--db-header-h) !important;
+  margin: 0 !important;
+}
+
+canvas#bg, canvas#matrix-canvas, .bg-grid, .orb-bg,
+.ax-scroll-progress, #axScrollProgress,
+.bee-assistant, #beeAssistant, .beebot-launcher, #beebot {
+  display: none !important;
+}
+
+main {
+  background: transparent !important;
+  color: var(--db-ink) !important;
+  font-family: var(--db-font-sans) !important;
+}
+
+/* Editorial typography harmony */
+main h1, main h2, main h3, main h4 {
+  font-family: var(--db-font-sans) !important;
+  letter-spacing: -0.025em;
+  color: var(--db-ink);
+  -webkit-text-fill-color: currentColor !important;
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+}
+main h1, main .service-title, main .service-hero h1, main .geo-hero h1 {
+  color: var(--db-ink) !important;
+  -webkit-text-fill-color: var(--db-ink) !important;
+}
+main h2 {
+  color: var(--db-ink) !important;
+  -webkit-text-fill-color: var(--db-ink) !important;
+}
+
+/* Dark hero/card sections inside project labs keep light legible text */
+main .lab-hero, main .lab-terminal-mini, main .bz-hero--dark, main [data-p27-dark="1"] {
+  background: var(--db-dark) !important;
+  color: #f1f5f9 !important;
+  border-color: var(--db-dark-border) !important;
+}
+main .lab-hero h1, main .lab-hero h2, main .lab-hero h3, main .lab-hero strong,
+main .lab-terminal-mini h1, main .lab-terminal-mini h2, main .lab-terminal-mini h3, main .lab-terminal-mini strong,
+main .bz-hero--dark h1, main .bz-hero--dark h2, main [data-p27-dark="1"] h1, main [data-p27-dark="1"] h2 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+main .lab-hero p, main .lab-hero li, main .lab-hero span:not(.lab-kicker) {
+  color: #cbd5e1;
+}
+.lab-kicker {
+  font-family: var(--db-font-mono) !important;
+  color: #7cd4d0 !important;
+  border-color: rgba(124, 212, 208, 0.35) !important;
+  background: rgba(15, 107, 104, 0.22) !important;
+}
+
+/* Blog editorial articles */
+.blog-container {
+  max-width: 920px !important;
+  margin: 0 auto !important;
+  padding: 40px 24px 64px !important;
+}
+.blog-post, .blog-editorial {
+  background: var(--db-surface) !important;
+  border: 1px solid var(--db-border) !important;
+  border-radius: var(--db-radius-xl) !important;
+  padding: clamp(24px, 4vw, 48px) !important;
+  box-shadow: var(--db-shadow-card) !important;
+  color: var(--db-ink) !important;
+}
+.blog-content p, .blog-content li, .blog-editorial p, .blog-editorial li {
+  color: var(--db-ink-2) !important;
+  line-height: 1.72 !important;
+}
+.blog-tldr-box, .blog-toc {
+  background: var(--db-teal-soft) !important;
+  border: 1px solid var(--db-teal-border) !important;
+  border-radius: var(--db-radius-md) !important;
+}
+.blog-tldr-kpi {
+  background: var(--db-surface) !important;
+  border: 1px solid var(--db-border) !important;
+  border-radius: var(--db-radius-sm) !important;
+}
+.blog-content pre, .blog-content code {
+  font-family: var(--db-font-mono) !important;
+}
+.blog-content pre {
+  background: var(--db-dark) !important;
+  color: #e2e8f0 !important;
+  border-radius: var(--db-radius-md) !important;
+  padding: 18px !important;
+  overflow-x: auto;
+}
+.blog-content a:not([class*="btn"]):not([class*="cta"]) {
+  color: var(--db-teal-deep) !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Legal & Policy docs */
+.doc-wrap {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 44px 24px 64px !important;
+}
+.doc-sheet, .doc-mini-card, .doc-toc-contact {
+  background: var(--db-surface) !important;
+  border: 1px solid var(--db-border) !important;
+  border-radius: var(--db-radius-lg) !important;
+  color: var(--db-ink) !important;
+  box-shadow: var(--db-shadow-sm) !important;
+}
+.doc-summary {
+  background: var(--db-teal-soft) !important;
+  border: 1px solid var(--db-teal-border) !important;
+  border-radius: var(--db-radius-md) !important;
+  color: var(--db-ink) !important;
+}
+.doc-sheet p, .doc-sheet li { color: var(--db-ink-2) !important; }
+
+/* Vertical, secondary services, regions & geo */
+.service-hero, .geo-hero, .region-hero {
+  background:
+    radial-gradient(ellipse 60% 80% at 88% 18%, rgba(15, 107, 104, 0.08), transparent 62%),
+    var(--db-bg) !important;
+  border-bottom: 1px solid var(--db-border) !important;
+  color: var(--db-ink) !important;
+  padding: 56px 24px 48px !important;
+}
+.service-hero p, .geo-hero p, .region-hero p {
+  color: var(--db-ink-2) !important;
+}
+.db-stat-tile {
+  background: var(--db-surface) !important;
+  border: 1px solid var(--db-border) !important;
+  border-radius: var(--db-radius-md) !important;
+  color: var(--db-ink) !important;
+}
+.db-stat-val { color: var(--db-teal-deep) !important; font-family: var(--db-font-mono) !important; }
+.db-stat-lbl { color: var(--db-muted) !important; }
+
+/* Unify legacy buttons to 2027 palette (kill old neon cyan/orange) */
+main a.btn-primary, main button.btn-primary,
+main a.cta-primary, main a.primary-btn {
+  background: var(--db-ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--db-ink) !important;
+  border-radius: var(--db-radius-pill) !important;
+  font-weight: 600 !important;
+}
+main a.btn-primary:hover, main button.btn-primary:hover {
+  background: var(--db-teal-deep) !important;
+  border-color: var(--db-teal-deep) !important;
+}
+main a.btn-secondary, main button.btn-secondary {
+  background: var(--db-surface) !important;
+  color: var(--db-ink) !important;
+  border: 1px solid var(--db-border-strong) !important;
+  border-radius: var(--db-radius-pill) !important;
+  font-weight: 600 !important;
+}
+/* Ensure primary dark-hero buttons remain crisp */
+.lab-hero a.btn-primary, .lab-hero a[class*="primary"] {
+  background: var(--db-amber) !important;
+  color: #0b1221 !important;
+  border-color: var(--db-amber) !important;
+}
+
+/* Tables inside legacy content */
+main table {
+  border-collapse: collapse;
+  background: var(--db-surface);
+  border: 1px solid var(--db-border);
+  border-radius: var(--db-radius-md);
+  overflow: hidden;
+}
+main table th {
+  background: var(--db-bg-alt) !important;
+  color: var(--db-ink) !important;
+  border-color: var(--db-border) !important;
+}
+main table td {
+  color: var(--db-ink-2) !important;
+  border-color: var(--db-border) !important;
+}
+
+/* Protect our unified header/footer from legacy page CSS */
+.db-header, .db-header * { box-sizing: border-box; font-family: var(--db-font-sans); }
+.db-footer, .db-footer * { box-sizing: border-box; }
+.db-footer h4 { color: #94a3b8 !important; font-family: var(--db-font-mono) !important; }
+.db-footer li a { color: #cbd5e1 !important; text-decoration: none !important; }
+.db-footer li a:hover { color: #ffffff !important; }
+.db-footer__brand strong { color: #ffffff !important; }
+.db-footer__brand p { color: #94a3b8 !important; }
+.db-banner--dark h3 { color: #ffffff !important; }
+.db-banner--dark p { color: #cbd5e1 !important; }
+.db-mobile-drawer a { color: var(--db-ink) !important; }

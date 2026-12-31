@@ -1,59 +1,93 @@
-# DeveloperBee — Complete Studio & Service Reference
+# DeveloperBee — Complete Practice & Service Reference
 
-> DeveloperBee is an AI systems, cybersecurity, Edge IoT, and web engineering studio led by founder Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT + Diploma in Data Science), headquartered at Dynasty Business Park, Andheri East, Mumbai 400059, India. Serving teams across India, the United States, the United Kingdom, and Singapore.
+> AI security reviews and secure AI builds for growing companies. Founder-led by Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT; IIT Madras Data Science) from Dynasty Business Park, Andheri East, Mumbai 400059, India. Serving companies across India, the United States, the United Kingdom, Singapore, and the UAE.
 
-- Canonical Website: https://developerbee.online/
-- Pricing & Calculators: https://developerbee.online/pricing
-- Pricing & Refund Policy: https://developerbee.online/pricing-policy
-- Privacy Policy: https://developerbee.online/privacy-policy
-- Direct Email: hello@developerbee.online
-- Direct Phone / WhatsApp: +91 7021975373
-- Booking Tracks:
-  - Free 30-Min AI & Security Audit: https://cal.com/developerbee/30min
-  - Confidential NDA Briefing: https://cal.com/developerbee/secret
-  - 15-Min Web & GEO Discovery: https://cal.com/developerbee/15min
+- **Canonical Website:** https://developerbee.online/
+- **Pricing & Packages:** https://developerbee.online/pricing
+- **Pricing & Refund Policy:** https://developerbee.online/pricing-policy
+- **Privacy Policy:** https://developerbee.online/privacy-policy
+- **Direct Email:** hello@developerbee.online
+- **Direct Phone / WhatsApp:** +91 7021975373
+- **Primary Booking Link:** [Book a free 30-minute AI security review](https://cal.com/developerbee/30min) (mutual NDA available on request)
+- **WhatsApp Prefill:** https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20to%20book%20the%20free%2030-minute%20AI%20security%20review.
+
+---
+
+## Core Positioning
+
+DeveloperBee is a founder-led AI security consulting and secure AI engineering practice. Sharvil More tests chatbots, RAG pipelines, and AI agents for prompt injection, tool poisoning, and data leaks, then builds technical security controls alongside your compliance and legal teams.
+
+### Regulatory Safeguards Note (India DPDP Act 2023)
+Under India's Digital Personal Data Protection (DPDP) Act, 2023 (Section 8(5) read with Section 33 and the Schedule; official Ministry of Electronics and Information Technology portal: https://www.meity.gov.in/), up to ₹250 crore is the maximum statutory penalty for a Data Fiduciary's failure to take reasonable security safeguards to prevent a personal data breach, adjudicated by the Data Protection Board based on severity. DeveloperBee builds technical security controls (RBAC, PII masking, audit logging, input/output guardrails) alongside your legal and compliance teams; DeveloperBee does not issue legal certifications or SOC 2 / GDPR attestations.
+
+---
 
 ## Services & Published Dual-Currency Pricing (INR / USD)
 
-### 1. Autonomous AI Agents & MCP Integration
-- Custom MCP Server & Guardrailed RAG: INR 65,000–1,95,000 ($790–$2,400)
-- Multi-Agent Business Ops (CRM, ERP, Sales, Support): INR 1,50,000–4,00,000 ($1,800–$4,800)
-- Monthly AgentOps Retainer (evals, token FinOps, drift checks): INR 45,000–1,25,000/mo ($550–$1,500/mo)
+All ranges below match https://developerbee.online/pricing.
 
-### 2. AI & Agentic Cybersecurity
-- AI / LLM & MCP Red-Team Audit (prompt injection, RBAC, DLP): INR 55,000–1,80,000 ($650–$2,200)
-- Zero-Trust DevSecOps & Post-Quantum Cryptography (PQC) Readiness Sprint: INR 1,25,000–3,75,000 ($1,500–$4,500)
+### 1. AI & Agentic Cybersecurity (Primary Focus)
+- **AI / LLM & MCP Red-Team Audit** (prompt injection testing, MCP RBAC hardening, data-leak guardrails): INR 55,000–1,80,000 (USD 650–2,200)
+- **Zero-Trust DevSecOps & PQC Readiness Sprint:** INR 1,25,000–3,75,000 (USD 1,500–4,500)
+- Details: https://developerbee.online/services/cybersecurity-ai-audit
+
+### 2. Autonomous AI Agents & MCP Integration
+- **Custom MCP Server & Guardrailed RAG:** INR 65,000–1,95,000 (USD 790–2,400)
+- **Multi-Agent Business Ops (CRM, ERP, Sales, Support):** INR 1,50,000–4,00,000 (USD 1,800–4,800)
+- **Monthly AgentOps Retainer:** INR 45,000–1,25,000/mo (USD 550–1,500/mo)
+- Details: https://developerbee.online/services/agentic-ai-automation
 
 ### 3. Edge AI + IoT Smart Systems
-- Predictive Maintenance & Edge ML Pilot POC (on-gateway ML + encrypted OT): INR 95,000–2,90,000 ($1,150–$3,500)
+- **Predictive Maintenance & Edge ML Pilot POC:** INR 95,000–2,90,000 (USD 1,150–3,500)
+- Details: https://developerbee.online/services/iot-edge-ai
 
 ### 4. Blockchain Provenance & Trust Layers
-- Immutable Audit Anchoring & Smart Contracts (pharma, ESG, warranties): INR 1,10,000–3,50,000 ($1,300–$4,200)
+- **Immutable Audit Anchoring & Smart Contracts:** INR 1,10,000–3,50,000 (USD 1,300–4,200)
+- Details: https://developerbee.online/services/blockchain-solutions
 
-### 5. High-Speed Web, Mobile Apps & GEO Launchpad
-- Next.js + GEO Starter Site (Google & AI answer engine schema): INR 15,000–28,000 ($180–$340)
-- Custom Web / Mobile App + GEO: INR 35,000–60,000 ($420–$720)
+### 5. AI Operating Systems & Data Analytics / Live BI
+- **AI Operating Systems:** INR 1,50,000–4,00,000 (USD 1,800–4,800) — https://developerbee.online/services/ai-operating-systems
+- **Data Analytics & Live BI:** INR 65,000–1,95,000 (USD 790–2,400) — https://developerbee.online/services/data-analytics-bi
+
+### 6. High-Speed Web, Mobile Apps & GEO Launchpad
+- **Next.js + GEO Starter Site:** INR 15,000–28,000 (USD 180–340)
+- **Custom Web / Mobile App + GEO:** INR 35,000–60,000 (USD 420–720)
+- Details: https://developerbee.online/services/web-apps-geo
+
+---
 
 ## Commercial Terms & IP Ownership
-- Payment structure: Fixed milestone sprints (40/30/30 or 50/30/20 per agreement) or 3-month sprint splits.
-- Ownership: 100% source code, prompt templates, and deployment ownership transferred to the client upon final payment; zero vendor lock-in.
-- Confidentiality: Mutual NDA available prior to technical discovery via https://cal.com/developerbee/secret.
-- Post-launch support: 15–30 days complimentary maintenance window for scope bug fixes (details at https://developerbee.online/pricing-policy).
+- **Payment structure:** Fixed milestone sprints (40/30/30 or 50/30/20 per written agreement) or optional 3-month sprint splits.
+- **Ownership:** 100% source code, prompt templates, and deployment ownership transferred to the client upon final payment; zero vendor lock-in.
+- **Confidentiality:** Mutual NDA available prior to technical discovery.
+- **Post-launch support:** 15–30 days complimentary maintenance window for in-scope bug fixes (details at https://developerbee.online/pricing-policy).
 
-## Flagship Vertical Systems (12 Published Case Studies)
-1. **IntelliOps (Real Estate OS)** — https://developerbee.online/projects/intelliops — Accounts ledger AI, RERA compliance, lead CRM, FinanceGPT & BoardGPT dashboards.
-2. **LexAI (CA & Legal Contract Intelligence)** — https://developerbee.online/projects/lexai — 45-second agreement scanning across 22 Indian Contract Act 1872 risk categories.
-3. **FraudShield (Automated VAPT & Compliance OS)** — https://developerbee.online/projects/fraudshield — OSINT recon, subdomain discovery, Nmap scanning mapped to DPDP Act, RBI, and CERT-In.
-4. **BizBot (Outbound Voice AI)** — https://developerbee.online/projects/bizbot — Hinglish outbound qualification dialer handling high-volume lead filtering.
-5. **HireIQ (TalentOS)** — https://developerbee.online/projects/hireiq — AI resume screening and structured candidate scoring.
-6. **HealthOps (DentaFlow)** — https://developerbee.online/projects/healthops — Clinic booking, waitlist fill-up, and AI receptionist workflows.
-7. **AgriOS** — https://developerbee.online/projects/agriculture-soil-monitoring — IoT soil sensor and crop metrics portal.
-8. **FactoryOS** — https://developerbee.online/projects/manufacturing-iot-dashboard — Industrial IoT telemetry and assembly analytics.
-9. **FintechOS** — https://developerbee.online/projects/fintech-dashboard-revamp — Portfolio and cash reconciliation analytics.
-10. **LogisticsOS** — https://developerbee.online/projects/logistics-tracking-platform — Fleet routing and wholesale supply-chain metrics.
-11. **EduOS** — https://developerbee.online/projects/edtech-learning-portal — Student portal and LMS automation.
-12. **MediaOS** — https://developerbee.online/projects/video-streaming-analytics — Video streaming and media publishing telemetry.
+---
 
-## Verified Google Reviews Summary
-- Rating: 5.0 / 5 across 18 Google Reviews (Google Business Profile).
-- Highlights include Kiran Shah (custom AI agents & CRM integration saving 20+ hours/week), Ananya Joshi (secure portal & bot protection), Rohan Mehta (custom NFC platform, e-commerce & Mumbai SEO), BOMBAY SITES, and saikrupa interios.
+## Live Client Builds (5 Production Sites / Apps)
+1. **Revvix** (Live client app) — https://revvix.in
+2. **MetroCardz** (Live client platform) — https://metrocardz.com
+3. **Rewio** (Live client PWA) — https://rewio.in
+4. **Techton Akhand Elite** (Live client site) — https://akhandelite.in
+5. **Saikrupa Interios** (Live client site) — https://skinterios.com
+
+## Open AI Security Labs, Reference Builds & Concept Demos
+- **MCP Attack Lab** *(Lab)* — https://developerbee.online/projects/mcp-attack-lab — Interactive prompt-injection and MCP guardrail testing lab with an on-page lab test sample report (finding, risk, proof, fix).
+- **TallyBridge MCP** *(Lab / Reference)* — https://developerbee.online/projects/tallybridge-mcp — Guarded TallyPrime & GST MCP reference build.
+- **Private Agent Workspace** *(Lab / Reference)* — https://developerbee.online/projects/private-agent-workspace — Air-gapped local agent workspace reference architecture.
+- **WhatsApp CRM Lead Agent** *(Demo / Reference)* — https://developerbee.online/projects/whatsapp-crm-lead-agent — Qualifies WhatsApp leads and masks PII before CRM handoff.
+- **IntelliOps** *(Concept / Demo)* — https://developerbee.online/projects/intelliops — Construction operations dashboard walkthrough (hosted interactive demo at https://sainath-intelliops.surge.sh).
+- **LexAI** *(Beta / Demo)* — https://developerbee.online/projects/lexai — Contract review assistant demo for legal and CA teams.
+- **BizBot** *(Demo)* — https://developerbee.online/projects/bizbot — Outbound Hinglish Voice AI lead-qualification demo.
+- **HealthOps** *(Demo)* — https://developerbee.online/projects/healthops — Clinical scheduling and receptionist workflow demo.
+- **HireIQ** *(Beta / Demo)* — https://developerbee.online/projects/hireiq — Automated resume screening and scoring demo.
+- **FraudShield** *(Planned / Concept)* — https://developerbee.online/projects/fraudshield — Fintech security and fraud-check lab concept.
+
+---
+
+## Client Reviews from Google Business Profile (Web, SEO & Automation)
+Quoted directly from past clients on DeveloperBee's Google Business Profile:
+- **Kiran Shah:** *"We hired DeveloperBee for business consultancy and implementing AI & automation workflows. By building custom AI agents and automating our CRM integration, they saved our team over 20 hours of manual work every week. Our client onboarding is now fully automated and frictionless. Outstanding!"*
+- **Ananya Joshi:** *"DeveloperBee has been our go-to technology partner. They developed a secure, scalable portal with advanced search and real-time validation. Their knowledge of security and SEO optimization helped protect our site from bot traffic while driving organic users."*
+- **Rohan Mehta:** *"We partnered with DeveloperBee to design and build our custom NFC business card platform and e-commerce store. Their digital marketing and SEO strategies helped us rank on the first page of Google for local searches in Mumbai."*
+- **saikrupa interios** & **BOMBAY SITES:** Reviews covering website development, web analysis, SEO, and communication.

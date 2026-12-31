@@ -1,11 +1,11 @@
-# Agent Harness, MCP Reference Builds & Case Studies | DeveloperBee
+# AI & Security Consultancy Portfolio: MCP Reference Builds & Case Studies | DeveloperBee
 
-> Secure MCP servers and agent harnesses for Indian SMB finance and operations, alongside 12 delivered software builds.
+> 9 secure MCP & agent harness reference builds for Indian SMB finance and operations, alongside 12 delivered software case studies from DeveloperBee (Mumbai AI and security consultancy).
 
 - **Canonical URL:** https://developerbee.online/portfolio
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
-- **Author:** DeveloperBee
-- **Updated:** 2026-12-13
+- **Author:** Sharvil More, DeveloperBee
+- **Updated:** 2026-12-30
 
 ## Why Software Automation Is Shifting to Harnesses, Skills, and MCP
 

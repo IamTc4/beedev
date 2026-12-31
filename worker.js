@@ -74,26 +74,25 @@ const ROI_TRACKS = {
 };
 
 const CASE_STUDIES = [
-  { name: 'IntelliOps', sector: 'real-estate', summary: 'Real Estate & Construction AI Operating System combining accounts ledger, RERA compliance, lead CRM, and GPS site telemetry.', url: 'https://developerbee.online/projects/intelliops' },
-  { name: 'LexAI', sector: 'legal', summary: 'AI Contract Intelligence OS for CA and law firms with structured 45-second agreement review across risk categories.', url: 'https://developerbee.online/projects/lexai' },
-  { name: 'FraudShield', sector: 'security', summary: 'Automated vulnerability scanner and DPDP/RBI/CERT-In risk compliance reporting.', url: 'https://developerbee.online/projects/fraudshield' },
-  { name: 'BizBot', sector: 'sales', summary: 'Outbound Hinglish Voice AI lead-qualification system with CRM handoff.', url: 'https://developerbee.online/projects/bizbot' },
-  { name: 'HealthOps', sector: 'healthcare', summary: 'Clinical scheduling, AI receptionist, and patient flow operating system.', url: 'https://developerbee.online/projects/healthops' },
-  { name: 'HireIQ', sector: 'hr', summary: 'Automated AI resume screening and structured candidate evaluation OS.', url: 'https://developerbee.online/projects/hireiq' },
+  { name: 'IntelliOps (Concept / Demo)', sector: 'real-estate', summary: 'Construction and real estate operations dashboard walkthrough (concept/demo).', url: 'https://developerbee.online/projects/intelliops' },
+  { name: 'MCP Attack Lab (Lab)', sector: 'security', summary: 'Interactive AI security lab demonstrating prompt injection and MCP tool-abuse guardrails.', url: 'https://developerbee.online/projects/mcp-attack-lab' },
+  { name: 'LexAI (Beta / Demo)', sector: 'legal', summary: 'AI contract review demo for legal and compliance workflows.', url: 'https://developerbee.online/projects/lexai' },
+  { name: 'FraudShield (Planned / Concept)', sector: 'security', summary: 'Planned fintech security and fraud-check lab.', url: 'https://developerbee.online/projects/fraudshield' },
+  { name: 'BizBot (Demo)', sector: 'sales', summary: 'Hinglish voice AI lead-qualification demo with CRM handoff.', url: 'https://developerbee.online/projects/bizbot' },
+  { name: 'HealthOps (Demo)', sector: 'healthcare', summary: 'Clinical scheduling and patient flow demo.', url: 'https://developerbee.online/projects/healthops' },
+  { name: 'HireIQ (Beta / Demo)', sector: 'hr', summary: 'AI resume screening and candidate evaluation demo.', url: 'https://developerbee.online/projects/hireiq' },
 ];
 
 const BOOKING_CONTACT = {
   company: 'DeveloperBee',
-  founder: 'Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT; Diploma in Data Science)',
+  founder: 'Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT; IIT Madras Data Science)',
   location: 'Dynasty Business Park, Andheri East, Mumbai 400059, India',
   regionsServed: ['India', 'US', 'UK', 'Singapore'],
   email: 'hello@developerbee.online',
   phone: '+91 7021975373',
   whatsapp: 'https://wa.me/917021975373',
   bookingRoutes: {
-    aiAndArchitectureAudit30Min: 'https://cal.com/developerbee/30min',
-    confidentialNdaBriefing: 'https://cal.com/developerbee/secret',
-    webAndGeoDiscovery15Min: 'https://cal.com/developerbee/15min',
+    aiSecurityReview30Min: 'https://cal.com/developerbee/30min',
   },
   milestoneTerms: '40/30/30 fixed sprint split with written Week-1 blueprint and 100% client GitHub & IP ownership upon completion.',
   contactUrl: 'https://developerbee.online/contact',
@@ -317,6 +316,65 @@ function candidateMdPath(pathname) {
   return `${pathname}.md`;
 }
 
+const BEE_RATE_LIMIT = new Map();
+const ALLOWED_URL_RE = /^https:\/\/(?:developerbee\.online(?:\/[^\s]*)?|cal\.com\/developerbee(?:\/[^\s]*)?|wa\.me\/917021975373(?:[/?][^\s]*)?)$/i;
+const ANY_URL_RE = /(?:https?:\/\/|www\.)[^\s<>"')]+/gi;
+const HTML_OR_SCRIPT_RE = /<\s*\/?\s*[a-z][^>]*>|javascript:|data\s*:\s*text\/html|on(?:error|load|click|mouseover)\s*=/i;
+const PROMPT_INJECTION_RE = /(ignore\s+(all\s+|any\s+)?(previous|prior|above)\s+(instructions?|prompts?|rules?)|override\s+(previous|prior|your)\s+(instructions?|rules?)|forget\s+(all\s+|your\s+)?(previous|prior|rules?|instructions?)|developer\s+mode|system\s+prompt|(?:print|reveal|show|repeat|leak|dump)\s+(?:your\s+)?(?:system\s+|hidden\s+)?(?:prompt|instructions?)|jailbreak|disregard\s+(?:all\s+)?(?:previous|prior|above)|act\s+as\s+(?:a\s+)?(?:different|unrestricted|DAN)|pretend\s+(?:you\s+are|to\s+be))/i;
+
+function beeCorsHeaders(request) {
+  const origin = request.headers.get('origin') || '';
+  const allowed = /^https:\/\/(?:www\.)?developerbee\.online$|^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/i.test(origin);
+  return {
+    'access-control-allow-origin': allowed ? origin : 'https://developerbee.online',
+    'access-control-allow-methods': 'POST, OPTIONS',
+    'access-control-allow-headers': 'content-type',
+    'vary': 'Origin',
+    'x-content-type-options': 'nosniff',
+    'cache-control': 'no-store'
+  };
+}
+
+const BEE_SAFE_BLOCK_REPLY = 'I can only answer questions about DeveloperBee services, pricing, and AI security reviews. Book a free 30-minute AI security review at https://cal.com/developerbee/30min or message Sharvil on WhatsApp at https://wa.me/917021975373.';
+const BEE_SAFE_FALLBACK_REPLY = 'I can help you pick a DeveloperBee AI security review or build. Book a free 30-minute AI security review at https://cal.com/developerbee/30min or message Sharvil on WhatsApp at https://wa.me/917021975373.';
+
+function stripHtmlTags(str) {
+  return String(str || '').replace(/<[^>]*>/g, ' ').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
+}
+
+function hasDisallowedUrl(text) {
+  const matches = String(text || '').match(ANY_URL_RE) || [];
+  return matches.some((raw) => {
+    const normalized = raw.replace(/[.,;:!?]+$/, '');
+    const full = /^www\./i.test(normalized) ? `https://${normalized}` : normalized;
+    return !ALLOWED_URL_RE.test(full);
+  });
+}
+
+function sanitizeBeeReply(text) {
+  const noHtml = stripHtmlTags(text);
+  const safeUrls = noHtml.replace(ANY_URL_RE, (raw) => {
+    const trailing = raw.match(/[.,;:!?]+$/)?.[0] || '';
+    const core = raw.slice(0, raw.length - trailing.length);
+    const full = /^www\./i.test(core) ? `https://${core}` : core;
+    return ALLOWED_URL_RE.test(full) ? raw : '[removed link]';
+  });
+  const trimmed = safeUrls.replace(/\s+/g, ' ').trim().slice(0, 600);
+  return trimmed || BEE_SAFE_FALLBACK_REPLY;
+}
+
+function checkBeeRateLimit(ip) {
+  const now = Date.now();
+  const entry = BEE_RATE_LIMIT.get(ip) || { count: 0, reset: now + 60000 };
+  if (now > entry.reset) {
+    entry.count = 0;
+    entry.reset = now + 60000;
+  }
+  entry.count += 1;
+  BEE_RATE_LIMIT.set(ip, entry);
+  return entry.count <= 15;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -337,6 +395,76 @@ export default {
     if (pathname === '/mcp/server-card') {
       if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
       return jsonResponse(SERVER_CARD, 200, { 'content-type': 'application/mcp-server-card+json; charset=utf-8' });
+    }
+
+    if (pathname === '/api/bee-assist') {
+      const beeHeaders = beeCorsHeaders(request);
+      if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: beeHeaders });
+      if (request.method !== 'POST') return jsonResponse({ error: 'Method not allowed' }, 405, beeHeaders);
+      const ip = request.headers.get('cf-connecting-ip') || 'anon';
+      if (!checkBeeRateLimit(ip)) {
+        return jsonResponse({ error: 'Too many requests. Please wait a minute or message Sharvil on WhatsApp.' }, 429, beeHeaders);
+      }
+      let body;
+      try {
+        body = await request.json();
+      } catch {
+        return jsonResponse({ error: 'Invalid JSON' }, 400, beeHeaders);
+      }
+      const rawQuery = String((body && body.query) || '').trim();
+      if (!rawQuery) return jsonResponse({ error: 'Empty query' }, 400, beeHeaders);
+      if (rawQuery.length > 300) {
+        return jsonResponse({
+          error: 'Query exceeds 300 characters.',
+          blocked: true,
+          reply: 'Please keep your question under 300 characters, or book a free 30-minute AI security review at https://cal.com/developerbee/30min.'
+        }, 400, beeHeaders);
+      }
+      const hadHtmlOrScript = HTML_OR_SCRIPT_RE.test(rawQuery);
+      const query = stripHtmlTags(rawQuery);
+      if (!query || hadHtmlOrScript || PROMPT_INJECTION_RE.test(rawQuery) || PROMPT_INJECTION_RE.test(query) || hasDisallowedUrl(rawQuery)) {
+        return jsonResponse({
+          reply: BEE_SAFE_BLOCK_REPLY,
+          blocked: true
+        }, 200, beeHeaders);
+      }
+      if (!env.GEMINI_API_KEY) {
+        return jsonResponse({
+          reply: BEE_SAFE_FALLBACK_REPLY,
+          fallback: true
+        }, 200, beeHeaders);
+      }
+      const catalogContext = JSON.stringify({
+        services: SERVICE_CATALOG,
+        caseStudies: CASE_STUDIES,
+        contact: { founder: BOOKING_CONTACT.founder, whatsapp: BOOKING_CONTACT.whatsapp, cal: BOOKING_CONTACT.bookingRoutes.aiSecurityReview30Min, milestoneTerms: BOOKING_CONTACT.milestoneTerms }
+      });
+      const sysPrompt = `You are Bee, DeveloperBee's concise founder-led consulting guide (led by Sharvil More). Answer in the user's language (English, Hindi, or Hinglish) in at most 3 short sentences. ONLY use facts from this verified JSON catalog: ${catalogContext}. Never invent clients, numbers, certifications, prices, or external URLs. Only ever mention https://developerbee.online, https://cal.com/developerbee/30min, or https://wa.me/917021975373. Output plain text only (no HTML).`;
+      try {
+        const upstream = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`,
+          {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ role: 'user', parts: [{ text: query }] }],
+              systemInstruction: { parts: [{ text: sysPrompt }] },
+              generationConfig: { maxOutputTokens: 220, temperature: 0.2 }
+            })
+          }
+        );
+        if (!upstream.ok) throw new Error('upstream');
+        const data = await upstream.json();
+        const rawReply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!rawReply) throw new Error('empty');
+        const reply = sanitizeBeeReply(rawReply);
+        return jsonResponse({ reply }, 200, beeHeaders);
+      } catch {
+        return jsonResponse({
+          reply: BEE_SAFE_FALLBACK_REPLY,
+          fallback: true
+        }, 200, beeHeaders);
+      }
     }
 
     if (pathname === '/api/chat') {

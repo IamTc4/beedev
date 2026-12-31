@@ -30,18 +30,18 @@
   --dur-short: 220ms;
   --dur-long: 420ms;
 
-  --color-paper: oklch(13% 0.014 210);
-  --color-paper-2: oklch(17% 0.015 210);
-  --color-paper-3: oklch(21% 0.016 210);
-  --color-ink: oklch(94% 0.008 210);
-  --color-ink-2: oklch(78% 0.012 210);
-  --color-muted: oklch(64% 0.014 210);
-  --color-rule: oklch(28% 0.016 210);
-  --color-accent: oklch(79% 0.125 196);
-  --color-accent-ink: oklch(14% 0.02 210);
-  --color-focus: oklch(84% 0.15 196);
-  --color-error: oklch(62% 0.19 25);
-  --color-success: oklch(68% 0.14 155);
+  --color-paper: #fcfaf7;
+  --color-paper-2: #ffffff;
+  --color-paper-3: #f5f1ea;
+  --color-ink: #0b1221;
+  --color-ink-2: #344054;
+  --color-muted: #556070;
+  --color-rule: #e6e0d6;
+  --color-accent: #c2410c;
+  --color-accent-ink: #ffffff;
+  --color-focus: #f2741f;
+  --color-error: #b91c1c;
+  --color-success: #15803d;
 
   --font-display: "Rethink Sans", ui-sans-serif, system-ui, sans-serif;
   --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;

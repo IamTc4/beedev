@@ -1,9 +1,10 @@
-# DeveloperBee Pricing & Service Policies
+# Pricing, Milestones & Refund Policy | AI and Security Consultancy
 
-> Official DeveloperBee 40/30/30 milestone schedule, optional 3-month sprint split, 100% client IP ownership, and refund rules.
+> Official 40/30/30 milestone schedule, optional 3-month sprint split, 100% client IP ownership & refund rules for DeveloperBee AI and security consultancy.
 
 - **Canonical URL:** https://developerbee.online/pricing-policy
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 These policies ensure transparent communication, predictable costs, and smooth project delivery for all clients. By engaging with DeveloperBee's services, you agree to these terms.
 
@@ -39,13 +40,13 @@ A fixed quote is provided after comprehensive requirement analysis.
 ## 2. Payment Terms & Milestone Splits
 To keep risk low and align payment with verified progress (matching our interactive ROI & Milestone Calculator), we offer two clear payment schedules:
 
-### ✔ Option A: Standard 40 / 30 / 30 Milestones
+### Option A: Standard 40 / 30 / 30 Milestones
 
 - 40% Kickoff Milestone (Non-Refundable): Secures engineering sprint allocation, Week-1 architecture blueprint, and staging setup.
 - 30% Staging Prototype Milestone: Due only after live staging demo approval and integration verification.
 - 30% Launch & 100% IP Handover Milestone: Due prior to production deployment and full repository / source-code transfer.
 
-### ✔ Option B: Optional 3-Month Fixed Sprint Split
+### Option B: Optional 3-Month Fixed Sprint Split
 Available on engagements of ₹65,000 ($790) or above : total sprint investment is divided into three equal monthly milestone tranches (Month 1 Prototype · Month 2 Integrations & QA · Month 3 Hardening & Full IP Transfer).
 Accepted Payment Methods: UPI, Bank Transfer (NEFT/IMPS/SWIFT), PayPal, Stripe, Razorpay
 

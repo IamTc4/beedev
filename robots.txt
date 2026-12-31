@@ -1,5 +1,5 @@
-# DeveloperBee — Robots & Agentic Access Policy
-# Updated: 2026-12-11 | Canonical: https://developerbee.online
+# DeveloperBee — Robots & AI Crawler Access Policy
+# Updated: 2026-12-29 | Canonical: https://developerbee.online/
 
 User-agent: *
 Allow: /
@@ -9,6 +9,11 @@ Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 # Primary Search Engine Crawlers
 User-agent: Googlebot
+Allow: /
+Disallow: /private/
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
+User-agent: Bingbot
 Allow: /
 Disallow: /private/
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
@@ -60,10 +65,6 @@ Allow: /
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 User-agent: CCBot
-Allow: /
-Content-Signal: search=yes, ai-train=yes, ai-input=yes
-
-User-agent: CoPilot
 Allow: /
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
 

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN6VDWPT"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7J64VZF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>14-Day AI Safety Sprint — OWASP LLM Audit | DeveloperBee</title>
+<meta name="description" content="Fixed-price 14-day AI security audit mapped to OWASP LLM Top 10 (2025) + NIST AI RMF 1.0. Prompt-injection testing, MCP RBAC, DPDP PII masking, and patch PRs."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="geo.region" content="IN-MH"/>
+<link rel="canonical" href="https://developerbee.online/ai-safety-sprint"/>
+<link rel="alternate" hreflang="en-IN" href="https://developerbee.online/ai-safety-sprint"/>
+<link rel="alternate" hreflang="x-default" href="https://developerbee.online/ai-safety-sprint"/>
+<link rel="icon" type="image/webp" href="static/Design.webp"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://developerbee.online/ai-safety-sprint"/>
+<meta property="og:title" content="14-Day AI Safety Sprint — OWASP LLM Audit | DeveloperBee"/>
+<meta property="og:description" content="Your AI & client data, leak-tested in 14 days for a fixed ₹55,000 / $650. Prompt-injection defense, scoped MCP RBAC, DPDP PII redaction, and signed audit traces."/>
+<meta property="og:image" content="https://developerbee.online/static/Design.webp"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="static/site-theme-2027.css"/>
+<link rel="stylesheet" href="static/pages/wedge-pages.css"/>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://developerbee.online/"},
+      {"@type": "ListItem", "position": 2, "name": "14-Day AI Safety Sprint", "item": "https://developerbee.online/ai-safety-sprint"}
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "14-Day AI Safety Sprint",
+    "serviceType": "AI and Security Consultancy — OWASP LLM Audit",
+    "provider": {"@type": "Organization", "name": "DeveloperBee", "url": "https://developerbee.online/"},
+    "areaServed": ["India", "United States", "United Kingdom", "Singapore", "United Arab Emirates"],
+    "offers": {"@type": "Offer", "price": "55000", "priceCurrency": "INR"}
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "What does the 14-Day AI Safety Sprint deliver?", "acceptedAnswer": {"@type": "Answer", "text": "You receive prompt-injection red-team traces, scoped MCP RBAC policy diffs, pre-LLM PII redaction rules aligned with DPDP Act 2023, and reproducible audit logs ready for engineering teams to merge."}},
+      {"@type": "Question", "name": "Do we sign an NDA before sharing code or prompts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mutual NDAs are executed before reviewing repositories, API keys, CRM workflows, or staging prompts."}},
+      {"@type": "Question", "name": "Does this replace formal legal compliance advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It delivers technical engineering controls and auditable evidence that support your legal and compliance teams."}}
+    ]
+  }
+]
+</script>
+    <link href="static/polish-2027.css?v=20261231" rel="stylesheet" />
+</head>
+<body>
+<header class="island-header nx-header" id="mainHeader">
+  <a href="/" class="nx-brand" aria-label="DeveloperBee Home">
+    <img alt="DeveloperBee Logo" loading="eager" fetchpriority="high" src="static/Design.webp" width="38" height="38"/>
+    <span class="nx-brand-text"><strong>DeveloperBee</strong><small>ENGINEERING</small></span>
+  </a>
+  <button type="button" aria-label="Menu" class="hamburger" id="navToggle" tabindex="0"><span></span><span></span><span></span></button>
+  <nav aria-label="Primary navigation">
+    <ul class="island-nav" id="headerNav">
+      <li><a href="/">Home</a></li>
+      <li tabindex="0">
+        <a href="/services/">Services</a>
+        <div class="services-dropdown">
+          <a href="/services/ai-operating-systems">AI Operating Systems</a>
+          <a href="/services/agentic-ai-automation">Agentic AI &amp; Automation</a>
+          <a href="/services/data-analytics-bi">Data Analytics &amp; BI</a>
+          <a href="/services/cybersecurity-ai-audit">Cybersecurity &amp; AI Audit</a>
+          <a href="/services/iot-edge-ai">IoT &amp; Edge AI</a>
+          <a href="/services/blockchain-solutions">Blockchain Solutions</a>
+          <a href="/services/web-apps-geo">Web, Apps &amp; GEO</a>
+        </div>
+      </li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li class="mobile-nav-cta"><a href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20a%20free%2030-minute%20workflow%20%26%20AI%20security%20check." target="_blank" rel="noopener">Free 30-Min Check</a></li>
+    </ul>
+  </nav>
+  <div class="island-action"><a class="nav-contact-btn" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20a%20free%2030-minute%20workflow%20%26%20AI%20security%20check." target="_blank" rel="noopener">Free 30-Min Check</a></div>
+</header>
+
+<main id="main-content">
+  <section class="wg-hero">
+    <div class="wg-hero-inner">
+      <div>
+        <span class="wg-kicker">Fixed 14-day sprint · OWASP LLM Top 10 (2025) + NIST AI RMF 1.0</span>
+        <h1>Your AI &amp; client data, leak-tested in 14 days.</h1>
+        <p class="wg-hero-lead">Not a 40-page PDF that collects dust. We attack your chatbot, RAG pipeline, and MCP tools inside a safe staging sandbox, pinpoint every leak or write-abuse path, and hand over merge-ready fixes.</p>
+        <div class="wg-cta-row">
+          <a class="wg-btn wg-btn--primary" href="https://cal.com/developerbee/secret" rel="noopener" target="_blank">Book confidential NDA call →</a>
+          <a class="wg-btn wg-btn--wa" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27m%20interested%20in%20the%2014-Day%20AI%20Safety%20Sprint%20(%E2%82%B955k%20%2F%20%24650)." rel="noopener" target="_blank">WhatsApp Sharvil</a>
+          <a class="wg-btn wg-btn--ghost" href="/projects/mcp-attack-lab">Try live Attack Lab</a>
+        </div>
+        <p class="wg-reassure">Fixed INR 55,000 / USD 650 starting scope. Mutual NDA signed before any code, key, or prompt review.</p>
+      </div>
+      <aside class="wg-hero-card" aria-label="Sprint terms">
+        <p class="wg-hero-card-label">Fixed sprint contract</p>
+        <ul class="wg-hero-facts">
+          <li><span>Fee</span><strong>₹55,000 / $650+</strong></li>
+          <li><span>Timeline</span><strong>14 calendar days</strong></li>
+          <li><span>Milestones</span><strong>40 / 30 / 30</strong></li>
+          <li><span>Ownership</span><strong>100% client IP</strong></li>
+          <li><span>Standard</span><strong>OWASP LLM 2025</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wg-section">
+    <span class="wg-sec-kicker">Day 01 to Day 14</span>
+    <h2>One fixed outcome. No endless consulting retainers.</h2>
+    <p class="wg-sec-lead">Every day produces verifiable engineering artifacts inside your repository and cloud accounts.</p>
+    <div class="wg-grid-4">
+      <article class="wg-card"><span class="wg-num">Day 01</span><h3>Threat &amp; key map</h3><p>Signed mutual NDA, inventory of every LLM key, RAG index, and MCP tool permission.</p></article>
+      <article class="wg-card"><span class="wg-num">Day 05</span><h3>Red-team probes</h3><p>Indirect prompt-injection tests across PDFs, emails, customer chats, and poisoned tool outputs.</p></article>
+      <article class="wg-card"><span class="wg-num">Day 10</span><h3>RBAC &amp; PII fixes</h3><p>Read/write tool separation, pre-LLM DPDP PII masking, spend caps, and human approval gates.</p></article>
+      <article class="wg-card wg-card--accent"><span class="wg-num">Day 14</span><h3>Signed trace report</h3><p>Reproducible exploit checks, merge-ready patch PRs, and executive summary for buyers or investors.</p></article>
+    </div>
+
+    <div class="wg-endpoint" aria-label="Reference security audit endpoint">
+      <pre><span class="wg-m">POST</span> /v1/security/audit
+{
+  <span class="wg-k">"standards"</span>: [<span class="wg-s">"OWASP-LLM-2025"</span>, <span class="wg-s">"NIST-AI-RMF-1.0"</span>],
+  <span class="wg-k">"controls"</span>: [<span class="wg-s">"prompt_injection_filter"</span>, <span class="wg-s">"scoped_rbac"</span>, <span class="wg-s">"dpdp_pii_redact"</span>],
+  <span class="wg-k">"trace"</span>: <span class="wg-s">"audit_ready_signed_log"</span>
+}</pre>
+    </div>
+  </section>
+
+  <section class="wg-section wg-section--ruled">
+    <span class="wg-sec-kicker">Included vs. clear boundaries</span>
+    <h2>Straight scope before you sign</h2>
+    <div class="wg-grid-2">
+      <article class="wg-card wg-card--accent">
+        <span class="wg-num">4 built-in guarantees</span>
+        <h3>What ships inside your repo</h3>
+        <ul>
+          <li>Prompt-injection filter &amp; regression test cases</li>
+          <li>Scoped RBAC tokens replacing shared admin API keys</li>
+          <li>PII redaction pipeline aligned with DPDP Act 2023</li>
+          <li>Audit-ready signed JSONL execution traces</li>
+        </ul>
+      </article>
+      <article class="wg-card">
+        <span class="wg-num">Not sure yet?</span>
+        <h3>Start smaller with zero commitment</h3>
+        <p>Don't know if you need a full 14-day sprint yet? Take our free 30-minute <a href="/one-workflow-check" style="color:#9a3412;font-weight:600;">One Workflow Check</a> or test live prompt-injection defenses in the <a href="/projects/mcp-attack-lab" style="color:#9a3412;font-weight:600;">MCP Attack Lab</a> first.</p>
+        <ul>
+          <li>Technical controls support — complements formal legal counsel</li>
+          <li>No vendor lock-in; runs in your own cloud &amp; GitHub</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="wg-cta-band">
+    <div class="wg-cta-box">
+      <div>
+        <h2>Find the leak before a customer or attacker does.</h2>
+        <p>Book a confidential NDA briefing with Sharvil More, or send two lines on WhatsApp to confirm if your stack fits the 14-day sprint.</p>
+      </div>
+      <div class="wg-cta-row">
+        <a class="wg-btn wg-btn--primary" href="https://cal.com/developerbee/secret" rel="noopener" target="_blank">Book NDA briefing →</a>
+        <a class="wg-btn wg-btn--wa" href="https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%20want%20to%20scope%20a%2014-Day%20AI%20Safety%20Sprint." rel="noopener" target="_blank">WhatsApp Sharvil</a>
+        <a class="wg-btn wg-btn--ghost" href="/one-workflow-check">Free workflow check</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="main-footer ts-footer">
+  <div class="footer-content">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3 class="ts-hero-heading">Build Secure AI</h3>
+        <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp; Blockchain Engineering Studio.</p>
+        <div class="ts-cmd-box">
+          <span>hello@developerbee.online</span>
+          <button type="button" class="ts-cmd-copy" aria-label="Copy email address" title="Copy email" onclick="navigator.clipboard?.writeText('hello@developerbee.online');this.textContent='Copied';setTimeout(()=>this.textContent='Copy',1400);">Copy</button>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Start Here</h4>
+        <ul>
+          <li><a href="/one-workflow-check">One Workflow Check (Free)</a></li>
+          <li><a href="/ai-safety-sprint">14-Day AI Safety Sprint</a></li>
+          <li><a href="/services/cybersecurity-ai-audit">AI &amp; Agentic Cybersecurity</a></li>
+          <li><a href="/services/agentic-ai-automation">Autonomous AI Agents &amp; MCP</a></li>
+          <li><a href="/pricing">Pricing &amp; Milestones</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company &amp; Legal</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/portfolio">Portfolio</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/pricing-policy">Pricing &amp; Refund Policy</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Direct Contact</h4>
+        <p><a class="contact-email" href="mailto:hello@developerbee.online">hello@developerbee.online</a></p>
+        <p><a href="tel:+917021975373">+91 7021975373</a></p>
+        <p>Dynasty Business Park, Andheri East, Mumbai 400059</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2027 DeveloperBee · Fixed Milestones · 100% Client IP Ownership.</p>
+    </div>
+  </div>
+  <div class="ts-footer-wordmark" aria-hidden="true">DeveloperBee</div>
+</footer>
+<script defer src="static/bee-assistant.js"></script>
+<script defer src="static/webmcp.js"></script>
+<script defer src="static/site-theme-2027.js"></script>
+    <script defer src="static/polish-2027.js?v=20261231"></script>
+</body>
+</html>

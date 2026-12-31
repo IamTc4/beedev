@@ -1,7 +1,8 @@
-# Qualify WhatsApp leads in 60s. Mask PII automatically.
+# WhatsApp CRM Lead Agent — DPDP AI Automation
 
 Canonical URL: https://developerbee.online/projects/whatsapp-crm-lead-agent
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > Built for Indian real estate and D2C teams—score leads on official WhatsApp Cloud API, strip PII before LLM calls, and save 170+ SDR hours/month in a ₹35k–₹1L fixed sprint.
 

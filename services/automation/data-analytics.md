@@ -1,9 +1,10 @@
-# Data Analytics Services
+# Data Analytics & BI Services — CRISP-ML(Q)
 
-> DeveloperBee is a leading data analytics company in Mumbai. We offer data science, big data analytics, and Power BI consulting to turn.
+> Data science, SQL pipelines, Power BI dashboards & CRISP-ML(Q) / OpenLineage governance by our Mumbai AI and security consultancy. 100% IP owned.
 
 - **Canonical URL:** https://developerbee.online/services/automation/data-analytics
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 As a leading data analytics company in India , we help businesses of all sizes turn their data into a strategic asset.
 

@@ -1,0 +1,385 @@
+/* ==========================================================================
+   Dedicated Page Styles: /services/iot-edge-ai
+   Domain: Edge AI + Industrial IoT (ISO/IEC 30141 + MQTT Sparkplug B)
+   Aesthetic: Pure #000000 hero, telemetry board & CTA + Warm Porcelain + Ember/Green
+   ========================================================================== */
+
+:root { --studio-accent: #f2741f; --ax-accent: #f2741f; }
+
+.svc-hero {
+  min-height: auto !important;
+  padding: 68px 28px 56px !important;
+  background:
+    radial-gradient(ellipse 58% 50% at 50% 0%, rgba(22, 163, 74, 0.14), transparent 68%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    #000000 !important;
+  background-size: auto, 64px 64px, 64px 64px, auto !important;
+  border-bottom: 1px solid #1f1f1f;
+}
+.svc-hero-inner { max-width: 1020px !important; margin: 0 auto; text-align: center; }
+.svc-hero .breadcrumb-nav { justify-content: center; margin-bottom: 16px !important; color: #a3a3a3 !important; }
+.svc-hero .breadcrumb-nav a { color: #d4d4d4 !important; }
+.svc-hero .svc-eyebrow { background: rgba(22, 163, 74, 0.14) !important; border: 1px solid rgba(74, 222, 128, 0.42) !important; color: #86efac !important; font-family: var(--p27-font-mono) !important; font-size: 0.74rem !important; margin-bottom: 18px !important; }
+.svc-hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.6rem) !important; line-height: 1.08 !important; color: #ffffff !important; margin-bottom: 14px !important; }
+.svc-hero .tagline { color: #86efac !important; font-size: 1.06rem !important; font-weight: 600 !important; margin-bottom: 12px !important; }
+.svc-hero .lead { color: #d4d4d4 !important; max-width: 720px !important; margin: 0 auto 24px !important; line-height: 1.65 !important; }
+.svc-hero .btn-cta { background: #f2741f !important; color: #000000 !important; border: 1px solid #f2741f !important; font-weight: 700 !important; }
+.svc-hero .btn-ghost { background: #0a0a0a !important; color: #f5f5f5 !important; border: 1px solid #333333 !important; }
+.svc-hero .btn-ghost:hover { border-color: #f2741f !important; color: #ffffff !important; }
+
+.shell, .svc-shell { max-width: 1320px !important; margin: 0 auto !important; padding: 0 28px !important; }
+.content-section { padding: 56px 28px !important; background: transparent !important; }
+.content-section.alt { background: #f7f3ec !important; border-top: 1px solid var(--p27-border); border-bottom: 1px solid var(--p27-border); }
+.section-label { color: #15803d !important; font-family: var(--p27-font-mono) !important; font-size: 0.74rem !important; letter-spacing: 0.14em !important; font-weight: 700 !important; }
+.section-title { color: #0b1221 !important; font-size: clamp(1.65rem, 2.8vw, 2.3rem) !important; letter-spacing: -0.025em !important; margin-bottom: 12px !important; }
+.section-title::after { background: #f2741f !important; }
+.section-title span { color: #c2410c !important; }
+.section-body { color: #344054 !important; max-width: 78ch !important; line-height: 1.68 !important; }
+
+.p27-owner-brief { max-width: 1320px; margin: 32px auto 0; padding: 0 28px; }
+.p27-owner-brief-card { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: center; background: #ffffff; border: 1px solid #e6e0d6; border-left: 4px solid #15803d; border-radius: 18px; padding: 24px 28px; box-shadow: 0 8px 26px rgba(11, 18, 33, 0.05); }
+.p27-owner-brief-kicker { display: inline-block; font-family: var(--p27-font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #15803d; margin-bottom: 6px; }
+.p27-owner-brief h2 { margin: 0 0 8px !important; font-size: clamp(1.25rem, 2vw, 1.6rem) !important; color: #0b1221 !important; }
+.p27-owner-brief p { margin: 0 !important; font-size: 0.94rem; line-height: 1.6; color: #344054 !important; }
+.p27-owner-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.p27-owner-kpi { background: #faf7f2; border: 1px solid #e6e0d6; border-radius: 12px; padding: 12px 14px; }
+.p27-owner-kpi strong { display: block; font-size: 0.98rem; font-weight: 800; color: #0b1221 !important; margin-bottom: 2px; }
+.p27-owner-kpi span { display: block; font-size: 0.74rem; color: #475467 !important; }
+
+/* Executive Summary & Tables */
+.svc-tldr { background: #fff4ea !important; border: 1px solid rgba(242, 116, 31, 0.35) !important; border-left: 4px solid #f2741f !important; border-radius: 16px !important; padding: 20px 24px !important; color: #0b1221 !important; }
+.svc-tldr span { color: #c2410c !important; }
+.svc-tldr span:last-child { color: #475467 !important; font-weight: 600 !important; }
+.svc-tldr p { color: #1e293b !important; margin: 0 !important; }
+
+.content-section table { width: 100% !important; display: table !important; background: #ffffff !important; border: 1px solid #e6e0d6 !important; border-radius: 14px !important; overflow: hidden !important; }
+.content-section table thead tr, .content-section table th { background: #f5f1ea !important; color: #0b1221 !important; border-bottom: 1px solid #d5cdc0 !important; font-weight: 700 !important; }
+.content-section table tbody tr, .content-section table tbody tr:nth-child(odd) { background: #ffffff !important; }
+.content-section table tbody tr:nth-child(even) { background: #faf7f2 !important; }
+.content-section table tbody td { color: #344054 !important; border-bottom: 1px solid #eee9df !important; }
+.content-section table tbody td:first-child { color: #0b1221 !important; font-weight: 600 !important; }
+.content-section table tbody tr:last-child td { border-bottom: none !important; }
+
+/* Signature Industrial Machine Health Console -> Pure #000000 + Ember Rim */
+.machine-display {
+  background: #000000 !important;
+  border: 1px solid #262626 !important;
+  border-top: 2px solid #22c55e !important;
+  border-radius: 20px !important;
+  padding: 28px !important;
+  margin: 28px 0 !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22) !important;
+}
+.machine-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important; gap: 14px !important; }
+.machine-card { background: #0a0a0a !important; border: 1px solid #262626 !important; border-radius: 14px !important; padding: 18px !important; text-align: center; }
+.machine-name { color: #f5f5f5 !important; font-weight: 600 !important; font-size: 0.9rem !important; }
+.machine-card p, .machine-card div:not(.machine-status) { color: #d4d4d4 !important; font-variant-numeric: tabular-nums; }
+.machine-status.ok { color: #86efac !important; }
+.machine-status.warn { color: #fdba74 !important; }
+.machine-status.alert { color: #fca5a5 !important; }
+
+/* White Porcelain Outcome Cards, Chips & Use Cases */
+.outcomes-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important; gap: 18px !important; margin-top: 24px !important; }
+.outcomes-grid .outcome-card { background: #ffffff !important; border: 1px solid #e6e0d6 !important; border-radius: 18px !important; padding: 24px !important; box-shadow: 0 4px 16px rgba(11, 18, 33, 0.04) !important; transition: transform 200ms var(--p27-ease), border-color 180ms ease !important; }
+.outcomes-grid .outcome-card:hover { transform: translateY(-3px) !important; border-color: rgba(242, 116, 31, 0.55) !important; }
+.outcomes-grid .outcome-card .oc-icon, .outcomes-grid .outcome-card .oc-icon i { color: #c2410c !important; font-size: 1.5rem !important; margin-bottom: 12px !important; }
+.outcomes-grid .outcome-card h3 { color: #0b1221 !important; margin-bottom: 8px !important; }
+.outcomes-grid .outcome-card p { color: #475467 !important; line-height: 1.62 !important; }
+
+.who-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.who-chip { background: #fff4ea !important; border: 1px solid rgba(242, 116, 31, 0.35) !important; color: #9a3412 !important; padding: 7px 14px !important; border-radius: 999px !important; font-size: 0.86rem !important; font-weight: 700 !important; }
+
+.usecases-list { display: flex; flex-direction: column; gap: 14px; margin-top: 24px !important; }
+.usecase-item { background: #ffffff !important; border: 1px solid #e6e0d6 !important; border-left: 4px solid #f2741f !important; border-radius: 16px !important; padding: 22px 26px !important; box-shadow: 0 4px 16px rgba(11, 18, 33, 0.04) !important; }
+.usecase-item .ui-num { color: #c2410c !important; font-family: var(--p27-font-mono) !important; font-weight: 800 !important; font-size: 1.3rem !important; }
+.usecase-item h3 { color: #0b1221 !important; margin-bottom: 6px !important; }
+.usecase-item p { color: #475467 !important; line-height: 1.62 !important; }
+
+/* Bottom CTA Block -> Pure #000000 */
+.cta-block { background: #000000 !important; border: 1px solid #262626 !important; border-top: 2px solid #f2741f !important; border-radius: 20px !important; padding: 44px 32px !important; margin-top: 32px !important; text-align: center; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22) !important; }
+.cta-block::before { display: none !important; }
+.cta-block h2 { color: #ffffff !important; margin-bottom: 10px !important; }
+.cta-block p { color: #d4d4d4 !important; max-width: 680px; margin: 0 auto 22px !important; }
+.cta-block .btn-cta { background: #f2741f !important; color: #000000 !important; border: 1px solid #f2741f !important; font-weight: 700 !important; border-radius: 999px !important; }
+.cta-block .btn-ghost { background: #0a0a0a !important; color: #f5f5f5 !important; border: 1px solid #333333 !important; border-radius: 999px !important; }
+.cta-block .btn-ghost:hover { border-color: #f2741f !important; color: #ffffff !important; }
+
+/* Stats Benchmark Block -> Crisp White Editorial */
+.db-stats-block { max-width: 1264px !important; margin: 40px auto !important; padding: 32px !important; background: #ffffff !important; border: 1px solid #e6e0d6 !important; border-radius: 20px !important; color: #0b1221 !important; box-shadow: 0 6px 24px rgba(11, 18, 33, 0.04) !important; }
+.db-stats-head h2 { color: #0b1221 !important; }
+.db-stats-kicker { color: #c2410c !important; font-family: var(--p27-font-mono) !important; font-weight: 700 !important; }
+.db-stat-tile { background: #faf7f2 !important; border: 1px solid #e6e0d6 !important; border-radius: 14px !important; }
+.db-stat-val { color: #0b1221 !important; font-variant-numeric: tabular-nums !important; }
+.db-stat-lbl { color: #475467 !important; }
+.db-chart-label { color: #344054 !important; }
+.db-chart-num { color: #0b1221 !important; font-weight: 700 !important; }
+.db-chart-track { background: #eee9df !important; }
+.db-chart-fill { background: #f2741f !important; }
+.db-chart-fill--green { background: #15803d !important; }
+.db-stats-source { color: #475467 !important; border-top: 1px solid #eee9df !important; }
+
+.p27-sub-ref-wrap { max-width: 1320px !important; padding: 0 28px !important; }
+.p27-ref-window { border-top: 2px solid #f2741f !important; }
+
+.use-cases-grid, .features-grid, .benefits-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)) !important; gap: 18px !important; margin-top: 24px !important; }
+
+@media (max-width: 900px) { .p27-owner-brief-card { grid-template-columns: 1fr; } .p27-owner-kpis { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .svc-hero { padding: 48px 18px 40px !important; } .shell, .svc-shell, .p27-owner-brief { padding: 0 18px !important; } .content-section { padding: 40px 18px !important; } .p27-owner-kpis { grid-template-columns: 1fr; } }
+
+
+/* === Service Card Optimization Pass === */
+/* 1. Left-aligned, compact plain-English owner brief card (removes deadBottom) */
+main .p27-owner-brief-card {
+  padding: 20px 24px !important;
+  gap: 20px 28px !important;
+  align-items: center !important;
+  text-align: left !important;
+  min-height: 0 !important;
+}
+main .p27-owner-brief-card > div,
+main .p27-owner-brief-kicker,
+main .p27-owner-brief h2,
+main .p27-owner-brief p,
+main .p27-owner-kpi,
+main .p27-owner-kpi strong,
+main .p27-owner-kpi span {
+  text-align: left !important;
+}
+main .p27-owner-kpi {
+  padding: 12px 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+/* 2. Feature / outcome card grids — balanced 3/2/1 columns, flush left, equal height */
+main .outcomes-grid,
+main .features-grid,
+main .agent-grid,
+main .workflow-grid,
+main .use-case-grid,
+main .use-cases-grid,
+main .benefits-grid,
+main .deliverables-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  align-items: stretch !important;
+}
+main .outcomes-grid .outcome-card,
+main .outcome-card,
+main .agent-card,
+main .workflow-card,
+main .use-case-card,
+main .feature-card,
+main .benefit-card,
+main .step-card,
+main .vuln-card,
+main .audit-card,
+main .check-card,
+main .pillar-card,
+main .deliv-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  padding: 22px 24px !important;
+  border: 1px solid #e6e0d6 !important;
+  border-top: 2px solid #e6e0d6 !important;
+  border-radius: 14px !important;
+  background: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(11, 18, 33, 0.03) !important;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+}
+main .outcomes-grid .outcome-card:hover,
+main .outcome-card:hover,
+main .agent-card:hover,
+main .workflow-card:hover,
+main .use-case-card:hover,
+main .feature-card:hover,
+main .benefit-card:hover {
+  transform: translateY(-2px) !important;
+  border-color: #d5cdc0 !important;
+  border-top-color: #f2741f !important;
+  box-shadow: 0 8px 22px rgba(11, 18, 33, 0.06) !important;
+}
+main .outcome-card h3,
+main .outcome-card p,
+main .agent-card h3,
+main .agent-card p,
+main .workflow-card h3,
+main .workflow-card p,
+main .use-case-card h3,
+main .use-case-card p,
+main .feature-card h3,
+main .feature-card p,
+main .benefit-card h3,
+main .benefit-card p {
+  text-align: left !important;
+  width: 100% !important;
+}
+main .outcome-card h3,
+main .feature-card h3,
+main .benefit-card h3,
+main .agent-card h3,
+main .workflow-card h3,
+main .use-case-card h3 {
+  margin: 0 0 8px !important;
+  font-size: 1.04rem !important;
+  line-height: 1.32 !important;
+  letter-spacing: -0.015em !important;
+}
+main .outcome-card p,
+main .feature-card p,
+main .benefit-card p,
+main .agent-card p,
+main .workflow-card p,
+main .use-case-card p {
+  margin: 0 !important;
+  font-size: 0.9rem !important;
+  line-height: 1.58 !important;
+}
+main .outcome-card .oc-icon {
+  margin-bottom: 12px !important;
+  line-height: 1 !important;
+}
+main .outcome-card a:last-child,
+main .feature-card a:last-child,
+main .benefit-card a:last-child {
+  margin-top: auto !important;
+  padding-top: 12px !important;
+}
+
+/* 3. Numbered deployment / case-study rows — 01 aligned flush beside left-aligned copy */
+main .usecases-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+main .usecase-item {
+  display: grid !important;
+  grid-template-columns: 44px minmax(0, 1fr) !important;
+  gap: 16px !important;
+  align-items: start !important;
+  text-align: left !important;
+  padding: 20px 24px !important;
+  border: 1px solid #e6e0d6 !important;
+  border-left: 3px solid #f2741f !important;
+  border-radius: 14px !important;
+  background: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(11, 18, 33, 0.03) !important;
+  transition: border-color 160ms ease, box-shadow 160ms ease !important;
+}
+main .usecase-item:hover {
+  border-color: #d5cdc0 !important;
+  border-left-color: #f2741f !important;
+  box-shadow: 0 6px 18px rgba(11, 18, 33, 0.05) !important;
+}
+main .usecase-item .ui-num {
+  min-width: 0 !important;
+  font-variant-numeric: tabular-nums !important;
+  line-height: 1.2 !important;
+  text-align: left !important;
+  padding-top: 2px !important;
+}
+main .usecase-item > div,
+main .usecase-item h3,
+main .usecase-item p {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+main .usecase-item h3 {
+  margin: 0 0 6px !important;
+  font-size: 1.03rem !important;
+  line-height: 1.32 !important;
+}
+main .usecase-item p {
+  margin: 0 !important;
+  font-size: 0.91rem !important;
+  line-height: 1.6 !important;
+  max-width: 78ch !important;
+}
+
+/* 4. KPI stat strip + dark inline FinOps / safeguard cards left-aligned */
+main .db-stats-block .db-stat,
+main .p27-deliverable-card,
+main .pseo-enrichment div[style*="background:#05080a"],
+main .pseo-enrichment div[style*="background:#070a0d"],
+main div[style*="background:#05080a"],
+main div[style*="background:#070a0d"] {
+  text-align: left !important;
+}
+main .db-stats-block .db-stat-val,
+main .db-stats-block .db-stat-lbl {
+  text-align: left !important;
+  font-variant-numeric: tabular-nums !important;
+}
+main .p27-deliverable-card {
+  padding: 24px 26px !important;
+  border-radius: 16px !important;
+}
+
+/* 5. Pure-black dark inner cards (e.g. FinOps 3-col cards) — clean ember + high-contrast text */
+main div[style*="background:#05080a"] strong[style*="5FF7FF"],
+main div[style*="background:#05080a"] strong[style*="5ff7ff"],
+main div[style*="background:#070a0d"] strong[style*="5FF7FF"],
+main div[style*="background:#070a0d"] strong[style*="5ff7ff"] {
+  color: #fdba74 !important;
+}
+main div[style*="background:#05080a"] span,
+main div[style*="background:#070a0d"] span {
+  color: #d4d4d4 !important;
+  text-align: left !important;
+}
+
+/* 6. Balanced responsive breakpoints */
+@media (max-width: 980px) {
+  main .outcomes-grid,
+  main .features-grid,
+  main .agent-grid,
+  main .workflow-grid,
+  main .use-case-grid,
+  main .use-cases-grid,
+  main .benefits-grid,
+  main .deliverables-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 640px) {
+  main .outcomes-grid,
+  main .features-grid,
+  main .agent-grid,
+  main .workflow-grid,
+  main .use-case-grid,
+  main .use-cases-grid,
+  main .benefits-grid,
+  main .deliverables-grid {
+    grid-template-columns: 1fr !important;
+  }
+  main .usecase-item {
+    grid-template-columns: 36px minmax(0, 1fr) !important;
+    gap: 12px !important;
+    padding: 16px 18px !important;
+  }
+  main .p27-owner-brief-card {
+    padding: 18px !important;
+  }
+}
+
+/* Balanced 3x2 machine grid (fixes 4+2 orphan row on desktop) */
+main .machine-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+@media (max-width: 900px) {
+  main .machine-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 560px) {
+  main .machine-grid { grid-template-columns: 1fr !important; }
+}

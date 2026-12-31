@@ -1,9 +1,10 @@
-# Engineering playbooks for buyers
+# AI and Security Consultancy Playbooks & Guides
 
-> Explore transparent AI agent cost breakdowns, Week-1 sprint and IP rules, DPDP security checklists, and interactive ROI and scope tools.
+> Plain-English guides from our AI and security consultancy: AI agent cost math, DPDP data safety, OWASP LLM checks, MCP playbooks & Week-1 IP rules.
 
 - **Canonical URL:** https://developerbee.online/blog
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 Transparent build pricing, Week-1 IP rules, and DPDP guides with live payback.
 

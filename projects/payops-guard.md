@@ -1,7 +1,8 @@
-# Safe AI refunds. Zero-variance Razorpay to Zoho sync.
+# PayOps Guard — Razorpay & Zoho Books AI Security
 
 Canonical URL: https://developerbee.online/projects/payops-guard
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > For Indian D2C & SaaS finance teams: cap AI refunds at ₹2,000, block duplicate UTRs, and reconcile T+2 NEFT payouts in Zoho Books—cutting manual recon effort by 75%+ in a ₹35k–₹1L sprint.
 

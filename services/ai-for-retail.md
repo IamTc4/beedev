@@ -1,9 +1,10 @@
-# AI for Retail India
+# AI Automation for Retail India | AI and Security Consultancy
 
-> Demand and inventory forecasting, WhatsApp commerce agents, customer segmentation, and live sales analytics for retail brands.
+> AI and security consultancy for retail brands: demand forecasting, WhatsApp commerce agents, customer segmentation & DPDP-safe live sales analytics.
 
 - **Canonical URL:** https://developerbee.online/services/ai-for-retail
 - **Organization:** DeveloperBee (`hello@developerbee.online`, `+91 7021975373`)
+- **Updated:** December 30, 2026
 
 Industry AI Solutions — Retail & FMCG
 DeveloperBee builds AI automation for Indian retail, FMCG, and e-commerce businesses — demand forecasting, customer segmentation, WhatsApp shopping bots, dynamic pricing, and real-time sales dashboards. Sell more. Stock smarter.

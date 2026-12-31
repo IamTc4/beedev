@@ -1,7 +1,8 @@
-# MCP Security Audit & Penetration Testing Lab for Production AI Agents
+# MCP Attack Lab — AI & Security Audit Red-Team Sandbox
 
 Canonical URL: https://developerbee.online/projects/mcp-attack-lab
-Provider: DeveloperBee (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Provider: DeveloperBee — AI and Security Consultancy (Andheri East, Mumbai) · hello@developerbee.online · WhatsApp +91 7021975373
+Updated: December 30, 2026
 
 > Reproduce prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth exploits against live Model Context Protocol servers—then ship the deterministic SHA-256 harness patch that stops them outside the model.
 

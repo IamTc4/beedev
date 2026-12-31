@@ -1,0 +1,7 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.000
+Private Agent Workspace demo: running open-weight models inside a private cloud environment.
+
+00:00:10.000 --> 00:00:24.000
+Sensitive fields are redacted before inference, with zero external model training retention.
