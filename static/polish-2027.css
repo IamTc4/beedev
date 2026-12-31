@@ -390,3 +390,99 @@ body:has(.polish-cta-band) .p27-cta-strip {
   border-left: 3px solid var(--p27-accent-deep, #b54708) !important;
   background: #faf7f2 !important;
 }
+
+/* Index hero compact two-path offer switcher (replaces inline parenthetical note) */
+.polish-hero-paths {
+  margin: 18px 0 0;
+  max-width: 560px;
+}
+.polish-hero-paths__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.polish-path-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--p27-border, #e5dfd5);
+  border-radius: 12px;
+  text-decoration: none !important;
+  text-align: left;
+  box-shadow: 0 2px 10px -6px rgba(11, 18, 33, 0.08);
+  transition: border-color 0.16s var(--polish-ease), box-shadow 0.16s var(--polish-ease), transform 0.16s var(--polish-ease), background-color 0.16s var(--polish-ease);
+}
+.polish-path-card:hover {
+  background: #ffffff;
+  border-color: rgba(181, 71, 8, 0.45);
+  box-shadow: 0 8px 20px -12px rgba(11, 18, 33, 0.18);
+  transform: translateY(-1px);
+}
+.polish-path-card:active {
+  transform: translateY(0) scale(0.99);
+}
+.polish-path-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.polish-path-card__top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.polish-path-card__top strong {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #0b1221;
+  line-height: 1.25;
+}
+.polish-path-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #ecfdf3;
+  border: 1px solid rgba(21, 128, 61, 0.24);
+  color: #15803d;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+}
+.polish-path-card__desc {
+  font-size: 0.77rem;
+  color: #526071;
+  line-height: 1.3;
+}
+.polish-path-card__arrow {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #b54708;
+  flex-shrink: 0;
+  transition: transform 0.16s var(--polish-ease);
+}
+.polish-path-card:hover .polish-path-card__arrow {
+  transform: translateX(3px);
+}
+.polish-hero-paths__note {
+  margin: 9px 0 0;
+  font-size: 0.79rem;
+  line-height: 1.45;
+  color: #526071;
+}
+.polish-hero-paths__note strong {
+  color: #0b1221;
+  font-weight: 600;
+}
+@media (max-width: 540px) {
+  .polish-hero-paths__grid {
+    grid-template-columns: 1fr;
+  }
+}
