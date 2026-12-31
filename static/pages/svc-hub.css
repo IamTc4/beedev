@@ -95,15 +95,16 @@ main#main-content {
   line-height: 1.65;
 }
 .services-manifesto {
-  background: var(--svc-surface) !important;
-  border: 1px solid var(--svc-border) !important;
-  border-left: 4px solid var(--svc-ember) !important;
-  border-radius: 16px !important;
-  padding: 20px 26px !important;
-  max-width: 780px !important;
-  margin: 22px auto 26px !important;
-  text-align: left !important;
-  box-shadow: 0 4px 16px rgba(11, 18, 33, 0.035) !important;
+  background: transparent !important;
+  border: none !important;
+  border-top: 1px solid var(--svc-border) !important;
+  border-bottom: 1px solid var(--svc-border) !important;
+  border-radius: 0 !important;
+  padding: 18px 8px !important;
+  max-width: 660px !important;
+  margin: 22px auto 28px !important;
+  text-align: center !important;
+  box-shadow: none !important;
 }
 .services-manifesto::before {
   display: none !important;
@@ -111,8 +112,10 @@ main#main-content {
 .services-manifesto p,
 .services-manifesto strong {
   color: var(--svc-ink-2) !important;
-  font-size: 0.99rem !important;
-  line-height: 1.65 !important;
+  font-size: 1.04rem !important;
+  font-weight: 400 !important;
+  line-height: 1.66 !important;
+  margin: 0 !important;
 }
 .hero-cta-group {
   display: flex !important;

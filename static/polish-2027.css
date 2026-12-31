@@ -366,3 +366,27 @@ body:has(.polish-cta-band) .p27-cta-strip {
   .polish-cta-actions { width: 100%; }
   .polish-cta-btn { width: 100%; white-space: normal; text-align: center; }
 }
+
+/* Site-wide cleanup: replace clunky curved border-left callout boxes with refined editorial cards */
+.p27-owner-brief-card,
+.svc-tldr,
+.geo-tldr,
+.usecase-item {
+  border: 1px solid var(--p27-border, #e5dfd5) !important;
+  border-left: 1px solid var(--p27-border, #e5dfd5) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 6px 20px -14px rgba(11, 18, 33, 0.1) !important;
+}
+.svc-tldr,
+.geo-tldr {
+  background: #ffffff !important;
+  padding: 22px 26px !important;
+}
+.usecase-item {
+  background: #faf7f2 !important;
+}
+.blog-content blockquote {
+  border-radius: 0 10px 10px 0 !important;
+  border-left: 3px solid var(--p27-accent-deep, #b54708) !important;
+  background: #faf7f2 !important;
+}
