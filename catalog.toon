@@ -1,0 +1,45 @@
+# DeveloperBee Catalog (TOON — Token-Oriented Object Notation)
+# Designed for ~35-40% lower token cost than JSON when read by AI agents & LLMs.
+# Canonical: https://developerbee.online/ | Updated: 2027-01-01
+
+org: DeveloperBee
+founder: Sharvil More
+hq: Dynasty Business Park, Andheri East, Mumbai 400059, India
+email: hello@developerbee.online
+whatsapp: +917021975373
+booking_30m: https://cal.com/developerbee/30min
+free_check: https://developerbee.online/one-workflow-check
+safety_sprint: https://developerbee.online/ai-safety-sprint
+free_tools: https://developerbee.online/tools/whatsapp-dpdp-checker
+india_hub: https://developerbee.online/regions/india
+terms: 40/30/30 fixed milestones | Mutual NDA | 100% client repo, Meta BM & API key ownership
+languages: English, Hindi, Hinglish
+dpdp_deadline: 2027-05-13 (India DPDP Rules 2025 core enforcement; max INR 250 Cr safeguard failure penalty)
+
+services[7]{id,name,inr,usd,timeline,url}:
+  security,AI & Agentic Cybersecurity (DPDP / OWASP LLM),55000-180000,650-2200,2-4w,/services/cybersecurity-ai-audit
+  agents,WhatsApp/IndiaMART/Tally AI Agents & MCP,65000-195000,790-2400,5-8w,/services/agentic-ai-automation
+  multi,AI Operating Systems (Multi-Agent Ops),150000-400000,1800-4800,8-12w,/services/ai-operating-systems
+  analytics,Data Analytics & Live BI (GST/SQL/ERP),65000-195000,790-2400,4-8w,/services/data-analytics-bi
+  iot,Edge AI + IoT Smart Systems,95000-290000,1150-3500,6-10w,/services/iot-edge-ai
+  blockchain,Blockchain Provenance & Audit Trails,110000-350000,1300-4200,6-10w,/services/blockchain-solutions
+  web,High-Speed Web Apps & Local GEO/SEO,15000-60000,180-720,2-5w,/services/web-apps-geo
+
+live_clients[4]{name,domain,category,spec_url}:
+  Revvix,https://revvix.in,QR Loyalty & Private Feedback,/projects/revvix
+  Rewio,https://rewio.in,Digital Stamp Card PWA,/projects/rewio
+  MetroCardz,https://metrocardz.com,B2B NFC & PVC Membership Cards,/projects/metrocardz
+  Techton Akhand Elite,https://akhandelite.in,MahaRERA Real Estate Launch + WhatsApp Routing,/projects/akhandelite
+
+india_smes_tools[6]:
+  Tally Prime (read-only first + approval gate before any write)
+  IndiaMART Lead Manager (instant reply + 3-question filter + human quote handoff)
+  Justdial Inquiries
+  WhatsApp Business API (client-owned Meta BM)
+  Zoho CRM & Marg ERP
+  GST / GSTR-2B reconciliation & Razorpay workflows
+
+effect_boundaries{read_only,human_required}:
+  mcp_catalog_and_roi_tools,booking_cal_com | whatsapp_send | email_send
+
+geo_pages[8]: /geo/mumbai,/geo/andheri,/geo/bandra,/geo/powai,/geo/mumbai-suburban,/geo/navi-mumbai,/geo/thane,/geo/maharashtra

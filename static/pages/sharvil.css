@@ -516,8 +516,161 @@ footer.main-footer.ts-footer .footer-social a svg { fill: currentColor !importan
   gap: 8px !important;
   box-sizing: border-box !important;
 }
+.product-img::before {
+  content: '' !important;
+  display: block !important;
+  height: 28px !important;
+  background: #0a0a0a !important;
+  border-bottom: 1px solid #262626 !important;
+  flex: 0 0 28px !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+.product-img-dots {
+  top: 10px !important;
+  left: 12px !important;
+  z-index: 4 !important;
+}
+.product-badge {
+  position: absolute !important;
+  top: 4px !important;
+  right: 10px !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 5 !important;
+  margin: 0 !important;
+  padding: 3px 10px !important;
+  font-size: 0.64rem !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  border-radius: 999px !important;
+}
+.product-badge.soon {
+  background: #000000 !important;
+  color: #e5e5e5 !important;
+  border: 1px solid #404040 !important;
+}
+.product-img > img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10 !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  display: block !important;
+}
+.product-spec-sub,
 .project-spec-sub {
   margin-top: auto !important;
   padding-bottom: 0 !important;
   line-height: 1.4 !important;
+}
+
+/* === Experience Timeline Card Padding & Dot Alignment === */
+.timeline {
+  position: relative !important;
+  padding-left: 34px !important;
+}
+.timeline::before {
+  left: 7px !important;
+  top: 34px !important;
+  bottom: 24px !important;
+  width: 2px !important;
+  background: linear-gradient(180deg, #f2741f 0%, rgba(242, 116, 31, 0.25) 85%, transparent 100%) !important;
+}
+.timeline-item {
+  position: relative !important;
+  padding: 24px 28px !important;
+  margin: 0 0 18px !important;
+  background: #ffffff !important;
+  border: 1px solid #e6e0d6 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 16px rgba(11, 18, 33, 0.04) !important;
+  box-sizing: border-box !important;
+  transition: border-color 180ms ease, box-shadow 180ms ease !important;
+}
+.timeline-item:hover {
+  border-color: rgba(242, 116, 31, 0.45) !important;
+  box-shadow: 0 10px 26px rgba(11, 18, 33, 0.07) !important;
+}
+.timeline-item:last-child {
+  margin-bottom: 0 !important;
+  padding-bottom: 24px !important;
+}
+.timeline-dot {
+  position: absolute !important;
+  left: -34px !important;
+  top: 26px !important;
+  width: 14px !important;
+  height: 14px !important;
+  border-radius: 50% !important;
+  background: #f2741f !important;
+  border: 3px solid #fcfaf7 !important;
+  box-shadow: 0 0 0 2px #f2741f !important;
+  z-index: 2 !important;
+}
+.timeline-date {
+  color: #c2410c !important;
+  font-size: 0.76rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  margin: 0 0 6px !important;
+}
+.timeline-title {
+  color: #0b1221 !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  margin: 0 0 4px !important;
+}
+.timeline-org {
+  color: #475467 !important;
+  font-size: 0.88rem !important;
+  margin: 0 0 10px !important;
+}
+.timeline-desc {
+  color: #344054 !important;
+  font-size: 0.92rem !important;
+  line-height: 1.65 !important;
+  margin: 0 !important;
+}
+
+/* === Contact Left Column: remove accidental card frame hugging intro text === */
+.contact-info {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+.contact-info > p {
+  margin: 0 0 24px !important;
+  color: #344054 !important;
+  line-height: 1.65 !important;
+  font-size: 0.98rem !important;
+}
+
+@media (max-width: 640px) {
+  .timeline {
+    padding-left: 26px !important;
+  }
+  .timeline::before {
+    left: 6px !important;
+  }
+  .timeline-item {
+    padding: 18px 20px !important;
+    margin-bottom: 14px !important;
+  }
+  .timeline-item:last-child {
+    padding-bottom: 18px !important;
+  }
+  .timeline-dot {
+    left: -26px !important;
+    top: 21px !important;
+    width: 12px !important;
+    height: 12px !important;
+  }
+  .contact-form {
+    padding: 20px !important;
+  }
 }

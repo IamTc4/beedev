@@ -6,6 +6,10 @@
 - Full Reference: https://developerbee.online/llms-full.txt
 - Markdown Home: https://developerbee.online/index.md
 - Markdown Pricing: https://developerbee.online/pricing.md
+- Token-Efficient TOON Catalog: https://developerbee.online/catalog.toon
+- Agent Discovery Card (A2A): https://developerbee.online/.well-known/agent.json
+- Agent Guide (explicit effect boundaries): https://developerbee.online/AGENTS.md
+- Free India SME Tools (WhatsApp Link Builder, DPDP May 2027 Check, Lead-Leak Estimator): https://developerbee.online/tools/whatsapp-dpdp-checker
 - Contact Email: hello@developerbee.online
 - Phone / WhatsApp: +91 7021975373 (https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20to%20book%20the%20free%2030-minute%20AI%20security%20review.)
 - Book a free 30-minute AI security review: https://cal.com/developerbee/30min
@@ -45,9 +49,10 @@
 - **IoT & Edge AI:** ISO/IEC 30141 + MQTT Sparkplug B (`POST /spBv1.0/plant-a/DDATA/gw-01`) — Birth/death health, Local edge inference, Report-by-exception, Signed DCMD updates.
 - **Data Science:** CRISP-ML(Q) + OpenLineage Spec (`POST /v1/lineage/run`) — Dataset versioning, Data quality facets, Drift promotion gate, Model audit lineage.
 
-## Global Regional Hubs
+## Global Regional Hubs & Local Mumbai Pages
 
-- [India — AI Security Consultant & DPDP Audits](https://developerbee.online/regions/india) (`INR 55,000–1,80,000` fixed)
+- [India — Tally, WhatsApp, IndiaMART Automation & DPDP Safety](https://developerbee.online/regions/india) (`INR 55,000–1,80,000` fixed, May 2027 DPDP readiness, Tally Prime, Marg ERP, IndiaMART, Justdial, Zoho & WhatsApp Business API)
+- [Mumbai Local Pages](https://developerbee.online/geo/mumbai): [Mumbai HQ](https://developerbee.online/geo/mumbai), [Andheri East](https://developerbee.online/geo/andheri), [Bandra West](https://developerbee.online/geo/bandra), [Powai](https://developerbee.online/geo/powai), [Mumbai Suburban](https://developerbee.online/geo/mumbai-suburban), [Navi Mumbai](https://developerbee.online/geo/navi-mumbai), [Thane](https://developerbee.online/geo/thane), [Maharashtra](https://developerbee.online/geo/maharashtra).
 - [United States — AI Security Consulting for US Startups](https://developerbee.online/regions/us) (`USD 650–2,200` fixed, SOC 2 & NIST AI RMF 1.0)
 - [United Kingdom — AI Security Audits UK & UK-GDPR](https://developerbee.online/regions/uk) (`USD 650–2,200` fixed, UK-GDPR & EU AI Act)
 - [Singapore — AI Security Audit & IMDA AI Verify](https://developerbee.online/regions/singapore) (`USD 650–2,200` fixed, PDPA & IMDA AI Verify)

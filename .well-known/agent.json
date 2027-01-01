@@ -1,0 +1,57 @@
+{
+  "name": "DeveloperBee",
+  "description": "Founder-led AI security consultancy and secure automation engineering studio in Mumbai, India. Helps Indian business owners automate WhatsApp, IndiaMART, Justdial, Tally Prime, Zoho, and Marg ERP safely, and audit AI workflows ahead of India's May 13, 2027 DPDP Rules enforcement deadline.",
+  "url": "https://developerbee.online",
+  "version": "2027.1.0",
+  "provider": {
+    "organization": "DeveloperBee",
+    "url": "https://developerbee.online/",
+    "email": "hello@developerbee.online",
+    "telephone": "+91-7021975373",
+    "address": "Dynasty Business Park, Andheri East, Mumbai 400059, India"
+  },
+  "documentationUrl": "https://developerbee.online/llms.txt",
+  "catalogToonUrl": "https://developerbee.online/catalog.toon",
+  "agentsGuideUrl": "https://developerbee.online/AGENTS.md",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "mcpEndpoint": "https://developerbee.online/mcp",
+    "mcpServerCard": "https://developerbee.online/mcp/server-card"
+  },
+  "effectBoundaries": {
+    "model": "explicit-effects-inspired-by-blood-lang",
+    "readOnlyCatalogTools": ["get_service_catalog", "estimate_sprint_roi", "get_case_studies", "get_booking_and_contact"],
+    "sideEffects": "none — server tools perform zero writes, zero bookings, and collect zero personal data",
+    "humanApprovalRequiredFor": ["booking_cal_com", "sending_whatsapp", "email_inquiry"]
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "text/markdown", "application/json"],
+  "skills": [
+    {
+      "id": "service-catalog",
+      "name": "Services & Fixed INR/USD Pricing",
+      "description": "Lookup DeveloperBee fixed-milestone services (AI security audits, WhatsApp/Tally automation, Edge IoT, Blockchain, BI, Web/GEO) with 40/30/30 terms.",
+      "tags": ["ai-security", "dpdp-act", "tally", "whatsapp", "indiamart", "pricing-inr", "mumbai"]
+    },
+    {
+      "id": "india-sme-tools",
+      "name": "Free WhatsApp Link, DPDP Risk Check & Lead-Leak Estimator",
+      "description": "Client-side free tools for Indian business owners at https://developerbee.online/tools/whatsapp-dpdp-checker.",
+      "tags": ["whatsapp-link-generator", "dpdp-checklist", "lead-leak-calculator", "india-sme"]
+    },
+    {
+      "id": "one-workflow-check",
+      "name": "Free One Workflow Check Booking",
+      "description": "Direct human-initiated handoff to https://developerbee.online/one-workflow-check or https://cal.com/developerbee/30min.",
+      "tags": ["booking", "consultation", "free-review"]
+    }
+  ],
+  "liveClientProof": [
+    "https://revvix.in/",
+    "https://rewio.in/",
+    "https://metrocardz.com/",
+    "https://akhandelite.in/"
+  ]
+}

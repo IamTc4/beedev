@@ -1,0 +1,115 @@
+/* Dedicated non-intrusive "In Plain English — For Business Owners" band
+   Appended before <!-- POLISH_CTA_START --> on service & geo pages.
+   Matches Warm Porcelain + Graphite + Pure #000000 + Ember (#f2741f). */
+.db-owner-guide {
+  max-width: 1204px;
+  margin: 40px auto 28px;
+  padding: 36px 32px;
+  background: #faf7f2;
+  border: 1px solid #e6e0d6;
+  border-top: 3px solid #f2741f;
+  border-radius: 20px;
+  color: #0b1221;
+  box-sizing: border-box;
+  text-align: left !important;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+}
+.db-owner-guide__kicker {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #fff4ea;
+  border: 1px solid rgba(242, 116, 31, 0.35);
+  color: #9a3412;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.db-owner-guide h2 {
+  margin: 0 0 8px !important;
+  font-size: clamp(1.35rem, 2.6vw, 1.9rem) !important;
+  line-height: 1.18 !important;
+  color: #0b1221 !important;
+  letter-spacing: -0.02em;
+  text-align: left !important;
+}
+.db-owner-guide__lead {
+  margin: 0 0 22px !important;
+  color: #475467 !important;
+  font-size: 0.96rem !important;
+  line-height: 1.6 !important;
+  max-width: 72ch;
+  text-align: left !important;
+}
+.db-owner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.db-owner-card {
+  background: #ffffff;
+  border: 1px solid #e6e0d6;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(11, 18, 33, 0.04);
+  text-align: left;
+}
+.db-owner-card h3 {
+  margin: 0 0 6px !important;
+  font-size: 0.98rem !important;
+  font-weight: 700 !important;
+  color: #0b1221 !important;
+  line-height: 1.3 !important;
+}
+.db-owner-card p {
+  margin: 0 !important;
+  font-size: 0.88rem !important;
+  color: #475467 !important;
+  line-height: 1.55 !important;
+}
+.db-owner-faq {
+  margin-top: 20px;
+  padding: 18px 20px;
+  background: #000000;
+  border: 1px solid #262626;
+  border-radius: 14px;
+  color: #f5f5f5;
+  text-align: left;
+}
+.db-owner-faq strong {
+  display: block;
+  color: #fdba74 !important;
+  font-size: 0.94rem;
+  margin-bottom: 6px;
+}
+.db-owner-faq p {
+  margin: 0 !important;
+  color: #e5e5e5 !important;
+  font-size: 0.9rem !important;
+  line-height: 1.6 !important;
+}
+.db-owner-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #e6e0d6;
+  align-items: center;
+}
+.db-owner-links a {
+  color: #9a3412 !important;
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-decoration: none !important;
+}
+.db-owner-links a:hover {
+  color: #0b1221 !important;
+  text-decoration: underline !important;
+}
+@media (max-width: 900px) {
+  .db-owner-grid { grid-template-columns: 1fr; }
+  .db-owner-guide { margin: 28px 16px 20px; padding: 24px 20px; }
+}
