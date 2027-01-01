@@ -115,7 +115,11 @@ main .bz-outcome-accent { background: #e0f2fe !important; color: #075985 !import
   border: 1px solid rgba(74, 222, 128, 0.45) !important;
 }
 
-/* Contact Page Fixes (form labels, inner form bg, trust badges, cyan button, cyan back-to-top) */
+/* Contact Page Fixes (clean single-card compact form, matching heading size, flush top alignment) */
+.contact-us-content {
+  align-items: start !important;
+  gap: 28px !important;
+}
 .contact-form-container,
 .contact-form-container form,
 .contact-form-container .form-group {
@@ -125,10 +129,115 @@ main .bz-outcome-accent { background: #e0f2fe !important; color: #075985 !import
 .contact-form-container {
   border: 1px solid #e6e0d6 !important;
   border-radius: 20px !important;
-  padding: 28px !important;
+  padding: 24px 26px !important;
+  box-shadow: 0 10px 28px rgba(11, 18, 33, 0.05) !important;
+  margin-top: 0 !important;
+}
+.contact-form-container #send-message-heading,
+#direct-engineering-desk {
+  font-size: 1.45rem !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  margin: 0 0 16px !important;
+  color: #0b1221 !important;
+  text-align: left !important;
+}
+.contact-form-container form,
+.contact-form-container #contactForm {
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px 14px !important;
+}
+.contact-form-container .form-group {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+}
+.contact-form-container .form-group:nth-child(5),
+.contact-form-container .form-group:nth-child(6),
+.contact-form-container button[type="submit"] {
+  grid-column: 1 / -1 !important;
 }
 .contact-form-container label,
-.contact-form-container .form-group label { color: #0b1221 !important; font-weight: 600 !important; background: transparent !important; }
+.contact-form-container .form-group label {
+  color: #0b1221 !important;
+  font-weight: 600 !important;
+  font-size: 0.84rem !important;
+  line-height: 1.25 !important;
+  margin: 0 !important;
+  background: transparent !important;
+}
+.contact-form-container input,
+.contact-form-container select,
+.contact-form-container textarea {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border: 1px solid #d5cdc0 !important;
+  border-radius: 10px !important;
+  background: #fcfaf7 !important;
+  color: #0b1221 !important;
+  font-size: 0.9rem !important;
+  padding: 9px 12px !important;
+  margin: 0 !important;
+}
+.contact-form-container input,
+.contact-form-container select {
+  height: 42px !important;
+}
+.contact-form-container textarea {
+  min-height: 104px !important;
+  max-height: 180px !important;
+  resize: vertical !important;
+}
+.contact-form-container input:focus,
+.contact-form-container select:focus,
+.contact-form-container textarea:focus {
+  outline: none !important;
+  border-color: #f2741f !important;
+  box-shadow: 0 0 0 3px rgba(242, 116, 31, 0.14) !important;
+  background: #ffffff !important;
+}
+.contact-form-container button[type="submit"] {
+  margin-top: 4px !important;
+  min-height: 46px !important;
+  padding: 11px 20px !important;
+  font-size: 0.92rem !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+  width: 100% !important;
+}
+.contact-form-container .trust-badges {
+  margin-top: 14px !important;
+  padding-top: 12px !important;
+  border-top: 1px solid #eee9df !important;
+  gap: 10px 16px !important;
+}
+@media (max-width: 640px) {
+  .contact-form-container {
+    padding: 18px 16px !important;
+    border-radius: 16px !important;
+  }
+  .contact-form-container #send-message-heading,
+  #direct-engineering-desk {
+    font-size: 1.25rem !important;
+    margin-bottom: 12px !important;
+  }
+  .contact-form-container form,
+  .contact-form-container #contactForm {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+}
 .p27-cal-box, .p27-cal-box[data-p27-dark="1"] { background: #000000 !important; border: 1px solid #262626 !important; border-top: 2px solid #f2741f !important; }
 .p27-cal-box h3, .p27-cal-box[data-p27-dark="1"] h3 { color: #ffffff !important; }
 .p27-cal-box a.p27-cal-primary, .p27-cal-box[data-p27-dark="1"] a.p27-cal-primary { background: #f2741f !important; color: #000000 !important; border: 1px solid #f2741f !important; }
