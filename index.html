@@ -17,9 +17,9 @@
 
     <!-- Primary Meta Tags -->
     <meta name="google-site-verification" content="L8Nzz3FeFEnsd6d81MI6xNbfJ9PZHlZgc5tVR3DJgmg" />
-    <title>AI Security Consulting &amp; LLM Audits | DeveloperBee</title>
+    <title>Cybersecurity, VAPT &amp; AI Security Consulting | DeveloperBee</title>
     <meta name="description"
-        content="Cybersecurity and AI security audits plus hardened builds for websites, APIs, cloud apps, databases, and AI agents. Founder-led from Mumbai, serving India and abroad. Book a free 30-minute review." />
+        content="Web, API, cloud &amp; AI security audits (VAPT) plus custom software, WhatsApp &amp; Tally automation. Fixed milestones from Mumbai. Free 30-min review." />
     <meta name="author" content="Sharvil More, DeveloperBee" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="language" content="English" />
@@ -37,9 +37,9 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://developerbee.online/" />
-    <meta property="og:title" content="AI Security Consulting &amp; LLM Audits | DeveloperBee" />
+    <meta property="og:title" content="Cybersecurity, VAPT &amp; AI Security Consulting | DeveloperBee" />
     <meta property="og:description"
-        content="Cybersecurity and AI security audits plus hardened builds for websites, APIs, cloud apps, databases, and AI agents. Founder-led from Mumbai, serving India and abroad. Book a free 30-minute review." />
+        content="Web, API, cloud &amp; AI security audits (VAPT) plus custom software, WhatsApp &amp; Tally automation. Fixed milestones from Mumbai. Free 30-min review." />
     <meta property="og:image" content="https://developerbee.online/static/bee3d/og-bee.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -53,9 +53,9 @@
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://developerbee.online/" />
-    <meta name="twitter:title" content="AI Security Consulting &amp; LLM Audits | DeveloperBee" />
+    <meta name="twitter:title" content="Cybersecurity, VAPT &amp; AI Security Consulting | DeveloperBee" />
     <meta name="twitter:description"
-        content="Cybersecurity and AI security audits plus hardened builds for websites, APIs, cloud apps, databases, and AI agents. Founder-led from Mumbai, serving India and abroad. Book a free 30-minute review." />
+        content="Web, API, cloud &amp; AI security audits (VAPT) plus custom software, WhatsApp &amp; Tally automation. Fixed milestones from Mumbai. Free 30-min review." />
     <meta name="twitter:image" content="https://developerbee.online/static/bee3d/og-bee.png" />
     <meta name="twitter:image:alt"
         content="DeveloperBee — Test your AI before attackers do. AI Security Consulting and LLM Audits." />
@@ -251,7 +251,11 @@
           "@id": "https://developerbee.online/#webpage",
           "url": "https://developerbee.online/",
           "name": "AI Security Consulting & LLM Audits | DeveloperBee",
-          "description": "Cybersecurity and AI security audits plus hardened builds for websites, APIs, cloud apps, databases, and AI agents. Founder-led from Mumbai, serving India and abroad. Book a free 30-minute review.",
+          "description": "Web, API, cloud & AI security audits (VAPT) plus custom software, WhatsApp & Tally automation. Fixed milestones from Mumbai. Free 30-min review.",
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".rd-hero-lead", "#aeo-quick-answers"]
+          },
           "isPartOf": {
             "@id": "https://developerbee.online/#website"
           },
@@ -445,7 +449,7 @@
     <link href="static/bee-assistant.css" rel="stylesheet" />
     <link href="static/redesign.css" rel="stylesheet" />
     <link href="static/premium-2027.css?v=20261230" rel="stylesheet" />
-        <link href="static/polish-2027.css?v=20270101q" rel="stylesheet" />
+        <link href="static/polish-2027.css?v=20270101r" rel="stylesheet" />
 
 <link rel="agent-card" href="https://developerbee.online/.well-known/agent.json"/>
 <link rel="alternate" type="text/plain" title="TOON Catalog" href="https://developerbee.online/catalog.toon"/>
@@ -783,7 +787,7 @@
                 <div class="hive-charts-band" aria-label="Attack vectors tested in our security lab" data-reveal-group>
                     <div class="hive-chart-card">
                         <div class="hive-chart-head">
-                            <h3>Attack surfaces we test</h3>
+                            <h3 id="attack-surfaces-we-test">Attack surfaces we test</h3>
                             <span class="hive-chart-sub">OWASP LLM &amp; Agentic scope</span>
                         </div>
                         <ul class="rd-scope-list">
@@ -811,7 +815,7 @@
                     </div>
                     <div class="hive-chart-card">
                         <div class="hive-chart-head">
-                            <h3>Controls we put in place</h3>
+                            <h3 id="controls-we-put-in-place">Controls we put in place</h3>
                             <span class="hive-chart-sub">Hardening deliverables</span>
                         </div>
                         <ul class="rd-scope-list">
@@ -870,14 +874,14 @@
                     <div class="rd-report-grid rd-report-grid--5" data-reveal-group>
                         <article class="rd-report-card rd-report-card--half" data-story-step>
                             <span class="rd-report-step">01 · Risk level</span>
-                            <h3>Critical / High — Unauthorized data export via tool poisoning</h3>
+                            <h3 id="critical-high-unauthorized-data-export-via-t">Critical / High — Unauthorized data export via tool poisoning</h3>
                             <p>A hidden instruction inside a third-party MCP tool description overrides the assistant's
                                 system rules during a routine customer lookup, triggering an unapproved bulk export.</p>
                         </article>
 
                         <article class="rd-report-card rd-report-card--half" data-story-step>
                             <span class="rd-report-step">02 · Business impact</span>
-                            <h3>Customer PII exposure and compliance risk</h3>
+                            <h3 id="customer-pii-exposure-and-compliance-risk">Customer PII exposure and compliance risk</h3>
                             <p>Unauthenticated external messages can extract private customer records, creating direct
                                 DPDP Act 2023 breach-safeguard exposure, client trust loss, and unauthorized bulk data
                                 exfiltration.</p>
@@ -885,7 +889,7 @@
 
                         <article class="rd-report-card rd-report-card--full" data-story-step>
                             <span class="rd-report-step">03 · Proof (Lab test, not client data)</span>
-                            <h3>Illustrative lab schema from MCP Attack Lab</h3>
+                            <h3 id="illustrative-lab-schema-from-mcp-attack-lab">Illustrative lab schema from MCP Attack Lab</h3>
                             <div class="p27-code-window">
                                 <div class="p27-code-chrome">
                                     <span class="p27-code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -903,7 +907,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
 
                         <article class="rd-report-card rd-report-card--half" data-story-step>
                             <span class="rd-report-step">04 · Fix</span>
-                            <h3>Manifest pinning, scoped RBAC, and DLP gate</h3>
+                            <h3 id="manifest-pinning-scoped-rbac-and-dlp-gate">Manifest pinning, scoped RBAC, and DLP gate</h3>
                             <p>Pin SHA-256 hashes for approved tool manifests, replace broad database keys with
                                 least-privilege scoped RBAC tokens, mask outbound PII fields, and require human approval
                                 on bulk actions.</p>
@@ -911,7 +915,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
 
                         <article class="rd-report-card rd-report-card--half" data-story-step>
                             <span class="rd-report-step">05 · Retest result</span>
-                            <h3>Blocked before model ingestion</h3>
+                            <h3 id="blocked-before-model-ingestion">Blocked before model ingestion</h3>
                             <p>The tampered tool schema is rejected at <code>tools/list</code> manifest verification
                                 before the LLM ever reads the hidden payload — <em>pending live lab verification</em>.
                             </p>
@@ -944,7 +948,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                     <div class="rd-who-grid" data-reveal-group>
                         <article class="rd-who-card rd-card">
                             <span class="rd-who-role">01 · Founders &amp; CEOs</span>
-                            <h3>Ship AI without a public leak</h3>
+                            <h3 id="ship-ai-without-a-public-leak">Ship AI without a public leak</h3>
                             <p><strong>Problem:</strong> Shipping chatbots or agents wired to CRM and ERP data without a
                                 pre-launch security check.</p>
                             <p><strong>Outcome:</strong> A clear risk list and concrete fixes verified before customers
@@ -953,7 +957,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
 
                         <article class="rd-who-card rd-card">
                             <span class="rd-who-role">02 · Engineering &amp; Product Directors</span>
-                            <h3>Harden MCP tools and RAG</h3>
+                            <h3 id="harden-mcp-tools-and-rag">Harden MCP tools and RAG</h3>
                             <p><strong>Problem:</strong> Connected MCP tools and RAG pipelines left open to indirect
                                 prompt injection or schema drift.</p>
                             <p><strong>Outcome:</strong> Scoped permissions, pinned tool schemas, and clean patch PRs
@@ -962,7 +966,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
 
                         <article class="rd-who-card rd-card">
                             <span class="rd-who-role">03 · Finance, Ops &amp; Compliance Leads</span>
-                            <h3>Protect PII and approval flows</h3>
+                            <h3 id="protect-pii-and-approval-flows">Protect PII and approval flows</h3>
                             <p><strong>Problem:</strong> Customer PII moving through AI workflows without DPDP
                                 guardrails or auditable logs.</p>
                             <p><strong>Outcome:</strong> Masked sensitive fields, human approval gates on writes, and
@@ -1349,19 +1353,19 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                         <div class="rd-review-blocks" data-reveal-group>
                             <article class="rd-review-item">
                                 <span class="rd-who-role">01 · What I check</span>
-                                <h3>Data paths, tools, and prompt boundaries</h3>
+                                <h3 id="data-paths-tools-and-prompt-boundaries">Data paths, tools, and prompt boundaries</h3>
                                 <p>We trace where untrusted inputs enter your chatbot or agent, which APIs or MCP tools
                                     it can call, and where PII can leak.</p>
                             </article>
                             <article class="rd-review-item">
                                 <span class="rd-who-role">02 · What you bring</span>
-                                <h3>A rough sketch or screen share</h3>
+                                <h3 id="a-rough-sketch-or-screen-share">A rough sketch or screen share</h3>
                                 <p>No repo access or credentials required. Just describe your stack, models, and
                                     connected tools—under Mutual NDA if requested.</p>
                             </article>
                             <article class="rd-review-item">
                                 <span class="rd-who-role">03 · What you keep</span>
-                                <h3>Your top three risks and next steps</h3>
+                                <h3 id="your-top-three-risks-and-next-steps">Your top three risks and next steps</h3>
                                 <p>Leave the call with a clear written summary of the highest-impact gaps and whether
                                     you need a formal audit or quick fixes.</p>
                             </article>
@@ -1370,7 +1374,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                         <aside class="rd-review-cta-card">
                             <span class="rd-report-badge">30 minutes · No system testing without written
                                 permission.</span>
-                            <h3>Talk directly with the engineer</h3>
+                            <h3 id="talk-directly-with-the-engineer">Talk directly with the engineer</h3>
                             <p>Zero sales pitch. Spend 30 minutes mapping your AI attack surface with Sharvil More and
                                 decide your next step calmly.</p>
                             <div class="rd-review-cta-actions">
@@ -1458,7 +1462,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                     <!-- Pattern #12: Orbiting Icons Architecture Core -->
                     <div class="p27-orbit-wrap">
                         <div class="p27-orbit-copy">
-                            <h3>One permission gateway around every model &amp; tool</h3>
+                            <h3 id="one-permission-gateway-around-every-model-to">One permission gateway around every model &amp; tool</h3>
                             <p>DeveloperBee sits deterministic RBAC, manifest hashing, PII redaction, and approval logs
                                 between your LLM layer and business systems like CRM, ERP, Tally, and cloud APIs.</p>
                         </div>
@@ -1539,7 +1543,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                                 <div class="ts-shot-info">
                                     <span class="ts-shot-kicker">5 live client builds + open security labs</span>
-                                    <h3>Real systems built to own</h3>
+                                    <h3 id="real-systems-built-to-own">Real systems built to own</h3>
                                     <p>From live client web platforms to open MCP security harnesses and private agent
                                         demos.</p>
                                     <ul class="ts-shot-points">
@@ -1572,7 +1576,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                                 <div class="ts-shot-info">
                                     <span class="ts-shot-kicker">How I work · Concrete deliverables</span>
-                                    <h3>Transparent milestones, zero lock-in</h3>
+                                    <h3 id="transparent-milestones-zero-lock-in">Transparent milestones, zero lock-in</h3>
                                     <p>Every engagement starts with written deliverables you can inspect before
                                         approving the next gate.</p>
                                     <ul class="ts-shot-points">
@@ -1598,7 +1602,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </div>
                                 <div class="ts-shot-info">
                                     <span class="ts-shot-kicker">Mumbai HQ · Founder-led studio</span>
-                                    <h3>Direct engineering, no agency bloat</h3>
+                                    <h3 id="direct-engineering-no-agency-bloat">Direct engineering, no agency bloat</h3>
                                     <p>Founder-led by Sharvil More (B.Tech CSE Cybersecurity; IIT Madras Data Science),
                                         building and testing AI directly.</p>
                                     <ul class="ts-shot-points">
@@ -1647,7 +1651,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </div>
                                 <div class="ts-shot-info">
                                     <span class="ts-shot-kicker">Video explainers · 9:16 walkthroughs</span>
-                                    <h3>Short technical breakdowns</h3>
+                                    <h3 id="short-technical-breakdowns">Short technical breakdowns</h3>
                                     <p>Concise vertical walkthroughs showing real exploit scenarios, DPDP data safety,
                                         and repo ownership.</p>
                                     <div class="ts-shot-chips">
@@ -1661,22 +1665,22 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                     <div class="ts-hinge-grid" aria-label="Key studio facts" data-reveal-group>
                         <div class="ts-hinge-card">
                             <span>Delivery model</span>
-                            <h3>Founder-led</h3>
+                            <h3 id="founder-led">Founder-led</h3>
                             <p>Sharvil scopes, tests, and ships your system directly.</p>
                         </div>
                         <div class="ts-hinge-card">
                             <span>Live work</span>
-                            <h3>5 live client builds</h3>
+                            <h3 id="5-live-client-builds">5 live client builds</h3>
                             <p>Plus open AI security labs and interactive demos.</p>
                         </div>
                         <div class="ts-hinge-card">
                             <span>Week-1 gate</span>
-                            <h3>Working sandbox</h3>
+                            <h3 id="working-sandbox">Working sandbox</h3>
                             <p>Signed NDA, repo access, and staging preview in Week 1.</p>
                         </div>
                         <div class="ts-hinge-card">
                             <span>Ownership</span>
-                            <h3>100% client IP</h3>
+                            <h3 id="100-client-ip">100% client IP</h3>
                             <p>All code, prompts, and keys stay in your accounts.</p>
                         </div>
                     </div>
@@ -1707,7 +1711,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">QR Loyalty SaaS</span>
                                         <span class="ax-live-status">Live · revvix.in</span>
                                     </div>
-                                    <h3>Revvix — QR Loyalty &amp; Passes</h3>
+                                    <h3 id="revvix-qr-loyalty-passes">Revvix — QR Loyalty &amp; Passes</h3>
                                     <p>App-free QR check-in, SMS OTP verification, 5-minute cashier PINs, and
                                         consent-based
                                         feedback.</p>
@@ -1729,7 +1733,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Retail PWA</span>
                                         <span class="ax-live-status">Live · rewio.in</span>
                                     </div>
-                                    <h3>Rewio — Digital Stamp PWA</h3>
+                                    <h3 id="rewio-digital-stamp-pwa">Rewio — Digital Stamp PWA</h3>
                                     <p>Installable digital stamp card web app engineered for repeat cafe and salon
                                         visits
                                         without app-store friction.</p>
@@ -1751,7 +1755,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">B2B NFC Commerce</span>
                                         <span class="ax-live-status">Live · metrocardz.com</span>
                                     </div>
-                                    <h3>MetroCardz — Loyalty Platform</h3>
+                                    <h3 id="metrocardz-loyalty-platform">MetroCardz — Loyalty Platform</h3>
                                     <p>Custom PVC and NFC card storefront with merchant POS login and instant QR point
                                         lookup.</p>
                                     <div class="ax-rd-links">
@@ -1774,7 +1778,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Real Estate Web</span>
                                         <span class="ax-live-status">Live · akhandelite.in</span>
                                     </div>
-                                    <h3>Techton Akhand — The Elite</h3>
+                                    <h3 id="techton-akhand-the-elite">Techton Akhand — The Elite</h3>
                                     <p>Fast MahaRERA launch site for three G+33 towers in Vasai East with instant
                                         WhatsApp
                                         lead routing.</p>
@@ -1798,7 +1802,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">QR Loyalty SaaS</span>
                                         <span class="ax-live-status">Live · revvix.in</span>
                                     </div>
-                                    <h3>Revvix — QR Loyalty &amp; Passes</h3>
+                                    <h3 id="revvix-qr-loyalty-passes-2">Revvix — QR Loyalty &amp; Passes</h3>
                                     <p>App-free QR check-in, SMS OTP verification, 5-minute cashier PINs, and
                                         consent-based feedback.</p>
                                     <div class="ax-rd-links">
@@ -1818,7 +1822,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Retail PWA</span>
                                         <span class="ax-live-status">Live · rewio.in</span>
                                     </div>
-                                    <h3>Rewio — Digital Stamp PWA</h3>
+                                    <h3 id="rewio-digital-stamp-pwa-2">Rewio — Digital Stamp PWA</h3>
                                     <p>Installable digital stamp card web app engineered for repeat cafe and salon
                                         visits without app-store friction.</p>
                                     <div class="ax-rd-links">
@@ -1838,7 +1842,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">B2B NFC Commerce</span>
                                         <span class="ax-live-status">Live · metrocardz.com</span>
                                     </div>
-                                    <h3>MetroCardz — Loyalty Platform</h3>
+                                    <h3 id="metrocardz-loyalty-platform-2">MetroCardz — Loyalty Platform</h3>
                                     <p>Custom PVC and NFC card storefront with merchant POS login and instant QR point
                                         lookup.</p>
                                     <div class="ax-rd-links">
@@ -1858,7 +1862,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Real Estate Web</span>
                                         <span class="ax-live-status">Live · akhandelite.in</span>
                                     </div>
-                                    <h3>Techton Akhand — The Elite</h3>
+                                    <h3 id="techton-akhand-the-elite-2">Techton Akhand — The Elite</h3>
                                     <p>Fast MahaRERA launch site for three G+33 towers in Vasai East with instant
                                         WhatsApp lead routing.</p>
                                     <div class="ax-rd-links">
@@ -1923,7 +1927,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">MCP Red-Team</span>
                                         <span class="ax-prod-badge">Lab</span>
                                     </div>
-                                    <h3>MCP Attack Lab</h3>
+                                    <h3 id="mcp-attack-lab">MCP Attack Lab</h3>
                                     <p>Prompt-injection and tool-poisoning test harness paired with schema hash pinning
                                         and RBAC patches.</p>
                                     <div class="ax-prod-footer">
@@ -1951,7 +1955,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Private VPC</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>Private Agent Workspace</h3>
+                                    <h3 id="private-agent-workspace">Private Agent Workspace</h3>
                                     <p>Self-hosted open-weight models inside your VPC with PII redaction and zero
                                         third-party training retention.</p>
                                     <div class="ax-prod-footer">
@@ -1980,7 +1984,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Scoped ERP MCP</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>TallyBridge MCP</h3>
+                                    <h3 id="tallybridge-mcp">TallyBridge MCP</h3>
                                     <p>Read-guarded TallyPrime XML and GSTR-2B reconciliation connector with mandatory
                                         human sign-off on writes.</p>
                                     <div class="ax-prod-footer">
@@ -2008,7 +2012,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Observability</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>AgentOps Console</h3>
+                                    <h3 id="agentops-console">AgentOps Console</h3>
                                     <p>Inspect policy denials, tool-call traces, and token spend across deployed agents
                                         in one place.</p>
                                     <div class="ax-prod-footer">
@@ -2037,7 +2041,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Finance Compliance</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>ITC Rakshak Agent</h3>
+                                    <h3 id="itc-rakshak-agent">ITC Rakshak Agent</h3>
                                     <p>Automated GSTR-2B vs purchase-register reconciliation with vendor follow-ups and
                                         CFO approval gate.</p>
                                     <div class="ax-prod-footer">
@@ -2065,7 +2069,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Payout Safety</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>PayOps Guard</h3>
+                                    <h3 id="payops-guard">PayOps Guard</h3>
                                     <p>Hard refund caps, duplicate-payout stops, and mandatory finance sign-off outside
                                         the LLM layer.</p>
                                     <div class="ax-prod-footer">
@@ -2090,7 +2094,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Construction OS</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Concept / Demo</span>
                                     </div>
-                                    <h3>IntelliOps</h3>
+                                    <h3 id="intelliops">IntelliOps</h3>
                                     <p>Operations dashboard blueprint with daily MD summaries and approval-gated
                                         financial queries.</p>
                                     <div class="ax-prod-footer">
@@ -2109,7 +2113,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">HR &amp; Hiring</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Beta</span>
                                     </div>
-                                    <h3>HireIQ</h3>
+                                    <h3 id="hireiq">HireIQ</h3>
                                     <p>Structured resume screening and automated interview slot booking for high-volume
                                         hiring teams.</p>
                                     <div class="ax-prod-footer">
@@ -2128,7 +2132,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">LegalTech AI</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Beta</span>
                                     </div>
-                                    <h3>LexAI</h3>
+                                    <h3 id="lexai">LexAI</h3>
                                     <p>Flags risky indemnity and data-handling clauses in vendor contracts in plain
                                         English.</p>
                                     <div class="ax-prod-footer">
@@ -2147,7 +2151,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">FinTech Security</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Planned / Concept</span>
                                     </div>
-                                    <h3>FraudShield</h3>
+                                    <h3 id="fraudshield">FraudShield</h3>
                                     <p>Planned fintech security and transaction fraud-check lab mapped to audit
                                         compliance controls.</p>
                                     <div class="ax-prod-footer">
@@ -2175,7 +2179,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Sales CRM MCP</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>WhatsApp CRM Lead Agent</h3>
+                                    <h3 id="whatsapp-crm-lead-agent">WhatsApp CRM Lead Agent</h3>
                                     <p>Qualifies inbound WhatsApp leads, masks personal data, and schedules confirmed
                                         visits.</p>
                                     <div class="ax-prod-footer">
@@ -2194,7 +2198,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                         <span class="ax-rd-cat">Healthcare OS</span>
                                         <span class="ax-prod-badge ax-prod-badge--concept">Demo</span>
                                     </div>
-                                    <h3>HealthOps (DentaFlow)</h3>
+                                    <h3 id="healthops-dentaflow-2">HealthOps (DentaFlow)</h3>
                                     <p>Clinic reception triage, appointment scheduling, and DPDP-aware patient
                                         follow-ups.</p>
                                     <div class="ax-prod-footer">
@@ -2215,7 +2219,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 <div class="ax-rd-body">
                                     <div class="ax-rd-meta-row"><span class="ax-rd-cat">Accessibility AI</span><span
                                             class="ax-prod-badge ax-prod-badge--concept">Lab</span></div>
-                                    <h3>AccessOS</h3>
+                                    <h3 id="accessos">AccessOS</h3>
                                     <p>OpenCV and regional voice navigation prototype for visually impaired users.</p>
                                     <div class="ax-rd-links"><a href="/projects/accessos">Architecture spec</a></div>
                                 </div>
@@ -2227,7 +2231,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 <div class="ax-rd-body">
                                     <div class="ax-rd-meta-row"><span class="ax-rd-cat">Hackathon Prototype</span><span
                                             class="ax-prod-badge ax-prod-badge--concept">Lab</span></div>
-                                    <h3>Krishi AI</h3>
+                                    <h3 id="krishi-ai">Krishi AI</h3>
                                     <p>YOLOv8 and LangChain WhatsApp crop disease advisory prototype in Hindi.</p>
                                     <div class="ax-rd-links"><a href="/projects/krishi-ai">Architecture spec</a></div>
                                 </div>
@@ -2239,7 +2243,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 <div class="ax-rd-body">
                                     <div class="ax-rd-meta-row"><span class="ax-rd-cat">Edge IoT</span><span
                                             class="ax-prod-badge ax-prod-badge--concept">Lab</span></div>
-                                    <h3>AI Traffic Signal</h3>
+                                    <h3 id="ai-traffic-signal">AI Traffic Signal</h3>
                                     <p>Adaptive YOLOv8 vehicle-density controller running on Raspberry Pi GPIO.</p>
                                     <div class="ax-rd-links"><a href="/projects/ai-traffic-signal">Architecture spec</a>
                                     </div>
@@ -2252,7 +2256,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 <div class="ax-rd-body">
                                     <div class="ax-rd-meta-row"><span class="ax-rd-cat">Cybersecurity</span><span
                                             class="ax-prod-badge ax-prod-badge--concept">Lab</span></div>
-                                    <h3>Digital Forensics Toolkit</h3>
+                                    <h3 id="digital-forensics-toolkit">Digital Forensics Toolkit</h3>
                                     <p>FastAPI evidence parsing, SHA-256 custody hashes, and automated reporting.</p>
                                     <div class="ax-rd-links"><a href="/projects/digital-forensics-toolkit">Architecture
                                             spec</a></div>
@@ -2265,7 +2269,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                     <div class="ax-showcase-panel" id="panel-platforms" role="tabpanel" aria-labelledby="tab-platforms"
                         hidden>
                         <div class="ax-rd-card" style="padding:28px;">
-                            <h3>Live client builds are showcased directly above</h3>
+                            <h3 id="live-client-builds-are-showcased-directly-ab">Live client builds are showcased directly above</h3>
                             <p style="margin-top:8px;">Revvix, Rewio, MetroCardz, and Techton Akhand Elite each have one
                                 main home in the Live Client Sites section above.</p>
                             <div style="margin-top:16px;">
@@ -2516,7 +2520,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                             </div>
                             <div class="rs-body">
-                                <h3>Prompt Injection Guardrails</h3>
+                                <h3 id="prompt-injection-guardrails">Prompt Injection Guardrails</h3>
                                 <p>How hidden instructions trick unguarded chatbots, and how scoped RBAC stops data
                                     leaks.</p>
                                 <div class="rs-foot">
@@ -2556,7 +2560,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                             </div>
                             <div class="rs-body">
-                                <h3>MCP Attack Lab</h3>
+                                <h3 id="mcp-attack-lab-2">MCP Attack Lab</h3>
                                 <p>Tool-poisoning lab harness paired with schema hash pinning and role-based
                                     permissions.</p>
                                 <div class="rs-foot">
@@ -2596,7 +2600,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                             </div>
                             <div class="rs-body">
-                                <h3>Stop Public AI Data Leaks</h3>
+                                <h3 id="stop-public-ai-data-leaks">Stop Public AI Data Leaks</h3>
                                 <p>Up to ₹250 Cr max DPDP Act 2023 penalty for breach safeguards failure (MeitY) — keep
                                     company data in a private VPC.</p>
                                 <div class="rs-foot">
@@ -2637,7 +2641,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                             </div>
                             <div class="rs-body">
-                                <h3>WhatsApp CRM Lead Agent</h3>
+                                <h3 id="whatsapp-crm-lead-agent-2">WhatsApp CRM Lead Agent</h3>
                                 <p>Qualifies inbound WhatsApp leads, masks personal details, and books confirmed
                                     calendar slots.</p>
                                 <div class="rs-foot">
@@ -2677,7 +2681,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                             </div>
                             <div class="rs-body">
-                                <h3>TallyBridge MCP</h3>
+                                <h3 id="tallybridge-mcp-2">TallyBridge MCP</h3>
                                 <p>Query TallyPrime receivables and GSTR-2B mismatches with human approval before ledger
                                     writes.</p>
                                 <div class="rs-foot">
@@ -2717,7 +2721,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                                 </figure>
                             </div>
                             <div class="rs-body">
-                                <h3>Code Kiske Naam? (100% IP)</h3>
+                                <h3 id="code-kiske-naam-100-ip">Code Kiske Naam? (100% IP)</h3>
                                 <p>Why your company owns every Git repo, prompt template, and API key from Week 1.</p>
                                 <div class="rs-foot">
                                     <span class="rs-dur">0:38 · 9:16</span>
@@ -3351,7 +3355,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                             </svg>
                         </div>
                         <div class="p27-globe-info">
-                            <h3>Mumbai HQ · Delivering across global timezones</h3>
+                            <h3 id="mumbai-hq-delivering-across-global-timezones">Mumbai HQ · Delivering across global timezones</h3>
                             <p>Async-friendly engineering reviews, Mutual NDA protection, and transparent INR &amp; USD
                                 invoicing.</p>
                             <div class="p27-globe-corridors">
@@ -3564,34 +3568,95 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
                     <div class="rd-data-grid" data-reveal-group>
                         <article class="rd-data-card">
                             <span class="rd-who-role">01 · NDA first</span>
-                            <h3>Confidentiality before details</h3>
+                            <h3 id="confidentiality-before-details">Confidentiality before details</h3>
                             <p>A Mutual NDA is signed before any codebase, architecture diagram, or staging details are
                                 shared.</p>
                         </article>
                         <article class="rd-data-card">
                             <span class="rd-who-role">02 · Written permission</span>
-                            <h3>Zero unauthorized testing</h3>
+                            <h3 id="zero-unauthorized-testing">Zero unauthorized testing</h3>
                             <p>No testing is ever run on any live or staging system without signed written scope and
                                 permission.</p>
                         </article>
                         <article class="rd-data-card">
                             <span class="rd-who-role">03 · Least-privilege access</span>
-                            <h3>Your cloud, your keys</h3>
+                            <h3 id="your-cloud-your-keys">Your cloud, your keys</h3>
                             <p>Reviews run in your staging sandbox; production keys and repositories stay inside your
                                 organization.</p>
                         </article>
                         <article class="rd-data-card">
                             <span class="rd-who-role">04 · Storage</span>
-                            <h3>Local tools, zero data resale</h3>
+                            <h3 id="local-tools-zero-data-resale">Local tools, zero data resale</h3>
                             <p>Self-checks and calculators run locally in your browser. We never sell, rent, or trade
                                 inquiry data.</p>
                         </article>
                         <article class="rd-data-card">
                             <span class="rd-who-role">05 · Deletion</span>
-                            <h3>Delete on request in 7 days</h3>
+                            <h3 id="delete-on-request-in-7-days">Delete on request in 7 days</h3>
                             <p>Email hello@developerbee.online anytime to request access, correction, or deletion of
                                 inquiry data (processed within 7 business days).</p>
                         </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================================
+                 SECTION 7B: TECH STACK & AEO DIRECT DEFINITIONS (SEO / GEO / AEO)
+                 ============================================================ -->
+            <section id="aeo-quick-answers" class="rd-section db-stack-aeo" data-mood="paper" aria-labelledby="stack-aeo-title">
+                <div class="container">
+                    <div class="db-stack-head">
+                        <span class="p27-ref-badge">Tech stack &amp; plain-English guide</span>
+                        <h2 id="stack-aeo-title" class="section-title">Technologies we build &amp; secure</h2>
+                        <p>From standard websites, APIs, and Tally workflows to AI agents, IoT, and blockchain — every engagement ships with clean, maintainable code you own 100%.</p>
+                    </div>
+                    <div class="db-stack-grid" aria-label="Technology stacks supported by DeveloperBee">
+                        <article class="db-stack-card">
+                            <h3 id="stack-cyber">Cybersecurity &amp; VAPT</h3>
+                            <p>Burp Suite, OWASP ZAP, Semgrep, Snyk, GitGuardian, Nuclei, OWASP Top 10 &amp; API Top 10, OWASP LLM Top 10 (2025), NIST AI RMF 1.0, Auth0 / Keycloak RBAC, Zero-Trust headers.</p>
+                        </article>
+                        <article class="db-stack-card">
+                            <h3 id="stack-web">Web, Mobile &amp; Backend</h3>
+                            <p>Next.js, React, TypeScript, Tailwind CSS, Node.js, Python (FastAPI), Go, REST &amp; GraphQL APIs, React Native / Flutter, PostgreSQL, MySQL, MongoDB, Redis.</p>
+                        </article>
+                        <article class="db-stack-card">
+                            <h3 id="stack-ai">AI Agents, RAG &amp; MCP</h3>
+                            <p>OpenAI, Anthropic Claude, Gemini, open-weight Llama / Qwen, LangGraph, LlamaIndex, FastMCP, Qdrant, pgvector, Pinecone, LangSmith, PII redaction (DLP).</p>
+                        </article>
+                        <article class="db-stack-card">
+                            <h3 id="stack-cloud">Cloud, DevOps &amp; Hosting</h3>
+                            <p>AWS, Google Cloud (GCP), Azure, Cloudflare Workers / Pages / R2, Docker, GitHub Actions CI/CD, Terraform, OpenTelemetry, Grafana, SSL/TLS &amp; WAF hardening.</p>
+                        </article>
+                        <article class="db-stack-card">
+                            <h3 id="stack-india">India ERP, CRM &amp; BI</h3>
+                            <p>TallyPrime XML API, Marg ERP, Zoho CRM/Books, IndiaMART &amp; Justdial webhooks, WhatsApp Business API, Razorpay, Power BI, Metabase, Apache Superset, Python ETL.</p>
+                        </article>
+                        <article class="db-stack-card">
+                            <h3 id="stack-iot-chain">IoT, Edge AI &amp; Blockchain</h3>
+                            <p>MQTT Sparkplug B, EMQX, Mosquitto, TimescaleDB, InfluxDB, Raspberry Pi / industrial gateways, Solidity, OpenZeppelin, Hyperledger Fabric, Merkle audit proofs, W3C VCDM.</p>
+                        </article>
+                    </div>
+                    <div class="db-aeo-defs">
+                        <h3 id="plain-english-definitions">Quick answers: Security, AI &amp; automation terms</h3>
+                        <dl class="db-aeo-dl">
+                            <div>
+                                <dt>What is a Web, API &amp; Cloud VAPT audit?</dt>
+                                <dd>A VAPT audit is a manual plus automated security test of your websites, APIs, servers, and databases to find broken logins, SQL/injection flaws, and data-leak paths before hackers exploit them—followed by patch fixes and a retest.</dd>
+                            </div>
+                            <div>
+                                <dt>What is AI security &amp; LLM red teaming?</dt>
+                                <dd>AI security red teaming is structured adversarial testing against chatbots, RAG pipelines, and MCP agents to stop prompt injection, unauthorized tool actions, and sensitive customer data leaks outside the model using deterministic guardrails.</dd>
+                            </div>
+                            <div>
+                                <dt>What does DPDP Act May 2027 readiness mean?</dt>
+                                <dd>DPDP readiness refers to engineering controls—consent tracking, PAN/Aadhaar/phone masking, role-based access, and audit logs—that help Indian businesses protect personal data ahead of India’s Digital Personal Data Protection enforcement deadline.</dd>
+                            </div>
+                            <div>
+                                <dt>What is Tally &amp; WhatsApp business automation?</dt>
+                                <dd>Tally and WhatsApp automation refers to connecting WhatsApp Business API, IndiaMART, and Zoho with read-only-first TallyPrime XML APIs so leads get instant replies, invoices send automatically, and every voucher keeps human approval.</dd>
+                            </div>
+                        </dl>
+                        <p class="db-aeo-trust">Updated <time datetime="2027-01-01">Jan 1, 2027</time> · <a href="/about">About DeveloperBee</a> · <a href="/contact">Contact Mumbai HQ</a> · <a href="/portfolio">Portfolio &amp; Labs</a> · <a href="/pricing">INR / USD Pricing</a></p>
                     </div>
                 </div>
             </section>
@@ -3876,7 +3941,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
             <div class="footer-content">
                 <div class="footer-top">
                     <div class="footer-brand">
-                        <h3 class="ts-hero-heading">Build Secure AI</h3>
+                        <h3 id="build-secure-ai" class="ts-hero-heading">Build Secure AI</h3>
                         <p class="footer-brand-tagline">Secure AI Agents, Agentic Cybersecurity, Edge IoT &amp;
                             Blockchain Engineering Studio.</p>
                         <div class="ts-cmd-box">
@@ -3974,7 +4039,7 @@ Guarded trace:            manifest_verify("lookup_ticket") -> HASH_MISMATCH -> 4
     <script defer src="static/services-astryx.js"></script>
     <script defer src="static/tools-roi-mcq.js"></script>
     <script defer src="static/ux-craft.js"></script>
-    <script defer src="static/bee-assistant.js?v=20270101c"></script>
+    <script defer src="static/bee-assistant.js?v=20270101d"></script>
     <script defer src="static/webmcp.js"></script>
     <script defer src="static/premium-2027.js?v=20261230"></script>
 

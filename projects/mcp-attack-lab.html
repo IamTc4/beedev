@@ -87,6 +87,12 @@
       "name": "MCP Attack Lab",
       "applicationCategory": "SecurityApplication",
       "operatingSystem": "Linux, macOS, Docker",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free interactive lab sandbox preview; private red-team audits start at INR 55,000 / USD 650."
+      },
       "url": "https://developerbee.online/projects/mcp-attack-lab",
       "screenshot": "https://developerbee.online/assets/screens/mcp-attack-lab-ui.jpg",
       "description": "Model Context Protocol penetration testing and prompt injection defense workbench pairing a deliberately vulnerable MCP server with SHA-256 manifest pinning, per-session OAuth scopes, and outbound PAN/Aadhaar DLP masking.",
@@ -884,6 +890,22 @@
   </div>
 </section>
 <!-- POLISH_CTA_END -->
+<section id="mcp-lab-deep-guide" style="max-width:960px;margin:28px auto;padding:24px;border:1px solid #262626;border-radius:16px;background:#0a0a0a;color:#f5f5f5;">
+  <nav aria-label="Breadcrumb" style="font-size:0.84rem;margin-bottom:14px;color:#cbd5e1;">
+    <a href="/" style="color:#fdba74;">Home</a> &rsaquo; <a href="/portfolio" style="color:#fdba74;">Portfolio</a> &rsaquo; <span>MCP Attack Lab</span>
+  </nav>
+  <h2 id="mcp-lab-overview" style="margin:0 0 10px;font-size:1.35rem;color:#ffffff;">What is MCP Attack Lab &amp; Why Security Teams Use It?</h2>
+  <p style="margin:0 0 14px;color:#d4d4d8;line-height:1.6;">MCP Attack Lab is a controlled red-team workbench built by DeveloperBee to reproduce indirect prompt injection, tool poisoning, schema rug pulls, and confused-deputy OAuth exploits against Model Context Protocol (MCP) servers before they reach customer data or production APIs.</p>
+  <h3 id="mcp-lab-controls" style="margin:14px 0 8px;font-size:1.05rem;color:#fdba74;">Key Hardening Controls Tested Inside the Lab</h3>
+  <dl style="display:grid;gap:10px;margin:0 0 16px;">
+    <div><dt style="font-weight:700;color:#ffffff;">SHA-256 Tool-Manifest Pinning</dt><dd style="margin:3px 0 0;color:#d4d4d8;line-height:1.55;">Manifest pinning is a startup hash verification step that blocks silent third-party tool description edits designed to hijack agent behavior.</dd></div>
+    <div><dt style="font-weight:700;color:#ffffff;">Scoped OAuth &amp; RBAC Tokens</dt><dd style="margin:3px 0 0;color:#d4d4d8;line-height:1.55;">Scoped RBAC tokens restrict every agent tool call to least-privilege read or human-approved write permissions—eliminating bulk database export risk.</dd></div>
+    <div><dt style="font-weight:700;color:#ffffff;">Outbound DPDP PII Redaction (DLP)</dt><dd style="margin:3px 0 0;color:#d4d4d8;line-height:1.55;">DLP redaction masks PAN, Aadhaar, phone numbers, email addresses, and bearer secrets outside the LLM prompt boundary before data leaves your cloud.</dd></div>
+  </dl>
+  <h3 id="mcp-lab-stack" style="margin:14px 0 8px;font-size:1.05rem;color:#fdba74;">Tech Stack &amp; Standards Covered</h3>
+  <p style="margin:0 0 12px;color:#d4d4d8;line-height:1.6;">Python, TypeScript, Node.js, FastMCP, Docker, PostgreSQL, Redis, Burp Suite, OWASP ZAP, Semgrep, and Snyk — mapped to OWASP LLM Top 10 (2025), OWASP API Top 10, NIST AI RMF 1.0, and India’s DPDP Act May 2027 readiness.</p>
+  <p style="margin:0;font-size:0.88rem;color:#a1a1aa;">Lab maintained by <a href="/sharvil" style="color:#fdba74;">Sharvil More</a> · Updated <time datetime="2027-01-01">Jan 1, 2027</time> · <a href="/about" style="color:#fdba74;">About Studio</a> · <a href="/contact" style="color:#fdba74;">Request Private Audit</a></p>
+</section>
 </main>
 
   <footer class="main-footer ts-footer">

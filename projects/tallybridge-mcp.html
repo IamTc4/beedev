@@ -266,7 +266,7 @@
 
 <link rel="icon" type="image/webp" href="../static/Design.webp"/>
 </head>
-<body class="bz-body">
+<body class="bz-body"><a class="skip-link" href="#main-content" style="position:absolute;left:-9999px;top:0;">Skip to main content</a>
   <header class="island-header nx-header" id="mainHeader">
         <a href="/" class="nx-brand" aria-label="DeveloperBee Home">
             <img alt="DeveloperBee Logo" loading="eager" fetchpriority="high" src="../static/Design.webp" width="38" height="38" />
@@ -743,6 +743,26 @@
   </div>
 </section>
 <!-- POLISH_CTA_END -->
+<section id="tallybridge-deep-guide" style="max-width:960px;margin:28px auto;padding:24px;border:1px solid #262626;border-radius:16px;background:#0a0a0a;color:#f5f5f5;">
+  <nav aria-label="Breadcrumb" style="font-size:0.84rem;margin-bottom:14px;color:#cbd5e1;">
+    <a href="/" style="color:#fdba74;">Home</a> &rsaquo; <a href="/portfolio" style="color:#fdba74;">Portfolio</a> &rsaquo; <span>TallyBridge MCP</span>
+  </nav>
+  <h2 id="tallybridge-overview" style="margin:0 0 10px;font-size:1.35rem;color:#ffffff;">What is TallyBridge MCP &amp; Who Uses It?</h2>
+  <p style="margin:0 0 14px;color:#d4d4d8;line-height:1.6;">TallyBridge MCP is a read-only-first TallyPrime XML API gateway built for Indian Chartered Accountants, distributors, and SMB finance teams. It connects TallyPrime on local port 9000 to AI dashboards, WhatsApp alerts, and GSTR-3B checks without exposing raw accounting credentials or allowing unapproved voucher posts.</p>
+  <h3 id="tallybridge-compare" style="margin:14px 0 8px;font-size:1.05rem;color:#fdba74;">TallyBridge MCP vs. Unguarded Scripts</h3>
+  <table style="width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:0.88rem;color:#e5e5e5;">
+    <thead><tr style="border-bottom:1px solid #3f3f46;text-align:left;"><th style="padding:8px;">Check</th><th style="padding:8px;">Unguarded Script</th><th style="padding:8px;">TallyBridge MCP</th></tr></thead>
+    <tbody>
+      <tr style="border-bottom:1px solid #27272a;"><td style="padding:8px;">Default access</td><td style="padding:8px;">Full read + write</td><td style="padding:8px;">Read-only XML ledger inspection</td></tr>
+      <tr style="border-bottom:1px solid #27272a;"><td style="padding:8px;">Voucher creation</td><td style="padding:8px;">Silent auto-import</td><td style="padding:8px;">Mandatory human approval queue</td></tr>
+      <tr style="border-bottom:1px solid #27272a;"><td style="padding:8px;">Closed GST periods</td><td style="padding:8px;">No lock check</td><td style="padding:8px;">Enforced period-lock guardrail</td></tr>
+      <tr><td style="padding:8px;">Audit trail</td><td style="padding:8px;">Missing or console only</td><td style="padding:8px;">Signed JSONL hash logs</td></tr>
+    </tbody>
+  </table>
+  <h3 id="tallybridge-stack" style="margin:14px 0 8px;font-size:1.05rem;color:#fdba74;">Tech Stack &amp; Compliance Alignment</h3>
+  <p style="margin:0 0 12px;color:#d4d4d8;line-height:1.6;">TallyPrime XML HTTP API (port 9000), Python, TypeScript, Node.js, FastMCP, PostgreSQL, SQLite JSONL logs, WhatsApp Business API, Zoho/Excel ETL, and DPDP Act May 2027 PII masking controls.</p>
+  <p style="margin:0;font-size:0.88rem;color:#a1a1aa;">Built by <a href="/sharvil" style="color:#fdba74;">Sharvil More</a> · Updated <time datetime="2027-01-01">Jan 1, 2027</time> · <a href="/about" style="color:#fdba74;">About Studio</a> · <a href="/contact" style="color:#fdba74;">Request Tally Demo</a></p>
+</section>
 </main>
 
   <footer class="main-footer ts-footer">

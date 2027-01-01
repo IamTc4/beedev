@@ -271,11 +271,11 @@
           return `<button type="button" class="${cls}" data-chip="${escapeHtml(label)}">${escapeHtml(label)}</button>`;
         }).join('')}
       </div>
-      <form class="bee-input-row" id="beeForm">
+      <form class="bee-input-row" id="beeForm" toolname="ask_developerbee" tooldescription="Ask the DeveloperBee assistant about cybersecurity, VAPT, web and app development, AI automation, Tally/WhatsApp integration, pricing, or booking a free 30-minute review.">
         <button type="button" class="bee-mic-btn" id="beeMicBtn" aria-label="Speak your question" aria-pressed="false" title="Voice input">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
         </button>
-        <input type="text" id="beeInput" maxlength="300" autocomplete="off" placeholder="English, Hindi or Hinglish..." aria-label="Ask Bee a question" />
+        <input type="text" id="beeInput" name="query" maxlength="300" autocomplete="off" placeholder="English, Hindi or Hinglish..." aria-label="Ask Bee a question" toolparamdescription="User question in English, Hindi, or Hinglish about services, security, pricing, or booking." />
         <button type="submit" class="bee-btn" id="beeSendBtn">Ask</button>
       </form>
     `;
