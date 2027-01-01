@@ -1,6 +1,6 @@
 # AGENTS.md — DeveloperBee Agent Discovery & Safe-Interaction Guide
 
-DeveloperBee (`https://developerbee.online`) is a founder-led AI security consultancy and automation studio based in Andheri East, Mumbai, India.
+DeveloperBee (`https://developerbee.online`) is a founder-led cybersecurity, AI security, and automation studio based in Andheri East, Mumbai, India — securing both traditional systems (websites, web apps, APIs, cloud servers, databases, ERPs/CRMs, IoT) and AI systems (chatbots, RAG, agents, MCP tools).
 
 ## Fastest Token-Efficient Entry Points
 1. **TOON Catalog (lowest tokens):** `https://developerbee.online/catalog.toon` (~35–40% fewer tokens than JSON)

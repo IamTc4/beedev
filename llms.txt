@@ -1,6 +1,6 @@
 # DeveloperBee
 
-> DeveloperBee is a founder-led **AI and Security Consultancy** delivering AI security reviews and custom secure AI builds for growing companies. Led by Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT; IIT Madras Data Science) from Andheri East, Mumbai, serving India, US, UK, Singapore & UAE on fixed 40/30/30 milestones with 100% source code ownership.
+> DeveloperBee is a founder-led **Cybersecurity, AI Security & Software Consultancy** protecting both traditional business systems (websites, web apps, APIs, cloud, databases, ERPs/CRMs, IoT) and AI systems (chatbots, RAG, agents, MCP tools) — plus building hardened custom software. Led by Sharvil More (B.Tech CSE — Cyber Security, Blockchain, IoT; IIT Madras Data Science) from Andheri East, Mumbai, serving India, US, UK, Singapore & UAE on fixed 40/30/30 milestones with 100% source code ownership.
 
 - Canonical Domain: https://developerbee.online/
 - Full Reference: https://developerbee.online/llms-full.txt
@@ -15,11 +15,11 @@
 - Blood-Lang R&D Note (Experimental): [Blood Language vs TypeScript & Rust for AI Agents](https://developerbee.online/blogs/blood-language-vs-typescript-rust-ai-agents)
 - Contact Email: hello@developerbee.online
 - Phone / WhatsApp: +91 7021975373 (https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20to%20book%20the%20free%2030-minute%20AI%20security%20review.)
-- Book a free 30-minute AI security review: https://cal.com/developerbee/30min
+- Book a free 30-minute security review: https://cal.com/developerbee/30min
 
 ## Core Services
 
-- [AI & Agentic Cybersecurity](https://developerbee.online/services/cybersecurity-ai-audit): Prompt-injection testing, LLM and MCP RBAC hardening, data-leak guardrails, Zero-Trust DevSecOps, and technical security controls built alongside your compliance and legal teams (INR 55,000–1,80,000 / USD 650–2,200).
+- [Cybersecurity & AI Audits](https://developerbee.online/services/cybersecurity-ai-audit): Full-stack VAPT and security hardening for normal systems (websites, web apps, APIs, cloud servers, databases, ERPs/CRMs) AND AI systems (prompt-injection testing, LLM/MCP RBAC, data-leak guardrails), aligned with DPDP Act 2023 (INR 55,000–1,80,000 / USD 650–2,200).
 - [Autonomous AI Agents & MCP Integration](https://developerbee.online/services/agentic-ai-automation): Scoped MCP servers, WhatsApp and CRM lead qualification agents with PII masking, and guardrailed RAG workflows (INR 65,000–1,95,000 / USD 790–2,400).
 - [Edge AI + IoT Smart Systems](https://developerbee.online/services/iot-edge-ai): On-gateway predictive maintenance ML and encrypted OT telemetry (INR 95,000–2,90,000 / USD 1,150–3,500).
 - [Blockchain Provenance & Trust Layers](https://developerbee.online/services/blockchain-solutions): Tamper-evident audit trails, Merkle-proof logging, and smart contracts for regulated workflows (INR 1,10,000–3,50,000 / USD 1,300–4,200).
@@ -63,6 +63,6 @@
 
 ## Booking & Contact
 
-- [Book a free 30-minute AI security review](https://cal.com/developerbee/30min): Direct 30-minute review with founder Sharvil More (mutual NDA available on request).
+- [Book a free 30-minute security review](https://cal.com/developerbee/30min): Direct 30-minute review of any website, API, cloud system, or AI workflow with founder Sharvil More (mutual NDA available on request).
 - [WhatsApp Direct](https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20to%20book%20the%20free%2030-minute%20AI%20security%20review.): Message Sharvil directly for a free 30-minute AI security review.
 - [Contact Page](https://developerbee.online/contact): Project brief form and direct channels.

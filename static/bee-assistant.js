@@ -4,7 +4,7 @@
   const STORAGE_SEEN = 'db_bee_seen_v1';
   const CAL_URL = 'https://cal.com/developerbee/30min';
   const WA_BASE = 'https://wa.me/917021975373?text=';
-  const WA_STANDARD = "Hi Sharvil, I'd like to book the free 30-minute AI security review.";
+  const WA_STANDARD = "Hi Sharvil, I'd like to book the free 30-minute system & AI security review.";
   const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || '';
   const ASSET_BASE = SCRIPT_SRC
     ? SCRIPT_SRC.replace(/static\/bee-assistant\.js(?:\?.*)?$/i, '')
@@ -206,7 +206,7 @@
     dock.className = 'bee-dock';
     dock.id = 'beeDock';
     dock.innerHTML = `
-      <button type="button" class="bee-dock-btn bee-jarvis-btn" id="beeDockBtn" aria-label="Ask DevBee Assistant. Press and hold to quick-book a free 30-minute AI security review." aria-haspopup="dialog" aria-expanded="false" aria-controls="beePanel">
+      <button type="button" class="bee-dock-btn bee-jarvis-btn" id="beeDockBtn" aria-label="Ask DevBee Assistant. Press and hold to quick-book a free 30-minute security review." aria-haspopup="dialog" aria-expanded="false" aria-controls="beePanel">
         <span class="bee-dock-label bee-jarvis-bubble" id="beeJarvisBubble" aria-live="polite">Ask DevBee</span>
         <span class="bee-jarvis-sprite" id="beeJarvisSprite" aria-hidden="true">
           <svg class="bee-hold-ring" viewBox="0 0 88 88" width="88" height="88" aria-hidden="true">
@@ -228,7 +228,7 @@
       <div class="bee-qbook-head">
         <div>
           <span class="bee-qbook-kicker">Instant booking · Worldwide</span>
-          <h3 id="beeQBookTitle">Free 30-min AI Security Review</h3>
+          <h3 id="beeQBookTitle">Free 30-min Security Review</h3>
         </div>
         <button type="button" class="bee-qbook-close" id="beeQBookClose" aria-label="Close quick booking">×</button>
       </div>
@@ -257,7 +257,7 @@
           <span>Bee Guide</span>
         </div>
         <div class="bee-panel-actions">
-          <button type="button" class="bee-qbook-chip" id="beePanelBookBtn" title="Quick-book a free 30-min AI security review">Book 30m</button>
+          <button type="button" class="bee-qbook-chip" id="beePanelBookBtn" title="Quick-book a free 30-min security review">Book 30m</button>
           <button type="button" class="bee-icon-btn" id="beeSpeakerBtn" aria-label="Toggle spoken replies" aria-pressed="false" title="Speak replies">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
           </button>
@@ -851,7 +851,7 @@
           ${priceHtml}
           <div class="bee-rec-actions">
             <button type="button" class="bee-btn" data-fly="${escapeHtml(p.anchor)}" data-url="${escapeHtml(p.url)}">Show me</button>
-            <a class="bee-btn bee-btn--ghost" href="${CAL_URL}" target="_blank" rel="noopener" data-demo="cal">Book a free 30-minute AI security review</a>
+            <a class="bee-btn bee-btn--ghost" href="${CAL_URL}" target="_blank" rel="noopener" data-demo="cal">Book a free 30-minute security review</a>
             <a class="bee-btn bee-btn--ghost" href="${waHref}" target="_blank" rel="noopener" data-demo="whatsapp">WhatsApp</a>
           </div>
         `;
