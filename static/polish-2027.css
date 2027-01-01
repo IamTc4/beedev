@@ -504,7 +504,7 @@ body:has(.polish-cta-band) .p27-cta-strip {
 
 .rd-bee-orbit-stage {
   position: relative;
-  width: min(100%, 440px);
+  width: min(100%, 468px);
   aspect-ratio: 1 / 1;
   display: flex;
   align-items: center;
@@ -514,8 +514,8 @@ body:has(.polish-cta-band) .p27-cta-strip {
 }
 
 .rd-bee-orbit-stage .p27-orb {
-  width: 66%;
-  height: 66%;
+  width: 68%;
+  height: 68%;
   z-index: 0;
 }
 
@@ -523,8 +523,8 @@ body:has(.polish-cta-band) .p27-cta-strip {
 .rd-bee-orbit-stage .rd-bee-tripo {
   position: relative;
   z-index: 2;
-  width: 58%;
-  height: 58%;
+  width: 72%;
+  height: 72%;
   margin: 0;
   pointer-events: none;
 }
@@ -696,5 +696,53 @@ body:has(.polish-cta-band) .p27-cta-strip {
   .rd-bee-orbit-ring,
   .rd-bee-orbit-link {
     animation: none !important;
+  }
+}
+
+/* Larger hero headline ("Secure your AI before attackers do.") & BeeBot */
+#hero .rd-hero-copy h1 {
+  font-size: clamp(2.5rem, 9.2vw, 3.6rem) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.035em !important;
+  max-width: none !important;
+}
+
+@media (min-width: 1024px) {
+  #hero .rd-hero-copy h1 {
+    font-size: clamp(3.25rem, 4.9vw, 4.65rem) !important;
+    line-height: 1.02 !important;
+  }
+  #hero .rd-hero-accent {
+    white-space: nowrap;
+  }
+}
+
+.bee-jarvis-sprite {
+  width: 108px !important;
+  height: 108px !important;
+}
+
+.bee-dock.is-compact .bee-jarvis-sprite {
+  width: 94px !important;
+  height: 94px !important;
+}
+
+.bee-jarvis-bubble {
+  padding: 9px 18px !important;
+  font-size: 0.85rem !important;
+}
+
+.bee-panel {
+  bottom: 168px !important;
+}
+
+@media (max-width: 640px) {
+  .bee-jarvis-sprite {
+    width: 78px !important;
+    height: 78px !important;
+  }
+  .bee-jarvis-bubble {
+    padding: 6px 13px !important;
+    font-size: 0.76rem !important;
   }
 }
