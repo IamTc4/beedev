@@ -10,6 +10,9 @@
 - Agent Discovery Card (A2A): https://developerbee.online/.well-known/agent.json
 - Agent Guide (explicit effect boundaries): https://developerbee.online/AGENTS.md
 - Free India SME Tools (WhatsApp Link Builder, DPDP May 2027 Check, Lead-Leak Estimator): https://developerbee.online/tools/whatsapp-dpdp-checker
+- Printable 1-Page DPDP May 2027 + Tally Checklist: https://developerbee.online/tools/dpdp-2027-checklist-print
+- Buyer Comparison Guides: [Wati vs Interakt vs Custom WhatsApp + Tally](https://developerbee.online/compare/wati-vs-interakt-vs-custom-whatsapp-tally), [Free ChatGPT vs Private Office AI (DPDP 2027)](https://developerbee.online/compare/chatgpt-vs-private-ai-dpdp-2027), [Freelancer vs Agency vs Fixed-Milestone Studio](https://developerbee.online/compare/freelancer-vs-fixed-milestone-ai-agency)
+- Blood-Lang R&D Note (Experimental): [Blood Language vs TypeScript & Rust for AI Agents](https://developerbee.online/blogs/blood-language-vs-typescript-rust-ai-agents)
 - Contact Email: hello@developerbee.online
 - Phone / WhatsApp: +91 7021975373 (https://wa.me/917021975373?text=Hi%20Sharvil%2C%20I%27d%20like%20to%20book%20the%20free%2030-minute%20AI%20security%20review.)
 - Book a free 30-minute AI security review: https://cal.com/developerbee/30min

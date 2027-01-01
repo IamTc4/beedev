@@ -11,6 +11,9 @@ booking_30m: https://cal.com/developerbee/30min
 free_check: https://developerbee.online/one-workflow-check
 safety_sprint: https://developerbee.online/ai-safety-sprint
 free_tools: https://developerbee.online/tools/whatsapp-dpdp-checker
+printable_checklist: https://developerbee.online/tools/dpdp-2027-checklist-print
+comparisons[3]: /compare/wati-vs-interakt-vs-custom-whatsapp-tally,/compare/chatgpt-vs-private-ai-dpdp-2027,/compare/freelancer-vs-fixed-milestone-ai-agency
+blood_rd_note: https://developerbee.online/blogs/blood-language-vs-typescript-rust-ai-agents (experimental only; prod runs Cloudflare Workers JS/TS)
 india_hub: https://developerbee.online/regions/india
 terms: 40/30/30 fixed milestones | Mutual NDA | 100% client repo, Meta BM & API key ownership
 languages: English, Hindi, Hinglish

@@ -701,16 +701,16 @@ body:has(.polish-cta-band) .p27-cta-strip {
 
 /* Larger hero headline ("Secure your AI before attackers do.") & BeeBot */
 #hero .rd-hero-copy h1 {
-  font-size: clamp(2.5rem, 9.2vw, 3.6rem) !important;
-  line-height: 1.04 !important;
-  letter-spacing: -0.035em !important;
+  font-size: clamp(2.85rem, 10.2vw, 4.1rem) !important;
+  line-height: 1.03 !important;
+  letter-spacing: -0.036em !important;
   max-width: none !important;
 }
 
 @media (min-width: 1024px) {
   #hero .rd-hero-copy h1 {
-    font-size: clamp(3.25rem, 4.9vw, 4.65rem) !important;
-    line-height: 1.02 !important;
+    font-size: clamp(3.8rem, 5.7vw, 5.35rem) !important;
+    line-height: 1.0 !important;
   }
   #hero .rd-hero-accent {
     white-space: nowrap;
@@ -730,6 +730,21 @@ body:has(.polish-cta-band) .p27-cta-strip {
 .bee-jarvis-bubble {
   padding: 9px 18px !important;
   font-size: 0.85rem !important;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+#beeDock.is-reacting .bee-jarvis-bubble {
+  border-color: rgba(242, 116, 31, 0.72) !important;
+  box-shadow: 0 10px 26px rgba(242, 116, 31, 0.28), 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
+@keyframes dbBeeSpeakPulse {
+  0%, 100% { transform: scale(1) translateY(0); filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.22)); }
+  50% { transform: scale(1.06) translateY(-4px); filter: drop-shadow(0 10px 20px rgba(242, 116, 31, 0.42)); }
+}
+
+#beeDock.is-speaking .bee-jarvis-sprite img {
+  animation: dbBeeSpeakPulse 0.42s ease-in-out infinite;
 }
 
 .bee-panel {
@@ -745,4 +760,543 @@ body:has(.polish-cta-band) .p27-cta-strip {
     padding: 6px 13px !important;
     font-size: 0.76rem !important;
   }
+}
+
+/* ==========================================================================
+   MOBILE EXCELLENCE PASS (<=960px / <=768px / <=640px ONLY — desktop untouched)
+   Fixes: #attack-demo collapsing tabs, [data-reveal] fade stuck on scroll,
+   shrunk side-padding waste, tiny videos, pricing horizontal clip,
+   portfolio cramped step row, and oversized floating BeeBot on phones.
+   ========================================================================== */
+@media (max-width: 960px) {
+  /* 1. Kill #attack-demo scenario card collapse (flex: 1 1 0 smashed all 3 tabs) */
+  #attack-demo .ax-tool-sim-tabs {
+    height: auto !important;
+    gap: 10px !important;
+  }
+  #attack-demo .ax-tool-sim-tab {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 14px 16px !important;
+  }
+  #attack-demo .ax-tool-sim-tab strong {
+    font-size: 0.94rem !important;
+    line-height: 1.3 !important;
+  }
+  #attack-demo .ax-tool-sim-tab span {
+    font-size: 0.82rem !important;
+    line-height: 1.45 !important;
+  }
+  #attack-demo .ax-tool-sim-console {
+    height: auto !important;
+  }
+  /* 2. Reveal sections instantly crisp on mobile — never stuck half-faded */
+  [data-reveal],
+  .reveal,
+  .ax-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* 3. Pricing horizontal-scroll cards -> clean full-width vertical stack */
+  .table-responsive {
+    padding: 0 12px !important;
+    overflow: visible !important;
+  }
+  .scroll-cards-container {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    overflow-x: visible !important;
+    align-items: stretch !important;
+    gap: 16px !important;
+    padding: 0 0 8px !important;
+  }
+  .pricing-card.card-snap-point {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    flex: 0 0 auto !important;
+    box-sizing: border-box !important;
+  }
+  /* 4. Portfolio harness step rows stack cleanly */
+  .hb-arch-step {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+  }
+  main section[id],
+  section[id] {
+    scroll-margin-top: 84px !important;
+  }
+  /* 5. Expand tilted phone frame & reels videos to comfortable mobile width */
+  .p27-phone-showcase {
+    grid-template-columns: 1fr !important;
+    justify-items: center !important;
+    gap: 18px !important;
+  }
+  .p27-phone-frame {
+    width: min(100%, 326px) !important;
+    transform: none !important;
+    margin-inline: auto !important;
+    padding: 7px !important;
+    border-radius: 28px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  /* 6. Reclaim horizontal screen width ("stop feeling shrunk") */
+  .rd-section {
+    padding-block: 38px !important;
+  }
+  .ax-frame-box,
+  .container,
+  .reg-shell,
+  .polish-cta-band {
+    padding-inline: 12px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .db-owner-guide {
+    margin: 24px 12px 18px !important;
+    padding: 20px 14px !important;
+    width: auto !important;
+  }
+  .db-owner-card {
+    padding: 16px 14px !important;
+  }
+  .db-owner-faq {
+    padding: 14px 14px !important;
+  }
+  .polish-cta-card {
+    padding: 22px 16px !important;
+    border-radius: 16px !important;
+  }
+  #attack-demo .p27-prompt-lab,
+  .ax-svc-card,
+  .ax-svc-qa-card,
+  .rd-card,
+  .rd-sim-panel,
+  .hm-spread-lead {
+    padding: 16px 14px !important;
+    margin-inline: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  /* 7. Full-width video players & single-card marquee on phones */
+  .p27-live-track .ax-live-card {
+    width: calc(100vw - 40px) !important;
+    flex: 0 0 calc(100vw - 40px) !important;
+    max-width: 348px !important;
+  }
+  .p27-live-track .ax-live-body {
+    padding: 14px 14px 16px !important;
+  }
+  .rd-video-box,
+  .rd-video-box video,
+  #reels-studio video,
+  .ax-reel-card video,
+  .p27-reel-media video {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+  /* 8. Compact stacked CTAs on contact & services hero */
+  .contact-hero a.btn,
+  .hero-cta-group a {
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  /* 9. Keep floating BeeBot & WhatsApp compact so they never block text */
+  .bee-dock {
+    right: 8px !important;
+    bottom: 8px !important;
+  }
+  .bee-jarvis-sprite {
+    width: 50px !important;
+    height: 50px !important;
+  }
+  .bee-dock.is-compact .bee-jarvis-sprite {
+    width: 46px !important;
+    height: 46px !important;
+  }
+  .bee-jarvis-bubble {
+    max-width: calc(100vw - 96px) !important;
+    padding: 4px 10px !important;
+    font-size: 0.66rem !important;
+    line-height: 1.25 !important;
+    white-space: nowrap !important;
+  }
+  .bee-panel {
+    bottom: 108px !important;
+    right: 10px !important;
+    left: 10px !important;
+    width: auto !important;
+  }
+  .wa-float,
+  .whatsapp-float,
+  a.float-wa,
+  #waFloat {
+    width: 44px !important;
+    height: 44px !important;
+    left: 10px !important;
+    bottom: 10px !important;
+  }
+}
+
+/* ==========================================================================
+   KINETIC TEXT LOAD (Apple/Linear mask-wipe) & NATIVE CSS SCROLL ANIMATIONS
+   Zero extra JS, GPU compositor only (clip-path, transform, opacity),
+   full prefers-reduced-motion fallback, zero mobile opacity traps.
+   ========================================================================== */
+@keyframes dbTextMaskRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0);
+    clip-path: inset(0 0 100% 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    clip-path: inset(0 0 -16% 0);
+  }
+}
+
+@keyframes dbAccentSweep {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 30px, 0) scale(0.985);
+    clip-path: inset(0 100% -18% 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    clip-path: inset(0 0 -18% 0);
+  }
+}
+
+@keyframes dbHeroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Hero display headline kinetic load */
+#hero .rd-hero-copy h1,
+.reg-hero h1,
+.service-hero h1 {
+  animation: dbTextMaskRise 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.04s both !important;
+  will-change: transform, clip-path, opacity;
+}
+
+#hero .rd-hero-copy h1 .rd-hero-accent {
+  animation: dbAccentSweep 0.84s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both !important;
+  will-change: transform, clip-path, opacity;
+}
+
+#hero .rd-hero-lead,
+.reg-hero p {
+  animation: dbHeroFadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both;
+}
+
+#hero .rd-hero-actions,
+.reg-hero .reg-ctas {
+  animation: dbHeroFadeUp 0.56s cubic-bezier(0.16, 1, 0.3, 1) 0.44s both;
+}
+
+/* Native CSS Scroll Progress Bar (off main thread, 120Hz) */
+@keyframes dbScrollProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@supports (animation-timeline: scroll()) {
+  .ax-scroll-progress {
+    transform-origin: 0 50% !important;
+    animation: dbScrollProgress linear both !important;
+    animation-timeline: scroll(root) !important;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 9998;
+    pointer-events: none;
+    background: linear-gradient(90deg, #f2741f 0%, #fb923c 60%, #0b1221 100%);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    animation: dbScrollProgress linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
+/* Native CSS View-Timeline Card Rise & Scale (desktop only — mobile stays instant opacity:1) */
+@keyframes dbScrollCardIn {
+  from {
+    opacity: 0.72;
+    transform: translate3d(0, 22px, 0) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@media (min-width: 961px) {
+  @supports (animation-timeline: view()) {
+    .db-owner-guide,
+    .reg-card,
+    .reg-proof-card,
+    #services .ax-svc-card,
+    .p27-ref-card {
+      animation: dbScrollCardIn linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hero .rd-hero-copy h1,
+  #hero .rd-hero-copy h1 .rd-hero-accent,
+  #hero .rd-hero-lead,
+  #hero .rd-hero-actions,
+  .reg-hero h1,
+  .reg-hero p,
+  .reg-hero .reg-ctas,
+  .service-hero h1,
+  .db-owner-guide,
+  .reg-card,
+  .reg-proof-card,
+  #services .ax-svc-card,
+  .p27-ref-card,
+  body::before {
+    animation: none !important;
+    clip-path: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  body::before {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   DARK-SURFACE CONTRAST FIXES & SUBTLE BRAND GRADIENTS (Zero design damage)
+   Fixes .rd-review-cta-card, .ax-quick-pulse, .hive-chart-sub, .p27-notif,
+   .project-overlay (portfolio), hero .polish-word gradient clip, and AA labels.
+   ========================================================================== */
+html body .rd-review-cta-card,
+html body .ax-quick-pulse,
+html body .polish-cta-card,
+html body .db-owner-faq,
+html body #free-review .rd-review-cta-card,
+html body #buyer-guides .ax-quick-pulse {
+  background:
+    radial-gradient(ellipse 72% 58% at 50% 0%, rgba(242, 116, 31, 0.16) 0%, transparent 66%),
+    linear-gradient(165deg, #0c0c0c 0%, #000000 62%, #110b06 100%) !important;
+  border-color: rgba(242, 116, 31, 0.28) !important;
+}
+
+html body #free-review .rd-review-cta-card h3,
+html body #free-review .rd-review-cta-card h2,
+html body #buyer-guides .ax-quick-pulse h3,
+html body #buyer-guides .ax-quick-pulse h2,
+html body .rd-review-cta-card > h3,
+html body .rd-review-cta-card > h2,
+html body .ax-quick-pulse > h3,
+html body .ax-quick-pulse > h2,
+html body .ax-quick-pulse strong,
+html body .polish-cta-card h2,
+html body .polish-cta-card h3 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+html body #free-review .rd-review-cta-card > p,
+html body #buyer-guides .ax-quick-pulse p,
+html body .rd-review-cta-card > p,
+html body .ax-quick-pulse p {
+  color: #e5e5e5 !important;
+}
+
+/* Keep white notification cards inside dark .rd-review-cta-card readable */
+html body .rd-review-cta-card .p27-notif,
+html body .p27-notif {
+  background: #ffffff !important;
+  color: #0b1221 !important;
+}
+
+html body .rd-review-cta-card .p27-notif strong,
+html body .p27-notif .p27-notif-body strong,
+html body .p27-notif strong {
+  color: #0b1221 !important;
+  -webkit-text-fill-color: #0b1221 !important;
+}
+
+html body .rd-review-cta-card .p27-notif .p27-notif-body span,
+html body .p27-notif .p27-notif-body span,
+html body .p27-notif .p27-notif-time {
+  color: #475467 !important;
+}
+
+html body .rd-review-cta-card .rd-report-badge,
+html body #buyer-guides .ax-quick-pulse .tier-tag,
+html body .ax-quick-pulse .tier-tag {
+  color: #fdba74 !important;
+  background: rgba(242, 116, 31, 0.14) !important;
+  border: 1px solid rgba(242, 116, 31, 0.36) !important;
+}
+
+#attack-demo .hive-chart-sub,
+.hive-chart-sub {
+  color: #fdba74 !important;
+}
+
+/* Portfolio dark-overlay cards: crisp white/amber text over deepened scrim */
+html body .project-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(8, 10, 14, 0.18) 0%,
+    rgba(8, 10, 14, 0.68) 48%,
+    rgba(8, 10, 14, 0.96) 100%
+  ) !important;
+}
+
+html body .project-overlay .project-info h3,
+html body .project-overlay h3 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+
+html body .project-overlay .project-info p,
+html body .project-overlay p {
+  color: #e2e8f0 !important;
+}
+
+html body .project-overlay .project-info a.view-project,
+html body .project-overlay a.view-project {
+  color: #fdba74 !important;
+  font-weight: 700 !important;
+}
+
+html body .project-overlay .project-info a.view-project:hover,
+html body .project-overlay a.view-project:hover {
+  color: #ffffff !important;
+}
+
+/* Subtle Ember -> Warm Amber gradient on hero accent (applied to .polish-word
+   inline-blocks so text never disappears behind parent background-clip) */
+#hero .rd-hero-copy h1 .rd-hero-accent {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #ea580c !important;
+  color: #ea580c !important;
+}
+
+#hero .rd-hero-copy h1 .rd-hero-accent:not(:has(.polish-word)),
+#hero .rd-hero-copy h1 .rd-hero-accent .polish-word {
+  background: linear-gradient(110deg, #b54708 0%, #ea580c 46%, #f2741f 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: #ea580c !important;
+}
+
+/* Accessible Ember/Green brand accents & button fills (WCAG AA across all 13 core pages) */
+:root {
+  --p27-accent-deep: #9a3412;
+  --db-accent-text: #9a3412;
+  --p27-wa: #15803d;
+}
+
+header#mainHeader.island-header.nx-header .nx-brand-text small,
+header a small,
+.nx-brand-text small,
+.brand-text small,
+.rd-brand small,
+.nx-brand small {
+  color: #b54708 !important;
+}
+
+html body .rd-btn--primary,
+html body a.rd-btn--primary,
+html body button.rd-btn--primary,
+html body #featured-builds .ax-prod-cta,
+html body .ax-prod-footer .ax-prod-cta,
+html body .ax-prod-cta {
+  background: linear-gradient(135deg, #b54708 0%, #c2410c 55%, #d95a0e 100%) !important;
+  color: #ffffff !important;
+}
+
+html body .rd-btn--wa,
+html body a.rd-btn--wa,
+html body .p27-dock-btn--wa,
+html body .p27-cta-wa,
+html body [class*="btn-wa"] {
+  background-color: #15803d !important;
+  border-color: #15803d !important;
+  color: #ffffff !important;
+}
+
+html body main > section[data-mood] .rd-inline-link,
+html body .rd-inline-link,
+html body .rd-sim-disclaimer,
+html body #sample-report .rd-report-step,
+html body .rd-report-step,
+html body .rd-report-badge,
+html body .p27-ref-badge,
+html body #process .ax-process-out,
+html body #contact-form .ax-track-link span,
+html body #attack-demo .ax-tool-sim-tab strong em {
+  color: #9a3412 !important;
+}
+
+/* Keep dark-surface inline links, prompt-lab labels & badges warm readable amber */
+html body #attack-demo .rd-inline-link,
+html body #attack-demo .hive-chart-sub,
+html body #attack-demo .p27-prompt-lab-head span,
+html body .rd-review-cta-card .rd-report-badge,
+html body #buyer-guides .ax-quick-pulse .tier-tag {
+  color: #fdba74 !important;
+}
+
+html body .ax-trust-meta-row time,
+html body .ax-trust-meta-row span {
+  color: #475467 !important;
+}
+
+.reg-hero {
+  background:
+    radial-gradient(ellipse 68% 54% at 50% 0%, rgba(242, 116, 31, 0.20) 0%, transparent 66%),
+    radial-gradient(ellipse 40% 35% at 88% 85%, rgba(251, 146, 60, 0.08) 0%, transparent 70%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(180deg, #0a0604 0%, #000000 100%) !important;
+  background-size: auto, auto, 64px 64px, 64px 64px, auto !important;
+}
+
+.reg-hero h1 {
+  background: linear-gradient(180deg, #ffffff 0%, #ffe8d6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #ffffff;
 }

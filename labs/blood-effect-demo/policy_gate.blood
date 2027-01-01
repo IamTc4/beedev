@@ -1,0 +1,39 @@
+// EXPERIMENTAL R&D CONCEPT ONLY — NOT DEPLOYED IN PRODUCTION.
+// DeveloperBee keeps production on Cloudflare Workers (JS/TS) until
+// blood-lang exits pre-alpha and its TLS/crypto stack is independently audited.
+//
+// Purpose: Illustrates explicit effect boundaries (no hidden network/write calls)
+// matching DeveloperBee's live MCP server (/.well-known/agent.json) and TallyBridge
+// read-only-first approval gate.
+
+effect TallyRead {
+  op read_overdue_summary(party_filter: Str) -> Str;
+}
+
+effect TallyWrite {
+  op post_voucher(xml_payload: Str) -> Bool;
+}
+
+effect HumanApproval {
+  op confirm(action_summary: Str) -> Bool;
+}
+
+// Pure read-only lookup: cannot mutate books or send external messages.
+fn build_overdue_preview(party_filter: Str) -> Str / {TallyRead} {
+  perform TallyRead.read_overdue_summary(party_filter)
+}
+
+// Write path explicitly requires HumanApproval effect in its type signature.
+// An AI agent without the HumanApproval capability literally cannot call post_voucher.
+fn approved_voucher_post(xml_payload: Str, summary: Str) -> Bool / {TallyWrite, HumanApproval} {
+  let ok = perform HumanApproval.confirm(summary);
+  if ok {
+    perform TallyWrite.post_voucher(xml_payload)
+  } else {
+    false
+  }
+}
+
+fn main() -> Str / {TallyRead} {
+  build_overdue_preview("overdue>30d")
+}

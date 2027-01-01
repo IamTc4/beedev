@@ -8,7 +8,7 @@
   const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || '';
   const ASSET_BASE = SCRIPT_SRC
     ? SCRIPT_SRC.replace(/static\/bee-assistant\.js(?:\?.*)?$/i, '')
-    : (/\/(?:blogs|services|projects|geo)\//i.test(location.pathname) ? '../' : '');
+    : (/\/(?:blogs|services|projects|geo|regions|tools|compare)\//i.test(location.pathname) ? '../' : '');
   const BEE_WAVING_SRC = `${ASSET_BASE}static/bee-waving.webp`;
   const AVATAR_SRC = `${ASSET_BASE}static/bee3d/bee-avatar-64.webp`;
   const AVATAR_FALLBACK = `${ASSET_BASE}bee.webp`;
@@ -298,10 +298,145 @@
     const AUTO_GREETING_SPOKEN = "Hi, I'm Bee. Welcome to DeveloperBee. No need to hunt or scroll — just ask me what you're looking for.";
     let voiceMuted = false;
     try { voiceMuted = window.localStorage.getItem(VOICE_MUTE_KEY) === '1'; } catch (_) {}
-    let voiceOutEnabled = 'speechSynthesis' in window && !voiceMuted;
+    const hasTTS = 'speechSynthesis' in window;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    let voiceOutEnabled = (hasTTS || Boolean(AudioCtx)) && !voiceMuted;
     let activeRec = null;
     let autoGreetArmed = false;
     let autoGreetCleanup = null;
+    let audioCtx = null;
+    let robotTalkTimer = null;
+    let postLoaderGreetScheduled = false;
+    const visitedSections = new Set();
+    let lastSectionReactAt = 0;
+    let sectionResetTimer = null;
+    let currentSectionId = '';
+
+    // Lightweight synthesized robotic droid sounds (Web Audio API, zero external files)
+    const getAudioCtx = () => {
+      if (!AudioCtx || voiceMuted || !voiceOutEnabled) return null;
+      try {
+        if (!audioCtx) audioCtx = new AudioCtx();
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx.state === 'running' ? audioCtx : null;
+      } catch (_) {
+        return null;
+      }
+    };
+
+    const setSpeakingVisual = (active) => {
+      dock.classList.toggle('is-speaking', Boolean(active));
+    };
+
+    const playTone = (ctx, freqStart, freqEnd, delay, dur, vol, type) => {
+      try {
+        const now = ctx.currentTime + delay;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        const filter = ctx.createBiquadFilter();
+        osc.type = type || 'triangle';
+        osc.frequency.setValueAtTime(freqStart, now);
+        if (freqEnd && freqEnd !== freqStart) {
+          osc.frequency.exponentialRampToValueAtTime(Math.max(80, freqEnd), now + dur);
+        }
+        filter.type = 'bandpass';
+        filter.frequency.setValueAtTime(Math.max(300, (freqStart + (freqEnd || freqStart)) * 0.75), now);
+        filter.Q.setValueAtTime(1.6, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(vol, now + Math.min(0.015, dur * 0.35));
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+        osc.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + dur + 0.02);
+      } catch (_) {}
+    };
+
+    const playRobotChirp = (kind) => {
+      if (!voiceOutEnabled || voiceMuted || reducedMotion) return false;
+      const ctx = getAudioCtx();
+      if (!ctx) return false;
+      if (kind === 'wake') {
+        // Friendly ascending Jarvis-style wake chime
+        playTone(ctx, 520, 660, 0.00, 0.09, 0.045, 'triangle');
+        playTone(ctx, 680, 920, 0.09, 0.11, 0.045, 'sine');
+        playTone(ctx, 880, 1080, 0.19, 0.13, 0.032, 'sine');
+        return true;
+      }
+      if (kind === 'talk') {
+        // Subtle rhythmic droid talking cadence (soft R2/Jarvis syllables)
+        const base = [540, 690, 480, 760, 610];
+        let t = 0;
+        for (let i = 0; i < 3; i++) {
+          const f1 = base[(i + Math.floor(Math.random() * base.length)) % base.length];
+          const f2 = f1 * (i % 2 === 0 ? 1.18 : 0.86);
+          const d = 0.055 + (i === 1 ? 0.02 : 0);
+          playTone(ctx, f1, f2, t, d, 0.03, 'triangle');
+          t += d + 0.028;
+        }
+        return true;
+      }
+      // Soft section blip
+      playTone(ctx, 620, 820, 0.00, 0.075, 0.03, 'sine');
+      playTone(ctx, 820, 740, 0.07, 0.06, 0.022, 'triangle');
+      return true;
+    };
+
+    const stopRobotTalkLoop = () => {
+      if (robotTalkTimer) {
+        clearInterval(robotTalkTimer);
+        robotTalkTimer = null;
+      }
+      setSpeakingVisual(false);
+    };
+
+    const startRobotTalkLoop = () => {
+      stopRobotTalkLoop();
+      setSpeakingVisual(true);
+      // Very subtle droid syllable undertone while Bee talks
+      let pulses = 0;
+      robotTalkTimer = setInterval(() => {
+        pulses++;
+        if (pulses > 14 || !hasTTS || !window.speechSynthesis.speaking || voiceMuted || !voiceOutEnabled) {
+          stopRobotTalkLoop();
+          return;
+        }
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const f = 460 + ((pulses * 97) % 360);
+        playTone(ctx, f, f * (pulses % 2 ? 1.12 : 0.9), 0, 0.05, 0.012, 'sine');
+      }, 210);
+    };
+
+    // Show temporary friendly message in the floating Bee bubble
+    const showBubbleNote = (text, durationMs) => {
+      const bubble = document.getElementById('beeJarvisBubble');
+      if (!bubble || state.open) return;
+      if (sectionResetTimer) {
+        clearTimeout(sectionResetTimer);
+        sectionResetTimer = null;
+      }
+      bubble.textContent = text;
+      dock.classList.add('is-reacting');
+      sectionResetTimer = setTimeout(() => {
+        if (!state.open && !dock.classList.contains('is-holding')) {
+          bubble.textContent = 'Ask DevBee';
+          dock.classList.remove('is-reacting');
+        }
+        sectionResetTimer = null;
+      }, durationMs || 4200);
+    };
+
+    const scheduleGreetingAfterLoader = (delayMs) => {
+      if (postLoaderGreetScheduled) return;
+      postLoaderGreetScheduled = true;
+      setTimeout(() => attemptAutoGreet(false), delayMs === undefined ? 1000 : delayMs);
+    };
 
     // Step 1: First-visit < 1.8s Pop Loading Screen -> curved flight into bottom-right dock
     const INTRO_KEY = 'bee_intro_seen_v1';
@@ -309,7 +444,11 @@
     try { introSeen = window.localStorage.getItem(INTRO_KEY) === '1'; } catch (_) {}
 
     const runPopLoader = () => {
-      if (introSeen || document.getElementById('beePopLoader')) return;
+      if (introSeen || document.getElementById('beePopLoader')) {
+        // Returning visitor (no pop loader): greet 1s after page is ready
+        scheduleGreetingAfterLoader(1000);
+        return;
+      }
       try { window.localStorage.setItem(INTRO_KEY, '1'); } catch (_) {}
 
       const loader = document.createElement('div');
@@ -366,17 +505,7 @@
               requestAnimationFrame(step);
             } else {
               flyer.remove();
-              const bubble = document.getElementById('beeJarvisBubble');
-              if (bubble && !state.open) {
-                bubble.textContent = "Hi, I'm Bee — need help?";
-                dock.classList.add('is-reacting');
-                setTimeout(() => {
-                  if (!state.open && bubble.textContent === "Hi, I'm Bee — need help?") {
-                    bubble.textContent = 'Ask DevBee';
-                    dock.classList.remove('is-reacting');
-                  }
-                }, 4200);
-              }
+              showBubbleNote("Hi, I'm Bee — need help?", 4600);
             }
           };
           requestAnimationFrame(step);
@@ -384,6 +513,8 @@
 
         loader.classList.add('is-leaving');
         setTimeout(() => loader.remove(), reducedMotion ? 160 : 320);
+        // Start robotic wake chime + greeting voice exactly 1 second after loading screen ends
+        scheduleGreetingAfterLoader(1000);
       };
 
       const skipBtn = document.getElementById('beePopSkip');
@@ -404,8 +535,8 @@
     window.addEventListener('scroll', updateCompactDock, { passive: true });
     updateCompactDock();
 
-    // Hide speechSynthesis toggle if unsupported
-    if (!('speechSynthesis' in window) && speakerBtn) {
+    // Hide speechSynthesis toggle only if neither TTS nor Web Audio is available
+    if (!hasTTS && !AudioCtx && speakerBtn) {
       speakerBtn.hidden = true;
     }
 
@@ -413,11 +544,12 @@
       if (!speakerBtn) return;
       speakerBtn.classList.toggle('is-active', voiceOutEnabled);
       speakerBtn.setAttribute('aria-pressed', voiceOutEnabled ? 'true' : 'false');
-      speakerBtn.title = voiceOutEnabled ? 'Mute spoken replies' : 'Speak replies';
+      speakerBtn.title = voiceOutEnabled ? 'Mute voice & robot sound' : 'Enable voice & robot sound';
     };
     syncSpeakerBtn();
 
     const pickVoice = (langPrefix) => {
+      if (!hasTTS) return null;
       try {
         const voices = window.speechSynthesis.getVoices() || [];
         return (
@@ -439,32 +571,56 @@
     };
 
     const speakText = (text, opts) => {
-      if (!voiceOutEnabled || !('speechSynthesis' in window) || !text) return null;
+      if (!voiceOutEnabled || voiceMuted || !text) return null;
+      if (opts && opts.chirp !== false) playRobotChirp(opts && opts.chirpKind ? opts.chirpKind : 'talk');
+      if (!hasTTS) {
+        setSpeakingVisual(true);
+        setTimeout(() => setSpeakingVisual(false), 650);
+        return null;
+      }
       try {
         window.speechSynthesis.cancel();
+        stopRobotTalkLoop();
         const u = new SpeechSynthesisUtterance(text);
         const lang = /[\u0900-\u097F]/.test(text) ? 'hi-IN' : 'en-IN';
         u.lang = lang;
-        u.rate = 1.02;
-        u.pitch = 1.06;
+        // Crisp, friendly Jarvis-like robotic cadence
+        u.rate = 1.07;
+        u.pitch = 1.16;
         const v = pickVoice(lang);
         if (v) u.voice = v;
-        if (opts && typeof opts.onstart === 'function') u.onstart = opts.onstart;
-        if (opts && typeof opts.onerror === 'function') u.onerror = opts.onerror;
+        u.onstart = () => {
+          startRobotTalkLoop();
+          if (opts && typeof opts.onstart === 'function') opts.onstart();
+        };
+        u.onend = () => {
+          stopRobotTalkLoop();
+          if (opts && typeof opts.onend === 'function') opts.onend();
+        };
+        u.onerror = (ev) => {
+          stopRobotTalkLoop();
+          if (opts && typeof opts.onerror === 'function') opts.onerror(ev);
+        };
         window.speechSynthesis.speak(u);
         return u;
       } catch (_) {
+        stopRobotTalkLoop();
         return null;
       }
     };
 
     const attemptAutoGreet = (fromGesture) => {
-      if (!voiceOutEnabled || !('speechSynthesis' in window)) return;
+      if (!voiceOutEnabled || voiceMuted) return;
       let alreadySpoken = false;
       try { alreadySpoken = window.sessionStorage.getItem(GREET_SPOKEN_KEY) === '1'; } catch (_) {}
       if (alreadySpoken) {
         disarmAutoGreet();
         return;
+      }
+
+      // Always unlock bubble greeting visual right at +1s after loader finishes
+      if (!fromGesture) {
+        showBubbleNote("Hi, I'm Bee — need help?", 4800);
       }
 
       let started = false;
@@ -477,6 +633,7 @@
       const armGestureFallback = () => {
         if (autoGreetArmed || started) return;
         autoGreetArmed = true;
+        showBubbleNote('Tap anywhere for Bee voice', 4800);
         const onFirstGesture = (ev) => {
           const t = ev && ev.target;
           if (t && ((speakerBtn && speakerBtn.contains(t)) || (t.closest && t.closest('#beePopSkip')))) {
@@ -494,7 +651,11 @@
         };
       };
 
+      if (fromGesture) getAudioCtx();
+      playRobotChirp('wake');
+
       const u = speakText(AUTO_GREETING_SPOKEN, {
+        chirp: false,
         onstart: markDone,
         onerror: (ev) => {
           if (!fromGesture && ev && (ev.error === 'not-allowed' || ev.error === 'audio-busy')) {
@@ -505,34 +666,115 @@
 
       if (!u) return;
       if (fromGesture) {
-        // Triggered inside user gesture — mark attempted so we don't repeat endlessly
         setTimeout(() => {
-          if (window.speechSynthesis.speaking) markDone();
+          if (hasTTS && window.speechSynthesis.speaking) markDone();
         }, 120);
       } else {
-        // If browser blocked autoplay silently without firing onerror, arm first-gesture fallback
+        // If browser silently blocked autoplay before user gesture, fire immediately on first tap/key
         setTimeout(() => {
-          if (!started && !window.speechSynthesis.speaking) {
+          if (!started && (!hasTTS || !window.speechSynthesis.speaking)) {
             armGestureFallback();
           }
-        }, 350);
+        }, 380);
       }
     };
 
-    if (speakerBtn && 'speechSynthesis' in window) {
+    if (speakerBtn && (hasTTS || AudioCtx)) {
       speakerBtn.addEventListener('click', () => {
         disarmAutoGreet();
         voiceOutEnabled = !voiceOutEnabled;
+        voiceMuted = !voiceOutEnabled;
         try { window.localStorage.setItem(VOICE_MUTE_KEY, voiceOutEnabled ? '0' : '1'); } catch (_) {}
         syncSpeakerBtn();
         if (!voiceOutEnabled) {
-          try { window.speechSynthesis.cancel(); } catch (_) {}
+          stopRobotTalkLoop();
+          if (hasTTS) { try { window.speechSynthesis.cancel(); } catch (_) {} }
+        } else {
+          playRobotChirp('wake');
         }
       });
     }
 
-    // Attempt automatic spoken greeting once per session when site loads
-    setTimeout(() => attemptAutoGreet(false), 380);
+    // Unlock Web Audio silently on first interaction so section robot chirps play smoothly
+    document.addEventListener('pointerdown', () => { getAudioCtx(); }, { passive: true, once: true });
+
+    // Interactive section-by-section companion (bubble note + subtle robotic chirp)
+    const SECTION_NOTES = {
+      hero: 'Ask me anything — or hold me to book',
+      'attack-demo': 'Try a fake attack prompt — safe demo',
+      'sample-report': 'See how a real audit report reads',
+      'who-this-is-for': 'See which card fits your business',
+      'reference-models': '4 security standards we build on',
+      'free-review': 'Free 30-min check — no sales pitch',
+      'tools-stack': 'Plugs into Tally, WhatsApp & CRM',
+      tsShowcaseDeck: 'Live architecture builds & specs',
+      'live-launches': 'Real client sites running today',
+      'featured-builds': 'Open AI labs, demos & betas',
+      cases: 'Explore delivered client systems',
+      'reels-studio': 'Watch quick 30-sec demos',
+      reviews: 'Verified Google reviews',
+      process: 'Week-1 blueprint before full build',
+      'roi-calculator': 'Estimate saved hours & cost',
+      'buyer-trust': 'Mumbai HQ · Worldwide delivery',
+      'buyer-guides': 'Match your top priority in 1 click',
+      'ai-self-check': '2-min AI leak check — runs locally',
+      'data-handling': 'Your data never leaves your setup',
+      faq: 'Straight answers before we start',
+      'contact-form': 'Drop a note or WhatsApp Sharvil'
+    };
+
+    const reactToSection = (sec) => {
+      if (!sec || !sec.id || state.open || visitedSections.has(sec.id)) return;
+      const now = Date.now();
+      if (now - lastSectionReactAt < 2600) return;
+      // Don't interrupt the initial hero greeting note immediately
+      if (sec.id === 'hero' && postLoaderGreetScheduled) {
+        visitedSections.add('hero');
+        currentSectionId = 'hero';
+        return;
+      }
+      let note = SECTION_NOTES[sec.id];
+      if (!note) {
+        const h = sec.querySelector('h2, h3');
+        if (h && h.textContent) {
+          const shortTitle = h.textContent.trim().replace(/\s+/g, ' ').split(' ').slice(0, 5).join(' ');
+          if (shortTitle) note = `Viewing: ${shortTitle}`;
+        }
+      }
+      if (!note) return;
+      visitedSections.add(sec.id);
+      currentSectionId = sec.id;
+      lastSectionReactAt = now;
+      showBubbleNote(note, 3800);
+      playRobotChirp('talk');
+    };
+
+    if ('IntersectionObserver' in window) {
+      const sections = Array.from(document.querySelectorAll('main section[id], section[id]')).slice(0, 30);
+      if (sections.length) {
+        const secObs = new IntersectionObserver((entries) => {
+          const best = entries
+            .filter((en) => en.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+          if (best && best.target) {
+            reactToSection(best.target);
+          }
+        }, { threshold: [0.22, 0.45], rootMargin: '-12% 0px -22% 0px' });
+        // Delay slightly so loader finishes before section chirps start
+        setTimeout(() => sections.forEach((s) => secObs.observe(s)), 2600);
+      }
+    }
+
+    // Expose tiny helper for quick verification & manual robot chirp
+    window.DBBee = Object.assign(window.DBBee || {}, {
+      playRobotChirp,
+      speakSection: (id) => {
+        const text = SECTION_NOTES[id || currentSectionId] || AUTO_GREETING_SPOKEN;
+        showBubbleNote(text, 4000);
+        speakText(text, { chirpKind: 'talk' });
+      },
+      getCurrentSection: () => currentSectionId
+    });
 
     // Stage 3: Web Speech Recognition — off until tapped, hidden if unsupported
     const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;

@@ -42,12 +42,21 @@
     border: 1px solid #d5cdc0; background: #faf7f2; color: #0b1221; font-size: 0.94rem; font-family: inherit;
   }
   .db-output-box {
-    background: #000000 !important; color: #f5f5f5 !important; border: 1px solid #262626 !important; border-top: 3px solid #f2741f !important;
+    background:
+      radial-gradient(ellipse 80% 55% at 50% 0%, rgba(242, 116, 31, 0.18) 0%, transparent 68%),
+      linear-gradient(165deg, #0c0c0c 0%, #000000 65%, #120b06 100%) !important;
+    color: #f5f5f5 !important; border: 1px solid rgba(242, 116, 31, 0.32) !important; border-top: 3px solid #f2741f !important;
     border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px;
   }
   .db-output-box strong, .db-output-box b { color: #ffffff !important; }
   .db-output-box p, .db-output-box small { color: #e5e5e5 !important; }
-  .db-output-box .db-kpi b, .db-output-box .db-score-num { color: #fdba74 !important; }
+  .db-output-box .db-kpi b, .db-output-box .db-score-num {
+    background: linear-gradient(110deg, #f2741f 0%, #fdba74 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #fdba74 !important;
+  }
   .db-output-url {
     word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem;
     background: #0f0f0f; border: 1px solid #2c2c2c; border-radius: 10px; padding: 12px; color: #fdba74 !important;
