@@ -481,8 +481,220 @@ body:has(.polish-cta-band) .p27-cta-strip {
   color: #0b1221;
   font-weight: 600;
 }
+
+/* ==========================================================================
+   HERO BEE ORBIT STAGE — mirrors .p27-orbit-system ("One permission gateway")
+   Two offer path cards sit cleanly below the orbit stage in #beeStage.
+   ========================================================================== */
+#beeStage.rd-bee-stage {
+  gap: 34px;
+}
+
+#beeStage .polish-hero-paths {
+  margin: 0;
+  width: 100%;
+  max-width: 520px;
+  position: relative;
+  z-index: 4;
+}
+
+#beeStage .polish-hero-paths__note {
+  text-align: center;
+}
+
+.rd-bee-orbit-stage {
+  position: relative;
+  width: min(100%, 440px);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-inline: auto;
+  overflow: visible;
+}
+
+.rd-bee-orbit-stage .p27-orb {
+  width: 66%;
+  height: 66%;
+  z-index: 0;
+}
+
+.rd-bee-orbit-stage .rd-bee-fallback,
+.rd-bee-orbit-stage .rd-bee-tripo {
+  position: relative;
+  z-index: 2;
+  width: 58%;
+  height: 58%;
+  margin: 0;
+  pointer-events: none;
+}
+
+.rd-bee-orbit-stage .p27-float-card {
+  z-index: 5;
+}
+
+.rd-bee-orbit-stage .p27-float-card--tl {
+  top: -18px;
+  left: -82px;
+}
+
+.rd-bee-orbit-stage .p27-float-card--br {
+  top: auto;
+  bottom: -10px;
+  right: -82px;
+}
+
+.rd-bee-orbit.rd-hex-cells {
+  position: absolute;
+  inset: 0;
+  display: block;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.rd-bee-orbit-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border-radius: 50%;
+  border: 1px dashed rgba(11, 18, 33, 0.18);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.rd-bee-orbit-ring--1 {
+  width: 68%;
+  height: 68%;
+  margin-left: -34%;
+  margin-top: -34%;
+  animation: p27Spin 28s linear infinite;
+}
+
+.rd-bee-orbit-ring--2 {
+  width: 94%;
+  height: 94%;
+  margin-left: -47%;
+  margin-top: -47%;
+  border-color: rgba(181, 71, 8, 0.22);
+  animation: p27Spin 44s linear infinite reverse;
+}
+
+.rd-bee-orbit-slot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+.rd-bee-orbit-slot--n { top: 0%; left: 50%; }
+.rd-bee-orbit-slot--s { top: 100%; left: 50%; }
+.rd-bee-orbit-slot--ne { top: 14.64%; left: 85.36%; }
+.rd-bee-orbit-slot--se { top: 85.36%; left: 85.36%; }
+.rd-bee-orbit-slot--sw { top: 85.36%; left: 14.64%; }
+.rd-bee-orbit-slot--nw { top: 14.64%; left: 14.64%; }
+
+.rd-bee-orbit-link.rd-hex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  clip-path: none;
+  white-space: nowrap;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #0b1221;
+  background: rgba(252, 250, 247, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(11, 18, 33, 0.14);
+  box-shadow: 0 8px 20px -10px rgba(11, 18, 33, 0.22), 0 1px 2px rgba(11, 18, 33, 0.06);
+  text-decoration: none;
+  will-change: transform;
+  transition: background-color 0.16s var(--polish-ease), color 0.16s var(--polish-ease), border-color 0.16s var(--polish-ease), box-shadow 0.16s var(--polish-ease);
+}
+
+.rd-bee-orbit-ring--1 .rd-bee-orbit-link {
+  animation: p27Spin 28s linear infinite reverse;
+}
+
+.rd-bee-orbit-ring--2 .rd-bee-orbit-link {
+  animation: p27Spin 44s linear infinite;
+}
+
+.rd-bee-orbit-link.rd-hex:hover,
+.rd-bee-orbit-link.rd-hex:focus-visible,
+.rd-bee-orbit-link.rd-hex.is-active {
+  background: #f2741f;
+  color: #0b1221;
+  border-color: #b54708;
+  box-shadow: 0 10px 24px -8px rgba(242, 116, 31, 0.45);
+  transform: none;
+}
+
+.rd-bee-orbit-stage:hover .rd-bee-orbit-ring,
+.rd-bee-orbit-stage:hover .rd-bee-orbit-link,
+.rd-bee-orbit-stage:focus-within .rd-bee-orbit-ring,
+.rd-bee-orbit-stage:focus-within .rd-bee-orbit-link {
+  animation-play-state: paused;
+}
+
+@media (max-width: 1180px) {
+  .rd-bee-orbit-stage {
+    width: min(100%, 400px);
+  }
+  .rd-bee-orbit-stage .p27-float-card--tl {
+    left: -18px;
+  }
+  .rd-bee-orbit-stage .p27-float-card--br {
+    right: -18px;
+  }
+}
+
+@media (max-width: 960px) {
+  .rd-bee-orbit-stage {
+    width: min(100%, 380px);
+  }
+  .rd-bee-orbit-stage .p27-float-card {
+    display: none;
+  }
+}
+
 @media (max-width: 540px) {
+  .rd-bee-orbit-stage {
+    width: min(100%, 308px);
+    max-width: calc(100vw - 32px);
+  }
+  .rd-bee-orbit-ring--1 {
+    width: 66%;
+    height: 66%;
+    margin-left: -33%;
+    margin-top: -33%;
+  }
+  .rd-bee-orbit-ring--2 {
+    width: 92%;
+    height: 92%;
+    margin-left: -46%;
+    margin-top: -46%;
+  }
+  .rd-bee-orbit-link.rd-hex {
+    min-height: 30px;
+    padding: 5px 10px;
+    font-size: 0.69rem;
+  }
   .polish-hero-paths__grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rd-bee-orbit-ring,
+  .rd-bee-orbit-link {
+    animation: none !important;
   }
 }

@@ -293,8 +293,15 @@
     const form = document.getElementById('beeForm');
     const input = document.getElementById('beeInput');
 
-    let voiceOutEnabled = false;
+    const VOICE_MUTE_KEY = 'db_bee_voice_muted_v1';
+    const GREET_SPOKEN_KEY = 'db_bee_greet_spoken_v1';
+    const AUTO_GREETING_SPOKEN = "Hi, I'm Bee. Welcome to DeveloperBee. No need to hunt or scroll — just ask me what you're looking for.";
+    let voiceMuted = false;
+    try { voiceMuted = window.localStorage.getItem(VOICE_MUTE_KEY) === '1'; } catch (_) {}
+    let voiceOutEnabled = 'speechSynthesis' in window && !voiceMuted;
     let activeRec = null;
+    let autoGreetArmed = false;
+    let autoGreetCleanup = null;
 
     // Step 1: First-visit < 1.8s Pop Loading Screen -> curved flight into bottom-right dock
     const INTRO_KEY = 'bee_intro_seen_v1';
@@ -402,24 +409,130 @@
       speakerBtn.hidden = true;
     }
 
-    const speakText = (text) => {
-      if (!voiceOutEnabled || !('speechSynthesis' in window)) return;
+    const syncSpeakerBtn = () => {
+      if (!speakerBtn) return;
+      speakerBtn.classList.toggle('is-active', voiceOutEnabled);
+      speakerBtn.setAttribute('aria-pressed', voiceOutEnabled ? 'true' : 'false');
+      speakerBtn.title = voiceOutEnabled ? 'Mute spoken replies' : 'Speak replies';
+    };
+    syncSpeakerBtn();
+
+    const pickVoice = (langPrefix) => {
+      try {
+        const voices = window.speechSynthesis.getVoices() || [];
+        return (
+          voices.find((v) => v.lang && v.lang.toLowerCase() === langPrefix.toLowerCase()) ||
+          voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(langPrefix.slice(0, 2).toLowerCase())) ||
+          null
+        );
+      } catch (_) {
+        return null;
+      }
+    };
+
+    const disarmAutoGreet = () => {
+      if (autoGreetCleanup) {
+        autoGreetCleanup();
+        autoGreetCleanup = null;
+      }
+      autoGreetArmed = false;
+    };
+
+    const speakText = (text, opts) => {
+      if (!voiceOutEnabled || !('speechSynthesis' in window) || !text) return null;
       try {
         window.speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(text);
-        u.lang = /[\u0900-\u097F]/.test(text) ? 'hi-IN' : 'en-IN';
+        const lang = /[\u0900-\u097F]/.test(text) ? 'hi-IN' : 'en-IN';
+        u.lang = lang;
+        u.rate = 1.02;
+        u.pitch = 1.06;
+        const v = pickVoice(lang);
+        if (v) u.voice = v;
+        if (opts && typeof opts.onstart === 'function') u.onstart = opts.onstart;
+        if (opts && typeof opts.onerror === 'function') u.onerror = opts.onerror;
         window.speechSynthesis.speak(u);
-      } catch (_) {}
+        return u;
+      } catch (_) {
+        return null;
+      }
+    };
+
+    const attemptAutoGreet = (fromGesture) => {
+      if (!voiceOutEnabled || !('speechSynthesis' in window)) return;
+      let alreadySpoken = false;
+      try { alreadySpoken = window.sessionStorage.getItem(GREET_SPOKEN_KEY) === '1'; } catch (_) {}
+      if (alreadySpoken) {
+        disarmAutoGreet();
+        return;
+      }
+
+      let started = false;
+      const markDone = () => {
+        started = true;
+        try { window.sessionStorage.setItem(GREET_SPOKEN_KEY, '1'); } catch (_) {}
+        disarmAutoGreet();
+      };
+
+      const armGestureFallback = () => {
+        if (autoGreetArmed || started) return;
+        autoGreetArmed = true;
+        const onFirstGesture = (ev) => {
+          const t = ev && ev.target;
+          if (t && ((speakerBtn && speakerBtn.contains(t)) || (t.closest && t.closest('#beePopSkip')))) {
+            disarmAutoGreet();
+            return;
+          }
+          disarmAutoGreet();
+          attemptAutoGreet(true);
+        };
+        document.addEventListener('pointerdown', onFirstGesture, { passive: true, once: true });
+        document.addEventListener('keydown', onFirstGesture, { passive: true, once: true });
+        autoGreetCleanup = () => {
+          document.removeEventListener('pointerdown', onFirstGesture);
+          document.removeEventListener('keydown', onFirstGesture);
+        };
+      };
+
+      const u = speakText(AUTO_GREETING_SPOKEN, {
+        onstart: markDone,
+        onerror: (ev) => {
+          if (!fromGesture && ev && (ev.error === 'not-allowed' || ev.error === 'audio-busy')) {
+            armGestureFallback();
+          }
+        }
+      });
+
+      if (!u) return;
+      if (fromGesture) {
+        // Triggered inside user gesture — mark attempted so we don't repeat endlessly
+        setTimeout(() => {
+          if (window.speechSynthesis.speaking) markDone();
+        }, 120);
+      } else {
+        // If browser blocked autoplay silently without firing onerror, arm first-gesture fallback
+        setTimeout(() => {
+          if (!started && !window.speechSynthesis.speaking) {
+            armGestureFallback();
+          }
+        }, 350);
+      }
     };
 
     if (speakerBtn && 'speechSynthesis' in window) {
       speakerBtn.addEventListener('click', () => {
+        disarmAutoGreet();
         voiceOutEnabled = !voiceOutEnabled;
-        speakerBtn.classList.toggle('is-active', voiceOutEnabled);
-        speakerBtn.setAttribute('aria-pressed', voiceOutEnabled ? 'true' : 'false');
-        if (!voiceOutEnabled) window.speechSynthesis.cancel();
+        try { window.localStorage.setItem(VOICE_MUTE_KEY, voiceOutEnabled ? '0' : '1'); } catch (_) {}
+        syncSpeakerBtn();
+        if (!voiceOutEnabled) {
+          try { window.speechSynthesis.cancel(); } catch (_) {}
+        }
       });
     }
+
+    // Attempt automatic spoken greeting once per session when site loads
+    setTimeout(() => attemptAutoGreet(false), 380);
 
     // Stage 3: Web Speech Recognition — off until tapped, hidden if unsupported
     const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
